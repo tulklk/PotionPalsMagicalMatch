@@ -1,0 +1,4251 @@
+fileFormatVersion: 2
+guid: 9dd85a5102a4c0141a28dcff67b790bf
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 671375173390950018
+    second: sparkle_loop_ice_0
+  - first:
+      213: 4354794711261858732
+    second: sparkle_loop_ice_1
+  - first:
+      213: -3609863779992348839
+    second: sparkle_loop_ice_2
+  - first:
+      213: -7517793331201215537
+    second: sparkle_loop_ice_3
+  - first:
+      213: 2000820747374546131
+    second: sparkle_loop_ice_4
+  - first:
+      213: 2212055773791560535
+    second: sparkle_loop_ice_5
+  - first:
+      213: 7232133995783727200
+    second: sparkle_loop_ice_6
+  - first:
+      213: 7417446274289894582
+    second: sparkle_loop_ice_7
+  - first:
+      213: 6744640971827227672
+    second: sparkle_loop_ice_8
+  - first:
+      213: -5790389696026378835
+    second: sparkle_loop_ice_9
+  - first:
+      213: -5636568809833754944
+    second: sparkle_loop_ice_10
+  - first:
+      213: 6392092821592787022
+    second: sparkle_loop_ice_11
+  - first:
+      213: -547417584178162751
+    second: sparkle_loop_ice_12
+  - first:
+      213: -3582750491678192619
+    second: sparkle_loop_ice_13
+  - first:
+      213: -4781217596849134846
+    second: sparkle_loop_ice_14
+  - first:
+      213: 159158309718074208
+    second: sparkle_loop_ice_15
+  - first:
+      213: 1684698937070115031
+    second: sparkle_loop_ice_16
+  - first:
+      213: -815824889328447100
+    second: sparkle_loop_ice_17
+  - first:
+      213: -5106696113317074527
+    second: sparkle_loop_ice_18
+  - first:
+      213: 3392358823307045814
+    second: sparkle_loop_ice_19
+  - first:
+      213: -4881991255846916439
+    second: sparkle_loop_ice_20
+  - first:
+      213: 3234216105087768503
+    second: sparkle_loop_ice_21
+  - first:
+      213: -2849127398063629305
+    second: sparkle_loop_ice_22
+  - first:
+      213: -7258764894341338853
+    second: sparkle_loop_ice_23
+  - first:
+      213: -1549957457508804734
+    second: sparkle_loop_ice_24
+  - first:
+      213: -6834365912575492561
+    second: sparkle_loop_ice_25
+  - first:
+      213: -1001698498396437361
+    second: sparkle_loop_ice_26
+  - first:
+      213: 7898325298869040053
+    second: sparkle_loop_ice_27
+  - first:
+      213: -5073212770476339574
+    second: sparkle_loop_ice_28
+  - first:
+      213: -6138018259240032900
+    second: sparkle_loop_ice_29
+  - first:
+      213: 4804484652231193203
+    second: sparkle_loop_ice_30
+  - first:
+      213: 4312752528686746439
+    second: sparkle_loop_ice_31
+  - first:
+      213: -5189505723870557973
+    second: sparkle_loop_ice_32
+  - first:
+      213: -956283202897737840
+    second: sparkle_loop_ice_33
+  - first:
+      213: -8951124587919164905
+    second: sparkle_loop_ice_34
+  - first:
+      213: 7814063680462262696
+    second: sparkle_loop_ice_35
+  - first:
+      213: 142779349364021162
+    second: sparkle_loop_ice_36
+  - first:
+      213: -2680683742174397008
+    second: sparkle_loop_ice_37
+  - first:
+      213: -1857619265389775429
+    second: sparkle_loop_ice_38
+  - first:
+      213: 8926119421371308191
+    second: sparkle_loop_ice_39
+  - first:
+      213: 8399553584528832866
+    second: sparkle_loop_ice_40
+  - first:
+      213: 30790959777758199
+    second: sparkle_loop_ice_41
+  - first:
+      213: 1145982155532130987
+    second: sparkle_loop_ice_42
+  - first:
+      213: 5689700237924813678
+    second: sparkle_loop_ice_43
+  - first:
+      213: 7997250426386714682
+    second: sparkle_loop_ice_44
+  - first:
+      213: 3193325274197416941
+    second: sparkle_loop_ice_45
+  - first:
+      213: 6809411466966651659
+    second: sparkle_loop_ice_46
+  - first:
+      213: 4909096839078877433
+    second: sparkle_loop_ice_47
+  - first:
+      213: -1388922042960954270
+    second: sparkle_loop_ice_48
+  - first:
+      213: -8029527505674729099
+    second: sparkle_loop_ice_49
+  - first:
+      213: 2063454593288916714
+    second: sparkle_loop_ice_50
+  - first:
+      213: 4738040720442574675
+    second: sparkle_loop_ice_51
+  - first:
+      213: 7845269029164605101
+    second: sparkle_loop_ice_52
+  - first:
+      213: -3756571598180532336
+    second: sparkle_loop_ice_53
+  - first:
+      213: 3264627409579912597
+    second: sparkle_loop_ice_54
+  - first:
+      213: 4868563417302325377
+    second: sparkle_loop_ice_55
+  - first:
+      213: 7191443659480989911
+    second: sparkle_loop_ice_56
+  - first:
+      213: -7103767404771240243
+    second: sparkle_loop_ice_57
+  - first:
+      213: -2893427179531596822
+    second: sparkle_loop_ice_58
+  - first:
+      213: -7338303890868039341
+    second: sparkle_loop_ice_59
+  - first:
+      213: 8365158293058481790
+    second: sparkle_loop_ice_60
+  - first:
+      213: 3014624574238407212
+    second: sparkle_loop_ice_61
+  - first:
+      213: -2946466516232058506
+    second: sparkle_loop_ice_62
+  - first:
+      213: -2421041528112769439
+    second: sparkle_loop_ice_63
+  - first:
+      213: -110714346791433200
+    second: sparkle_loop_ice_64
+  - first:
+      213: 1958339176225711308
+    second: sparkle_loop_ice_65
+  - first:
+      213: -7294448920711729852
+    second: sparkle_loop_ice_66
+  - first:
+      213: 3550992089862144136
+    second: sparkle_loop_ice_67
+  - first:
+      213: -6211196965511225636
+    second: sparkle_loop_ice_68
+  - first:
+      213: 1149138236553409169
+    second: sparkle_loop_ice_69
+  - first:
+      213: -4209913611043387078
+    second: sparkle_loop_ice_70
+  - first:
+      213: -1668528320292703331
+    second: sparkle_loop_ice_71
+  - first:
+      213: -226279560271467790
+    second: sparkle_loop_ice_72
+  - first:
+      213: 7266741298541398111
+    second: sparkle_loop_ice_73
+  - first:
+      213: -2096106470609799817
+    second: sparkle_loop_ice_74
+  - first:
+      213: 2001457257820544587
+    second: sparkle_loop_ice_75
+  - first:
+      213: -5022045151456301077
+    second: sparkle_loop_ice_76
+  - first:
+      213: -3153506157562510511
+    second: sparkle_loop_ice_77
+  - first:
+      213: 543594462177632686
+    second: sparkle_loop_ice_78
+  - first:
+      213: 4457294819044141861
+    second: sparkle_loop_ice_79
+  - first:
+      213: 6342940597114796061
+    second: sparkle_loop_ice_80
+  - first:
+      213: -985449410345712008
+    second: sparkle_loop_ice_81
+  - first:
+      213: 4424711439066436691
+    second: sparkle_loop_ice_82
+  - first:
+      213: 3655354824484688477
+    second: sparkle_loop_ice_83
+  - first:
+      213: -2221931453359629662
+    second: sparkle_loop_ice_84
+  - first:
+      213: -3452828964178699003
+    second: sparkle_loop_ice_85
+  - first:
+      213: 8091296166236296298
+    second: sparkle_loop_ice_86
+  - first:
+      213: 3698016219646718636
+    second: sparkle_loop_ice_87
+  - first:
+      213: -2386237791480565156
+    second: sparkle_loop_ice_88
+  - first:
+      213: 8337361288568251591
+    second: sparkle_loop_ice_89
+  - first:
+      213: 3269242180545825429
+    second: sparkle_loop_ice_90
+  - first:
+      213: 9051215800414807725
+    second: sparkle_loop_ice_91
+  - first:
+      213: 7982797193870319297
+    second: sparkle_loop_ice_92
+  - first:
+      213: -6266827334639985708
+    second: sparkle_loop_ice_93
+  - first:
+      213: 6845970359109101006
+    second: sparkle_loop_ice_94
+  - first:
+      213: -4798126567471063501
+    second: sparkle_loop_ice_95
+  - first:
+      213: -5665389595701187345
+    second: sparkle_loop_ice_96
+  - first:
+      213: -4932710036627460703
+    second: sparkle_loop_ice_97
+  - first:
+      213: -14189833243957103
+    second: sparkle_loop_ice_98
+  - first:
+      213: 1687687586174217976
+    second: sparkle_loop_ice_99
+  - first:
+      213: 8591306224627461386
+    second: sparkle_loop_ice_100
+  - first:
+      213: 5254457304741887186
+    second: sparkle_loop_ice_101
+  - first:
+      213: 4683746205736864628
+    second: sparkle_loop_ice_102
+  - first:
+      213: -3180315328562977315
+    second: sparkle_loop_ice_103
+  - first:
+      213: -780846213454581932
+    second: sparkle_loop_ice_104
+  - first:
+      213: 719948344699605513
+    second: sparkle_loop_ice_105
+  - first:
+      213: -1505979316950492336
+    second: sparkle_loop_ice_106
+  - first:
+      213: -5286892873827201490
+    second: sparkle_loop_ice_107
+  - first:
+      213: -6178157472375950736
+    second: sparkle_loop_ice_108
+  - first:
+      213: 8890349219117168427
+    second: sparkle_loop_ice_109
+  - first:
+      213: -209149627912615753
+    second: sparkle_loop_ice_110
+  - first:
+      213: -920253993786108036
+    second: sparkle_loop_ice_111
+  - first:
+      213: -8929610438751078383
+    second: sparkle_loop_ice_112
+  - first:
+      213: 7214875503463400385
+    second: sparkle_loop_ice_113
+  - first:
+      213: 5116810811690646702
+    second: sparkle_loop_ice_114
+  - first:
+      213: 6274623934234180784
+    second: sparkle_loop_ice_115
+  - first:
+      213: 3654818088604764075
+    second: sparkle_loop_ice_116
+  - first:
+      213: -9142143170808908090
+    second: sparkle_loop_ice_117
+  - first:
+      213: 3447057975394206408
+    second: sparkle_loop_ice_118
+  - first:
+      213: -6768071133425857221
+    second: sparkle_loop_ice_119
+  - first:
+      213: 9125367137979793045
+    second: sparkle_loop_ice_120
+  - first:
+      213: 8104669389151024164
+    second: sparkle_loop_ice_121
+  - first:
+      213: 447543410598019604
+    second: sparkle_loop_ice_122
+  - first:
+      213: -6800183696833606472
+    second: sparkle_loop_ice_123
+  - first:
+      213: 9030167197049908329
+    second: sparkle_loop_ice_124
+  - first:
+      213: -6214086928988038923
+    second: sparkle_loop_ice_125
+  - first:
+      213: -5819502113164644412
+    second: sparkle_loop_ice_126
+  - first:
+      213: 5846690179652152393
+    second: sparkle_loop_ice_127
+  - first:
+      213: 7756946347433708344
+    second: sparkle_loop_ice_128
+  - first:
+      213: -3696703199351649964
+    second: sparkle_loop_ice_129
+  - first:
+      213: -1554189679365768274
+    second: sparkle_loop_ice_130
+  - first:
+      213: 4750935400849936416
+    second: sparkle_loop_ice_131
+  - first:
+      213: -214822526490514476
+    second: sparkle_loop_ice_132
+  - first:
+      213: -2104859624159935901
+    second: sparkle_loop_ice_133
+  - first:
+      213: 8584629099576800154
+    second: sparkle_loop_ice_134
+  - first:
+      213: 1677414543553942909
+    second: sparkle_loop_ice_135
+  - first:
+      213: -857994387925657694
+    second: sparkle_loop_ice_136
+  - first:
+      213: -5961185867249825207
+    second: sparkle_loop_ice_137
+  - first:
+      213: 864888808625364472
+    second: sparkle_loop_ice_138
+  - first:
+      213: 2812584312410629014
+    second: sparkle_loop_ice_139
+  - first:
+      213: 899100374039838317
+    second: sparkle_loop_ice_140
+  - first:
+      213: -8559235957980540770
+    second: sparkle_loop_ice_141
+  - first:
+      213: -1743179528447284923
+    second: sparkle_loop_ice_142
+  - first:
+      213: -2449320941449835990
+    second: sparkle_loop_ice_143
+  - first:
+      213: 9206437692905347122
+    second: sparkle_loop_ice_144
+  - first:
+      213: -1744110888683066483
+    second: sparkle_loop_ice_145
+  - first:
+      213: 2888867958015016575
+    second: sparkle_loop_ice_146
+  - first:
+      213: 7790777706189606028
+    second: sparkle_loop_ice_147
+  - first:
+      213: -8957256383603981513
+    second: sparkle_loop_ice_148
+  - first:
+      213: -123189256534155064
+    second: sparkle_loop_ice_149
+  - first:
+      213: 2150345870695434028
+    second: sparkle_loop_ice_150
+  - first:
+      213: 2768377096463701053
+    second: sparkle_loop_ice_151
+  - first:
+      213: 9201340549719205476
+    second: sparkle_loop_ice_152
+  - first:
+      213: 2528468688434269660
+    second: sparkle_loop_ice_153
+  - first:
+      213: -7183062577244312015
+    second: sparkle_loop_ice_154
+  - first:
+      213: 5326648945385827571
+    second: sparkle_loop_ice_155
+  - first:
+      213: 3800058036282308043
+    second: sparkle_loop_ice_156
+  - first:
+      213: -4728649534995376158
+    second: sparkle_loop_ice_157
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: sparkle_loop_ice_0
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 712
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28edbf0c924315900800000000000000
+      internalID: 671375173390950018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_1
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 715
+        width: 25
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cab438a97b65f6c30800000000000000
+      internalID: 4354794711261858732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_2
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 695
+        width: 24
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 957d10a940037edc0800000000000000
+      internalID: -3609863779992348839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_3
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 711
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc373f6dbce6ba790800000000000000
+      internalID: -7517793331201215537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_4
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 717
+        width: 25
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dccd727ed754cb10800000000000000
+      internalID: 2000820747374546131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_5
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 698
+        width: 21
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 753a23c910dc2be10800000000000000
+      internalID: 2212055773791560535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_6
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 710
+        width: 32
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06827ba3d83bd5460800000000000000
+      internalID: 7232133995783727200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_7
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 718
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b4089f461010f660800000000000000
+      internalID: 7417446274289894582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_8
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 715
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81cae4faa37c99d50800000000000000
+      internalID: 6744640971827227672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_9
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 710
+        width: 34
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dadf341104764afa0800000000000000
+      internalID: -5790389696026378835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_10
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 720
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ce00d10882e6c1b0800000000000000
+      internalID: -5636568809833754944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_11
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 710
+        width: 34
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e48cc52fd8645b850800000000000000
+      internalID: 6392092821592787022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_12
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 721
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c312478b9e2768f0800000000000000
+      internalID: -547417584178162751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_13
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 693
+        width: 23
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51c4aa8f863874ec0800000000000000
+      internalID: -3582750491678192619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_14
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 695
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 203e5f97de3b5adb0800000000000000
+      internalID: -4781217596849134846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_15
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 696
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0632cc1b3a1753200800000000000000
+      internalID: 159158309718074208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_16
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 687
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d8da81e1c0416710800000000000000
+      internalID: 1684698937070115031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_17
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 700
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 481d7a8e59b9da4f0800000000000000
+      internalID: -815824889328447100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_18
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 698
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a92eddf0fe5129b0800000000000000
+      internalID: -5106696113317074527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_19
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 686
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bbe0e55064141f20800000000000000
+      internalID: 3392358823307045814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_20
+      rect:
+        serializedVersion: 2
+        x: 717
+        y: 703
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ae6ea691deaf3cb0800000000000000
+      internalID: -4881991255846916439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_21
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 701
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b79a96796e32ec20800000000000000
+      internalID: 3234216105087768503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_22
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 686
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70c959e0abdd578d0800000000000000
+      internalID: -2849127398063629305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_23
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 665
+        width: 34
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1965b489cfa34b90800000000000000
+      internalID: -7258764894341338853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_24
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 668
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 287583887e17d7ae0800000000000000
+      internalID: -1549957457508804734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_25
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 687
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2e36eb99647721a0800000000000000
+      internalID: -6834365912575492561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_26
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 670
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f84c90fd5804912f0800000000000000
+      internalID: -1001698498396437361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_27
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 672
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b3f19f130d7c9d60800000000000000
+      internalID: 7898325298869040053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_28
+      rect:
+        serializedVersion: 2
+        x: 817
+        y: 675
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8e48c14dd35899b0800000000000000
+      internalID: -5073212770476339574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_29
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 644
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c75e221f9e061daa0800000000000000
+      internalID: -6138018259240032900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_30
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 640
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3727e010655fca240800000000000000
+      internalID: 4804484652231193203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_31
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 637
+        width: 40
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74b8a8c2399f9db30800000000000000
+      internalID: 4312752528686746439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_32
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 646
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be8c6d01a0c2bf7b0800000000000000
+      internalID: -5189505723870557973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_33
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 642
+        width: 24
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0978b9a5e799ab2f0800000000000000
+      internalID: -956283202897737840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_34
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 636
+        width: 40
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71a30d4cc9737c380800000000000000
+      internalID: -8951124587919164905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_35
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 644
+        width: 24
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a11c364481217c60800000000000000
+      internalID: 7814063680462262696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_36
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 636
+        width: 40
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa79a10df014bf100800000000000000
+      internalID: 142779349364021162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_37
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 644
+        width: 25
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bdb780e65c4ccad0800000000000000
+      internalID: -2680683742174397008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_38
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 636
+        width: 39
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb53586ce196836e0800000000000000
+      internalID: -1857619265389775429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_39
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 632
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f985d853252ffdb70800000000000000
+      internalID: 8926119421371308191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_40
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 643
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26933bd7b75319470800000000000000
+      internalID: 8399553584528832866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_41
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 637
+        width: 38
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fbb8dbf6346d6000800000000000000
+      internalID: 30790959777758199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_42
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 589
+        width: 106
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: baadd63e2b857ef00800000000000000
+      internalID: 1145982155532130987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_43
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 589
+        width: 110
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6bc6f79830e5fe40800000000000000
+      internalID: 5689700237924813678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_44
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 588
+        width: 112
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a301f9c34e0fbfe60800000000000000
+      internalID: 7997250426386714682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_45
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 588
+        width: 110
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: deb50dcfa68f05c20800000000000000
+      internalID: 3193325274197416941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_46
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 589
+        width: 108
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b03d402c6a3ef7e50800000000000000
+      internalID: 6809411466966651659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_47
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 519
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f81a4dc09d902440800000000000000
+      internalID: 4909096839078877433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_48
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 527
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26c3a90c2ce89bce0800000000000000
+      internalID: -1388922042960954270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_49
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 521
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 579870e9643619090800000000000000
+      internalID: -8029527505674729099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_50
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 526
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aee422b150dd2ac10800000000000000
+      internalID: 2063454593288916714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_51
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 523
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 357c0599ee6e0c140800000000000000
+      internalID: 4738040720442574675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_52
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 525
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daedab2bd9effdc60800000000000000
+      internalID: 7845269029164605101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_53
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 494
+        width: 25
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09fb02dd80afddbc0800000000000000
+      internalID: -3756571598180532336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_54
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 525
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59da30015594e4d20800000000000000
+      internalID: 3264627409579912597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_55
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 525
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18854ce12ac909340800000000000000
+      internalID: 4868563417302325377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_56
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 493
+        width: 29
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d0899908e32dc360800000000000000
+      internalID: 7191443659480989911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_57
+      rect:
+        serializedVersion: 2
+        x: 805
+        y: 527
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc69c97ce295a6d90800000000000000
+      internalID: -7103767404771240243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_58
+      rect:
+        serializedVersion: 2
+        x: 845
+        y: 525
+        width: 31
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aeb0f8c6f4b78d7d0800000000000000
+      internalID: -2893427179531596822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_59
+      rect:
+        serializedVersion: 2
+        x: 901
+        y: 492
+        width: 33
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35191f2cd7b192a90800000000000000
+      internalID: -7338303890868039341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_60
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 513
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7ee9a3a523071470800000000000000
+      internalID: 8365158293058481790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_61
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 494
+        width: 29
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2ab4aef31916d920800000000000000
+      internalID: 3014624574238407212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_62
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 510
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 679c765805c0c17d0800000000000000
+      internalID: -2946466516232058506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_63
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 494
+        width: 26
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1669e52be8bb66ed0800000000000000
+      internalID: -2421041528112769439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_64
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 496
+        width: 20
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01c05ff53e9a67ef0800000000000000
+      internalID: -110714346791433200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_65
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 494
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc42aa4ea1b6d2b10800000000000000
+      internalID: 1958339176225711308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_66
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 496
+        width: 33
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44deeb0ba59e4ca90800000000000000
+      internalID: -7294448920711729852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_67
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 496
+        width: 34
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8808474ed78a74130800000000000000
+      internalID: 3550992089862144136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_68
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 486
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cde18b8a4456dc9a0800000000000000
+      internalID: -6211196965511225636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_69
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 497
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 192b593432f82ff00800000000000000
+      internalID: 1149138236553409169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_70
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 489
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a394da630e16395c0800000000000000
+      internalID: -4209913611043387078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_71
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 450
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d93364b355238d8e0800000000000000
+      internalID: -1668528320292703331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_72
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 446
+        width: 36
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fa661650f71cdcf0800000000000000
+      internalID: -226279560271467790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_73
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 450
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f58883ec5b6a8d460800000000000000
+      internalID: 7266741298541398111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_74
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 448
+        width: 29
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 775b7e7454229e2e0800000000000000
+      internalID: -2096106470609799817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_75
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 450
+        width: 34
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4e558595ca96cb10800000000000000
+      internalID: 2001457257820544587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_76
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 450
+        width: 34
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bef697dea8c1e4ab0800000000000000
+      internalID: -5022045151456301077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_77
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 476
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 153ca719bde7c34d0800000000000000
+      internalID: -3153506157562510511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_78
+      rect:
+        serializedVersion: 2
+        x: 636
+        y: 438
+        width: 48
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea1a7f3884c3b8700800000000000000
+      internalID: 543594462177632686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_79
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 450
+        width: 34
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52ba05ca50e7bdd30800000000000000
+      internalID: 4457294819044141861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_80
+      rect:
+        serializedVersion: 2
+        x: 819
+        y: 474
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d187e62edd6a60850800000000000000
+      internalID: 6342940597114796061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_81
+      rect:
+        serializedVersion: 2
+        x: 827
+        y: 438
+        width: 49
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 876c9308bfaf252f0800000000000000
+      internalID: -985449410345712008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_82
+      rect:
+        serializedVersion: 2
+        x: 894
+        y: 449
+        width: 35
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35499275c9bb76d30800000000000000
+      internalID: 4424711439066436691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_83
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 440
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d529b6198dd6ab230800000000000000
+      internalID: 3655354824484688477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_84
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 439
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2aa5b3f8d1d1a21e0800000000000000
+      internalID: -2221931453359629662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_85
+      rect:
+        serializedVersion: 2
+        x: 445
+        y: 438
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50dd2f7d9561510d0800000000000000
+      internalID: -3452828964178699003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_86
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 442
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a649ef06efe0a4070800000000000000
+      internalID: 8091296166236296298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_87
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 397
+        width: 104
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca2fca9a82ef15330800000000000000
+      internalID: 3698016219646718636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_88
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 398
+        width: 100
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5230391f5162eed0800000000000000
+      internalID: -2386237791480565156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_89
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 398
+        width: 100
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c424313be144b370800000000000000
+      internalID: 8337361288568251591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_90
+      rect:
+        serializedVersion: 2
+        x: 621
+        y: 397
+        width: 102
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59a4828217eae5d20800000000000000
+      internalID: 3269242180545825429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_91
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 397
+        width: 106
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da6a029a0d06c9d70800000000000000
+      internalID: 9051215800414807725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_92
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 337
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ce10aec0c798ce60800000000000000
+      internalID: 7982797193870319297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_93
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 333
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4db53120eb1c709a0800000000000000
+      internalID: -6266827334639985708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_94
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 300
+        width: 35
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec52d8525c5c10f50800000000000000
+      internalID: 6845970359109101006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_95
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 340
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33ed586fe41a96db0800000000000000
+      internalID: -4798126567471063501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_96
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 331
+        width: 32
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fec6902ed2e7061b0800000000000000
+      internalID: -5665389595701187345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_97
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 300
+        width: 36
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ade0d63b5e7b8bb0800000000000000
+      internalID: -4932710036627460703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_98
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 342
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 198621efb669dcff0800000000000000
+      internalID: -14189833243957103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_99
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 331
+        width: 30
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fe20c9faeedb6710800000000000000
+      internalID: 1687687586174217976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_100
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 300
+        width: 37
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0da58b1e737a3770800000000000000
+      internalID: 8591306224627461386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_101
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 345
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dcb89054159be840800000000000000
+      internalID: 5254457304741887186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_102
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 330
+        width: 27
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47b870bcb52000140800000000000000
+      internalID: 4683746205736864628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_103
+      rect:
+        serializedVersion: 2
+        x: 707
+        y: 302
+        width: 36
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd526470f004dd3d0800000000000000
+      internalID: -3180315328562977315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_104
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 330
+        width: 25
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45fa4d68180e925f0800000000000000
+      internalID: -780846213454581932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_105
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 303
+        width: 34
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 902537e7435cdf900800000000000000
+      internalID: 719948344699605513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_106
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 304
+        width: 34
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05b941e4acfa91be0800000000000000
+      internalID: -1505979316950492336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_107
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 279
+        width: 26
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2e4cf141fe21a6b0800000000000000
+      internalID: -5286892873827201490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_108
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 303
+        width: 35
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0723b9c1386c24aa0800000000000000
+      internalID: -6178157472375950736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_109
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 277
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2776aef28dd06b70800000000000000
+      internalID: 8890349219117168427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_110
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 303
+        width: 36
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b80d538583f81df0800000000000000
+      internalID: -209149627912615753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_111
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 276
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c779e3d4ed99a33f0800000000000000
+      internalID: -920253993786108036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_112
+      rect:
+        serializedVersion: 2
+        x: 646
+        y: 302
+        width: 36
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1183f97fd96a31480800000000000000
+      internalID: -8929610438751078383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_113
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 275
+        width: 38
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c38a9a5b03602460800000000000000
+      internalID: 7214875503463400385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_114
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 303
+        width: 35
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eacf2bdb250920740800000000000000
+      internalID: 5116810811690646702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_115
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 283
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bc313b4931f31750800000000000000
+      internalID: 6274623934234180784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_116
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 281
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba785f100b588b230800000000000000
+      internalID: 3654818088604764075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_117
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 246
+        width: 52
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c6fb2a2935902180800000000000000
+      internalID: -9142143170808908090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_118
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 256
+        width: 36
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c28c8f17f866df20800000000000000
+      internalID: 3447057975394206408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_119
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 247
+        width: 53
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3d8395b92bf212a0800000000000000
+      internalID: -6768071133425857221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_120
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 256
+        width: 35
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59efe405011d3ae70800000000000000
+      internalID: 9125367137979793045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_121
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 247
+        width: 53
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 424345a7ed1997070800000000000000
+      internalID: 8104669389151024164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_122
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 255
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 412034a5c5ef53600800000000000000
+      internalID: 447543410598019604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_123
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 248
+        width: 32
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bc84d6e4f4e0a1a0800000000000000
+      internalID: -6800183696833606472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_124
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 255
+        width: 34
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96c6b8ac839915d70800000000000000
+      internalID: 9030167197049908329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_125
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 249
+        width: 30
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f8154a9cd023c9a0800000000000000
+      internalID: -6214086928988038923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_126
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 256
+        width: 37
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cfaf2f39a9fc3fa0800000000000000
+      internalID: -5819502113164644412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_127
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 269
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94c6ee5cdbd932150800000000000000
+      internalID: 5846690179652152393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_128
+      rect:
+        serializedVersion: 2
+        x: 636
+        y: 250
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83bcc8cda9536ab60800000000000000
+      internalID: 7756946347433708344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_129
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 252
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4594892b60ca2bcc0800000000000000
+      internalID: -3696703199351649964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_130
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 205
+        width: 110
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eab33d798b86e6ae0800000000000000
+      internalID: -1554189679365768274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_131
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 204
+        width: 112
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0201d765396bee140800000000000000
+      internalID: 4750935400849936416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_132
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 204
+        width: 110
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dbe7c2ec0cc40df0800000000000000
+      internalID: -214822526490514476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_133
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 205
+        width: 108
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36282e7e2590ac2e0800000000000000
+      internalID: -2104859624159935901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_134
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 205
+        width: 104
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a93b1c8ceaab22770800000000000000
+      internalID: 8584629099576800154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_135
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 139
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d755b99d3af574710800000000000000
+      internalID: 1677414543553942909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_136
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 112
+        width: 33
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a7996866aac714f0800000000000000
+      internalID: -857994387925657694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_137
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 138
+        width: 24
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94ace76990d954da0800000000000000
+      internalID: -5961185867249825207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_138
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 113
+        width: 31
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fd53500ac3b00c00800000000000000
+      internalID: 864888808625364472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_139
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 85
+        width: 65
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 693621ac78e480720800000000000000
+      internalID: 2812584312410629014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_140
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 116
+        width: 29
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6eb01cc60f3a7c00800000000000000
+      internalID: 899100374039838317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_141
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 137
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e90d1d7be3c773980800000000000000
+      internalID: -8559235957980540770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_142
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 86
+        width: 64
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 549aa23647bfec7e0800000000000000
+      internalID: -1743179528447284923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_143
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 117
+        width: 26
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2a05ffa493420ed0800000000000000
+      internalID: -2449320941449835990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_144
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 84
+        width: 40
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 238d36ccd46d3cf70800000000000000
+      internalID: 9206437692905347122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_145
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 58
+        width: 29
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8ba72f236cabc7e0800000000000000
+      internalID: -1744110888683066483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_146
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 64
+        width: 39
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7e3e781a12571820800000000000000
+      internalID: 2888867958015016575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_147
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 84
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8cc675eb076e1c60800000000000000
+      internalID: 7790777706189606028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_148
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 60
+        width: 26
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7334f25d6ce61b380800000000000000
+      internalID: -8957256383603981513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_149
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 63
+        width: 40
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c0232c16085a4ef0800000000000000
+      internalID: -123189256534155064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_150
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 62
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2787072d2097dd10800000000000000
+      internalID: 2150345870695434028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_151
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 62
+        width: 40
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d34db0f3d404b6620800000000000000
+      internalID: 2768377096463701053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_152
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 62
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 466296baa7ab1bf70800000000000000
+      internalID: 9201340549719205476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_153
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 63
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdd82df20ece61320800000000000000
+      internalID: 2528468688434269660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_154
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 65
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13e63fbb4a2a05c90800000000000000
+      internalID: -7183062577244312015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_155
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 14
+        width: 100
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fc6ee87efe0ce940800000000000000
+      internalID: 5326648945385827571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_156
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 14
+        width: 100
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc5b97286a48cb430800000000000000
+      internalID: 3800058036282308043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_ice_157
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 13
+        width: 102
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e7d8472d46706eb0800000000000000
+      internalID: -4728649534995376158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      sparkle_loop_ice_0: 671375173390950018
+      sparkle_loop_ice_1: 4354794711261858732
+      sparkle_loop_ice_10: -5636568809833754944
+      sparkle_loop_ice_100: 8591306224627461386
+      sparkle_loop_ice_101: 5254457304741887186
+      sparkle_loop_ice_102: 4683746205736864628
+      sparkle_loop_ice_103: -3180315328562977315
+      sparkle_loop_ice_104: -780846213454581932
+      sparkle_loop_ice_105: 719948344699605513
+      sparkle_loop_ice_106: -1505979316950492336
+      sparkle_loop_ice_107: -5286892873827201490
+      sparkle_loop_ice_108: -6178157472375950736
+      sparkle_loop_ice_109: 8890349219117168427
+      sparkle_loop_ice_11: 6392092821592787022
+      sparkle_loop_ice_110: -209149627912615753
+      sparkle_loop_ice_111: -920253993786108036
+      sparkle_loop_ice_112: -8929610438751078383
+      sparkle_loop_ice_113: 7214875503463400385
+      sparkle_loop_ice_114: 5116810811690646702
+      sparkle_loop_ice_115: 6274623934234180784
+      sparkle_loop_ice_116: 3654818088604764075
+      sparkle_loop_ice_117: -9142143170808908090
+      sparkle_loop_ice_118: 3447057975394206408
+      sparkle_loop_ice_119: -6768071133425857221
+      sparkle_loop_ice_12: -547417584178162751
+      sparkle_loop_ice_120: 9125367137979793045
+      sparkle_loop_ice_121: 8104669389151024164
+      sparkle_loop_ice_122: 447543410598019604
+      sparkle_loop_ice_123: -6800183696833606472
+      sparkle_loop_ice_124: 9030167197049908329
+      sparkle_loop_ice_125: -6214086928988038923
+      sparkle_loop_ice_126: -5819502113164644412
+      sparkle_loop_ice_127: 5846690179652152393
+      sparkle_loop_ice_128: 7756946347433708344
+      sparkle_loop_ice_129: -3696703199351649964
+      sparkle_loop_ice_13: -3582750491678192619
+      sparkle_loop_ice_130: -1554189679365768274
+      sparkle_loop_ice_131: 4750935400849936416
+      sparkle_loop_ice_132: -214822526490514476
+      sparkle_loop_ice_133: -2104859624159935901
+      sparkle_loop_ice_134: 8584629099576800154
+      sparkle_loop_ice_135: 1677414543553942909
+      sparkle_loop_ice_136: -857994387925657694
+      sparkle_loop_ice_137: -5961185867249825207
+      sparkle_loop_ice_138: 864888808625364472
+      sparkle_loop_ice_139: 2812584312410629014
+      sparkle_loop_ice_14: -4781217596849134846
+      sparkle_loop_ice_140: 899100374039838317
+      sparkle_loop_ice_141: -8559235957980540770
+      sparkle_loop_ice_142: -1743179528447284923
+      sparkle_loop_ice_143: -2449320941449835990
+      sparkle_loop_ice_144: 9206437692905347122
+      sparkle_loop_ice_145: -1744110888683066483
+      sparkle_loop_ice_146: 2888867958015016575
+      sparkle_loop_ice_147: 7790777706189606028
+      sparkle_loop_ice_148: -8957256383603981513
+      sparkle_loop_ice_149: -123189256534155064
+      sparkle_loop_ice_15: 159158309718074208
+      sparkle_loop_ice_150: 2150345870695434028
+      sparkle_loop_ice_151: 2768377096463701053
+      sparkle_loop_ice_152: 9201340549719205476
+      sparkle_loop_ice_153: 2528468688434269660
+      sparkle_loop_ice_154: -7183062577244312015
+      sparkle_loop_ice_155: 5326648945385827571
+      sparkle_loop_ice_156: 3800058036282308043
+      sparkle_loop_ice_157: -4728649534995376158
+      sparkle_loop_ice_16: 1684698937070115031
+      sparkle_loop_ice_17: -815824889328447100
+      sparkle_loop_ice_18: -5106696113317074527
+      sparkle_loop_ice_19: 3392358823307045814
+      sparkle_loop_ice_2: -3609863779992348839
+      sparkle_loop_ice_20: -4881991255846916439
+      sparkle_loop_ice_21: 3234216105087768503
+      sparkle_loop_ice_22: -2849127398063629305
+      sparkle_loop_ice_23: -7258764894341338853
+      sparkle_loop_ice_24: -1549957457508804734
+      sparkle_loop_ice_25: -6834365912575492561
+      sparkle_loop_ice_26: -1001698498396437361
+      sparkle_loop_ice_27: 7898325298869040053
+      sparkle_loop_ice_28: -5073212770476339574
+      sparkle_loop_ice_29: -6138018259240032900
+      sparkle_loop_ice_3: -7517793331201215537
+      sparkle_loop_ice_30: 4804484652231193203
+      sparkle_loop_ice_31: 4312752528686746439
+      sparkle_loop_ice_32: -5189505723870557973
+      sparkle_loop_ice_33: -956283202897737840
+      sparkle_loop_ice_34: -8951124587919164905
+      sparkle_loop_ice_35: 7814063680462262696
+      sparkle_loop_ice_36: 142779349364021162
+      sparkle_loop_ice_37: -2680683742174397008
+      sparkle_loop_ice_38: -1857619265389775429
+      sparkle_loop_ice_39: 8926119421371308191
+      sparkle_loop_ice_4: 2000820747374546131
+      sparkle_loop_ice_40: 8399553584528832866
+      sparkle_loop_ice_41: 30790959777758199
+      sparkle_loop_ice_42: 1145982155532130987
+      sparkle_loop_ice_43: 5689700237924813678
+      sparkle_loop_ice_44: 7997250426386714682
+      sparkle_loop_ice_45: 3193325274197416941
+      sparkle_loop_ice_46: 6809411466966651659
+      sparkle_loop_ice_47: 4909096839078877433
+      sparkle_loop_ice_48: -1388922042960954270
+      sparkle_loop_ice_49: -8029527505674729099
+      sparkle_loop_ice_5: 2212055773791560535
+      sparkle_loop_ice_50: 2063454593288916714
+      sparkle_loop_ice_51: 4738040720442574675
+      sparkle_loop_ice_52: 7845269029164605101
+      sparkle_loop_ice_53: -3756571598180532336
+      sparkle_loop_ice_54: 3264627409579912597
+      sparkle_loop_ice_55: 4868563417302325377
+      sparkle_loop_ice_56: 7191443659480989911
+      sparkle_loop_ice_57: -7103767404771240243
+      sparkle_loop_ice_58: -2893427179531596822
+      sparkle_loop_ice_59: -7338303890868039341
+      sparkle_loop_ice_6: 7232133995783727200
+      sparkle_loop_ice_60: 8365158293058481790
+      sparkle_loop_ice_61: 3014624574238407212
+      sparkle_loop_ice_62: -2946466516232058506
+      sparkle_loop_ice_63: -2421041528112769439
+      sparkle_loop_ice_64: -110714346791433200
+      sparkle_loop_ice_65: 1958339176225711308
+      sparkle_loop_ice_66: -7294448920711729852
+      sparkle_loop_ice_67: 3550992089862144136
+      sparkle_loop_ice_68: -6211196965511225636
+      sparkle_loop_ice_69: 1149138236553409169
+      sparkle_loop_ice_7: 7417446274289894582
+      sparkle_loop_ice_70: -4209913611043387078
+      sparkle_loop_ice_71: -1668528320292703331
+      sparkle_loop_ice_72: -226279560271467790
+      sparkle_loop_ice_73: 7266741298541398111
+      sparkle_loop_ice_74: -2096106470609799817
+      sparkle_loop_ice_75: 2001457257820544587
+      sparkle_loop_ice_76: -5022045151456301077
+      sparkle_loop_ice_77: -3153506157562510511
+      sparkle_loop_ice_78: 543594462177632686
+      sparkle_loop_ice_79: 4457294819044141861
+      sparkle_loop_ice_8: 6744640971827227672
+      sparkle_loop_ice_80: 6342940597114796061
+      sparkle_loop_ice_81: -985449410345712008
+      sparkle_loop_ice_82: 4424711439066436691
+      sparkle_loop_ice_83: 3655354824484688477
+      sparkle_loop_ice_84: -2221931453359629662
+      sparkle_loop_ice_85: -3452828964178699003
+      sparkle_loop_ice_86: 8091296166236296298
+      sparkle_loop_ice_87: 3698016219646718636
+      sparkle_loop_ice_88: -2386237791480565156
+      sparkle_loop_ice_89: 8337361288568251591
+      sparkle_loop_ice_9: -5790389696026378835
+      sparkle_loop_ice_90: 3269242180545825429
+      sparkle_loop_ice_91: 9051215800414807725
+      sparkle_loop_ice_92: 7982797193870319297
+      sparkle_loop_ice_93: -6266827334639985708
+      sparkle_loop_ice_94: 6845970359109101006
+      sparkle_loop_ice_95: -4798126567471063501
+      sparkle_loop_ice_96: -5665389595701187345
+      sparkle_loop_ice_97: -4932710036627460703
+      sparkle_loop_ice_98: -14189833243957103
+      sparkle_loop_ice_99: 1687687586174217976
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

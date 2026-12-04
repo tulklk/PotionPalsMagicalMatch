@@ -1,0 +1,3029 @@
+fileFormatVersion: 2
+guid: 2bc34f6724c607244ba7e98ff7ee0dd4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5385056181018353300
+    second: Arcane_Charge_Void_strip_0
+  - first:
+      213: -8065139065789177940
+    second: Arcane_Charge_Void_strip_1
+  - first:
+      213: -8570196199089983384
+    second: Arcane_Charge_Void_strip_2
+  - first:
+      213: 5516158473382700489
+    second: Arcane_Charge_Void_strip_3
+  - first:
+      213: 5513680975536368121
+    second: Arcane_Charge_Void_strip_4
+  - first:
+      213: -6647172606473502442
+    second: Arcane_Charge_Void_strip_5
+  - first:
+      213: 7412882115710484545
+    second: Arcane_Charge_Void_strip_6
+  - first:
+      213: 7054135379483564169
+    second: Arcane_Charge_Void_strip_7
+  - first:
+      213: -5146193088211163107
+    second: Arcane_Charge_Void_strip_8
+  - first:
+      213: 8563122454198038221
+    second: Arcane_Charge_Void_strip_9
+  - first:
+      213: 6271640420457035616
+    second: Arcane_Charge_Void_strip_10
+  - first:
+      213: 5639258654534372770
+    second: Arcane_Charge_Void_strip_11
+  - first:
+      213: -1262092784805990851
+    second: Arcane_Charge_Void_strip_12
+  - first:
+      213: -1425760860290639497
+    second: Arcane_Charge_Void_strip_13
+  - first:
+      213: 6242098471707052646
+    second: Arcane_Charge_Void_strip_14
+  - first:
+      213: 2961954879104372091
+    second: Arcane_Charge_Void_strip_15
+  - first:
+      213: 679497347630789932
+    second: Arcane_Charge_Void_strip_16
+  - first:
+      213: 8407610863930621317
+    second: Arcane_Charge_Void_strip_17
+  - first:
+      213: 7560976825474317774
+    second: Arcane_Charge_Void_strip_18
+  - first:
+      213: 3286995897285818712
+    second: Arcane_Charge_Void_strip_19
+  - first:
+      213: -4068865756630926564
+    second: Arcane_Charge_Void_strip_20
+  - first:
+      213: -163635013510347659
+    second: Arcane_Charge_Void_strip_21
+  - first:
+      213: -7160783700773565943
+    second: Arcane_Charge_Void_strip_22
+  - first:
+      213: 356609884429148218
+    second: Arcane_Charge_Void_strip_23
+  - first:
+      213: -6891858079734669010
+    second: Arcane_Charge_Void_strip_24
+  - first:
+      213: 3878219964009786332
+    second: Arcane_Charge_Void_strip_25
+  - first:
+      213: 7979911538309831964
+    second: Arcane_Charge_Void_strip_26
+  - first:
+      213: -5022088754868390258
+    second: Arcane_Charge_Void_strip_27
+  - first:
+      213: 2085333378259749552
+    second: Arcane_Charge_Void_strip_28
+  - first:
+      213: 4822783443795545204
+    second: Arcane_Charge_Void_strip_29
+  - first:
+      213: 505224416201497198
+    second: Arcane_Charge_Void_strip_30
+  - first:
+      213: 1087158854277545148
+    second: Arcane_Charge_Void_strip_31
+  - first:
+      213: 3193519014173082552
+    second: Arcane_Charge_Void_strip_32
+  - first:
+      213: -2663696195432027106
+    second: Arcane_Charge_Void_strip_33
+  - first:
+      213: -3199140420328151445
+    second: Arcane_Charge_Void_strip_34
+  - first:
+      213: 3379219926122139911
+    second: Arcane_Charge_Void_strip_35
+  - first:
+      213: -7021937838266467850
+    second: Arcane_Charge_Void_strip_36
+  - first:
+      213: -6024064009522228448
+    second: Arcane_Charge_Void_strip_37
+  - first:
+      213: 4701716448515162384
+    second: Arcane_Charge_Void_strip_38
+  - first:
+      213: -6041276824531931984
+    second: Arcane_Charge_Void_strip_39
+  - first:
+      213: -4742579634084980755
+    second: Arcane_Charge_Void_strip_40
+  - first:
+      213: 7229446164317367233
+    second: Arcane_Charge_Void_strip_41
+  - first:
+      213: 6111753367914574128
+    second: Arcane_Charge_Void_strip_42
+  - first:
+      213: 5604659882379891081
+    second: Arcane_Charge_Void_strip_43
+  - first:
+      213: -2204861563403030409
+    second: Arcane_Charge_Void_strip_44
+  - first:
+      213: -915445591246970778
+    second: Arcane_Charge_Void_strip_45
+  - first:
+      213: -7156352943917325315
+    second: Arcane_Charge_Void_strip_46
+  - first:
+      213: 3329816793971341464
+    second: Arcane_Charge_Void_strip_47
+  - first:
+      213: -1921324276916154284
+    second: Arcane_Charge_Void_strip_48
+  - first:
+      213: -7122566271721689656
+    second: Arcane_Charge_Void_strip_49
+  - first:
+      213: -1774264826997768489
+    second: Arcane_Charge_Void_strip_50
+  - first:
+      213: -3964414547066757200
+    second: Arcane_Charge_Void_strip_51
+  - first:
+      213: -3210560781091812750
+    second: Arcane_Charge_Void_strip_52
+  - first:
+      213: -5654050335844682247
+    second: Arcane_Charge_Void_strip_53
+  - first:
+      213: 2385706907814800090
+    second: Arcane_Charge_Void_strip_54
+  - first:
+      213: 4866549974251178404
+    second: Arcane_Charge_Void_strip_55
+  - first:
+      213: 4241286715367254582
+    second: Arcane_Charge_Void_strip_56
+  - first:
+      213: 5763524541625138101
+    second: Arcane_Charge_Void_strip_57
+  - first:
+      213: -7680108871839302246
+    second: Arcane_Charge_Void_strip_58
+  - first:
+      213: 4664515830020663034
+    second: Arcane_Charge_Void_strip_59
+  - first:
+      213: -330937886920113331
+    second: Arcane_Charge_Void_strip_60
+  - first:
+      213: 7120081959997372803
+    second: Arcane_Charge_Void_strip_61
+  - first:
+      213: -107878350296095851
+    second: Arcane_Charge_Void_strip_62
+  - first:
+      213: 7415816374782144817
+    second: Arcane_Charge_Void_strip_63
+  - first:
+      213: 5543005467986490273
+    second: Arcane_Charge_Void_strip_64
+  - first:
+      213: 8035071027590900041
+    second: Arcane_Charge_Void_strip_65
+  - first:
+      213: 397059968967681983
+    second: Arcane_Charge_Void_strip_66
+  - first:
+      213: -3486793756566217891
+    second: Arcane_Charge_Void_strip_67
+  - first:
+      213: 6495566107261012380
+    second: Arcane_Charge_Void_strip_68
+  - first:
+      213: 5019972382354388292
+    second: Arcane_Charge_Void_strip_69
+  - first:
+      213: 3208027291662381331
+    second: Arcane_Charge_Void_strip_70
+  - first:
+      213: 8827237173729847690
+    second: Arcane_Charge_Void_strip_71
+  - first:
+      213: 977663708697501356
+    second: Arcane_Charge_Void_strip_72
+  - first:
+      213: 3110502068003993097
+    second: Arcane_Charge_Void_strip_73
+  - first:
+      213: 5004664863530703793
+    second: Arcane_Charge_Void_strip_74
+  - first:
+      213: -3605767298097140266
+    second: Arcane_Charge_Void_strip_75
+  - first:
+      213: 7910068452670854767
+    second: Arcane_Charge_Void_strip_76
+  - first:
+      213: -5111622915997659393
+    second: Arcane_Charge_Void_strip_77
+  - first:
+      213: -4527934315315474544
+    second: Arcane_Charge_Void_strip_78
+  - first:
+      213: -6992836517373345464
+    second: Arcane_Charge_Void_strip_79
+  - first:
+      213: 3505770851358501818
+    second: Arcane_Charge_Void_strip_80
+  - first:
+      213: 7217118555019494888
+    second: Arcane_Charge_Void_strip_81
+  - first:
+      213: -1092882588836950118
+    second: Arcane_Charge_Void_strip_82
+  - first:
+      213: -7259465855534601148
+    second: Arcane_Charge_Void_strip_83
+  - first:
+      213: 7577498022008999602
+    second: Arcane_Charge_Void_strip_84
+  - first:
+      213: -6416482907043207433
+    second: Arcane_Charge_Void_strip_85
+  - first:
+      213: 5897338097149271315
+    second: Arcane_Charge_Void_strip_86
+  - first:
+      213: -1038456372526505623
+    second: Arcane_Charge_Void_strip_87
+  - first:
+      213: -6755040506418501118
+    second: Arcane_Charge_Void_strip_88
+  - first:
+      213: -3015873902972752319
+    second: Arcane_Charge_Void_strip_89
+  - first:
+      213: 6887246668025564793
+    second: Arcane_Charge_Void_strip_90
+  - first:
+      213: 9143736123342681380
+    second: Arcane_Charge_Void_strip_91
+  - first:
+      213: 3423723220169181941
+    second: Arcane_Charge_Void_strip_92
+  - first:
+      213: 7454858298681110428
+    second: Arcane_Charge_Void_strip_93
+  - first:
+      213: -6245505700045035183
+    second: Arcane_Charge_Void_strip_94
+  - first:
+      213: 6079149157843811454
+    second: Arcane_Charge_Void_strip_95
+  - first:
+      213: 3085727960064456778
+    second: Arcane_Charge_Void_strip_96
+  - first:
+      213: -5955599484121575702
+    second: Arcane_Charge_Void_strip_97
+  - first:
+      213: -7024575611546911357
+    second: Arcane_Charge_Void_strip_98
+  - first:
+      213: -3210101619766516223
+    second: Arcane_Charge_Void_strip_99
+  - first:
+      213: -5810080908566645136
+    second: Arcane_Charge_Void_strip_100
+  - first:
+      213: 7459384562982589821
+    second: Arcane_Charge_Void_strip_101
+  - first:
+      213: -5472835373226071779
+    second: Arcane_Charge_Void_strip_102
+  - first:
+      213: 8325457052707496202
+    second: Arcane_Charge_Void_strip_103
+  - first:
+      213: 8943395415076134596
+    second: Arcane_Charge_Void_strip_104
+  - first:
+      213: -1134486890461197798
+    second: Arcane_Charge_Void_strip_105
+  - first:
+      213: 8545306325502795442
+    second: Arcane_Charge_Void_strip_106
+  - first:
+      213: -7231593059425023934
+    second: Arcane_Charge_Void_strip_107
+  - first:
+      213: 6545185765786444105
+    second: Arcane_Charge_Void_strip_108
+  - first:
+      213: 7917593483916788331
+    second: Arcane_Charge_Void_strip_109
+  - first:
+      213: -5420819178705946023
+    second: Arcane_Charge_Void_strip_110
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_0
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 96
+        width: 28
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6121e24fef6445b0800000000000000
+      internalID: -5385056181018353300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_1
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 96
+        width: 38
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caf928720ced21090800000000000000
+      internalID: -8065139065789177940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_2
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 115
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 860b6d9b6fb801980800000000000000
+      internalID: -8570196199089983384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_3
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 95
+        width: 28
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c5acbad7e45d8c40800000000000000
+      internalID: 5516158473382700489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_4
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 97
+        width: 39
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f9acaf62a7848c40800000000000000
+      internalID: 5513680975536368121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_5
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 114
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 611807e8bbf70c3a0800000000000000
+      internalID: -6647172606473502442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_6
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 87
+        width: 32
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14005c45209dfd660800000000000000
+      internalID: 7412882115710484545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_7
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 96
+        width: 39
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98812a3d0c255e160800000000000000
+      internalID: 7054135379483564169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_8
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 114
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d186a97e6ac0598b0800000000000000
+      internalID: -5146193088211163107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_9
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 96
+        width: 45
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dce25a2b08256d670800000000000000
+      internalID: 8563122454198038221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_10
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 114
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 067b25cdbb7590750800000000000000
+      internalID: 6271640420457035616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_11
+      rect:
+        serializedVersion: 2
+        x: 695
+        y: 97
+        width: 41
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ad81144edba24e40800000000000000
+      internalID: 5639258654534372770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_12
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 12
+        width: 110
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3e2e009c452c7ee0800000000000000
+      internalID: -1262092784805990851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_13
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 13
+        width: 105
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77998b33d0ea63ce0800000000000000
+      internalID: -1425760860290639497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_14
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 16
+        width: 101
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66a8b1bec7360a650800000000000000
+      internalID: 6242098471707052646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_15
+      rect:
+        serializedVersion: 2
+        x: 1168
+        y: 25
+        width: 98
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7d40c9f44afa1920800000000000000
+      internalID: 2961954879104372091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_16
+      rect:
+        serializedVersion: 2
+        x: 1296
+        y: 19
+        width: 87
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c257a5fcc3f0e6900800000000000000
+      internalID: 679497347630789932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_17
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 104
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58dbc4a0985dda470800000000000000
+      internalID: 8407610863930621317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_18
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 102
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecd7b5dec5cfde860800000000000000
+      internalID: 7560976825474317774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_19
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 100
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85933e37a51cd9d20800000000000000
+      internalID: 3286995897285818712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_20
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 12
+        width: 101
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1b3341f62c7887c0800000000000000
+      internalID: -4068865756630926564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_21
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 97
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57446ea72d6aabdf0800000000000000
+      internalID: -163635013510347659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_22
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 91
+        width: 28
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90a0cf1e929cf9c90800000000000000
+      internalID: -7160783700773565943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_23
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 13
+        width: 104
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a30eacceccee2f400800000000000000
+      internalID: 356609884429148218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_24
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 87
+        width: 26
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e21620357933b50a0800000000000000
+      internalID: -6891858079734669010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_25
+      rect:
+        serializedVersion: 2
+        x: 1425
+        y: 21
+        width: 87
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdba1a3728432d530800000000000000
+      internalID: 3878219964009786332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_26
+      rect:
+        serializedVersion: 2
+        x: 1566
+        y: 22
+        width: 69
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1d9ff3c3475ebe60800000000000000
+      internalID: 7979911538309831964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_27
+      rect:
+        serializedVersion: 2
+        x: 1585
+        y: 102
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e86f597b2e4fd4ab0800000000000000
+      internalID: -5022088754868390258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_28
+      rect:
+        serializedVersion: 2
+        x: 1696
+        y: 31
+        width: 72
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ba0071b8a790fc10800000000000000
+      internalID: 2085333378259749552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_29
+      rect:
+        serializedVersion: 2
+        x: 1710
+        y: 100
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47c811c6df7fde240800000000000000
+      internalID: 4822783443795545204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_30
+      rect:
+        serializedVersion: 2
+        x: 1830
+        y: 85
+        width: 31
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6a5b830eeae20700800000000000000
+      internalID: 505224416201497198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_31
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 51
+        width: 10
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbc32abc73d561f00800000000000000
+      internalID: 1087158854277545148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_32
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 81
+        width: 26
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b30e379f98a15c20800000000000000
+      internalID: 3193519014173082552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_33
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 62
+        width: 38
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1ce6b15c66a80bd0800000000000000
+      internalID: -2663696195432027106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_34
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 55
+        width: 10
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b662fbbccbe5a93d0800000000000000
+      internalID: -3199140420328151445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_35
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 50
+        width: 12
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7019e627e9665ee20800000000000000
+      internalID: 3379219926122139911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_36
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 82
+        width: 27
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f9b04b6db01d8e90800000000000000
+      internalID: -7021937838266467850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_37
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 76
+        width: 30
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 023563043b9366ca0800000000000000
+      internalID: -6024064009522228448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_38
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 56
+        width: 14
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0118b5cf23adf3140800000000000000
+      internalID: 4701716448515162384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_39
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 46
+        width: 13
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bc69f37cb2192ca0800000000000000
+      internalID: -6041276824531931984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_40
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 82
+        width: 28
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de7dc5733f8fe2eb0800000000000000
+      internalID: -4742579634084980755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_41
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 75
+        width: 30
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cb62f2bbf6245460800000000000000
+      internalID: 7229446164317367233
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_42
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 57
+        width: 15
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03178518e4f41d450800000000000000
+      internalID: 6111753367914574128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_43
+      rect:
+        serializedVersion: 2
+        x: 1364
+        y: 74
+        width: 27
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 981d220e770c7cd40800000000000000
+      internalID: 5604659882379891081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_44
+      rect:
+        serializedVersion: 2
+        x: 1489
+        y: 78
+        width: 27
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77033760712c661e0800000000000000
+      internalID: -2204861563403030409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_45
+      rect:
+        serializedVersion: 2
+        x: 1554
+        y: 64
+        width: 19
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 660e682c51fab43f0800000000000000
+      internalID: -915445591246970778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_46
+      rect:
+        serializedVersion: 2
+        x: 1613
+        y: 80
+        width: 28
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df3ac7ad9e68fac90800000000000000
+      internalID: -7156352943917325315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_47
+      rect:
+        serializedVersion: 2
+        x: 1689
+        y: 61
+        width: 13
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 898bac36bb2e53e20800000000000000
+      internalID: 3329816793971341464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_48
+      rect:
+        serializedVersion: 2
+        x: 1813
+        y: 60
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4501410ffb51655e0800000000000000
+      internalID: -1921324276916154284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_49
+      rect:
+        serializedVersion: 2
+        x: 1826
+        y: 24
+        width: 68
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cda9dc76bf872d90800000000000000
+      internalID: -7122566271721689656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_50
+      rect:
+        serializedVersion: 2
+        x: 1863
+        y: 81
+        width: 25
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7def3515a8b8067e0800000000000000
+      internalID: -1774264826997768489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_51
+      rect:
+        serializedVersion: 2
+        x: 1943
+        y: 28
+        width: 77
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bfd1bb49f19bf8c0800000000000000
+      internalID: -3964414547066757200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_52
+      rect:
+        serializedVersion: 2
+        x: 2080
+        y: 30
+        width: 67
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27ac839dafbc173d0800000000000000
+      internalID: -3210560781091812750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_53
+      rect:
+        serializedVersion: 2
+        x: 2206
+        y: 30
+        width: 67
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f5bccd0d27c881b0800000000000000
+      internalID: -5654050335844682247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_54
+      rect:
+        serializedVersion: 2
+        x: 2338
+        y: 36
+        width: 59
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ada2f7aeacbbb1120800000000000000
+      internalID: 2385706907814800090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_55
+      rect:
+        serializedVersion: 2
+        x: 2471
+        y: 38
+        width: 50
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a98de0ea65798340800000000000000
+      internalID: 4866549974251178404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_56
+      rect:
+        serializedVersion: 2
+        x: 2606
+        y: 44
+        width: 36
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63a6c0cdbc31cda30800000000000000
+      internalID: 4241286715367254582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_57
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 37
+        width: 15
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bbffcdb8072cff40800000000000000
+      internalID: 5763524541625138101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_58
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 35
+        width: 16
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9d31b90ca5ca6590800000000000000
+      internalID: -7680108871839302246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_59
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 55
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af661990f60bbb040800000000000000
+      internalID: 4664515830020663034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_60
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 38
+        width: 17
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d438867ceb5486bf0800000000000000
+      internalID: -330937886920113331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_61
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 59
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3897f4d91dc9fc260800000000000000
+      internalID: 7120081959997372803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_62
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 35
+        width: 18
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59365a3463db08ef0800000000000000
+      internalID: -107878350296095851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_63
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 56
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1313a62c3b54ae660800000000000000
+      internalID: 7415816374782144817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_64
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 38
+        width: 17
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a3f163ea16bcec40800000000000000
+      internalID: 5543005467986490273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_65
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 56
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 949a698278e428f60800000000000000
+      internalID: 8035071027590900041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_66
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 33
+        width: 21
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb7a8d420f3a28500800000000000000
+      internalID: 397059968967681983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_67
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 58
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5b12de5d8b6c9fc0800000000000000
+      internalID: -3486793756566217891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_68
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 46
+        width: 11
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c990c56a5f2e42a50800000000000000
+      internalID: 6495566107261012380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_69
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 60
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4453188e8468aa540800000000000000
+      internalID: 5019972382354388292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_70
+      rect:
+        serializedVersion: 2
+        x: 753
+        y: 61
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3117b4d23d3358c20800000000000000
+      internalID: 3208027291662381331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_71
+      rect:
+        serializedVersion: 2
+        x: 1381
+        y: 52
+        width: 8
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a896a48d075a08a70800000000000000
+      internalID: 8827237173729847690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_72
+      rect:
+        serializedVersion: 2
+        x: 1507
+        y: 57
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cae94b296fb519d00800000000000000
+      internalID: 977663708697501356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_73
+      rect:
+        serializedVersion: 2
+        x: 1633
+        y: 58
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 906fe749629ba2b20800000000000000
+      internalID: 3110502068003993097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_74
+      rect:
+        serializedVersion: 2
+        x: 1683
+        y: 63
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bb50a27d24247540800000000000000
+      internalID: 5004664863530703793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_75
+      rect:
+        serializedVersion: 2
+        x: 2074
+        y: 58
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dd233e1fbdb5fdc0800000000000000
+      internalID: -3605767298097140266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_76
+      rect:
+        serializedVersion: 2
+        x: 2740
+        y: 52
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f66587e295536cd60800000000000000
+      internalID: 7910068452670854767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_77
+      rect:
+        serializedVersion: 2
+        x: 2873
+        y: 57
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffe863a5a0edf09b0800000000000000
+      internalID: -5111622915997659393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_78
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 38
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09fc151fabb8921c0800000000000000
+      internalID: -4527934315315474544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_79
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 13
+        width: 34
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8410591bc3474fe90800000000000000
+      internalID: -6992836517373345464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_80
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 29
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abb6423d30007a030800000000000000
+      internalID: 3505770851358501818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_81
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 37
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e541dd761b582460800000000000000
+      internalID: 7217118555019494888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_82
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 12
+        width: 35
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9f0a27631d45d0f0800000000000000
+      internalID: -1092882588836950118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_83
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 30
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44c68c54442314b90800000000000000
+      internalID: -7259465855534601148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_84
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 35
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2be4210cd4ea82960800000000000000
+      internalID: 7577498022008999602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_85
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 12
+        width: 36
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f6e252cac214f6a0800000000000000
+      internalID: -6416482907043207433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_86
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 32
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31dd5f001cd87d150800000000000000
+      internalID: 5897338097149271315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_87
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 32
+        width: 6
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96121d06e69a691f0800000000000000
+      internalID: -1038456372526505623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_88
+      rect:
+        serializedVersion: 2
+        x: 1228
+        y: 20
+        width: 27
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20aec8bf2764142a0800000000000000
+      internalID: -6755040506418501118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_89
+      rect:
+        serializedVersion: 2
+        x: 1358
+        y: 23
+        width: 25
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14e20fdf9a67526d0800000000000000
+      internalID: -3015873902972752319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_90
+      rect:
+        serializedVersion: 2
+        x: 1561
+        y: 32
+        width: 18
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97e0828ba5a649f50800000000000000
+      internalID: 6887246668025564793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_91
+      rect:
+        serializedVersion: 2
+        x: 1618
+        y: 30
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4257fbffe8315ee70800000000000000
+      internalID: 9143736123342681380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_92
+      rect:
+        serializedVersion: 2
+        x: 1691
+        y: 32
+        width: 20
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fac07b0122838f20800000000000000
+      internalID: 3423723220169181941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_93
+      rect:
+        serializedVersion: 2
+        x: 1822
+        y: 32
+        width: 20
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9fa2c7002af47760800000000000000
+      internalID: 7454858298681110428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_94
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 24
+        width: 29
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 159632ae7a18359a0800000000000000
+      internalID: -6245505700045035183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_95
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 23
+        width: 29
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7c35e943f97d5450800000000000000
+      internalID: 6079149157843811454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_96
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 24
+        width: 29
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a48f1251b35b2da20800000000000000
+      internalID: 3085727960064456778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_97
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 11
+        width: 36
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aee0f64c2d5795da0800000000000000
+      internalID: -5955599484121575702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_98
+      rect:
+        serializedVersion: 2
+        x: 1177
+        y: 24
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38dbfd7f2b1b38e90800000000000000
+      internalID: -7024575611546911357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_99
+      rect:
+        serializedVersion: 2
+        x: 1187
+        y: 18
+        width: 35
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10629eca59d6373d0800000000000000
+      internalID: -3210101619766516223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_100
+      rect:
+        serializedVersion: 2
+        x: 1705
+        y: 23
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0763b9062327e5fa0800000000000000
+      internalID: -5810080908566645136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_101
+      rect:
+        serializedVersion: 2
+        x: 1713
+        y: 24
+        width: 33
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d751c9f0dbe058760800000000000000
+      internalID: 7459384562982589821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_102
+      rect:
+        serializedVersion: 2
+        x: 1968
+        y: 25
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d19eaa079359c04b0800000000000000
+      internalID: -5472835373226071779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_103
+      rect:
+        serializedVersion: 2
+        x: 2099
+        y: 27
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a01a66b4417f98370800000000000000
+      internalID: 8325457052707496202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_104
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 10
+        width: 34
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ce5871feb25d1c70800000000000000
+      internalID: 8943395415076134596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_105
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 4
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1a09b31f2e7140f0800000000000000
+      internalID: -1134486890461197798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_106
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 10
+        width: 33
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2be1e7cf3d6079670800000000000000
+      internalID: 8545306325502795442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_107
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 5
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2488ac45d6834ab90800000000000000
+      internalID: -7231593059425023934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_108
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 6
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 941e4aea6cb25da50800000000000000
+      internalID: 6545185765786444105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_109
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 6
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b62cecc0351f0ed60800000000000000
+      internalID: 7917593483916788331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Void_strip_110
+      rect:
+        serializedVersion: 2
+        x: 709
+        y: 8
+        width: 20
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95a7b9d7da165c4b0800000000000000
+      internalID: -5420819178705946023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Arcane_Charge_Void_strip_0: -5385056181018353300
+      Arcane_Charge_Void_strip_1: -8065139065789177940
+      Arcane_Charge_Void_strip_10: 6271640420457035616
+      Arcane_Charge_Void_strip_100: -5810080908566645136
+      Arcane_Charge_Void_strip_101: 7459384562982589821
+      Arcane_Charge_Void_strip_102: -5472835373226071779
+      Arcane_Charge_Void_strip_103: 8325457052707496202
+      Arcane_Charge_Void_strip_104: 8943395415076134596
+      Arcane_Charge_Void_strip_105: -1134486890461197798
+      Arcane_Charge_Void_strip_106: 8545306325502795442
+      Arcane_Charge_Void_strip_107: -7231593059425023934
+      Arcane_Charge_Void_strip_108: 6545185765786444105
+      Arcane_Charge_Void_strip_109: 7917593483916788331
+      Arcane_Charge_Void_strip_11: 5639258654534372770
+      Arcane_Charge_Void_strip_110: -5420819178705946023
+      Arcane_Charge_Void_strip_12: -1262092784805990851
+      Arcane_Charge_Void_strip_13: -1425760860290639497
+      Arcane_Charge_Void_strip_14: 6242098471707052646
+      Arcane_Charge_Void_strip_15: 2961954879104372091
+      Arcane_Charge_Void_strip_16: 679497347630789932
+      Arcane_Charge_Void_strip_17: 8407610863930621317
+      Arcane_Charge_Void_strip_18: 7560976825474317774
+      Arcane_Charge_Void_strip_19: 3286995897285818712
+      Arcane_Charge_Void_strip_2: -8570196199089983384
+      Arcane_Charge_Void_strip_20: -4068865756630926564
+      Arcane_Charge_Void_strip_21: -163635013510347659
+      Arcane_Charge_Void_strip_22: -7160783700773565943
+      Arcane_Charge_Void_strip_23: 356609884429148218
+      Arcane_Charge_Void_strip_24: -6891858079734669010
+      Arcane_Charge_Void_strip_25: 3878219964009786332
+      Arcane_Charge_Void_strip_26: 7979911538309831964
+      Arcane_Charge_Void_strip_27: -5022088754868390258
+      Arcane_Charge_Void_strip_28: 2085333378259749552
+      Arcane_Charge_Void_strip_29: 4822783443795545204
+      Arcane_Charge_Void_strip_3: 5516158473382700489
+      Arcane_Charge_Void_strip_30: 505224416201497198
+      Arcane_Charge_Void_strip_31: 1087158854277545148
+      Arcane_Charge_Void_strip_32: 3193519014173082552
+      Arcane_Charge_Void_strip_33: -2663696195432027106
+      Arcane_Charge_Void_strip_34: -3199140420328151445
+      Arcane_Charge_Void_strip_35: 3379219926122139911
+      Arcane_Charge_Void_strip_36: -7021937838266467850
+      Arcane_Charge_Void_strip_37: -6024064009522228448
+      Arcane_Charge_Void_strip_38: 4701716448515162384
+      Arcane_Charge_Void_strip_39: -6041276824531931984
+      Arcane_Charge_Void_strip_4: 5513680975536368121
+      Arcane_Charge_Void_strip_40: -4742579634084980755
+      Arcane_Charge_Void_strip_41: 7229446164317367233
+      Arcane_Charge_Void_strip_42: 6111753367914574128
+      Arcane_Charge_Void_strip_43: 5604659882379891081
+      Arcane_Charge_Void_strip_44: -2204861563403030409
+      Arcane_Charge_Void_strip_45: -915445591246970778
+      Arcane_Charge_Void_strip_46: -7156352943917325315
+      Arcane_Charge_Void_strip_47: 3329816793971341464
+      Arcane_Charge_Void_strip_48: -1921324276916154284
+      Arcane_Charge_Void_strip_49: -7122566271721689656
+      Arcane_Charge_Void_strip_5: -6647172606473502442
+      Arcane_Charge_Void_strip_50: -1774264826997768489
+      Arcane_Charge_Void_strip_51: -3964414547066757200
+      Arcane_Charge_Void_strip_52: -3210560781091812750
+      Arcane_Charge_Void_strip_53: -5654050335844682247
+      Arcane_Charge_Void_strip_54: 2385706907814800090
+      Arcane_Charge_Void_strip_55: 4866549974251178404
+      Arcane_Charge_Void_strip_56: 4241286715367254582
+      Arcane_Charge_Void_strip_57: 5763524541625138101
+      Arcane_Charge_Void_strip_58: -7680108871839302246
+      Arcane_Charge_Void_strip_59: 4664515830020663034
+      Arcane_Charge_Void_strip_6: 7412882115710484545
+      Arcane_Charge_Void_strip_60: -330937886920113331
+      Arcane_Charge_Void_strip_61: 7120081959997372803
+      Arcane_Charge_Void_strip_62: -107878350296095851
+      Arcane_Charge_Void_strip_63: 7415816374782144817
+      Arcane_Charge_Void_strip_64: 5543005467986490273
+      Arcane_Charge_Void_strip_65: 8035071027590900041
+      Arcane_Charge_Void_strip_66: 397059968967681983
+      Arcane_Charge_Void_strip_67: -3486793756566217891
+      Arcane_Charge_Void_strip_68: 6495566107261012380
+      Arcane_Charge_Void_strip_69: 5019972382354388292
+      Arcane_Charge_Void_strip_7: 7054135379483564169
+      Arcane_Charge_Void_strip_70: 3208027291662381331
+      Arcane_Charge_Void_strip_71: 8827237173729847690
+      Arcane_Charge_Void_strip_72: 977663708697501356
+      Arcane_Charge_Void_strip_73: 3110502068003993097
+      Arcane_Charge_Void_strip_74: 5004664863530703793
+      Arcane_Charge_Void_strip_75: -3605767298097140266
+      Arcane_Charge_Void_strip_76: 7910068452670854767
+      Arcane_Charge_Void_strip_77: -5111622915997659393
+      Arcane_Charge_Void_strip_78: -4527934315315474544
+      Arcane_Charge_Void_strip_79: -6992836517373345464
+      Arcane_Charge_Void_strip_8: -5146193088211163107
+      Arcane_Charge_Void_strip_80: 3505770851358501818
+      Arcane_Charge_Void_strip_81: 7217118555019494888
+      Arcane_Charge_Void_strip_82: -1092882588836950118
+      Arcane_Charge_Void_strip_83: -7259465855534601148
+      Arcane_Charge_Void_strip_84: 7577498022008999602
+      Arcane_Charge_Void_strip_85: -6416482907043207433
+      Arcane_Charge_Void_strip_86: 5897338097149271315
+      Arcane_Charge_Void_strip_87: -1038456372526505623
+      Arcane_Charge_Void_strip_88: -6755040506418501118
+      Arcane_Charge_Void_strip_89: -3015873902972752319
+      Arcane_Charge_Void_strip_9: 8563122454198038221
+      Arcane_Charge_Void_strip_90: 6887246668025564793
+      Arcane_Charge_Void_strip_91: 9143736123342681380
+      Arcane_Charge_Void_strip_92: 3423723220169181941
+      Arcane_Charge_Void_strip_93: 7454858298681110428
+      Arcane_Charge_Void_strip_94: -6245505700045035183
+      Arcane_Charge_Void_strip_95: 6079149157843811454
+      Arcane_Charge_Void_strip_96: 3085727960064456778
+      Arcane_Charge_Void_strip_97: -5955599484121575702
+      Arcane_Charge_Void_strip_98: -7024575611546911357
+      Arcane_Charge_Void_strip_99: -3210101619766516223
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,767 @@
+fileFormatVersion: 2
+guid: 5137b1b4cec02a2499ef015fe0ec9df0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4463754214287533002
+    second: Arcane_Bolt_Void_strip_0
+  - first:
+      213: 2986539541249157890
+    second: Arcane_Bolt_Void_strip_1
+  - first:
+      213: -6237163233554456832
+    second: Arcane_Bolt_Void_strip_2
+  - first:
+      213: -6091099113073380087
+    second: Arcane_Bolt_Void_strip_3
+  - first:
+      213: 855700160923778208
+    second: Arcane_Bolt_Void_strip_4
+  - first:
+      213: -4690171068465023203
+    second: Arcane_Bolt_Void_strip_5
+  - first:
+      213: -9082777368598411132
+    second: Arcane_Bolt_Void_strip_6
+  - first:
+      213: 1744751345512519969
+    second: Arcane_Bolt_Void_strip_7
+  - first:
+      213: 7270639759661389957
+    second: Arcane_Bolt_Void_strip_8
+  - first:
+      213: -419254314482953343
+    second: Arcane_Bolt_Void_strip_9
+  - first:
+      213: -2877355328211868481
+    second: Arcane_Bolt_Void_strip_10
+  - first:
+      213: 5909950455252925686
+    second: Arcane_Bolt_Void_strip_11
+  - first:
+      213: 3765299107079161374
+    second: Arcane_Bolt_Void_strip_12
+  - first:
+      213: -668034580051945634
+    second: Arcane_Bolt_Void_strip_13
+  - first:
+      213: -521982241121584016
+    second: Arcane_Bolt_Void_strip_14
+  - first:
+      213: 1982562242737931886
+    second: Arcane_Bolt_Void_strip_15
+  - first:
+      213: -7485629526623585872
+    second: Arcane_Bolt_Void_strip_16
+  - first:
+      213: 6438576264078854899
+    second: Arcane_Bolt_Void_strip_17
+  - first:
+      213: 2844923254264565153
+    second: Arcane_Bolt_Void_strip_18
+  - first:
+      213: -8510444639772400066
+    second: Arcane_Bolt_Void_strip_19
+  - first:
+      213: -6527240935752199531
+    second: Arcane_Bolt_Void_strip_20
+  - first:
+      213: 129332287595839168
+    second: Arcane_Bolt_Void_strip_21
+  - first:
+      213: -2035127489100242277
+    second: Arcane_Bolt_Void_strip_22
+  - first:
+      213: 2097182622765087048
+    second: Arcane_Bolt_Void_strip_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Arcane_Bolt_Void_strip_0
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 42
+        width: 94
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63c1dbc213f8d02c0800000000000000
+      internalID: -4463754214287533002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Bolt_Void_strip_1
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 42
+        width: 94
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20b60dfa3e1527920800000000000000
+      internalID: 2986539541249157890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Bolt_Void_strip_2
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 42
+        width: 94
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00f1cd1c5152179a0800000000000000
+      internalID: -6237163233554456832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Bolt_Void_strip_3
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 43
+        width: 94
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9057091f0a1187ba0800000000000000
+      internalID: -6091099113073380087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Bolt_Void_strip_4
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 43
+        width: 94
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ac3b1e33ce00eb00800000000000000
+      internalID: 855700160923778208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Bolt_Void_strip_5
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 43
+        width: 94
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d17f358434a29eeb0800000000000000
+      internalID: -4690171068465023203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Bolt_Void_strip_6
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 42
+        width: 94
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4880cba1b1e73f180800000000000000
+      internalID: -9082777368598411132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Bolt_Void_strip_7
+      rect:
+        serializedVersion: 2
+        x: 915
+        y: 43
+        width: 94
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12998aaca1a963810800000000000000
+      internalID: 1744751345512519969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Bolt_Void_strip_8
+      rect:
+        serializedVersion: 2
+        x: 1043
+        y: 43
+        width: 94
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 588d274075086e460800000000000000
+      internalID: 7270639759661389957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Bolt_Void_strip_9
+      rect:
+        serializedVersion: 2
+        x: 1171
+        y: 42
+        width: 94
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18391ba1c628e2af0800000000000000
+      internalID: -419254314482953343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Bolt_Void_strip_10
+      rect:
+        serializedVersion: 2
+        x: 1299
+        y: 42
+        width: 94
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb4aa59e2949118d0800000000000000
+      internalID: -2877355328211868481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Bolt_Void_strip_11
+      rect:
+        serializedVersion: 2
+        x: 1427
+        y: 42
+        width: 94
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fc328570ac540250800000000000000
+      internalID: 5909950455252925686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Bolt_Void_strip_12
+      rect:
+        serializedVersion: 2
+        x: 1555
+        y: 43
+        width: 94
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e168c86a697014430800000000000000
+      internalID: 3765299107079161374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Bolt_Void_strip_13
+      rect:
+        serializedVersion: 2
+        x: 1683
+        y: 43
+        width: 94
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e57935eb61aaab6f0800000000000000
+      internalID: -668034580051945634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Bolt_Void_strip_14
+      rect:
+        serializedVersion: 2
+        x: 1811
+        y: 43
+        width: 94
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07cb2e2daeb81c8f0800000000000000
+      internalID: -521982241121584016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Bolt_Void_strip_15
+      rect:
+        serializedVersion: 2
+        x: 1939
+        y: 43
+        width: 94
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e660f7f0bd9738b10800000000000000
+      internalID: 1982562242737931886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Bolt_Void_strip_16
+      rect:
+        serializedVersion: 2
+        x: 2067
+        y: 42
+        width: 94
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b9fc692b93bd1890800000000000000
+      internalID: -7485629526623585872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Bolt_Void_strip_17
+      rect:
+        serializedVersion: 2
+        x: 2195
+        y: 43
+        width: 94
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fa8ea7cffa6a5950800000000000000
+      internalID: 6438576264078854899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Bolt_Void_strip_18
+      rect:
+        serializedVersion: 2
+        x: 2323
+        y: 42
+        width: 94
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ad00bf60a23b7720800000000000000
+      internalID: 2844923254264565153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Bolt_Void_strip_19
+      rect:
+        serializedVersion: 2
+        x: 2451
+        y: 42
+        width: 94
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e362dbdb0b3d4e980800000000000000
+      internalID: -8510444639772400066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Bolt_Void_strip_20
+      rect:
+        serializedVersion: 2
+        x: 2579
+        y: 42
+        width: 94
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5921a15a3f49a65a0800000000000000
+      internalID: -6527240935752199531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Bolt_Void_strip_21
+      rect:
+        serializedVersion: 2
+        x: 2707
+        y: 44
+        width: 94
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ce7324c70b7bc100800000000000000
+      internalID: 129332287595839168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Bolt_Void_strip_22
+      rect:
+        serializedVersion: 2
+        x: 2835
+        y: 45
+        width: 94
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b922c8bc456c1c3e0800000000000000
+      internalID: -2035127489100242277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Bolt_Void_strip_23
+      rect:
+        serializedVersion: 2
+        x: 2963
+        y: 43
+        width: 94
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 849f80beb70ba1d10800000000000000
+      internalID: 2097182622765087048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Arcane_Bolt_Void_strip_0: -4463754214287533002
+      Arcane_Bolt_Void_strip_1: 2986539541249157890
+      Arcane_Bolt_Void_strip_10: -2877355328211868481
+      Arcane_Bolt_Void_strip_11: 5909950455252925686
+      Arcane_Bolt_Void_strip_12: 3765299107079161374
+      Arcane_Bolt_Void_strip_13: -668034580051945634
+      Arcane_Bolt_Void_strip_14: -521982241121584016
+      Arcane_Bolt_Void_strip_15: 1982562242737931886
+      Arcane_Bolt_Void_strip_16: -7485629526623585872
+      Arcane_Bolt_Void_strip_17: 6438576264078854899
+      Arcane_Bolt_Void_strip_18: 2844923254264565153
+      Arcane_Bolt_Void_strip_19: -8510444639772400066
+      Arcane_Bolt_Void_strip_2: -6237163233554456832
+      Arcane_Bolt_Void_strip_20: -6527240935752199531
+      Arcane_Bolt_Void_strip_21: 129332287595839168
+      Arcane_Bolt_Void_strip_22: -2035127489100242277
+      Arcane_Bolt_Void_strip_23: 2097182622765087048
+      Arcane_Bolt_Void_strip_3: -6091099113073380087
+      Arcane_Bolt_Void_strip_4: 855700160923778208
+      Arcane_Bolt_Void_strip_5: -4690171068465023203
+      Arcane_Bolt_Void_strip_6: -9082777368598411132
+      Arcane_Bolt_Void_strip_7: 1744751345512519969
+      Arcane_Bolt_Void_strip_8: 7270639759661389957
+      Arcane_Bolt_Void_strip_9: -419254314482953343
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

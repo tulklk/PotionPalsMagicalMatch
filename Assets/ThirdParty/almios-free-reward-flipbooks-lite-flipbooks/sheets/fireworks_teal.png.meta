@@ -1,0 +1,1313 @@
+fileFormatVersion: 2
+guid: 5c46d63e327fed14ca542581fa6cf451
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6780044391252854194
+    second: fireworks_teal_0
+  - first:
+      213: 2205466532974958726
+    second: fireworks_teal_1
+  - first:
+      213: 4423609228973380193
+    second: fireworks_teal_2
+  - first:
+      213: 4269628665035382713
+    second: fireworks_teal_3
+  - first:
+      213: 6981076998938506729
+    second: fireworks_teal_4
+  - first:
+      213: 7194505290592672185
+    second: fireworks_teal_5
+  - first:
+      213: -2687364958614744846
+    second: fireworks_teal_6
+  - first:
+      213: -4021175197029656691
+    second: fireworks_teal_7
+  - first:
+      213: 7459143272791953657
+    second: fireworks_teal_8
+  - first:
+      213: 7367908198952287753
+    second: fireworks_teal_9
+  - first:
+      213: -4790132067231828663
+    second: fireworks_teal_10
+  - first:
+      213: -5106378114371070659
+    second: fireworks_teal_11
+  - first:
+      213: -1837572660664441357
+    second: fireworks_teal_12
+  - first:
+      213: 4833716432959691596
+    second: fireworks_teal_13
+  - first:
+      213: -5985172946064482686
+    second: fireworks_teal_14
+  - first:
+      213: 8269727160862754553
+    second: fireworks_teal_15
+  - first:
+      213: 8585598701710004774
+    second: fireworks_teal_16
+  - first:
+      213: -2990906066484704795
+    second: fireworks_teal_17
+  - first:
+      213: -8983136983743732663
+    second: fireworks_teal_18
+  - first:
+      213: -162295559669029720
+    second: fireworks_teal_19
+  - first:
+      213: -5975977249243614366
+    second: fireworks_teal_20
+  - first:
+      213: -2489210700851072618
+    second: fireworks_teal_21
+  - first:
+      213: 6938905973249422328
+    second: fireworks_teal_22
+  - first:
+      213: 2128909268562132877
+    second: fireworks_teal_23
+  - first:
+      213: 4875845733578387601
+    second: fireworks_teal_24
+  - first:
+      213: -5756480850344661679
+    second: fireworks_teal_25
+  - first:
+      213: 8478893005903223103
+    second: fireworks_teal_26
+  - first:
+      213: 999540737069187
+    second: fireworks_teal_27
+  - first:
+      213: -3352378666504452357
+    second: fireworks_teal_28
+  - first:
+      213: 7445066102486389690
+    second: fireworks_teal_29
+  - first:
+      213: -6010336716390502076
+    second: fireworks_teal_30
+  - first:
+      213: -611195477779292916
+    second: fireworks_teal_31
+  - first:
+      213: 4164845915233179578
+    second: fireworks_teal_32
+  - first:
+      213: 2909015919787721337
+    second: fireworks_teal_33
+  - first:
+      213: -3977860881529781661
+    second: fireworks_teal_34
+  - first:
+      213: 526441385086254819
+    second: fireworks_teal_35
+  - first:
+      213: 8292742849200118068
+    second: fireworks_teal_36
+  - first:
+      213: -3220447521593286428
+    second: fireworks_teal_37
+  - first:
+      213: 5341040685730571073
+    second: fireworks_teal_38
+  - first:
+      213: -6997658238323288159
+    second: fireworks_teal_39
+  - first:
+      213: -310532627075102790
+    second: fireworks_teal_40
+  - first:
+      213: 7648639801531042524
+    second: fireworks_teal_41
+  - first:
+      213: -1284546702334254673
+    second: fireworks_teal_42
+  - first:
+      213: -9073385727022517783
+    second: fireworks_teal_43
+  - first:
+      213: 6943268575891230206
+    second: fireworks_teal_44
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: fireworks_teal_0
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 1284
+        width: 60
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b5810e937e871e50800000000000000
+      internalID: 6780044391252854194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_teal_1
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 1302
+        width: 61
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6881cfd60246b9e10800000000000000
+      internalID: 2205466532974958726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_teal_2
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 1300
+        width: 61
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 162191e0821d36d30800000000000000
+      internalID: 4423609228973380193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_teal_3
+      rect:
+        serializedVersion: 2
+        x: 866
+        y: 1300
+        width: 61
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bf524e36a4c04b30800000000000000
+      internalID: 4269628665035382713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_teal_4
+      rect:
+        serializedVersion: 2
+        x: 1121
+        y: 1302
+        width: 60
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e5316f0b84c1e060800000000000000
+      internalID: 6981076998938506729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_teal_5
+      rect:
+        serializedVersion: 2
+        x: 1379
+        y: 1306
+        width: 60
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b9d174917408d360800000000000000
+      internalID: 7194505290592672185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_teal_6
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 1075
+        width: 60
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f09fe3fecf84bad0800000000000000
+      internalID: -2687364958614744846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_teal_7
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 1082
+        width: 100
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d879f61a67ae138c0800000000000000
+      internalID: -4021175197029656691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_teal_8
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 1096
+        width: 120
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f0528f4943348760800000000000000
+      internalID: 7459143272791953657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_teal_9
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 1106
+        width: 107
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90e3d385871104660800000000000000
+      internalID: 7367908198952287753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_teal_10
+      rect:
+        serializedVersion: 2
+        x: 1099
+        y: 1104
+        width: 108
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94570799348068db0800000000000000
+      internalID: -4790132067231828663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_teal_11
+      rect:
+        serializedVersion: 2
+        x: 1346
+        y: 1094
+        width: 127
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d355514e8208229b0800000000000000
+      internalID: -5106378114371070659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_teal_12
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 1064
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f56028a661af76e0800000000000000
+      internalID: -1837572660664441357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_teal_13
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 830
+        width: 143
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4bd7835c7fc41340800000000000000
+      internalID: 4833716432959691596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_teal_14
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 822
+        width: 159
+        height: 157
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28e5c869ae460fca0800000000000000
+      internalID: -5985172946064482686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_teal_15
+      rect:
+        serializedVersion: 2
+        x: 556
+        y: 815
+        width: 172
+        height: 170
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f6cf94b909f3c270800000000000000
+      internalID: 8269727160862754553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_teal_16
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 808
+        width: 184
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 622da7fd78c262770800000000000000
+      internalID: 8585598701710004774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_teal_17
+      rect:
+        serializedVersion: 2
+        x: 1057
+        y: 803
+        width: 195
+        height: 191
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e94e9e67ca2e76d0800000000000000
+      internalID: -2990906066484704795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_teal_18
+      rect:
+        serializedVersion: 2
+        x: 1309
+        y: 797
+        width: 204
+        height: 201
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 944e74b028c755380800000000000000
+      internalID: -8983136983743732663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_teal_19
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 537
+        width: 212
+        height: 208
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a4ed416c096fbdf0800000000000000
+      internalID: -162295559669029720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_teal_20
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 533
+        width: 218
+        height: 214
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 263b4099a50111da0800000000000000
+      internalID: -5975977249243614366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_teal_21
+      rect:
+        serializedVersion: 2
+        x: 532
+        y: 530
+        width: 222
+        height: 218
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 691bba45e0c847dd0800000000000000
+      internalID: -2489210700851072618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_teal_22
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 527
+        width: 230
+        height: 222
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f33e510832fb4060800000000000000
+      internalID: 6938905973249422328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_teal_23
+      rect:
+        serializedVersion: 2
+        x: 1036
+        y: 517
+        width: 239
+        height: 233
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8fbea743b76b8d10800000000000000
+      internalID: 2128909268562132877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_teal_24
+      rect:
+        serializedVersion: 2
+        x: 1288
+        y: 514
+        width: 245
+        height: 237
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1903b818cdb7aa340800000000000000
+      internalID: 4875845733578387601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_teal_25
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 257
+        width: 247
+        height: 239
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15d2ede6a2fdc10b0800000000000000
+      internalID: -5756480850344661679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_teal_26
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 257
+        width: 247
+        height: 239
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f39d76904441ba570800000000000000
+      internalID: 8478893005903223103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_teal_27
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 257
+        width: 247
+        height: 238
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3805296b31d830000800000000000000
+      internalID: 999540737069187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_teal_28
+      rect:
+        serializedVersion: 2
+        x: 775
+        y: 256
+        width: 244
+        height: 236
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf6876e4d55f971d0800000000000000
+      internalID: -3352378666504452357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_teal_29
+      rect:
+        serializedVersion: 2
+        x: 1034
+        y: 256
+        width: 226
+        height: 232
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab3d000bc20325760800000000000000
+      internalID: 7445066102486389690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_teal_30
+      rect:
+        serializedVersion: 2
+        x: 1204
+        y: 358
+        width: 65
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4417e0fb99ef69ca0800000000000000
+      internalID: -6010336716390502076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_teal_31
+      rect:
+        serializedVersion: 2
+        x: 1293
+        y: 257
+        width: 225
+        height: 220
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0dd3a283f89487f0800000000000000
+      internalID: -611195477779292916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_teal_32
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 2
+        width: 169
+        height: 197
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab7d5b92b418cc930800000000000000
+      internalID: 4164845915233179578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_teal_33
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 20
+        width: 103
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97247e00196ee5820800000000000000
+      internalID: 2909015919787721337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_teal_34
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 25
+        width: 96
+        height: 170
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 362ce769a9ccbc8c0800000000000000
+      internalID: -3977860881529781661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_teal_35
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 136
+        width: 55
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ee712986ab4e4700800000000000000
+      internalID: 526441385086254819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_teal_36
+      rect:
+        serializedVersion: 2
+        x: 1054
+        y: 146
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 439db3c3fadb51370800000000000000
+      internalID: 8292742849200118068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_teal_37
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 28
+        width: 84
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e025a1ba0cae43d0800000000000000
+      internalID: -3220447521593286428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_teal_38
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 48
+        width: 24
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14321e3a4303f1a40800000000000000
+      internalID: 5341040685730571073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_teal_39
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 27
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a7972d48e253ee90800000000000000
+      internalID: -6997658238323288159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_teal_40
+      rect:
+        serializedVersion: 2
+        x: 687
+        y: 28
+        width: 61
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab705009834c0bbf0800000000000000
+      internalID: -310532627075102790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_teal_41
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 61
+        width: 55
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cda0c21106d652a60800000000000000
+      internalID: 7648639801531042524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_teal_42
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 30
+        width: 54
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa1a7fd749f5c2ee0800000000000000
+      internalID: -1284546702334254673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_teal_43
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 71
+        width: 31
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e139be01cbd41280800000000000000
+      internalID: -9073385727022517783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_teal_44
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 41
+        width: 31
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efd01269bf17b5060800000000000000
+      internalID: 6943268575891230206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      fireworks_teal_0: 6780044391252854194
+      fireworks_teal_1: 2205466532974958726
+      fireworks_teal_10: -4790132067231828663
+      fireworks_teal_11: -5106378114371070659
+      fireworks_teal_12: -1837572660664441357
+      fireworks_teal_13: 4833716432959691596
+      fireworks_teal_14: -5985172946064482686
+      fireworks_teal_15: 8269727160862754553
+      fireworks_teal_16: 8585598701710004774
+      fireworks_teal_17: -2990906066484704795
+      fireworks_teal_18: -8983136983743732663
+      fireworks_teal_19: -162295559669029720
+      fireworks_teal_2: 4423609228973380193
+      fireworks_teal_20: -5975977249243614366
+      fireworks_teal_21: -2489210700851072618
+      fireworks_teal_22: 6938905973249422328
+      fireworks_teal_23: 2128909268562132877
+      fireworks_teal_24: 4875845733578387601
+      fireworks_teal_25: -5756480850344661679
+      fireworks_teal_26: 8478893005903223103
+      fireworks_teal_27: 999540737069187
+      fireworks_teal_28: -3352378666504452357
+      fireworks_teal_29: 7445066102486389690
+      fireworks_teal_3: 4269628665035382713
+      fireworks_teal_30: -6010336716390502076
+      fireworks_teal_31: -611195477779292916
+      fireworks_teal_32: 4164845915233179578
+      fireworks_teal_33: 2909015919787721337
+      fireworks_teal_34: -3977860881529781661
+      fireworks_teal_35: 526441385086254819
+      fireworks_teal_36: 8292742849200118068
+      fireworks_teal_37: -3220447521593286428
+      fireworks_teal_38: 5341040685730571073
+      fireworks_teal_39: -6997658238323288159
+      fireworks_teal_4: 6981076998938506729
+      fireworks_teal_40: -310532627075102790
+      fireworks_teal_41: 7648639801531042524
+      fireworks_teal_42: -1284546702334254673
+      fireworks_teal_43: -9073385727022517783
+      fireworks_teal_44: 6943268575891230206
+      fireworks_teal_5: 7194505290592672185
+      fireworks_teal_6: -2687364958614744846
+      fireworks_teal_7: -4021175197029656691
+      fireworks_teal_8: 7459143272791953657
+      fireworks_teal_9: 7367908198952287753
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

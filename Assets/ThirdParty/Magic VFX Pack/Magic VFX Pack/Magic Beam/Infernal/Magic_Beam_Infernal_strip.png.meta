@@ -1,0 +1,923 @@
+fileFormatVersion: 2
+guid: 343040a10752d9e44984d83c46be9c19
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5914504121104358076
+    second: Magic_Beam_Infernal_strip_0
+  - first:
+      213: 2136100155067723311
+    second: Magic_Beam_Infernal_strip_1
+  - first:
+      213: 8084567050062496878
+    second: Magic_Beam_Infernal_strip_2
+  - first:
+      213: -6680447964402285164
+    second: Magic_Beam_Infernal_strip_3
+  - first:
+      213: 5704682191515601375
+    second: Magic_Beam_Infernal_strip_4
+  - first:
+      213: 1317756813401860694
+    second: Magic_Beam_Infernal_strip_5
+  - first:
+      213: -8552753322027231999
+    second: Magic_Beam_Infernal_strip_6
+  - first:
+      213: -6973220847571072833
+    second: Magic_Beam_Infernal_strip_7
+  - first:
+      213: 6073592622103365341
+    second: Magic_Beam_Infernal_strip_8
+  - first:
+      213: 2221647247461282708
+    second: Magic_Beam_Infernal_strip_9
+  - first:
+      213: 1349252108171483530
+    second: Magic_Beam_Infernal_strip_10
+  - first:
+      213: -7971895700737629348
+    second: Magic_Beam_Infernal_strip_11
+  - first:
+      213: -3642627899627059137
+    second: Magic_Beam_Infernal_strip_12
+  - first:
+      213: -4574333614941752026
+    second: Magic_Beam_Infernal_strip_13
+  - first:
+      213: -8037134761567944216
+    second: Magic_Beam_Infernal_strip_14
+  - first:
+      213: 3244128620023112615
+    second: Magic_Beam_Infernal_strip_15
+  - first:
+      213: 5527735179867080145
+    second: Magic_Beam_Infernal_strip_16
+  - first:
+      213: 8769432311497588417
+    second: Magic_Beam_Infernal_strip_17
+  - first:
+      213: 4947676516064176831
+    second: Magic_Beam_Infernal_strip_18
+  - first:
+      213: 5405495440311574509
+    second: Magic_Beam_Infernal_strip_19
+  - first:
+      213: -7918325334831462479
+    second: Magic_Beam_Infernal_strip_20
+  - first:
+      213: -3133713445943337079
+    second: Magic_Beam_Infernal_strip_21
+  - first:
+      213: 8548638543378126194
+    second: Magic_Beam_Infernal_strip_22
+  - first:
+      213: 8554743446153990198
+    second: Magic_Beam_Infernal_strip_23
+  - first:
+      213: 1651577836774683255
+    second: Magic_Beam_Infernal_strip_24
+  - first:
+      213: 3427997971086720990
+    second: Magic_Beam_Infernal_strip_25
+  - first:
+      213: -3260780407778477154
+    second: Magic_Beam_Infernal_strip_26
+  - first:
+      213: 564363747435942037
+    second: Magic_Beam_Infernal_strip_27
+  - first:
+      213: 3353396402318290959
+    second: Magic_Beam_Infernal_strip_28
+  - first:
+      213: -5663093381424506427
+    second: Magic_Beam_Infernal_strip_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Magic_Beam_Infernal_strip_0
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 55
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 445adf696d57beda0800000000000000
+      internalID: -5914504121104358076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Beam_Infernal_strip_1
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 54
+        width: 45
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2ee77306c3f4ad10800000000000000
+      internalID: 2136100155067723311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Beam_Infernal_strip_2
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 54
+        width: 86
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e648dcde5e6223070800000000000000
+      internalID: 8084567050062496878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Beam_Infernal_strip_3
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 54
+        width: 136
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 495025d88f74a43a0800000000000000
+      internalID: -6680447964402285164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Beam_Infernal_strip_4
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 53
+        width: 113
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd9c8cd7a3a1b2f40800000000000000
+      internalID: 5704682191515601375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Beam_Infernal_strip_5
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 52
+        width: 113
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65a2b2b07dc994210800000000000000
+      internalID: 1317756813401860694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Beam_Infernal_strip_6
+      rect:
+        serializedVersion: 2
+        x: 904
+        y: 52
+        width: 113
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10556050b248e4980800000000000000
+      internalID: -8552753322027231999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Beam_Infernal_strip_7
+      rect:
+        serializedVersion: 2
+        x: 1032
+        y: 52
+        width: 113
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb88d28b5942a3f90800000000000000
+      internalID: -6973220847571072833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Beam_Infernal_strip_8
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 52
+        width: 112
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd687ee7f4cb94450800000000000000
+      internalID: 6073592622103365341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Beam_Infernal_strip_9
+      rect:
+        serializedVersion: 2
+        x: 1288
+        y: 53
+        width: 112
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49377299660e4de10800000000000000
+      internalID: 2221647247461282708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Beam_Infernal_strip_10
+      rect:
+        serializedVersion: 2
+        x: 1416
+        y: 53
+        width: 112
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a89120cc4a189b210800000000000000
+      internalID: 1349252108171483530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Beam_Infernal_strip_11
+      rect:
+        serializedVersion: 2
+        x: 1544
+        y: 54
+        width: 112
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c53e11bd8132e5190800000000000000
+      internalID: -7971895700737629348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Beam_Infernal_strip_12
+      rect:
+        serializedVersion: 2
+        x: 1672
+        y: 54
+        width: 112
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f384dc98939c27dc0800000000000000
+      internalID: -3642627899627059137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Beam_Infernal_strip_13
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 54
+        width: 112
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 625b44520d3b480c0800000000000000
+      internalID: -4574333614941752026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Beam_Infernal_strip_14
+      rect:
+        serializedVersion: 2
+        x: 1928
+        y: 53
+        width: 113
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e18cc4548c567090800000000000000
+      internalID: -8037134761567944216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Beam_Infernal_strip_15
+      rect:
+        serializedVersion: 2
+        x: 2056
+        y: 53
+        width: 113
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a3e722bac5750d20800000000000000
+      internalID: 3244128620023112615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Beam_Infernal_strip_16
+      rect:
+        serializedVersion: 2
+        x: 2184
+        y: 53
+        width: 113
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d54860ebd576bc40800000000000000
+      internalID: 5527735179867080145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Beam_Infernal_strip_17
+      rect:
+        serializedVersion: 2
+        x: 2312
+        y: 53
+        width: 113
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ce75a0993843b970800000000000000
+      internalID: 8769432311497588417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Beam_Infernal_strip_18
+      rect:
+        serializedVersion: 2
+        x: 2440
+        y: 53
+        width: 112
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fba2c83d39da9a440800000000000000
+      internalID: 4947676516064176831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Beam_Infernal_strip_19
+      rect:
+        serializedVersion: 2
+        x: 2568
+        y: 53
+        width: 112
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: defd3c2a67d240b40800000000000000
+      internalID: 5405495440311574509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Beam_Infernal_strip_20
+      rect:
+        serializedVersion: 2
+        x: 2696
+        y: 53
+        width: 112
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b70561af057c1290800000000000000
+      internalID: -7918325334831462479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Beam_Infernal_strip_21
+      rect:
+        serializedVersion: 2
+        x: 2824
+        y: 53
+        width: 112
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98f9eaa5930d284d0800000000000000
+      internalID: -3133713445943337079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Beam_Infernal_strip_22
+      rect:
+        serializedVersion: 2
+        x: 2952
+        y: 53
+        width: 112
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 275144b667dd2a670800000000000000
+      internalID: 8548638543378126194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Beam_Infernal_strip_23
+      rect:
+        serializedVersion: 2
+        x: 3080
+        y: 53
+        width: 112
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6301c9cd6dd88b670800000000000000
+      internalID: 8554743446153990198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Beam_Infernal_strip_24
+      rect:
+        serializedVersion: 2
+        x: 3209
+        y: 53
+        width: 110
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 772fcd7ca459be610800000000000000
+      internalID: 1651577836774683255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Beam_Infernal_strip_25
+      rect:
+        serializedVersion: 2
+        x: 3337
+        y: 51
+        width: 110
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edf326d0ef1b29f20800000000000000
+      internalID: 3427997971086720990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Beam_Infernal_strip_26
+      rect:
+        serializedVersion: 2
+        x: 3466
+        y: 50
+        width: 108
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9b7fc7de716fb2d0800000000000000
+      internalID: -3260780407778477154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Beam_Infernal_strip_27
+      rect:
+        serializedVersion: 2
+        x: 3596
+        y: 49
+        width: 107
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 590170296d505d700800000000000000
+      internalID: 564363747435942037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Beam_Infernal_strip_28
+      rect:
+        serializedVersion: 2
+        x: 3683
+        y: 71
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f003147c248a98e20800000000000000
+      internalID: 3353396402318290959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Beam_Infernal_strip_29
+      rect:
+        serializedVersion: 2
+        x: 3741
+        y: 47
+        width: 217
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c9935ee296a861b0800000000000000
+      internalID: -5663093381424506427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Magic_Beam_Infernal_strip_0: -5914504121104358076
+      Magic_Beam_Infernal_strip_1: 2136100155067723311
+      Magic_Beam_Infernal_strip_10: 1349252108171483530
+      Magic_Beam_Infernal_strip_11: -7971895700737629348
+      Magic_Beam_Infernal_strip_12: -3642627899627059137
+      Magic_Beam_Infernal_strip_13: -4574333614941752026
+      Magic_Beam_Infernal_strip_14: -8037134761567944216
+      Magic_Beam_Infernal_strip_15: 3244128620023112615
+      Magic_Beam_Infernal_strip_16: 5527735179867080145
+      Magic_Beam_Infernal_strip_17: 8769432311497588417
+      Magic_Beam_Infernal_strip_18: 4947676516064176831
+      Magic_Beam_Infernal_strip_19: 5405495440311574509
+      Magic_Beam_Infernal_strip_2: 8084567050062496878
+      Magic_Beam_Infernal_strip_20: -7918325334831462479
+      Magic_Beam_Infernal_strip_21: -3133713445943337079
+      Magic_Beam_Infernal_strip_22: 8548638543378126194
+      Magic_Beam_Infernal_strip_23: 8554743446153990198
+      Magic_Beam_Infernal_strip_24: 1651577836774683255
+      Magic_Beam_Infernal_strip_25: 3427997971086720990
+      Magic_Beam_Infernal_strip_26: -3260780407778477154
+      Magic_Beam_Infernal_strip_27: 564363747435942037
+      Magic_Beam_Infernal_strip_28: 3353396402318290959
+      Magic_Beam_Infernal_strip_29: -5663093381424506427
+      Magic_Beam_Infernal_strip_3: -6680447964402285164
+      Magic_Beam_Infernal_strip_4: 5704682191515601375
+      Magic_Beam_Infernal_strip_5: 1317756813401860694
+      Magic_Beam_Infernal_strip_6: -8552753322027231999
+      Magic_Beam_Infernal_strip_7: -6973220847571072833
+      Magic_Beam_Infernal_strip_8: 6073592622103365341
+      Magic_Beam_Infernal_strip_9: 2221647247461282708
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

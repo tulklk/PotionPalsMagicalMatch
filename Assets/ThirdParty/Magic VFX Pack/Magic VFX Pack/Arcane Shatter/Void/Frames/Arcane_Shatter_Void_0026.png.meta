@@ -1,0 +1,715 @@
+fileFormatVersion: 2
+guid: 508893f0a8a181f46a9aa3628ac8940f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1155593788937731721
+    second: Arcane_Shatter_Void_0026_0
+  - first:
+      213: 6689304307697288509
+    second: Arcane_Shatter_Void_0026_1
+  - first:
+      213: 715627952440657741
+    second: Arcane_Shatter_Void_0026_2
+  - first:
+      213: -709878872120273542
+    second: Arcane_Shatter_Void_0026_3
+  - first:
+      213: -985742251654621357
+    second: Arcane_Shatter_Void_0026_4
+  - first:
+      213: -5476503498791533927
+    second: Arcane_Shatter_Void_0026_5
+  - first:
+      213: 4586394857338233642
+    second: Arcane_Shatter_Void_0026_6
+  - first:
+      213: 8691418072945983341
+    second: Arcane_Shatter_Void_0026_7
+  - first:
+      213: 3411970982806647997
+    second: Arcane_Shatter_Void_0026_8
+  - first:
+      213: -1945634945249135532
+    second: Arcane_Shatter_Void_0026_9
+  - first:
+      213: -3741927059236150498
+    second: Arcane_Shatter_Void_0026_10
+  - first:
+      213: 5921064409591382945
+    second: Arcane_Shatter_Void_0026_11
+  - first:
+      213: -3335288660386609608
+    second: Arcane_Shatter_Void_0026_12
+  - first:
+      213: 6502137396023958355
+    second: Arcane_Shatter_Void_0026_13
+  - first:
+      213: -1026887167658590632
+    second: Arcane_Shatter_Void_0026_14
+  - first:
+      213: -5764451046933314499
+    second: Arcane_Shatter_Void_0026_15
+  - first:
+      213: 4657848013364708127
+    second: Arcane_Shatter_Void_0026_16
+  - first:
+      213: -7769206978635862347
+    second: Arcane_Shatter_Void_0026_17
+  - first:
+      213: 832142832984832535
+    second: Arcane_Shatter_Void_0026_18
+  - first:
+      213: -9083774365682964916
+    second: Arcane_Shatter_Void_0026_19
+  - first:
+      213: -6545423752486909983
+    second: Arcane_Shatter_Void_0026_20
+  - first:
+      213: 466312316824939756
+    second: Arcane_Shatter_Void_0026_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_0026_0
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 92
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98ef74ead6e790010800000000000000
+      internalID: 1155593788937731721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_0026_1
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 99
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3589ce83de25dc50800000000000000
+      internalID: 6689304307697288509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_0026_2
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 93
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d47c098c4db6ee900800000000000000
+      internalID: 715627952440657741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_0026_3
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 89
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7557b94de00626f0800000000000000
+      internalID: -709878872120273542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_0026_4
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 90
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 357580215a0f152f0800000000000000
+      internalID: -985742251654621357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_0026_5
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 75
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 992c857651d8ff3b0800000000000000
+      internalID: -5476503498791533927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_0026_6
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 75
+        width: 23
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a23e25fa2d526af30800000000000000
+      internalID: 4586394857338233642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_0026_7
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 88
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6ffa5030be1e9870800000000000000
+      internalID: 8691418072945983341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_0026_8
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 61
+        width: 20
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db4712e0881c95f20800000000000000
+      internalID: 3411970982806647997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_0026_9
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 69
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 454b6d16357bff4e0800000000000000
+      internalID: -1945634945249135532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_0026_10
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 48
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e13aeca4a21021cc0800000000000000
+      internalID: -3741927059236150498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_0026_11
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 43
+        width: 24
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a307e995b8db2250800000000000000
+      internalID: 5921064409591382945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_0026_12
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 61
+        width: 23
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 836844e62aca6b1d0800000000000000
+      internalID: -3335288660386609608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_0026_13
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 64
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35b9aca038b3c3a50800000000000000
+      internalID: 6502137396023958355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_0026_14
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 40
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85e7d4bcf83cfb1f0800000000000000
+      internalID: -1026887167658590632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_0026_15
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 48
+        width: 24
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d34496e605e8000b0800000000000000
+      internalID: -5764451046933314499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_0026_16
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 37
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f13cc5ef61004a040800000000000000
+      internalID: 4657848013364708127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_0026_17
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 32
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5be6ceb7a6b3e2490800000000000000
+      internalID: -7769206978635862347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_0026_18
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 22
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71ab27a6f7d5c8b00800000000000000
+      internalID: 832142832984832535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_0026_19
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 11
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c46eaa1a753ffe180800000000000000
+      internalID: -9083774365682964916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_0026_20
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 19
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e70d98b6cbf925a0800000000000000
+      internalID: -6545423752486909983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_0026_21
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 31
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cec6dbed49ca87600800000000000000
+      internalID: 466312316824939756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Arcane_Shatter_Void_0026_0: 1155593788937731721
+      Arcane_Shatter_Void_0026_1: 6689304307697288509
+      Arcane_Shatter_Void_0026_10: -3741927059236150498
+      Arcane_Shatter_Void_0026_11: 5921064409591382945
+      Arcane_Shatter_Void_0026_12: -3335288660386609608
+      Arcane_Shatter_Void_0026_13: 6502137396023958355
+      Arcane_Shatter_Void_0026_14: -1026887167658590632
+      Arcane_Shatter_Void_0026_15: -5764451046933314499
+      Arcane_Shatter_Void_0026_16: 4657848013364708127
+      Arcane_Shatter_Void_0026_17: -7769206978635862347
+      Arcane_Shatter_Void_0026_18: 832142832984832535
+      Arcane_Shatter_Void_0026_19: -9083774365682964916
+      Arcane_Shatter_Void_0026_2: 715627952440657741
+      Arcane_Shatter_Void_0026_20: -6545423752486909983
+      Arcane_Shatter_Void_0026_21: 466312316824939756
+      Arcane_Shatter_Void_0026_3: -709878872120273542
+      Arcane_Shatter_Void_0026_4: -985742251654621357
+      Arcane_Shatter_Void_0026_5: -5476503498791533927
+      Arcane_Shatter_Void_0026_6: 4586394857338233642
+      Arcane_Shatter_Void_0026_7: 8691418072945983341
+      Arcane_Shatter_Void_0026_8: 3411970982806647997
+      Arcane_Shatter_Void_0026_9: -1945634945249135532
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

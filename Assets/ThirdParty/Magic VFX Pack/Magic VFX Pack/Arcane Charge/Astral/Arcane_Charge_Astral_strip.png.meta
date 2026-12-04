@@ -1,0 +1,3081 @@
+fileFormatVersion: 2
+guid: e63317e5794c44f4a9bb473bea8f13a0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7671526523394568869
+    second: Arcane_Charge_Astral_strip_0
+  - first:
+      213: -3338295738144271216
+    second: Arcane_Charge_Astral_strip_1
+  - first:
+      213: 336735126838951098
+    second: Arcane_Charge_Astral_strip_2
+  - first:
+      213: -1096231542185365260
+    second: Arcane_Charge_Astral_strip_3
+  - first:
+      213: -7551146522821678310
+    second: Arcane_Charge_Astral_strip_4
+  - first:
+      213: -2072726347322522344
+    second: Arcane_Charge_Astral_strip_5
+  - first:
+      213: 4149360023356294587
+    second: Arcane_Charge_Astral_strip_6
+  - first:
+      213: -5337015307419224317
+    second: Arcane_Charge_Astral_strip_7
+  - first:
+      213: 2667675138092126829
+    second: Arcane_Charge_Astral_strip_8
+  - first:
+      213: 270439266601841671
+    second: Arcane_Charge_Astral_strip_9
+  - first:
+      213: 1908742134102925234
+    second: Arcane_Charge_Astral_strip_10
+  - first:
+      213: -6998716672322394723
+    second: Arcane_Charge_Astral_strip_11
+  - first:
+      213: 7638716327595384832
+    second: Arcane_Charge_Astral_strip_12
+  - first:
+      213: 8232543933264137333
+    second: Arcane_Charge_Astral_strip_13
+  - first:
+      213: -2294534493998577379
+    second: Arcane_Charge_Astral_strip_14
+  - first:
+      213: 6900361135648021848
+    second: Arcane_Charge_Astral_strip_15
+  - first:
+      213: 8794795150057699775
+    second: Arcane_Charge_Astral_strip_16
+  - first:
+      213: -6680013737376103145
+    second: Arcane_Charge_Astral_strip_17
+  - first:
+      213: 5631456701114177908
+    second: Arcane_Charge_Astral_strip_18
+  - first:
+      213: -7689929569944942902
+    second: Arcane_Charge_Astral_strip_19
+  - first:
+      213: 4852220951429462335
+    second: Arcane_Charge_Astral_strip_20
+  - first:
+      213: 6720687833341486264
+    second: Arcane_Charge_Astral_strip_21
+  - first:
+      213: -1340493125767097399
+    second: Arcane_Charge_Astral_strip_22
+  - first:
+      213: -7860561945491344220
+    second: Arcane_Charge_Astral_strip_23
+  - first:
+      213: 4210468102311289162
+    second: Arcane_Charge_Astral_strip_24
+  - first:
+      213: -5013627296490885984
+    second: Arcane_Charge_Astral_strip_25
+  - first:
+      213: 7376576857280198758
+    second: Arcane_Charge_Astral_strip_26
+  - first:
+      213: -7692210524017424674
+    second: Arcane_Charge_Astral_strip_27
+  - first:
+      213: -3424023863465104527
+    second: Arcane_Charge_Astral_strip_28
+  - first:
+      213: 4521386317336189290
+    second: Arcane_Charge_Astral_strip_29
+  - first:
+      213: 1249770175397958927
+    second: Arcane_Charge_Astral_strip_30
+  - first:
+      213: -881982515379961362
+    second: Arcane_Charge_Astral_strip_31
+  - first:
+      213: -3474843521134634487
+    second: Arcane_Charge_Astral_strip_32
+  - first:
+      213: -826117091139042115
+    second: Arcane_Charge_Astral_strip_33
+  - first:
+      213: 8679440707831724196
+    second: Arcane_Charge_Astral_strip_34
+  - first:
+      213: -3688372300013908070
+    second: Arcane_Charge_Astral_strip_35
+  - first:
+      213: 2037258925671000885
+    second: Arcane_Charge_Astral_strip_36
+  - first:
+      213: 9219179926727215100
+    second: Arcane_Charge_Astral_strip_37
+  - first:
+      213: -6611230272959631288
+    second: Arcane_Charge_Astral_strip_38
+  - first:
+      213: 8021234030671807269
+    second: Arcane_Charge_Astral_strip_39
+  - first:
+      213: -1494600727587007985
+    second: Arcane_Charge_Astral_strip_40
+  - first:
+      213: 4034839676921480893
+    second: Arcane_Charge_Astral_strip_41
+  - first:
+      213: -1408216831468614509
+    second: Arcane_Charge_Astral_strip_42
+  - first:
+      213: -8631551891140060319
+    second: Arcane_Charge_Astral_strip_43
+  - first:
+      213: 1412003673838462829
+    second: Arcane_Charge_Astral_strip_44
+  - first:
+      213: -1600425088788794195
+    second: Arcane_Charge_Astral_strip_45
+  - first:
+      213: 692857650832572487
+    second: Arcane_Charge_Astral_strip_46
+  - first:
+      213: -8490021654327823584
+    second: Arcane_Charge_Astral_strip_47
+  - first:
+      213: -305961113112864387
+    second: Arcane_Charge_Astral_strip_48
+  - first:
+      213: -1945842491126319872
+    second: Arcane_Charge_Astral_strip_49
+  - first:
+      213: 8472099054892909539
+    second: Arcane_Charge_Astral_strip_50
+  - first:
+      213: -1840308350434164373
+    second: Arcane_Charge_Astral_strip_51
+  - first:
+      213: 7399265985655730237
+    second: Arcane_Charge_Astral_strip_52
+  - first:
+      213: 9064561478186607823
+    second: Arcane_Charge_Astral_strip_53
+  - first:
+      213: -3491483085213225521
+    second: Arcane_Charge_Astral_strip_54
+  - first:
+      213: -3093103659132776858
+    second: Arcane_Charge_Astral_strip_55
+  - first:
+      213: -6899306235453716832
+    second: Arcane_Charge_Astral_strip_56
+  - first:
+      213: 2814753266110149496
+    second: Arcane_Charge_Astral_strip_57
+  - first:
+      213: -5680256716950475530
+    second: Arcane_Charge_Astral_strip_58
+  - first:
+      213: 6129682558207588976
+    second: Arcane_Charge_Astral_strip_59
+  - first:
+      213: -4701322682729984623
+    second: Arcane_Charge_Astral_strip_60
+  - first:
+      213: -5793847751638901427
+    second: Arcane_Charge_Astral_strip_61
+  - first:
+      213: -4203047740059035869
+    second: Arcane_Charge_Astral_strip_62
+  - first:
+      213: -4958027412742460628
+    second: Arcane_Charge_Astral_strip_63
+  - first:
+      213: -2126971345375037541
+    second: Arcane_Charge_Astral_strip_64
+  - first:
+      213: -8782217116975272535
+    second: Arcane_Charge_Astral_strip_65
+  - first:
+      213: 1760350147241454094
+    second: Arcane_Charge_Astral_strip_66
+  - first:
+      213: -4723516547990381870
+    second: Arcane_Charge_Astral_strip_67
+  - first:
+      213: -281276253638880924
+    second: Arcane_Charge_Astral_strip_68
+  - first:
+      213: -5038434445222953229
+    second: Arcane_Charge_Astral_strip_69
+  - first:
+      213: 1388176269607523256
+    second: Arcane_Charge_Astral_strip_70
+  - first:
+      213: -1562783329390563203
+    second: Arcane_Charge_Astral_strip_71
+  - first:
+      213: 1908510610401911056
+    second: Arcane_Charge_Astral_strip_72
+  - first:
+      213: -6336768506326380619
+    second: Arcane_Charge_Astral_strip_73
+  - first:
+      213: -768706749170665560
+    second: Arcane_Charge_Astral_strip_74
+  - first:
+      213: 364124617459177467
+    second: Arcane_Charge_Astral_strip_75
+  - first:
+      213: 1748813375901788054
+    second: Arcane_Charge_Astral_strip_76
+  - first:
+      213: -1439794075552693183
+    second: Arcane_Charge_Astral_strip_77
+  - first:
+      213: -875299713010310354
+    second: Arcane_Charge_Astral_strip_78
+  - first:
+      213: -3174230387551923317
+    second: Arcane_Charge_Astral_strip_79
+  - first:
+      213: 6517912209985504158
+    second: Arcane_Charge_Astral_strip_80
+  - first:
+      213: 4006691760965002234
+    second: Arcane_Charge_Astral_strip_81
+  - first:
+      213: 3383909098754348564
+    second: Arcane_Charge_Astral_strip_82
+  - first:
+      213: -6652621422225452832
+    second: Arcane_Charge_Astral_strip_83
+  - first:
+      213: 6629037703718403921
+    second: Arcane_Charge_Astral_strip_84
+  - first:
+      213: 8319837053525536270
+    second: Arcane_Charge_Astral_strip_85
+  - first:
+      213: -5782506518810676140
+    second: Arcane_Charge_Astral_strip_86
+  - first:
+      213: -8161308848702611122
+    second: Arcane_Charge_Astral_strip_87
+  - first:
+      213: 3671457941743878584
+    second: Arcane_Charge_Astral_strip_88
+  - first:
+      213: 1241619993839016691
+    second: Arcane_Charge_Astral_strip_89
+  - first:
+      213: 7832123882707510782
+    second: Arcane_Charge_Astral_strip_90
+  - first:
+      213: 4896953816884646354
+    second: Arcane_Charge_Astral_strip_91
+  - first:
+      213: -833341497800745819
+    second: Arcane_Charge_Astral_strip_92
+  - first:
+      213: 842125442766115745
+    second: Arcane_Charge_Astral_strip_93
+  - first:
+      213: 5354312700122250449
+    second: Arcane_Charge_Astral_strip_94
+  - first:
+      213: 973173563857323208
+    second: Arcane_Charge_Astral_strip_95
+  - first:
+      213: 3166311873396732999
+    second: Arcane_Charge_Astral_strip_96
+  - first:
+      213: -5352270994742072846
+    second: Arcane_Charge_Astral_strip_97
+  - first:
+      213: 1482614462213655961
+    second: Arcane_Charge_Astral_strip_98
+  - first:
+      213: 7208944689460463060
+    second: Arcane_Charge_Astral_strip_99
+  - first:
+      213: 9010911165003630020
+    second: Arcane_Charge_Astral_strip_100
+  - first:
+      213: -2354547988588287983
+    second: Arcane_Charge_Astral_strip_101
+  - first:
+      213: -5986719693143738525
+    second: Arcane_Charge_Astral_strip_102
+  - first:
+      213: -88533000531076392
+    second: Arcane_Charge_Astral_strip_103
+  - first:
+      213: -5739287945444166446
+    second: Arcane_Charge_Astral_strip_104
+  - first:
+      213: -4862459073285422908
+    second: Arcane_Charge_Astral_strip_105
+  - first:
+      213: 6694198954395706467
+    second: Arcane_Charge_Astral_strip_106
+  - first:
+      213: -42851696015025130
+    second: Arcane_Charge_Astral_strip_107
+  - first:
+      213: -346465254298158906
+    second: Arcane_Charge_Astral_strip_108
+  - first:
+      213: -545012072680031858
+    second: Arcane_Charge_Astral_strip_109
+  - first:
+      213: 7728723702168539976
+    second: Arcane_Charge_Astral_strip_110
+  - first:
+      213: -8160087180719341406
+    second: Arcane_Charge_Astral_strip_111
+  - first:
+      213: -8756695424621137613
+    second: Arcane_Charge_Astral_strip_112
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_0
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 96
+        width: 28
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a2bbef3abcb67a60800000000000000
+      internalID: 7671526523394568869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_1
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 96
+        width: 38
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 094d5b496bdfba1d0800000000000000
+      internalID: -3338295738144271216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_2
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 115
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abcb1a250d25ca400800000000000000
+      internalID: 336735126838951098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_3
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 95
+        width: 28
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f07670783769c0f0800000000000000
+      internalID: -1096231542185365260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_4
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 97
+        width: 39
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1ba944ce30f43790800000000000000
+      internalID: -7551146522821678310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_5
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 114
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8158f3f6e523c33e0800000000000000
+      internalID: -2072726347322522344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_6
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 87
+        width: 32
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb5cb5df4fc759930800000000000000
+      internalID: 4149360023356294587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_7
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 96
+        width: 39
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3077478cadc1fe5b0800000000000000
+      internalID: -5337015307419224317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_8
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 114
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d625f16776c750520800000000000000
+      internalID: 2667675138092126829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_9
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 96
+        width: 45
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 704be13841bc0c300800000000000000
+      internalID: 270439266601841671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_10
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 114
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bf9607abd63d7a10800000000000000
+      internalID: 1908742134102925234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_11
+      rect:
+        serializedVersion: 2
+        x: 695
+        y: 97
+        width: 41
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d95ae9e64409fde90800000000000000
+      internalID: -6998716672322394723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_12
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 12
+        width: 110
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 000ac4e370c220a60800000000000000
+      internalID: 7638716327595384832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_13
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 13
+        width: 105
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57c8104e61fdf3270800000000000000
+      internalID: 8232543933264137333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_14
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 16
+        width: 101
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d198550e80d2820e0800000000000000
+      internalID: -2294534493998577379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_15
+      rect:
+        serializedVersion: 2
+        x: 1168
+        y: 25
+        width: 98
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85d1638a4e103cf50800000000000000
+      internalID: 6900361135648021848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_16
+      rect:
+        serializedVersion: 2
+        x: 1296
+        y: 19
+        width: 87
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb9748797936d0a70800000000000000
+      internalID: 8794795150057699775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_17
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 104
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 715c7f8e5e2db43a0800000000000000
+      internalID: -6680013737376103145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_18
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 102
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47957ed6804f62e40800000000000000
+      internalID: 5631456701114177908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_19
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 100
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac6c8a39cc1e74590800000000000000
+      internalID: -7689929569944942902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_20
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 12
+        width: 101
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3939a54f3d865340800000000000000
+      internalID: 4852220951429462335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_21
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 97
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b4eb980afda44d50800000000000000
+      internalID: 6720687833341486264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_22
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 91
+        width: 28
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c39cc6ba9c956de0800000000000000
+      internalID: -1340493125767097399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_23
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 13
+        width: 104
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a4f800ce8ca9e290800000000000000
+      internalID: -7860561945491344220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_24
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 87
+        width: 26
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a41a0685e669e6a30800000000000000
+      internalID: 4210468102311289162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_25
+      rect:
+        serializedVersion: 2
+        x: 1425
+        y: 21
+        width: 87
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ac657489840c6ab0800000000000000
+      internalID: -5013627296490885984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_26
+      rect:
+        serializedVersion: 2
+        x: 1566
+        y: 22
+        width: 69
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 668bd84a19dde5660800000000000000
+      internalID: 7376576857280198758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_27
+      rect:
+        serializedVersion: 2
+        x: 1585
+        y: 102
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed68b629847cf3590800000000000000
+      internalID: -7692210524017424674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_28
+      rect:
+        serializedVersion: 2
+        x: 1696
+        y: 31
+        width: 72
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17ba3bbff6c6b70d0800000000000000
+      internalID: -3424023863465104527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_29
+      rect:
+        serializedVersion: 2
+        x: 1710
+        y: 100
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a69922976e03fbe30800000000000000
+      internalID: 4521386317336189290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_30
+      rect:
+        serializedVersion: 2
+        x: 1830
+        y: 85
+        width: 31
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f05197b5a53185110800000000000000
+      internalID: 1249770175397958927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_31
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 51
+        width: 10
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee10ca0439192c3f0800000000000000
+      internalID: -881982515379961362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_32
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 81
+        width: 26
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90ad3b06a30e6cfc0800000000000000
+      internalID: -3474843521134634487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_33
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 62
+        width: 38
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db447cfe1ea0984f0800000000000000
+      internalID: -826117091139042115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_34
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 55
+        width: 10
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a8ff5f8651937870800000000000000
+      internalID: 8679440707831724196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_35
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 50
+        width: 12
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9fc74a5fe440dcc0800000000000000
+      internalID: -3688372300013908070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_36
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 82
+        width: 27
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53b2d14f23cc54c10800000000000000
+      internalID: 2037258925671000885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_37
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 76
+        width: 30
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf7ccfc4c4b11ff70800000000000000
+      internalID: 9219179926727215100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_38
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 56
+        width: 14
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 840bee338113044a0800000000000000
+      internalID: -6611230272959631288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_39
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 46
+        width: 13
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 523c7724ad5215f60800000000000000
+      internalID: 8021234030671807269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_40
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 82
+        width: 28
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f02d2279e8c124be0800000000000000
+      internalID: -1494600727587007985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_41
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 75
+        width: 30
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db68e840f41aef730800000000000000
+      internalID: 4034839676921480893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_42
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 57
+        width: 15
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39c4699b042057ce0800000000000000
+      internalID: -1408216831468614509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_43
+      rect:
+        serializedVersion: 2
+        x: 1364
+        y: 74
+        width: 27
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16bde347941963880800000000000000
+      internalID: -8631551891140060319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_44
+      rect:
+        serializedVersion: 2
+        x: 1489
+        y: 78
+        width: 27
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6720b83cd1789310800000000000000
+      internalID: 1412003673838462829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_45
+      rect:
+        serializedVersion: 2
+        x: 1554
+        y: 64
+        width: 19
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da4fe157cd52ac9e0800000000000000
+      internalID: -1600425088788794195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_46
+      rect:
+        serializedVersion: 2
+        x: 1613
+        y: 80
+        width: 28
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74089cdcc568d9900800000000000000
+      internalID: 692857650832572487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_47
+      rect:
+        serializedVersion: 2
+        x: 1689
+        y: 61
+        width: 13
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0237a6699426d2a80800000000000000
+      internalID: -8490021654327823584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_48
+      rect:
+        serializedVersion: 2
+        x: 1813
+        y: 60
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7913d91df101cbf0800000000000000
+      internalID: -305961113112864387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_49
+      rect:
+        serializedVersion: 2
+        x: 1826
+        y: 24
+        width: 68
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 005fd87509afef4e0800000000000000
+      internalID: -1945842491126319872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_50
+      rect:
+        serializedVersion: 2
+        x: 1863
+        y: 81
+        width: 25
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e380dc0431f29570800000000000000
+      internalID: 8472099054892909539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_51
+      rect:
+        serializedVersion: 2
+        x: 1951
+        y: 28
+        width: 69
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b61cf2f3e49e576e0800000000000000
+      internalID: -1840308350434164373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_52
+      rect:
+        serializedVersion: 2
+        x: 2080
+        y: 30
+        width: 67
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d30f3a106397fa660800000000000000
+      internalID: 7399265985655730237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_53
+      rect:
+        serializedVersion: 2
+        x: 2206
+        y: 30
+        width: 67
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc4a00863aacbcd70800000000000000
+      internalID: 9064561478186607823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_54
+      rect:
+        serializedVersion: 2
+        x: 2338
+        y: 36
+        width: 59
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcda496f1a2cb8fc0800000000000000
+      internalID: -3491483085213225521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_55
+      rect:
+        serializedVersion: 2
+        x: 2471
+        y: 38
+        width: 50
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66e0ee72c961315d0800000000000000
+      internalID: -3093103659132776858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_56
+      rect:
+        serializedVersion: 2
+        x: 2606
+        y: 44
+        width: 36
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a6c42f688db040a0800000000000000
+      internalID: -6899306235453716832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_57
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 37
+        width: 15
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 873bddcae23001720800000000000000
+      internalID: 2814753266110149496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_58
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 35
+        width: 16
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fce3297c9cab21b0800000000000000
+      internalID: -5680256716950475530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_59
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 55
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07afedb6fc1011550800000000000000
+      internalID: 6129682558207588976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_60
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 38
+        width: 17
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19d8461cdeb81ceb0800000000000000
+      internalID: -4701322682729984623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_61
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 59
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4d1ed0ca2e189fa0800000000000000
+      internalID: -5793847751638901427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_62
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 35
+        width: 18
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 327d5cf5956cba5c0800000000000000
+      internalID: -4203047740059035869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_63
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 56
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2b26dc365c813bb0800000000000000
+      internalID: -4958027412742460628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_64
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 38
+        width: 17
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b977c7f94da7b72e0800000000000000
+      internalID: -2126971345375037541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_65
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 56
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ad6552ff0c4f1680800000000000000
+      internalID: -8782217116975272535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_66
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 33
+        width: 21
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0a22a6d1250e6810800000000000000
+      internalID: 1760350147241454094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_67
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 58
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2da9a52d9b2b27eb0800000000000000
+      internalID: -4723516547990381870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_68
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 46
+        width: 11
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4611a12dcb4b81cf0800000000000000
+      internalID: -281276253638880924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_69
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 60
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3feb46c1192e31ab0800000000000000
+      internalID: -5038434445222953229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_70
+      rect:
+        serializedVersion: 2
+        x: 753
+        y: 61
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b3559b56fac34310800000000000000
+      internalID: 1388176269607523256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_71
+      rect:
+        serializedVersion: 2
+        x: 1381
+        y: 52
+        width: 8
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d70f5c687d0ef4ae0800000000000000
+      internalID: -1562783329390563203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_72
+      rect:
+        serializedVersion: 2
+        x: 1507
+        y: 57
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 011e117d9446c7a10800000000000000
+      internalID: 1908510610401911056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_73
+      rect:
+        serializedVersion: 2
+        x: 1633
+        y: 58
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bf888cfd964f08a0800000000000000
+      internalID: -6336768506326380619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_74
+      rect:
+        serializedVersion: 2
+        x: 1683
+        y: 63
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a7bc3fc8410555f0800000000000000
+      internalID: -768706749170665560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_75
+      rect:
+        serializedVersion: 2
+        x: 1943
+        y: 58
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf711ad0961ad0500800000000000000
+      internalID: 364124617459177467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_76
+      rect:
+        serializedVersion: 2
+        x: 2074
+        y: 58
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 697e311ff78054810800000000000000
+      internalID: 1748813375901788054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_77
+      rect:
+        serializedVersion: 2
+        x: 2740
+        y: 52
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14448f8aae2d40ce0800000000000000
+      internalID: -1439794075552693183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_78
+      rect:
+        serializedVersion: 2
+        x: 2873
+        y: 57
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e23e40e6c8f4ad3f0800000000000000
+      internalID: -875299713010310354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_79
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 38
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8397b2c74ed2f3d0800000000000000
+      internalID: -3174230387551923317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_80
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 13
+        width: 34
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e930e512f96447a50800000000000000
+      internalID: 6517912209985504158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_81
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 29
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af3adc0ade0aa9730800000000000000
+      internalID: 4006691760965002234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_82
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 37
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4161777856f06fe20800000000000000
+      internalID: 3383909098754348564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_83
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 12
+        width: 35
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e0191740142da3a0800000000000000
+      internalID: -6652621422225452832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_84
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 30
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15f7ecc5ba21ffb50800000000000000
+      internalID: 6629037703718403921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_85
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 35
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0ea58448bff57370800000000000000
+      internalID: 8319837053525536270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_86
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 12
+        width: 36
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 454b8ea45f860cfa0800000000000000
+      internalID: -5782506518810676140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_87
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 32
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4124d2b7d43dbe80800000000000000
+      internalID: -8161308848702611122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_88
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 32
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b14e69bb83a3f230800000000000000
+      internalID: 3671457941743878584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_89
+      rect:
+        serializedVersion: 2
+        x: 1228
+        y: 20
+        width: 27
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fa1cc65ece1b3110800000000000000
+      internalID: 1241619993839016691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_90
+      rect:
+        serializedVersion: 2
+        x: 1358
+        y: 23
+        width: 25
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef562a9cc2b41bc60800000000000000
+      internalID: 7832123882707510782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_91
+      rect:
+        serializedVersion: 2
+        x: 1561
+        y: 32
+        width: 18
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d117e02d8975f340800000000000000
+      internalID: 4896953816884646354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_92
+      rect:
+        serializedVersion: 2
+        x: 1618
+        y: 30
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ac9efea2506f64f0800000000000000
+      internalID: -833341497800745819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_93
+      rect:
+        serializedVersion: 2
+        x: 1691
+        y: 32
+        width: 20
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a39460e0a4dfab00800000000000000
+      internalID: 842125442766115745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_94
+      rect:
+        serializedVersion: 2
+        x: 1822
+        y: 32
+        width: 20
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dc362b48075e4a40800000000000000
+      internalID: 5354312700122250449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_95
+      rect:
+        serializedVersion: 2
+        x: 1953
+        y: 33
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c444824338618d00800000000000000
+      internalID: 973173563857323208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_96
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 24
+        width: 29
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 744f9ed7fdff0fb20800000000000000
+      internalID: 3166311873396732999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_97
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 23
+        width: 29
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f9a5c843e9e8b5b0800000000000000
+      internalID: -5352270994742072846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_98
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 24
+        width: 29
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99d0a178ffd439410800000000000000
+      internalID: 1482614462213655961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_99
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 11
+        width: 36
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d5cabc10015b0460800000000000000
+      internalID: 7208944689460463060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_100
+      rect:
+        serializedVersion: 2
+        x: 1177
+        y: 24
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c584a476ff2d0d70800000000000000
+      internalID: 9010911165003630020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_101
+      rect:
+        serializedVersion: 2
+        x: 1187
+        y: 18
+        width: 35
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 118a59d4417f25fd0800000000000000
+      internalID: -2354547988588287983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_102
+      rect:
+        serializedVersion: 2
+        x: 1705
+        y: 23
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 367f4587826eaeca0800000000000000
+      internalID: -5986719693143738525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_103
+      rect:
+        serializedVersion: 2
+        x: 1713
+        y: 24
+        width: 33
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8da127084b775cef0800000000000000
+      internalID: -88533000531076392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_104
+      rect:
+        serializedVersion: 2
+        x: 1968
+        y: 25
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d47e1c8504f950b0800000000000000
+      internalID: -5739287945444166446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_105
+      rect:
+        serializedVersion: 2
+        x: 2099
+        y: 27
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c082f93c33158cb0800000000000000
+      internalID: -4862459073285422908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_106
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 10
+        width: 34
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3642c8c4b7296ec50800000000000000
+      internalID: 6694198954395706467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_107
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 4
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61c50090c92c76ff0800000000000000
+      internalID: -42851696015025130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_108
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 10
+        width: 33
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c8fa86dfab113bf0800000000000000
+      internalID: -346465254298158906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_109
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 5
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e897b91586abf68f0800000000000000
+      internalID: -545012072680031858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_110
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 6
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 843d5e23241f14b60800000000000000
+      internalID: 7728723702168539976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_111
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 6
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a0410171fb81ce80800000000000000
+      internalID: -8160087180719341406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Astral_strip_112
+      rect:
+        serializedVersion: 2
+        x: 709
+        y: 8
+        width: 20
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3313b2108e7f97680800000000000000
+      internalID: -8756695424621137613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Arcane_Charge_Astral_strip_0: 7671526523394568869
+      Arcane_Charge_Astral_strip_1: -3338295738144271216
+      Arcane_Charge_Astral_strip_10: 1908742134102925234
+      Arcane_Charge_Astral_strip_100: 9010911165003630020
+      Arcane_Charge_Astral_strip_101: -2354547988588287983
+      Arcane_Charge_Astral_strip_102: -5986719693143738525
+      Arcane_Charge_Astral_strip_103: -88533000531076392
+      Arcane_Charge_Astral_strip_104: -5739287945444166446
+      Arcane_Charge_Astral_strip_105: -4862459073285422908
+      Arcane_Charge_Astral_strip_106: 6694198954395706467
+      Arcane_Charge_Astral_strip_107: -42851696015025130
+      Arcane_Charge_Astral_strip_108: -346465254298158906
+      Arcane_Charge_Astral_strip_109: -545012072680031858
+      Arcane_Charge_Astral_strip_11: -6998716672322394723
+      Arcane_Charge_Astral_strip_110: 7728723702168539976
+      Arcane_Charge_Astral_strip_111: -8160087180719341406
+      Arcane_Charge_Astral_strip_112: -8756695424621137613
+      Arcane_Charge_Astral_strip_12: 7638716327595384832
+      Arcane_Charge_Astral_strip_13: 8232543933264137333
+      Arcane_Charge_Astral_strip_14: -2294534493998577379
+      Arcane_Charge_Astral_strip_15: 6900361135648021848
+      Arcane_Charge_Astral_strip_16: 8794795150057699775
+      Arcane_Charge_Astral_strip_17: -6680013737376103145
+      Arcane_Charge_Astral_strip_18: 5631456701114177908
+      Arcane_Charge_Astral_strip_19: -7689929569944942902
+      Arcane_Charge_Astral_strip_2: 336735126838951098
+      Arcane_Charge_Astral_strip_20: 4852220951429462335
+      Arcane_Charge_Astral_strip_21: 6720687833341486264
+      Arcane_Charge_Astral_strip_22: -1340493125767097399
+      Arcane_Charge_Astral_strip_23: -7860561945491344220
+      Arcane_Charge_Astral_strip_24: 4210468102311289162
+      Arcane_Charge_Astral_strip_25: -5013627296490885984
+      Arcane_Charge_Astral_strip_26: 7376576857280198758
+      Arcane_Charge_Astral_strip_27: -7692210524017424674
+      Arcane_Charge_Astral_strip_28: -3424023863465104527
+      Arcane_Charge_Astral_strip_29: 4521386317336189290
+      Arcane_Charge_Astral_strip_3: -1096231542185365260
+      Arcane_Charge_Astral_strip_30: 1249770175397958927
+      Arcane_Charge_Astral_strip_31: -881982515379961362
+      Arcane_Charge_Astral_strip_32: -3474843521134634487
+      Arcane_Charge_Astral_strip_33: -826117091139042115
+      Arcane_Charge_Astral_strip_34: 8679440707831724196
+      Arcane_Charge_Astral_strip_35: -3688372300013908070
+      Arcane_Charge_Astral_strip_36: 2037258925671000885
+      Arcane_Charge_Astral_strip_37: 9219179926727215100
+      Arcane_Charge_Astral_strip_38: -6611230272959631288
+      Arcane_Charge_Astral_strip_39: 8021234030671807269
+      Arcane_Charge_Astral_strip_4: -7551146522821678310
+      Arcane_Charge_Astral_strip_40: -1494600727587007985
+      Arcane_Charge_Astral_strip_41: 4034839676921480893
+      Arcane_Charge_Astral_strip_42: -1408216831468614509
+      Arcane_Charge_Astral_strip_43: -8631551891140060319
+      Arcane_Charge_Astral_strip_44: 1412003673838462829
+      Arcane_Charge_Astral_strip_45: -1600425088788794195
+      Arcane_Charge_Astral_strip_46: 692857650832572487
+      Arcane_Charge_Astral_strip_47: -8490021654327823584
+      Arcane_Charge_Astral_strip_48: -305961113112864387
+      Arcane_Charge_Astral_strip_49: -1945842491126319872
+      Arcane_Charge_Astral_strip_5: -2072726347322522344
+      Arcane_Charge_Astral_strip_50: 8472099054892909539
+      Arcane_Charge_Astral_strip_51: -1840308350434164373
+      Arcane_Charge_Astral_strip_52: 7399265985655730237
+      Arcane_Charge_Astral_strip_53: 9064561478186607823
+      Arcane_Charge_Astral_strip_54: -3491483085213225521
+      Arcane_Charge_Astral_strip_55: -3093103659132776858
+      Arcane_Charge_Astral_strip_56: -6899306235453716832
+      Arcane_Charge_Astral_strip_57: 2814753266110149496
+      Arcane_Charge_Astral_strip_58: -5680256716950475530
+      Arcane_Charge_Astral_strip_59: 6129682558207588976
+      Arcane_Charge_Astral_strip_6: 4149360023356294587
+      Arcane_Charge_Astral_strip_60: -4701322682729984623
+      Arcane_Charge_Astral_strip_61: -5793847751638901427
+      Arcane_Charge_Astral_strip_62: -4203047740059035869
+      Arcane_Charge_Astral_strip_63: -4958027412742460628
+      Arcane_Charge_Astral_strip_64: -2126971345375037541
+      Arcane_Charge_Astral_strip_65: -8782217116975272535
+      Arcane_Charge_Astral_strip_66: 1760350147241454094
+      Arcane_Charge_Astral_strip_67: -4723516547990381870
+      Arcane_Charge_Astral_strip_68: -281276253638880924
+      Arcane_Charge_Astral_strip_69: -5038434445222953229
+      Arcane_Charge_Astral_strip_7: -5337015307419224317
+      Arcane_Charge_Astral_strip_70: 1388176269607523256
+      Arcane_Charge_Astral_strip_71: -1562783329390563203
+      Arcane_Charge_Astral_strip_72: 1908510610401911056
+      Arcane_Charge_Astral_strip_73: -6336768506326380619
+      Arcane_Charge_Astral_strip_74: -768706749170665560
+      Arcane_Charge_Astral_strip_75: 364124617459177467
+      Arcane_Charge_Astral_strip_76: 1748813375901788054
+      Arcane_Charge_Astral_strip_77: -1439794075552693183
+      Arcane_Charge_Astral_strip_78: -875299713010310354
+      Arcane_Charge_Astral_strip_79: -3174230387551923317
+      Arcane_Charge_Astral_strip_8: 2667675138092126829
+      Arcane_Charge_Astral_strip_80: 6517912209985504158
+      Arcane_Charge_Astral_strip_81: 4006691760965002234
+      Arcane_Charge_Astral_strip_82: 3383909098754348564
+      Arcane_Charge_Astral_strip_83: -6652621422225452832
+      Arcane_Charge_Astral_strip_84: 6629037703718403921
+      Arcane_Charge_Astral_strip_85: 8319837053525536270
+      Arcane_Charge_Astral_strip_86: -5782506518810676140
+      Arcane_Charge_Astral_strip_87: -8161308848702611122
+      Arcane_Charge_Astral_strip_88: 3671457941743878584
+      Arcane_Charge_Astral_strip_89: 1241619993839016691
+      Arcane_Charge_Astral_strip_9: 270439266601841671
+      Arcane_Charge_Astral_strip_90: 7832123882707510782
+      Arcane_Charge_Astral_strip_91: 4896953816884646354
+      Arcane_Charge_Astral_strip_92: -833341497800745819
+      Arcane_Charge_Astral_strip_93: 842125442766115745
+      Arcane_Charge_Astral_strip_94: 5354312700122250449
+      Arcane_Charge_Astral_strip_95: 973173563857323208
+      Arcane_Charge_Astral_strip_96: 3166311873396732999
+      Arcane_Charge_Astral_strip_97: -5352270994742072846
+      Arcane_Charge_Astral_strip_98: 1482614462213655961
+      Arcane_Charge_Astral_strip_99: 7208944689460463060
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

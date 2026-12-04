@@ -1,0 +1,1859 @@
+fileFormatVersion: 2
+guid: 255aff794ffd94947b9de079ea014cce
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7927636760104982701
+    second: star_rain_loop_gold_0
+  - first:
+      213: -5247528319028854652
+    second: star_rain_loop_gold_1
+  - first:
+      213: 3909674986412652663
+    second: star_rain_loop_gold_2
+  - first:
+      213: 8549781469106875216
+    second: star_rain_loop_gold_3
+  - first:
+      213: 4061077325425917886
+    second: star_rain_loop_gold_4
+  - first:
+      213: -7547376343077823805
+    second: star_rain_loop_gold_5
+  - first:
+      213: 7745083219575191251
+    second: star_rain_loop_gold_6
+  - first:
+      213: -5147055616977269029
+    second: star_rain_loop_gold_7
+  - first:
+      213: -5495698433589502304
+    second: star_rain_loop_gold_8
+  - first:
+      213: -7453132962074328339
+    second: star_rain_loop_gold_9
+  - first:
+      213: 7052414189245371170
+    second: star_rain_loop_gold_10
+  - first:
+      213: -6238085021825903805
+    second: star_rain_loop_gold_11
+  - first:
+      213: -4203956784294717078
+    second: star_rain_loop_gold_12
+  - first:
+      213: -240767737819434493
+    second: star_rain_loop_gold_13
+  - first:
+      213: -425571852181494767
+    second: star_rain_loop_gold_14
+  - first:
+      213: 4159203099777472782
+    second: star_rain_loop_gold_15
+  - first:
+      213: -5913109139644169335
+    second: star_rain_loop_gold_16
+  - first:
+      213: 7342446284422449859
+    second: star_rain_loop_gold_17
+  - first:
+      213: -2866097305195868405
+    second: star_rain_loop_gold_18
+  - first:
+      213: 230243468755198245
+    second: star_rain_loop_gold_19
+  - first:
+      213: 419904405382323197
+    second: star_rain_loop_gold_20
+  - first:
+      213: -7272333909050621935
+    second: star_rain_loop_gold_21
+  - first:
+      213: 7915977157014402411
+    second: star_rain_loop_gold_22
+  - first:
+      213: 6259611135539491551
+    second: star_rain_loop_gold_23
+  - first:
+      213: -5976453341674671097
+    second: star_rain_loop_gold_24
+  - first:
+      213: -7207710749853781813
+    second: star_rain_loop_gold_25
+  - first:
+      213: -2027090743162527405
+    second: star_rain_loop_gold_26
+  - first:
+      213: -6154652715078038652
+    second: star_rain_loop_gold_27
+  - first:
+      213: 7666027755444067252
+    second: star_rain_loop_gold_28
+  - first:
+      213: -1174163003089753236
+    second: star_rain_loop_gold_29
+  - first:
+      213: -3271937949702081200
+    second: star_rain_loop_gold_30
+  - first:
+      213: 4986297248869903197
+    second: star_rain_loop_gold_31
+  - first:
+      213: -552711395371557703
+    second: star_rain_loop_gold_32
+  - first:
+      213: 921092453274597858
+    second: star_rain_loop_gold_33
+  - first:
+      213: 236250013082014070
+    second: star_rain_loop_gold_34
+  - first:
+      213: 8414057888973651690
+    second: star_rain_loop_gold_35
+  - first:
+      213: 6229077604295499595
+    second: star_rain_loop_gold_36
+  - first:
+      213: -7214972019125101789
+    second: star_rain_loop_gold_37
+  - first:
+      213: 4322924850167418786
+    second: star_rain_loop_gold_38
+  - first:
+      213: -2703711171288398411
+    second: star_rain_loop_gold_39
+  - first:
+      213: 4083732445748460217
+    second: star_rain_loop_gold_40
+  - first:
+      213: 4164513600988885369
+    second: star_rain_loop_gold_41
+  - first:
+      213: 1000772339792881146
+    second: star_rain_loop_gold_42
+  - first:
+      213: 1959813798847441734
+    second: star_rain_loop_gold_43
+  - first:
+      213: -271809739776523015
+    second: star_rain_loop_gold_44
+  - first:
+      213: 5138253072702106103
+    second: star_rain_loop_gold_45
+  - first:
+      213: -6781741938747983335
+    second: star_rain_loop_gold_46
+  - first:
+      213: 8543960794519411914
+    second: star_rain_loop_gold_47
+  - first:
+      213: 8403219291190375097
+    second: star_rain_loop_gold_48
+  - first:
+      213: -5780793378100836468
+    second: star_rain_loop_gold_49
+  - first:
+      213: 7475776574858804037
+    second: star_rain_loop_gold_50
+  - first:
+      213: -3510344897324825663
+    second: star_rain_loop_gold_51
+  - first:
+      213: 1478097415084964718
+    second: star_rain_loop_gold_52
+  - first:
+      213: 4243280394113882306
+    second: star_rain_loop_gold_53
+  - first:
+      213: 393724119857805708
+    second: star_rain_loop_gold_54
+  - first:
+      213: -3568189329817688310
+    second: star_rain_loop_gold_55
+  - first:
+      213: 6991542037505160729
+    second: star_rain_loop_gold_56
+  - first:
+      213: 8099459222342777796
+    second: star_rain_loop_gold_57
+  - first:
+      213: 7865084740055697067
+    second: star_rain_loop_gold_58
+  - first:
+      213: -8632148909986896074
+    second: star_rain_loop_gold_59
+  - first:
+      213: -7385727442478110875
+    second: star_rain_loop_gold_60
+  - first:
+      213: -549489081528559864
+    second: star_rain_loop_gold_61
+  - first:
+      213: -8589344251419950728
+    second: star_rain_loop_gold_62
+  - first:
+      213: 8074746091217408093
+    second: star_rain_loop_gold_63
+  - first:
+      213: -9214386198872500525
+    second: star_rain_loop_gold_64
+  - first:
+      213: 1663039371429362816
+    second: star_rain_loop_gold_65
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: star_rain_loop_gold_0
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 1313
+        width: 219
+        height: 195
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da8d26281af940e60800000000000000
+      internalID: 7927636760104982701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_gold_1
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 1316
+        width: 59
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4808b73ebc80d27b0800000000000000
+      internalID: -5247528319028854652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_gold_2
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 1309
+        width: 218
+        height: 196
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7783b509fa4f14630800000000000000
+      internalID: 3909674986412652663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_gold_3
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 1312
+        width: 56
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05b255d82fce6a670800000000000000
+      internalID: 8549781469106875216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_gold_4
+      rect:
+        serializedVersion: 2
+        x: 517
+        y: 1305
+        width: 219
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebfb76b9f48db5830800000000000000
+      internalID: 4061077325425917886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_gold_5
+      rect:
+        serializedVersion: 2
+        x: 693
+        y: 1309
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cad8a42435524790800000000000000
+      internalID: -7547376343077823805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_gold_6
+      rect:
+        serializedVersion: 2
+        x: 773
+        y: 1302
+        width: 221
+        height: 211
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d63e9a27201c7b60800000000000000
+      internalID: 7745083219575191251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_gold_7
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 1306
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bde04e6cf2cf198b0800000000000000
+      internalID: -5147055616977269029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_gold_8
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 1301
+        width: 224
+        height: 211
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ae1a31646b5bb3b0800000000000000
+      internalID: -5495698433589502304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_gold_9
+      rect:
+        serializedVersion: 2
+        x: 1284
+        y: 1334
+        width: 227
+        height: 177
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de20ec33f07219890800000000000000
+      internalID: -7453132962074328339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_gold_10
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 1074
+        width: 228
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22315eef6553fd160800000000000000
+      internalID: 7052414189245371170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_gold_11
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 1069
+        width: 230
+        height: 190
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 343d16339bedd69a0800000000000000
+      internalID: -6238085021825903805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_gold_12
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 1065
+        width: 232
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a691505049b88a5c0800000000000000
+      internalID: -4203956784294717078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_gold_13
+      rect:
+        serializedVersion: 2
+        x: 702
+        y: 1209
+        width: 46
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 302f5e1a40f98acf0800000000000000
+      internalID: -240767737819434493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_gold_14
+      rect:
+        serializedVersion: 2
+        x: 771
+        y: 1061
+        width: 233
+        height: 195
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 114215cb7a0181af0800000000000000
+      internalID: -425571852181494767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_gold_15
+      rect:
+        serializedVersion: 2
+        x: 957
+        y: 1202
+        width: 50
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0990fece2578b930800000000000000
+      internalID: 4159203099777472782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_gold_16
+      rect:
+        serializedVersion: 2
+        x: 1027
+        y: 1057
+        width: 232
+        height: 198
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 983c465019a60fda0800000000000000
+      internalID: -5913109139644169335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_gold_17
+      rect:
+        serializedVersion: 2
+        x: 1212
+        y: 1195
+        width: 53
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ca03656efb95e560800000000000000
+      internalID: 7342446284422449859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_gold_18
+      rect:
+        serializedVersion: 2
+        x: 1283
+        y: 1053
+        width: 229
+        height: 201
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0f8818afa39938d0800000000000000
+      internalID: -2866097305195868405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_gold_19
+      rect:
+        serializedVersion: 2
+        x: 1466
+        y: 1189
+        width: 57
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 521e107073df13300800000000000000
+      internalID: 230243468755198245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_gold_20
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 820
+        width: 203
+        height: 176
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfb5f6af4dcc3d500800000000000000
+      internalID: 419904405382323197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_gold_21
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 926
+        width: 61
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 110820717da731b90800000000000000
+      internalID: -7272333909050621935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_gold_22
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 816
+        width: 201
+        height: 180
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6533fd98433bdd60800000000000000
+      internalID: 7915977157014402411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_gold_23
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 921
+        width: 64
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd239e5b92b9ed650800000000000000
+      internalID: 6259611135539491551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_gold_24
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 811
+        width: 200
+        height: 183
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 704f8c0b95f5f0da0800000000000000
+      internalID: -5976453341674671097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_gold_25
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 915
+        width: 65
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc07337d24119fb90800000000000000
+      internalID: -7207710749853781813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_gold_26
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 807
+        width: 227
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 351a05685b35ed3e0800000000000000
+      internalID: -2027090743162527405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_gold_27
+      rect:
+        serializedVersion: 2
+        x: 1037
+        y: 803
+        width: 228
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48b41e1e6f7469aa0800000000000000
+      internalID: -6154652715078038652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_gold_28
+      rect:
+        serializedVersion: 2
+        x: 1291
+        y: 799
+        width: 228
+        height: 206
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bb578190a3336a60800000000000000
+      internalID: 7666027755444067252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_gold_29
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 793
+        width: 90
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6bed6c38f884bfe0800000000000000
+      internalID: -1174163003089753236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_gold_30
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 790
+        width: 87
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05533ec25cdb792d0800000000000000
+      internalID: -3271937949702081200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_gold_31
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 787
+        width: 81
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5be567ede2e23540800000000000000
+      internalID: 4986297248869903197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_gold_32
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 540
+        width: 228
+        height: 207
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bc519f0aef5458f0800000000000000
+      internalID: -552711395371557703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_gold_33
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 536
+        width: 229
+        height: 209
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e9b9b2c4b068cc00800000000000000
+      internalID: 921092453274597858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_gold_34
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 533
+        width: 230
+        height: 211
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6715feb9224574300800000000000000
+      internalID: 236250013082014070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_gold_35
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 531
+        width: 232
+        height: 213
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aeef8d7021db4c470800000000000000
+      internalID: 8414057888973651690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_gold_36
+      rect:
+        serializedVersion: 2
+        x: 1031
+        y: 538
+        width: 234
+        height: 205
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4fdf5af311227650800000000000000
+      internalID: 6229077604295499595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_gold_37
+      rect:
+        serializedVersion: 2
+        x: 1286
+        y: 536
+        width: 238
+        height: 206
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32b5aa7dc254fdb90800000000000000
+      internalID: -7214972019125101789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_gold_38
+      rect:
+        serializedVersion: 2
+        x: 1457
+        y: 701
+        width: 43
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2af00f45f3d1efb30800000000000000
+      internalID: 4322924850167418786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_gold_39
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 281
+        width: 243
+        height: 206
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b5891cb30d7a7ad0800000000000000
+      internalID: -2703711171288398411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_gold_40
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 443
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9baf29ad5055ca830800000000000000
+      internalID: 4083732445748460217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_gold_41
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 293
+        width: 246
+        height: 200
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 971b9393e035bc930800000000000000
+      internalID: 4164513600988885369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_gold_42
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 289
+        width: 248
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af52466042573ed00800000000000000
+      internalID: 1000772339792881146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_gold_43
+      rect:
+        serializedVersion: 2
+        x: 769
+        y: 285
+        width: 248
+        height: 206
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64be53a3448a23b10800000000000000
+      internalID: 1959813798847441734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_gold_44
+      rect:
+        serializedVersion: 2
+        x: 1025
+        y: 282
+        width: 247
+        height: 207
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f401265b765a3cf0800000000000000
+      internalID: -271809739776523015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_gold_45
+      rect:
+        serializedVersion: 2
+        x: 1281
+        y: 280
+        width: 226
+        height: 208
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f9e77c22fdbe4740800000000000000
+      internalID: 5138253072702106103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_gold_46
+      rect:
+        serializedVersion: 2
+        x: 1461
+        y: 324
+        width: 65
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91abe8e43a962e1a0800000000000000
+      internalID: -6781741938747983335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_gold_47
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 280
+        width: 36
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acc9134231f329670800000000000000
+      internalID: 8543960794519411914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_gold_48
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 59
+        width: 224
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b2bc155c6b3e9470800000000000000
+      internalID: 8403219291190375097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_gold_49
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 36
+        width: 91
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c878e52fc0f76cfa0800000000000000
+      internalID: -5780793378100836468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_gold_50
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 64
+        width: 64
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54b35acbf2b4fb760800000000000000
+      internalID: 7475776574858804037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_gold_51
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 54
+        width: 222
+        height: 177
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c349db1aefb84fc0800000000000000
+      internalID: -3510344897324825663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_gold_52
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 32
+        width: 87
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6bff8984c1438410800000000000000
+      internalID: 1478097415084964718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_gold_53
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 59
+        width: 63
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c8998d590923ea30800000000000000
+      internalID: 4243280394113882306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_gold_54
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 50
+        width: 222
+        height: 180
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c89b0af300ac67500800000000000000
+      internalID: 393724119857805708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_gold_55
+      rect:
+        serializedVersion: 2
+        x: 605
+        y: 28
+        width: 81
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a07a0e8a5be3b7ec0800000000000000
+      internalID: -3568189329817688310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_gold_56
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 54
+        width: 62
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 916b4b9b072f60160800000000000000
+      internalID: 6991542037505160729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_gold_57
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 45
+        width: 221
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cbb08cff3f076070800000000000000
+      internalID: 8099459222342777796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_gold_58
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 25
+        width: 75
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba68d5b66e4662d60800000000000000
+      internalID: 7865084740055697067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_gold_59
+      rect:
+        serializedVersion: 2
+        x: 947
+        y: 50
+        width: 61
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 637a4fb2d42743880800000000000000
+      internalID: -8632148909986896074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_gold_60
+      rect:
+        serializedVersion: 2
+        x: 1026
+        y: 41
+        width: 222
+        height: 191
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 567ec37b500a08990800000000000000
+      internalID: -7385727442478110875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_gold_61
+      rect:
+        serializedVersion: 2
+        x: 1144
+        y: 22
+        width: 50
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 807d8877792df58f0800000000000000
+      internalID: -549489081528559864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_gold_62
+      rect:
+        serializedVersion: 2
+        x: 1202
+        y: 45
+        width: 60
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 871029069e48cc880800000000000000
+      internalID: -8589344251419950728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_gold_63
+      rect:
+        serializedVersion: 2
+        x: 1283
+        y: 37
+        width: 221
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d50dc72c9c24f0070800000000000000
+      internalID: 8074746091217408093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_gold_64
+      rect:
+        serializedVersion: 2
+        x: 1458
+        y: 41
+        width: 59
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d651f0729cef1080800000000000000
+      internalID: -9214386198872500525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_gold_65
+      rect:
+        serializedVersion: 2
+        x: 1407
+        y: 22
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08c39854f7d441710800000000000000
+      internalID: 1663039371429362816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      star_rain_loop_gold_0: 7927636760104982701
+      star_rain_loop_gold_1: -5247528319028854652
+      star_rain_loop_gold_10: 7052414189245371170
+      star_rain_loop_gold_11: -6238085021825903805
+      star_rain_loop_gold_12: -4203956784294717078
+      star_rain_loop_gold_13: -240767737819434493
+      star_rain_loop_gold_14: -425571852181494767
+      star_rain_loop_gold_15: 4159203099777472782
+      star_rain_loop_gold_16: -5913109139644169335
+      star_rain_loop_gold_17: 7342446284422449859
+      star_rain_loop_gold_18: -2866097305195868405
+      star_rain_loop_gold_19: 230243468755198245
+      star_rain_loop_gold_2: 3909674986412652663
+      star_rain_loop_gold_20: 419904405382323197
+      star_rain_loop_gold_21: -7272333909050621935
+      star_rain_loop_gold_22: 7915977157014402411
+      star_rain_loop_gold_23: 6259611135539491551
+      star_rain_loop_gold_24: -5976453341674671097
+      star_rain_loop_gold_25: -7207710749853781813
+      star_rain_loop_gold_26: -2027090743162527405
+      star_rain_loop_gold_27: -6154652715078038652
+      star_rain_loop_gold_28: 7666027755444067252
+      star_rain_loop_gold_29: -1174163003089753236
+      star_rain_loop_gold_3: 8549781469106875216
+      star_rain_loop_gold_30: -3271937949702081200
+      star_rain_loop_gold_31: 4986297248869903197
+      star_rain_loop_gold_32: -552711395371557703
+      star_rain_loop_gold_33: 921092453274597858
+      star_rain_loop_gold_34: 236250013082014070
+      star_rain_loop_gold_35: 8414057888973651690
+      star_rain_loop_gold_36: 6229077604295499595
+      star_rain_loop_gold_37: -7214972019125101789
+      star_rain_loop_gold_38: 4322924850167418786
+      star_rain_loop_gold_39: -2703711171288398411
+      star_rain_loop_gold_4: 4061077325425917886
+      star_rain_loop_gold_40: 4083732445748460217
+      star_rain_loop_gold_41: 4164513600988885369
+      star_rain_loop_gold_42: 1000772339792881146
+      star_rain_loop_gold_43: 1959813798847441734
+      star_rain_loop_gold_44: -271809739776523015
+      star_rain_loop_gold_45: 5138253072702106103
+      star_rain_loop_gold_46: -6781741938747983335
+      star_rain_loop_gold_47: 8543960794519411914
+      star_rain_loop_gold_48: 8403219291190375097
+      star_rain_loop_gold_49: -5780793378100836468
+      star_rain_loop_gold_5: -7547376343077823805
+      star_rain_loop_gold_50: 7475776574858804037
+      star_rain_loop_gold_51: -3510344897324825663
+      star_rain_loop_gold_52: 1478097415084964718
+      star_rain_loop_gold_53: 4243280394113882306
+      star_rain_loop_gold_54: 393724119857805708
+      star_rain_loop_gold_55: -3568189329817688310
+      star_rain_loop_gold_56: 6991542037505160729
+      star_rain_loop_gold_57: 8099459222342777796
+      star_rain_loop_gold_58: 7865084740055697067
+      star_rain_loop_gold_59: -8632148909986896074
+      star_rain_loop_gold_6: 7745083219575191251
+      star_rain_loop_gold_60: -7385727442478110875
+      star_rain_loop_gold_61: -549489081528559864
+      star_rain_loop_gold_62: -8589344251419950728
+      star_rain_loop_gold_63: 8074746091217408093
+      star_rain_loop_gold_64: -9214386198872500525
+      star_rain_loop_gold_65: 1663039371429362816
+      star_rain_loop_gold_7: -5147055616977269029
+      star_rain_loop_gold_8: -5495698433589502304
+      star_rain_loop_gold_9: -7453132962074328339
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

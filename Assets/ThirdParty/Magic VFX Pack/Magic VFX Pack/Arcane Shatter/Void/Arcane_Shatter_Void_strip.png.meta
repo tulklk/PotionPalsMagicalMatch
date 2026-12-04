@@ -1,0 +1,4381 @@
+fileFormatVersion: 2
+guid: ada18cf4602418248b73e79c3fe73ab4
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5681261053169896174
+    second: Arcane_Shatter_Void_strip_0
+  - first:
+      213: -1241997989609006318
+    second: Arcane_Shatter_Void_strip_1
+  - first:
+      213: 8462897430051102042
+    second: Arcane_Shatter_Void_strip_2
+  - first:
+      213: 8853033753887533202
+    second: Arcane_Shatter_Void_strip_3
+  - first:
+      213: -5926773658399949131
+    second: Arcane_Shatter_Void_strip_4
+  - first:
+      213: -3705315574707239569
+    second: Arcane_Shatter_Void_strip_5
+  - first:
+      213: -8208130744034909430
+    second: Arcane_Shatter_Void_strip_6
+  - first:
+      213: 4826941461012870053
+    second: Arcane_Shatter_Void_strip_7
+  - first:
+      213: 168690855707970679
+    second: Arcane_Shatter_Void_strip_8
+  - first:
+      213: 6202518278873436198
+    second: Arcane_Shatter_Void_strip_9
+  - first:
+      213: 2022482428539579653
+    second: Arcane_Shatter_Void_strip_10
+  - first:
+      213: -4540393198740123953
+    second: Arcane_Shatter_Void_strip_11
+  - first:
+      213: -5112329422026750097
+    second: Arcane_Shatter_Void_strip_12
+  - first:
+      213: 6311397618891617325
+    second: Arcane_Shatter_Void_strip_13
+  - first:
+      213: 3873585777926306681
+    second: Arcane_Shatter_Void_strip_14
+  - first:
+      213: 4909280134675804493
+    second: Arcane_Shatter_Void_strip_15
+  - first:
+      213: -9089447888961288343
+    second: Arcane_Shatter_Void_strip_16
+  - first:
+      213: 722098585894253439
+    second: Arcane_Shatter_Void_strip_17
+  - first:
+      213: -7057630128031389302
+    second: Arcane_Shatter_Void_strip_18
+  - first:
+      213: 7263995932007705097
+    second: Arcane_Shatter_Void_strip_19
+  - first:
+      213: 2596073325564209189
+    second: Arcane_Shatter_Void_strip_20
+  - first:
+      213: 8508767533026964118
+    second: Arcane_Shatter_Void_strip_21
+  - first:
+      213: 8369581750235469109
+    second: Arcane_Shatter_Void_strip_22
+  - first:
+      213: 4574304354200373080
+    second: Arcane_Shatter_Void_strip_23
+  - first:
+      213: -5591202033753374000
+    second: Arcane_Shatter_Void_strip_24
+  - first:
+      213: -6694952668211050674
+    second: Arcane_Shatter_Void_strip_25
+  - first:
+      213: -5587920597671257039
+    second: Arcane_Shatter_Void_strip_26
+  - first:
+      213: -3119303462439799667
+    second: Arcane_Shatter_Void_strip_27
+  - first:
+      213: 4804483227836533397
+    second: Arcane_Shatter_Void_strip_28
+  - first:
+      213: -5209167048191935766
+    second: Arcane_Shatter_Void_strip_29
+  - first:
+      213: 3903228029378928279
+    second: Arcane_Shatter_Void_strip_30
+  - first:
+      213: 8265748597747187251
+    second: Arcane_Shatter_Void_strip_31
+  - first:
+      213: -370475594641259419
+    second: Arcane_Shatter_Void_strip_32
+  - first:
+      213: -3156347102519259077
+    second: Arcane_Shatter_Void_strip_33
+  - first:
+      213: 260408252382922507
+    second: Arcane_Shatter_Void_strip_34
+  - first:
+      213: 1189485559288278397
+    second: Arcane_Shatter_Void_strip_35
+  - first:
+      213: 1178667949906236454
+    second: Arcane_Shatter_Void_strip_36
+  - first:
+      213: 5789868654487734239
+    second: Arcane_Shatter_Void_strip_37
+  - first:
+      213: -6207656018055663018
+    second: Arcane_Shatter_Void_strip_38
+  - first:
+      213: 6858034585635797887
+    second: Arcane_Shatter_Void_strip_39
+  - first:
+      213: -3844426383982581559
+    second: Arcane_Shatter_Void_strip_40
+  - first:
+      213: -2929489434015096309
+    second: Arcane_Shatter_Void_strip_41
+  - first:
+      213: -2035072548036304174
+    second: Arcane_Shatter_Void_strip_42
+  - first:
+      213: 5883714066783310098
+    second: Arcane_Shatter_Void_strip_43
+  - first:
+      213: -2921273305271195836
+    second: Arcane_Shatter_Void_strip_44
+  - first:
+      213: 6436357414433848436
+    second: Arcane_Shatter_Void_strip_45
+  - first:
+      213: 1648447938645100142
+    second: Arcane_Shatter_Void_strip_46
+  - first:
+      213: -873062402194118167
+    second: Arcane_Shatter_Void_strip_47
+  - first:
+      213: 6372779505971917537
+    second: Arcane_Shatter_Void_strip_48
+  - first:
+      213: 4141217539731724979
+    second: Arcane_Shatter_Void_strip_49
+  - first:
+      213: 4658501872694353017
+    second: Arcane_Shatter_Void_strip_50
+  - first:
+      213: -5776852323549120245
+    second: Arcane_Shatter_Void_strip_51
+  - first:
+      213: 6963124420985146068
+    second: Arcane_Shatter_Void_strip_52
+  - first:
+      213: -7323777606734255389
+    second: Arcane_Shatter_Void_strip_53
+  - first:
+      213: 420093235930714313
+    second: Arcane_Shatter_Void_strip_54
+  - first:
+      213: 9129934548794251050
+    second: Arcane_Shatter_Void_strip_55
+  - first:
+      213: 4193927655458947728
+    second: Arcane_Shatter_Void_strip_56
+  - first:
+      213: 1973900240857131028
+    second: Arcane_Shatter_Void_strip_57
+  - first:
+      213: 8518051494129688150
+    second: Arcane_Shatter_Void_strip_58
+  - first:
+      213: 4091225032130947268
+    second: Arcane_Shatter_Void_strip_59
+  - first:
+      213: 4660811528545853469
+    second: Arcane_Shatter_Void_strip_60
+  - first:
+      213: -5342005890761456557
+    second: Arcane_Shatter_Void_strip_61
+  - first:
+      213: -7515742357404942131
+    second: Arcane_Shatter_Void_strip_62
+  - first:
+      213: 8934317207255820209
+    second: Arcane_Shatter_Void_strip_63
+  - first:
+      213: -8011292097510150996
+    second: Arcane_Shatter_Void_strip_64
+  - first:
+      213: 7894827480218601615
+    second: Arcane_Shatter_Void_strip_65
+  - first:
+      213: 4019149380168901807
+    second: Arcane_Shatter_Void_strip_66
+  - first:
+      213: 8369304716436181452
+    second: Arcane_Shatter_Void_strip_67
+  - first:
+      213: 1613837872501444073
+    second: Arcane_Shatter_Void_strip_68
+  - first:
+      213: -7571730101771314053
+    second: Arcane_Shatter_Void_strip_69
+  - first:
+      213: -5616930517855230799
+    second: Arcane_Shatter_Void_strip_70
+  - first:
+      213: 1131546250613408817
+    second: Arcane_Shatter_Void_strip_71
+  - first:
+      213: -8137331881164704825
+    second: Arcane_Shatter_Void_strip_72
+  - first:
+      213: 9177510556457447989
+    second: Arcane_Shatter_Void_strip_73
+  - first:
+      213: 2600661276638661836
+    second: Arcane_Shatter_Void_strip_74
+  - first:
+      213: -2770336313252144270
+    second: Arcane_Shatter_Void_strip_75
+  - first:
+      213: -3145545565755151265
+    second: Arcane_Shatter_Void_strip_76
+  - first:
+      213: -904269538577978597
+    second: Arcane_Shatter_Void_strip_77
+  - first:
+      213: 619237301980647144
+    second: Arcane_Shatter_Void_strip_78
+  - first:
+      213: 3642048943099585950
+    second: Arcane_Shatter_Void_strip_79
+  - first:
+      213: 4365713992394810801
+    second: Arcane_Shatter_Void_strip_80
+  - first:
+      213: 1842170610772222067
+    second: Arcane_Shatter_Void_strip_81
+  - first:
+      213: -9143898439369177543
+    second: Arcane_Shatter_Void_strip_82
+  - first:
+      213: 6978884210881841772
+    second: Arcane_Shatter_Void_strip_83
+  - first:
+      213: 7143864246394977571
+    second: Arcane_Shatter_Void_strip_84
+  - first:
+      213: 5894833627437368245
+    second: Arcane_Shatter_Void_strip_85
+  - first:
+      213: -7421439577190153753
+    second: Arcane_Shatter_Void_strip_86
+  - first:
+      213: 4350562708618899879
+    second: Arcane_Shatter_Void_strip_87
+  - first:
+      213: 3815777445554358007
+    second: Arcane_Shatter_Void_strip_88
+  - first:
+      213: -7777044097952423474
+    second: Arcane_Shatter_Void_strip_89
+  - first:
+      213: 2034096322350778790
+    second: Arcane_Shatter_Void_strip_90
+  - first:
+      213: -3802338455635645386
+    second: Arcane_Shatter_Void_strip_91
+  - first:
+      213: 8081073999870546875
+    second: Arcane_Shatter_Void_strip_92
+  - first:
+      213: 7618828171452650326
+    second: Arcane_Shatter_Void_strip_93
+  - first:
+      213: 4505866601251858586
+    second: Arcane_Shatter_Void_strip_94
+  - first:
+      213: -1495320927009408596
+    second: Arcane_Shatter_Void_strip_95
+  - first:
+      213: 8137302384194249089
+    second: Arcane_Shatter_Void_strip_96
+  - first:
+      213: 2673243435046533858
+    second: Arcane_Shatter_Void_strip_97
+  - first:
+      213: 5747293817856583481
+    second: Arcane_Shatter_Void_strip_98
+  - first:
+      213: 3699696822667909645
+    second: Arcane_Shatter_Void_strip_99
+  - first:
+      213: 2042575500886301195
+    second: Arcane_Shatter_Void_strip_100
+  - first:
+      213: 1028848610205747753
+    second: Arcane_Shatter_Void_strip_101
+  - first:
+      213: -7805683148843976378
+    second: Arcane_Shatter_Void_strip_102
+  - first:
+      213: 20823532523462545
+    second: Arcane_Shatter_Void_strip_103
+  - first:
+      213: 5319610694399009657
+    second: Arcane_Shatter_Void_strip_104
+  - first:
+      213: -7058033481148621516
+    second: Arcane_Shatter_Void_strip_105
+  - first:
+      213: -6121834512736588771
+    second: Arcane_Shatter_Void_strip_106
+  - first:
+      213: -6265696047756048022
+    second: Arcane_Shatter_Void_strip_107
+  - first:
+      213: -6593011225914002676
+    second: Arcane_Shatter_Void_strip_108
+  - first:
+      213: 7091707464845264901
+    second: Arcane_Shatter_Void_strip_109
+  - first:
+      213: 7359141659267195290
+    second: Arcane_Shatter_Void_strip_110
+  - first:
+      213: 4077667568838683586
+    second: Arcane_Shatter_Void_strip_111
+  - first:
+      213: 3255376865712214468
+    second: Arcane_Shatter_Void_strip_112
+  - first:
+      213: 1642523099475111402
+    second: Arcane_Shatter_Void_strip_113
+  - first:
+      213: 4658627692179458673
+    second: Arcane_Shatter_Void_strip_114
+  - first:
+      213: 6713065424461550548
+    second: Arcane_Shatter_Void_strip_115
+  - first:
+      213: -6101150122026303385
+    second: Arcane_Shatter_Void_strip_116
+  - first:
+      213: -2297410483467933686
+    second: Arcane_Shatter_Void_strip_117
+  - first:
+      213: -7242441676791457102
+    second: Arcane_Shatter_Void_strip_118
+  - first:
+      213: -7383887370241565984
+    second: Arcane_Shatter_Void_strip_119
+  - first:
+      213: -4536014084221333269
+    second: Arcane_Shatter_Void_strip_120
+  - first:
+      213: -8819710622675508498
+    second: Arcane_Shatter_Void_strip_121
+  - first:
+      213: -3154044873996107729
+    second: Arcane_Shatter_Void_strip_122
+  - first:
+      213: 6602915017176404043
+    second: Arcane_Shatter_Void_strip_123
+  - first:
+      213: -19601761277672980
+    second: Arcane_Shatter_Void_strip_124
+  - first:
+      213: 4658274747209115266
+    second: Arcane_Shatter_Void_strip_125
+  - first:
+      213: 7629327123931854415
+    second: Arcane_Shatter_Void_strip_126
+  - first:
+      213: 6520225244472491662
+    second: Arcane_Shatter_Void_strip_127
+  - first:
+      213: -5372920852968690406
+    second: Arcane_Shatter_Void_strip_128
+  - first:
+      213: 9001496920961742778
+    second: Arcane_Shatter_Void_strip_129
+  - first:
+      213: -7439493481130407713
+    second: Arcane_Shatter_Void_strip_130
+  - first:
+      213: 6451462847489982156
+    second: Arcane_Shatter_Void_strip_131
+  - first:
+      213: -9116343598757248708
+    second: Arcane_Shatter_Void_strip_132
+  - first:
+      213: 5990134153074826901
+    second: Arcane_Shatter_Void_strip_133
+  - first:
+      213: -3619263568990449096
+    second: Arcane_Shatter_Void_strip_134
+  - first:
+      213: -1876562572617507321
+    second: Arcane_Shatter_Void_strip_135
+  - first:
+      213: -3099399732926500314
+    second: Arcane_Shatter_Void_strip_136
+  - first:
+      213: -3653835169146868505
+    second: Arcane_Shatter_Void_strip_137
+  - first:
+      213: 2575182721638214438
+    second: Arcane_Shatter_Void_strip_138
+  - first:
+      213: 688525851621283700
+    second: Arcane_Shatter_Void_strip_139
+  - first:
+      213: -745070408675638512
+    second: Arcane_Shatter_Void_strip_140
+  - first:
+      213: -3717524880606750577
+    second: Arcane_Shatter_Void_strip_141
+  - first:
+      213: -8874708300354631630
+    second: Arcane_Shatter_Void_strip_142
+  - first:
+      213: -1953696222331013774
+    second: Arcane_Shatter_Void_strip_143
+  - first:
+      213: -8484387955308560713
+    second: Arcane_Shatter_Void_strip_144
+  - first:
+      213: 3745490805954081890
+    second: Arcane_Shatter_Void_strip_145
+  - first:
+      213: 8179813480441836822
+    second: Arcane_Shatter_Void_strip_146
+  - first:
+      213: -9037001675000759794
+    second: Arcane_Shatter_Void_strip_147
+  - first:
+      213: 663049250730501239
+    second: Arcane_Shatter_Void_strip_148
+  - first:
+      213: 3214581021823989126
+    second: Arcane_Shatter_Void_strip_149
+  - first:
+      213: -606146232060823779
+    second: Arcane_Shatter_Void_strip_150
+  - first:
+      213: 313002823795341997
+    second: Arcane_Shatter_Void_strip_151
+  - first:
+      213: 2530230861906530825
+    second: Arcane_Shatter_Void_strip_152
+  - first:
+      213: -2050328717735037835
+    second: Arcane_Shatter_Void_strip_153
+  - first:
+      213: -4158652555329094962
+    second: Arcane_Shatter_Void_strip_154
+  - first:
+      213: 3029164157312083919
+    second: Arcane_Shatter_Void_strip_155
+  - first:
+      213: -8486830540408329667
+    second: Arcane_Shatter_Void_strip_156
+  - first:
+      213: 3190149248880638029
+    second: Arcane_Shatter_Void_strip_157
+  - first:
+      213: 4400555344461492809
+    second: Arcane_Shatter_Void_strip_158
+  - first:
+      213: -6933562753823591359
+    second: Arcane_Shatter_Void_strip_159
+  - first:
+      213: 1035879179190192308
+    second: Arcane_Shatter_Void_strip_160
+  - first:
+      213: 6547410513987367813
+    second: Arcane_Shatter_Void_strip_161
+  - first:
+      213: -1796885947116185847
+    second: Arcane_Shatter_Void_strip_162
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_0
+      rect:
+        serializedVersion: 2
+        x: 2206
+        y: 27
+        width: 69
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 215fb893c2b1821b0800000000000000
+      internalID: -5681261053169896174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_1
+      rect:
+        serializedVersion: 2
+        x: 2333
+        y: 26
+        width: 74
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21b1b99a86983cee0800000000000000
+      internalID: -1241997989609006318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_2
+      rect:
+        serializedVersion: 2
+        x: 2460
+        y: 24
+        width: 79
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5d13c0df50427570800000000000000
+      internalID: 8462897430051102042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_3
+      rect:
+        serializedVersion: 2
+        x: 2587
+        y: 40
+        width: 59
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29862053b4b4cda70800000000000000
+      internalID: 8853033753887533202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_4
+      rect:
+        serializedVersion: 2
+        x: 2722
+        y: 84
+        width: 41
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bebde252cedfbda0800000000000000
+      internalID: -5926773658399949131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_5
+      rect:
+        serializedVersion: 2
+        x: 2752
+        y: 79
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f654adccd13149cc0800000000000000
+      internalID: -3705315574707239569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_6
+      rect:
+        serializedVersion: 2
+        x: 2848
+        y: 85
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0326dba39cd61e80800000000000000
+      internalID: -8208130744034909430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_7
+      rect:
+        serializedVersion: 2
+        x: 2859
+        y: 84
+        width: 41
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a3f64f3fadbcf240800000000000000
+      internalID: 4826941461012870053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_8
+      rect:
+        serializedVersion: 2
+        x: 2975
+        y: 85
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77c8453807f475200800000000000000
+      internalID: 168690855707970679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_9
+      rect:
+        serializedVersion: 2
+        x: 2987
+        y: 98
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6205e152385c31650800000000000000
+      internalID: 6202518278873436198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_10
+      rect:
+        serializedVersion: 2
+        x: 2990
+        y: 86
+        width: 39
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50d229d9d0d411c10800000000000000
+      internalID: 2022482428539579653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_11
+      rect:
+        serializedVersion: 2
+        x: 3108
+        y: 91
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcece7811784df0c0800000000000000
+      internalID: -4540393198740123953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_12
+      rect:
+        serializedVersion: 2
+        x: 3115
+        y: 98
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6741591a7b5d09b0800000000000000
+      internalID: -5112329422026750097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_13
+      rect:
+        serializedVersion: 2
+        x: 3129
+        y: 88
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d24f746f1b6969750800000000000000
+      internalID: 6311397618891617325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_14
+      rect:
+        serializedVersion: 2
+        x: 3147
+        y: 88
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97b7d4cedbdb1c530800000000000000
+      internalID: 3873585777926306681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_15
+      rect:
+        serializedVersion: 2
+        x: 3235
+        y: 92
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d41bb32a544412440800000000000000
+      internalID: 4909280134675804493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_16
+      rect:
+        serializedVersion: 2
+        x: 3243
+        y: 99
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 967c90e8d4bcbd180800000000000000
+      internalID: -9089447888961288343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_17
+      rect:
+        serializedVersion: 2
+        x: 3256
+        y: 93
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f73f90986d8650a00800000000000000
+      internalID: 722098585894253439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_18
+      rect:
+        serializedVersion: 2
+        x: 3266
+        y: 89
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a89289e9ac24e0e90800000000000000
+      internalID: -7057630128031389302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_19
+      rect:
+        serializedVersion: 2
+        x: 3276
+        y: 90
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90aa33950d5eec460800000000000000
+      internalID: 7263995932007705097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_20
+      rect:
+        serializedVersion: 2
+        x: 3353
+        y: 76
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5282f1d5fea170420800000000000000
+      internalID: 2596073325564209189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_21
+      rect:
+        serializedVersion: 2
+        x: 3363
+        y: 93
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 692f27a6df6351670800000000000000
+      internalID: 8508767533026964118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_22
+      rect:
+        serializedVersion: 2
+        x: 3371
+        y: 100
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5359065024ab62470800000000000000
+      internalID: 8369581750235469109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_23
+      rect:
+        serializedVersion: 2
+        x: 3384
+        y: 95
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 857c2ae03913b7f30800000000000000
+      internalID: 4574304354200373080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_24
+      rect:
+        serializedVersion: 2
+        x: 3394
+        y: 90
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d240beaf5f0862b0800000000000000
+      internalID: -5591202033753374000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_25
+      rect:
+        serializedVersion: 2
+        x: 3406
+        y: 91
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e470a370500c613a0800000000000000
+      internalID: -6694952668211050674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_26
+      rect:
+        serializedVersion: 2
+        x: 3483
+        y: 90
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13c57be82d7b372b0800000000000000
+      internalID: -5587920597671257039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_27
+      rect:
+        serializedVersion: 2
+        x: 3490
+        y: 94
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8431a6170206b4d0800000000000000
+      internalID: -3119303462439799667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_28
+      rect:
+        serializedVersion: 2
+        x: 3498
+        y: 102
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59ac48c5a04fca240800000000000000
+      internalID: 4804483227836533397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_29
+      rect:
+        serializedVersion: 2
+        x: 3512
+        y: 97
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aea79d44b2255b7b0800000000000000
+      internalID: -5209167048191935766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_30
+      rect:
+        serializedVersion: 2
+        x: 3523
+        y: 95
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79e9a78663d0b2630800000000000000
+      internalID: 3903228029378928279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_31
+      rect:
+        serializedVersion: 2
+        x: 3535
+        y: 93
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33e776b4e86d5b270800000000000000
+      internalID: 8265748597747187251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_32
+      rect:
+        serializedVersion: 2
+        x: 3544
+        y: 91
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 564c477d86ecbdaf0800000000000000
+      internalID: -370475594641259419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_33
+      rect:
+        serializedVersion: 2
+        x: 3610
+        y: 90
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b30918688076234d0800000000000000
+      internalID: -3156347102519259077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_34
+      rect:
+        serializedVersion: 2
+        x: 3618
+        y: 95
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b074dd30de72d9300800000000000000
+      internalID: 260408252382922507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_35
+      rect:
+        serializedVersion: 2
+        x: 3626
+        y: 98
+        width: 23
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7da5d260d6e18010800000000000000
+      internalID: 1189485559288278397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_36
+      rect:
+        serializedVersion: 2
+        x: 3651
+        y: 97
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6249c4e61487b5010800000000000000
+      internalID: 1178667949906236454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_37
+      rect:
+        serializedVersion: 2
+        x: 3664
+        y: 92
+        width: 19
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd709ee7ddeb95050800000000000000
+      internalID: 5789868654487734239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_38
+      rect:
+        serializedVersion: 2
+        x: 3731
+        y: 50
+        width: 47
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 652f9fbbdb9f9d9a0800000000000000
+      internalID: -6207656018055663018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_39
+      rect:
+        serializedVersion: 2
+        x: 3756
+        y: 98
+        width: 31
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7b3a26ce12ac2f50800000000000000
+      internalID: 6858034585635797887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_40
+      rect:
+        serializedVersion: 2
+        x: 3792
+        y: 18
+        width: 159
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c82499829ad5aac0800000000000000
+      internalID: -3844426383982581559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_41
+      rect:
+        serializedVersion: 2
+        x: 3793
+        y: 95
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b02254081ec5857d0800000000000000
+      internalID: -2929489434015096309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_42
+      rect:
+        serializedVersion: 2
+        x: 3802
+        y: 92
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d2a522cc48f1c3e0800000000000000
+      internalID: -2035072548036304174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_43
+      rect:
+        serializedVersion: 2
+        x: 1830
+        y: 34
+        width: 54
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 211969e35c627a150800000000000000
+      internalID: 5883714066783310098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_44
+      rect:
+        serializedVersion: 2
+        x: 1954
+        y: 31
+        width: 61
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 447aa7b086d8577d0800000000000000
+      internalID: -2921273305271195836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_45
+      rect:
+        serializedVersion: 2
+        x: 2080
+        y: 29
+        width: 65
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47cf7c697f8825950800000000000000
+      internalID: 6436357414433848436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_46
+      rect:
+        serializedVersion: 2
+        x: 2639
+        y: 52
+        width: 31
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e668aa59aa670e610800000000000000
+      internalID: 1648447938645100142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_47
+      rect:
+        serializedVersion: 2
+        x: 2770
+        y: 49
+        width: 31
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e96872fe5242e3f0800000000000000
+      internalID: -873062402194118167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_48
+      rect:
+        serializedVersion: 2
+        x: 2898
+        y: 60
+        width: 31
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e2785d3239a07850800000000000000
+      internalID: 6372779505971917537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_49
+      rect:
+        serializedVersion: 2
+        x: 3027
+        y: 61
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ba9359496f887930800000000000000
+      internalID: 4141217539731724979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_50
+      rect:
+        serializedVersion: 2
+        x: 3099
+        y: 75
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97c507b75c256a040800000000000000
+      internalID: 4658501872694353017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_51
+      rect:
+        serializedVersion: 2
+        x: 3102
+        y: 86
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b09f6f63b6f74dfa0800000000000000
+      internalID: -5776852323549120245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_52
+      rect:
+        serializedVersion: 2
+        x: 3158
+        y: 78
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dacaa7c4ccf1a060800000000000000
+      internalID: 6963124420985146068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_53
+      rect:
+        serializedVersion: 2
+        x: 3226
+        y: 75
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eae4a8d117bc5a90800000000000000
+      internalID: -7323777606734255389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_54
+      rect:
+        serializedVersion: 2
+        x: 3279
+        y: 75
+        width: 23
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c0d134829874d500800000000000000
+      internalID: 420093235930714313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_55
+      rect:
+        serializedVersion: 2
+        x: 3287
+        y: 88
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a279273891b04be70800000000000000
+      internalID: 9129934548794251050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_56
+      rect:
+        serializedVersion: 2
+        x: 3408
+        y: 76
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09241557bf2d33a30800000000000000
+      internalID: 4193927655458947728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_57
+      rect:
+        serializedVersion: 2
+        x: 3420
+        y: 79
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 418e8569fc3b46b10800000000000000
+      internalID: 1973900240857131028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_58
+      rect:
+        serializedVersion: 2
+        x: 3481
+        y: 81
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65ed51e04b2363670800000000000000
+      internalID: 8518051494129688150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_59
+      rect:
+        serializedVersion: 2
+        x: 3537
+        y: 77
+        width: 22
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c8e9509d73f6c830800000000000000
+      internalID: 4091225032130947268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_60
+      rect:
+        serializedVersion: 2
+        x: 3608
+        y: 82
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d10650424678ea040800000000000000
+      internalID: 4660811528545853469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_61
+      rect:
+        serializedVersion: 2
+        x: 3666
+        y: 78
+        width: 22
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3548e1d02f16dd5b0800000000000000
+      internalID: -5342005890761456557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_62
+      rect:
+        serializedVersion: 2
+        x: 1075
+        y: 51
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc085836528b2b790800000000000000
+      internalID: -7515742357404942131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_63
+      rect:
+        serializedVersion: 2
+        x: 1202
+        y: 50
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b7a429f9221dfb70800000000000000
+      internalID: 8934317207255820209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_64
+      rect:
+        serializedVersion: 2
+        x: 1330
+        y: 50
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cac6300784c22d090800000000000000
+      internalID: -8011292097510150996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_65
+      rect:
+        serializedVersion: 2
+        x: 1457
+        y: 47
+        width: 31
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f880c61c3cf009d60800000000000000
+      internalID: 7894827480218601615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_66
+      rect:
+        serializedVersion: 2
+        x: 1583
+        y: 43
+        width: 37
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa4e2302113e6c730800000000000000
+      internalID: 4019149380168901807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_67
+      rect:
+        serializedVersion: 2
+        x: 1706
+        y: 38
+        width: 46
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc11e201c4eb52470800000000000000
+      internalID: 8369304716436181452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_68
+      rect:
+        serializedVersion: 2
+        x: 2715
+        y: 59
+        width: 21
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ed458b9ef0856610800000000000000
+      internalID: 1613837872501444073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_69
+      rect:
+        serializedVersion: 2
+        x: 2734
+        y: 48
+        width: 33
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7cd9c4d69fcbe690800000000000000
+      internalID: -7571730101771314053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_70
+      rect:
+        serializedVersion: 2
+        x: 2765
+        y: 71
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b4203b2477ac02b0800000000000000
+      internalID: -5616930517855230799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_71
+      rect:
+        serializedVersion: 2
+        x: 2840
+        y: 59
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 134ccbad15f04bf00800000000000000
+      internalID: 1131546250613408817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_72
+      rect:
+        serializedVersion: 2
+        x: 2866
+        y: 49
+        width: 33
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c377bb74c3621f80800000000000000
+      internalID: -8137331881164704825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_73
+      rect:
+        serializedVersion: 2
+        x: 2967
+        y: 59
+        width: 23
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5323b000a311d5f70800000000000000
+      internalID: 9177510556457447989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_74
+      rect:
+        serializedVersion: 2
+        x: 2995
+        y: 51
+        width: 34
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccc4927f6a7671420800000000000000
+      internalID: 2600661276638661836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_75
+      rect:
+        serializedVersion: 2
+        x: 3090
+        y: 59
+        width: 24
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27b9d3c0dc9cd89d0800000000000000
+      internalID: -2770336313252144270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_76
+      rect:
+        serializedVersion: 2
+        x: 3125
+        y: 77
+        width: 18
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5ceb5849f6c854d0800000000000000
+      internalID: -3145545565755151265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_77
+      rect:
+        serializedVersion: 2
+        x: 3148
+        y: 64
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1b6adb45a36373f0800000000000000
+      internalID: -904269538577978597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_78
+      rect:
+        serializedVersion: 2
+        x: 3164
+        y: 61
+        width: 24
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ee4a389b09f79800800000000000000
+      internalID: 619237301980647144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_79
+      rect:
+        serializedVersion: 2
+        x: 3224
+        y: 69
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e95a904a7382b8230800000000000000
+      internalID: 3642048943099585950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_80
+      rect:
+        serializedVersion: 2
+        x: 3293
+        y: 61
+        width: 23
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b525abdeb1269c30800000000000000
+      internalID: 4365713992394810801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_81
+      rect:
+        serializedVersion: 2
+        x: 3344
+        y: 59
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3702eb60964b09910800000000000000
+      internalID: 1842170610772222067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_82
+      rect:
+        serializedVersion: 2
+        x: 3422
+        y: 70
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 936c62bd0d85a1180800000000000000
+      internalID: -9143898439369177543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_83
+      rect:
+        serializedVersion: 2
+        x: 3471
+        y: 61
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6ac13ec63af9d060800000000000000
+      internalID: 6978884210881841772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_84
+      rect:
+        serializedVersion: 2
+        x: 3552
+        y: 70
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32d7cf9aeaa142360800000000000000
+      internalID: 7143864246394977571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_85
+      rect:
+        serializedVersion: 2
+        x: 3599
+        y: 61
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b38e65b3f7aec150800000000000000
+      internalID: 5894833627437368245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_86
+      rect:
+        serializedVersion: 2
+        x: 3681
+        y: 62
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e14e876600c10990800000000000000
+      internalID: -7421439577190153753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_87
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 59
+        width: 137
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a17a44bbbd406c30800000000000000
+      internalID: 4350562708618899879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_88
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 56
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f60730be5d54f430800000000000000
+      internalID: 3815777445554358007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_89
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 55
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec16ff2f893621490800000000000000
+      internalID: -7777044097952423474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_90
+      rect:
+        serializedVersion: 2
+        x: 693
+        y: 53
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a985acf3df8a3c10800000000000000
+      internalID: 2034096322350778790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_91
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 52
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63ca70cf1516b3bc0800000000000000
+      internalID: -3802338455635645386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_92
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 52
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb3ddedccfdb52070800000000000000
+      internalID: 8081073999870546875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_93
+      rect:
+        serializedVersion: 2
+        x: 2724
+        y: 42
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6539c2c0bd38bb960800000000000000
+      internalID: 7618828171452650326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_94
+      rect:
+        serializedVersion: 2
+        x: 3116
+        y: 60
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a98e9ecfccd088e30800000000000000
+      internalID: 4505866601251858586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_95
+      rect:
+        serializedVersion: 2
+        x: 3123
+        y: 53
+        width: 26
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca975681a8d8f3be0800000000000000
+      internalID: -1495320927009408596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_96
+      rect:
+        serializedVersion: 2
+        x: 3218
+        y: 61
+        width: 20
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18166d7b7618de070800000000000000
+      internalID: 8137302384194249089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_97
+      rect:
+        serializedVersion: 2
+        x: 3224
+        y: 48
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2eaf710adb4491520800000000000000
+      internalID: 2673243435046533858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_98
+      rect:
+        serializedVersion: 2
+        x: 3249
+        y: 43
+        width: 24
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 937e321e64d72cf40800000000000000
+      internalID: 5747293817856583481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_99
+      rect:
+        serializedVersion: 2
+        x: 3294
+        y: 64
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0a13cb88a6f75330800000000000000
+      internalID: 3699696822667909645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_100
+      rect:
+        serializedVersion: 2
+        x: 3385
+        y: 57
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0a5e35989fa85c10800000000000000
+      internalID: 2042575500886301195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_101
+      rect:
+        serializedVersion: 2
+        x: 3423
+        y: 62
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92ac7f22c54374e00800000000000000
+      internalID: 1028848610205747753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_102
+      rect:
+        serializedVersion: 2
+        x: 3515
+        y: 59
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 649f6eb4884aca390800000000000000
+      internalID: -7805683148843976378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_103
+      rect:
+        serializedVersion: 2
+        x: 3553
+        y: 62
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19f970b74eaf94000800000000000000
+      internalID: 20823532523462545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_104
+      rect:
+        serializedVersion: 2
+        x: 3644
+        y: 60
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 973a507fdbd03d940800000000000000
+      internalID: 5319610694399009657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_105
+      rect:
+        serializedVersion: 2
+        x: 2631
+        y: 29
+        width: 27
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43d9257a1f3dc0e90800000000000000
+      internalID: -7058033481148621516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_106
+      rect:
+        serializedVersion: 2
+        x: 2762
+        y: 26
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1ceb9e02ffda0ba0800000000000000
+      internalID: -6121834512736588771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_107
+      rect:
+        serializedVersion: 2
+        x: 2848
+        y: 14
+        width: 33
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a698ee244a6cb09a0800000000000000
+      internalID: -6265696047756048022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_108
+      rect:
+        serializedVersion: 2
+        x: 2891
+        y: 25
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c03bb37a83be084a0800000000000000
+      internalID: -6593011225914002676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_109
+      rect:
+        serializedVersion: 2
+        x: 2901
+        y: 48
+        width: 22
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5088615ad5eca6260800000000000000
+      internalID: 7091707464845264901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_110
+      rect:
+        serializedVersion: 2
+        x: 2973
+        y: 22
+        width: 33
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a916664495ce02660800000000000000
+      internalID: 7359141659267195290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_111
+      rect:
+        serializedVersion: 2
+        x: 3017
+        y: 23
+        width: 25
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cba2c8ac09c69830800000000000000
+      internalID: 4077667568838683586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_112
+      rect:
+        serializedVersion: 2
+        x: 3031
+        y: 47
+        width: 21
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c11dcaf20c6d2d20800000000000000
+      internalID: 3255376865712214468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_113
+      rect:
+        serializedVersion: 2
+        x: 3098
+        y: 48
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aed66977e0a6bc610800000000000000
+      internalID: 1642523099475111402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_114
+      rect:
+        serializedVersion: 2
+        x: 3103
+        y: 40
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17a872d1435c6a040800000000000000
+      internalID: 4658627692179458673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_115
+      rect:
+        serializedVersion: 2
+        x: 3120
+        y: 44
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d3dcfaaf69992d50800000000000000
+      internalID: 6713065424461550548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_116
+      rect:
+        serializedVersion: 2
+        x: 3140
+        y: 44
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7608a4f0a4c545ba0800000000000000
+      internalID: -6101150122026303385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_117
+      rect:
+        serializedVersion: 2
+        x: 3153
+        y: 32
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a08a2a56655fd10e0800000000000000
+      internalID: -2297410483467933686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_118
+      rect:
+        serializedVersion: 2
+        x: 3160
+        y: 46
+        width: 22
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ba5c54caadad7b90800000000000000
+      internalID: -7242441676791457102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_119
+      rect:
+        serializedVersion: 2
+        x: 3230
+        y: 40
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ea124bee89278990800000000000000
+      internalID: -7383887370241565984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_120
+      rect:
+        serializedVersion: 2
+        x: 3289
+        y: 48
+        width: 24
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be091d52937dc01c0800000000000000
+      internalID: -4536014084221333269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_121
+      rect:
+        serializedVersion: 2
+        x: 3290
+        y: 37
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee2efa1eae71a9580800000000000000
+      internalID: -8819710622675508498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_122
+      rect:
+        serializedVersion: 2
+        x: 3351
+        y: 49
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2002dfd5e49a34d0800000000000000
+      internalID: -3154044873996107729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_123
+      rect:
+        serializedVersion: 2
+        x: 3357
+        y: 39
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4054e0793442ab50800000000000000
+      internalID: 6602915017176404043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_124
+      rect:
+        serializedVersion: 2
+        x: 3363
+        y: 31
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce1821e4d4c5abff0800000000000000
+      internalID: -19601761277672980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_125
+      rect:
+        serializedVersion: 2
+        x: 3420
+        y: 36
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2866295b33485a040800000000000000
+      internalID: 4658274747209115266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_126
+      rect:
+        serializedVersion: 2
+        x: 3424
+        y: 47
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f46f539e890d0e960800000000000000
+      internalID: 7629327123931854415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_127
+      rect:
+        serializedVersion: 2
+        x: 3477
+        y: 49
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8e3150705e7c7a50800000000000000
+      internalID: 6520225244472491662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_128
+      rect:
+        serializedVersion: 2
+        x: 3484
+        y: 38
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1d238083fc8f65b0800000000000000
+      internalID: -5372920852968690406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_129
+      rect:
+        serializedVersion: 2
+        x: 3550
+        y: 36
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab772b4f1cdbbec70800000000000000
+      internalID: 9001496920961742778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_130
+      rect:
+        serializedVersion: 2
+        x: 3554
+        y: 47
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd84364581c91c890800000000000000
+      internalID: -7439493481130407713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_131
+      rect:
+        serializedVersion: 2
+        x: 3604
+        y: 50
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cce354a4743388950800000000000000
+      internalID: 6451462847489982156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_132
+      rect:
+        serializedVersion: 2
+        x: 3612
+        y: 38
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c310ba12ccd3c7180800000000000000
+      internalID: -9116343598757248708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_133
+      rect:
+        serializedVersion: 2
+        x: 3683
+        y: 48
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59ed5fe664b312350800000000000000
+      internalID: 5990134153074826901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_134
+      rect:
+        serializedVersion: 2
+        x: 3740
+        y: 16
+        width: 37
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 832dfcda5fac5cdc0800000000000000
+      internalID: -3619263568990449096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_135
+      rect:
+        serializedVersion: 2
+        x: 2470
+        y: 27
+        width: 24
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70e175c584c15f5e0800000000000000
+      internalID: -1876562572617507321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_136
+      rect:
+        serializedVersion: 2
+        x: 2598
+        y: 22
+        width: 29
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 622b9fd3d58bcf4d0800000000000000
+      internalID: -3099399732926500314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_137
+      rect:
+        serializedVersion: 2
+        x: 2724
+        y: 17
+        width: 31
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7eceb23c548fa4dc0800000000000000
+      internalID: -3653835169146868505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_138
+      rect:
+        serializedVersion: 2
+        x: 3108
+        y: 35
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62b28fa9a03ecb320800000000000000
+      internalID: 2575182721638214438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_139
+      rect:
+        serializedVersion: 2
+        x: 3109
+        y: 23
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4775f843d922e8900800000000000000
+      internalID: 688525851621283700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_140
+      rect:
+        serializedVersion: 2
+        x: 3148
+        y: 21
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 013cb3e296af8a5f0800000000000000
+      internalID: -745070408675638512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_141
+      rect:
+        serializedVersion: 2
+        x: 3235
+        y: 32
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8812cf31d2b86cc0800000000000000
+      internalID: -3717524880606750577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_142
+      rect:
+        serializedVersion: 2
+        x: 3282
+        y: 31
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 238c62032d3b6d480800000000000000
+      internalID: -8874708300354631630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_143
+      rect:
+        serializedVersion: 2
+        x: 3412
+        y: 30
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 275ffec03a313e4e0800000000000000
+      internalID: -1953696222331013774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_144
+      rect:
+        serializedVersion: 2
+        x: 3491
+        y: 21
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7befa3b5b16614a80800000000000000
+      internalID: -8484387955308560713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_145
+      rect:
+        serializedVersion: 2
+        x: 3541
+        y: 30
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26472662b08aaf330800000000000000
+      internalID: 3745490805954081890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_146
+      rect:
+        serializedVersion: 2
+        x: 3619
+        y: 30
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 615ffae9509848170800000000000000
+      internalID: 8179813480441836822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_147
+      rect:
+        serializedVersion: 2
+        x: 3670
+        y: 29
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0a38fe4bde169280800000000000000
+      internalID: -9037001675000759794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_148
+      rect:
+        serializedVersion: 2
+        x: 3679
+        y: 36
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7746162d7cf933900800000000000000
+      internalID: 663049250730501239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_149
+      rect:
+        serializedVersion: 2
+        x: 3001
+        y: 12
+        width: 8
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 685f783686c7c9c20800000000000000
+      internalID: 3214581021823989126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_150
+      rect:
+        serializedVersion: 2
+        x: 3120
+        y: 12
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d17b214a6398697f0800000000000000
+      internalID: -606146232060823779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_151
+      rect:
+        serializedVersion: 2
+        x: 3236
+        y: 22
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daaf30ee862085400800000000000000
+      internalID: 313002823795341997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_152
+      rect:
+        serializedVersion: 2
+        x: 3248
+        y: 11
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9025bab209f2d1320800000000000000
+      internalID: 2530230861906530825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_153
+      rect:
+        serializedVersion: 2
+        x: 3276
+        y: 19
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 574fe92f4e4cb83e0800000000000000
+      internalID: -2050328717735037835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_154
+      rect:
+        serializedVersion: 2
+        x: 3363
+        y: 22
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecab65fc88f7946c0800000000000000
+      internalID: -4158652555329094962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_155
+      rect:
+        serializedVersion: 2
+        x: 3376
+        y: 11
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc7aeea70c0c90a20800000000000000
+      internalID: 3029164157312083919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_156
+      rect:
+        serializedVersion: 2
+        x: 3405
+        y: 18
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3a6602b698b83a80800000000000000
+      internalID: -8486830540408329667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_157
+      rect:
+        serializedVersion: 2
+        x: 3503
+        y: 19
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d487208f6dfa54c20800000000000000
+      internalID: 3190149248880638029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_158
+      rect:
+        serializedVersion: 2
+        x: 3512
+        y: 17
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 942f21945c9e11d30800000000000000
+      internalID: 4400555344461492809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_159
+      rect:
+        serializedVersion: 2
+        x: 3533
+        y: 21
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1443776396907cf90800000000000000
+      internalID: -6933562753823591359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_160
+      rect:
+        serializedVersion: 2
+        x: 3618
+        y: 21
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b8cad900ae206e00800000000000000
+      internalID: 1035879179190192308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_161
+      rect:
+        serializedVersion: 2
+        x: 3631
+        y: 16
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 583ffdc3c231dda50800000000000000
+      internalID: 6547410513987367813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Void_strip_162
+      rect:
+        serializedVersion: 2
+        x: 3662
+        y: 20
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9079f3c50cd2017e0800000000000000
+      internalID: -1796885947116185847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Arcane_Shatter_Void_strip_0: -5681261053169896174
+      Arcane_Shatter_Void_strip_1: -1241997989609006318
+      Arcane_Shatter_Void_strip_10: 2022482428539579653
+      Arcane_Shatter_Void_strip_100: 2042575500886301195
+      Arcane_Shatter_Void_strip_101: 1028848610205747753
+      Arcane_Shatter_Void_strip_102: -7805683148843976378
+      Arcane_Shatter_Void_strip_103: 20823532523462545
+      Arcane_Shatter_Void_strip_104: 5319610694399009657
+      Arcane_Shatter_Void_strip_105: -7058033481148621516
+      Arcane_Shatter_Void_strip_106: -6121834512736588771
+      Arcane_Shatter_Void_strip_107: -6265696047756048022
+      Arcane_Shatter_Void_strip_108: -6593011225914002676
+      Arcane_Shatter_Void_strip_109: 7091707464845264901
+      Arcane_Shatter_Void_strip_11: -4540393198740123953
+      Arcane_Shatter_Void_strip_110: 7359141659267195290
+      Arcane_Shatter_Void_strip_111: 4077667568838683586
+      Arcane_Shatter_Void_strip_112: 3255376865712214468
+      Arcane_Shatter_Void_strip_113: 1642523099475111402
+      Arcane_Shatter_Void_strip_114: 4658627692179458673
+      Arcane_Shatter_Void_strip_115: 6713065424461550548
+      Arcane_Shatter_Void_strip_116: -6101150122026303385
+      Arcane_Shatter_Void_strip_117: -2297410483467933686
+      Arcane_Shatter_Void_strip_118: -7242441676791457102
+      Arcane_Shatter_Void_strip_119: -7383887370241565984
+      Arcane_Shatter_Void_strip_12: -5112329422026750097
+      Arcane_Shatter_Void_strip_120: -4536014084221333269
+      Arcane_Shatter_Void_strip_121: -8819710622675508498
+      Arcane_Shatter_Void_strip_122: -3154044873996107729
+      Arcane_Shatter_Void_strip_123: 6602915017176404043
+      Arcane_Shatter_Void_strip_124: -19601761277672980
+      Arcane_Shatter_Void_strip_125: 4658274747209115266
+      Arcane_Shatter_Void_strip_126: 7629327123931854415
+      Arcane_Shatter_Void_strip_127: 6520225244472491662
+      Arcane_Shatter_Void_strip_128: -5372920852968690406
+      Arcane_Shatter_Void_strip_129: 9001496920961742778
+      Arcane_Shatter_Void_strip_13: 6311397618891617325
+      Arcane_Shatter_Void_strip_130: -7439493481130407713
+      Arcane_Shatter_Void_strip_131: 6451462847489982156
+      Arcane_Shatter_Void_strip_132: -9116343598757248708
+      Arcane_Shatter_Void_strip_133: 5990134153074826901
+      Arcane_Shatter_Void_strip_134: -3619263568990449096
+      Arcane_Shatter_Void_strip_135: -1876562572617507321
+      Arcane_Shatter_Void_strip_136: -3099399732926500314
+      Arcane_Shatter_Void_strip_137: -3653835169146868505
+      Arcane_Shatter_Void_strip_138: 2575182721638214438
+      Arcane_Shatter_Void_strip_139: 688525851621283700
+      Arcane_Shatter_Void_strip_14: 3873585777926306681
+      Arcane_Shatter_Void_strip_140: -745070408675638512
+      Arcane_Shatter_Void_strip_141: -3717524880606750577
+      Arcane_Shatter_Void_strip_142: -8874708300354631630
+      Arcane_Shatter_Void_strip_143: -1953696222331013774
+      Arcane_Shatter_Void_strip_144: -8484387955308560713
+      Arcane_Shatter_Void_strip_145: 3745490805954081890
+      Arcane_Shatter_Void_strip_146: 8179813480441836822
+      Arcane_Shatter_Void_strip_147: -9037001675000759794
+      Arcane_Shatter_Void_strip_148: 663049250730501239
+      Arcane_Shatter_Void_strip_149: 3214581021823989126
+      Arcane_Shatter_Void_strip_15: 4909280134675804493
+      Arcane_Shatter_Void_strip_150: -606146232060823779
+      Arcane_Shatter_Void_strip_151: 313002823795341997
+      Arcane_Shatter_Void_strip_152: 2530230861906530825
+      Arcane_Shatter_Void_strip_153: -2050328717735037835
+      Arcane_Shatter_Void_strip_154: -4158652555329094962
+      Arcane_Shatter_Void_strip_155: 3029164157312083919
+      Arcane_Shatter_Void_strip_156: -8486830540408329667
+      Arcane_Shatter_Void_strip_157: 3190149248880638029
+      Arcane_Shatter_Void_strip_158: 4400555344461492809
+      Arcane_Shatter_Void_strip_159: -6933562753823591359
+      Arcane_Shatter_Void_strip_16: -9089447888961288343
+      Arcane_Shatter_Void_strip_160: 1035879179190192308
+      Arcane_Shatter_Void_strip_161: 6547410513987367813
+      Arcane_Shatter_Void_strip_162: -1796885947116185847
+      Arcane_Shatter_Void_strip_17: 722098585894253439
+      Arcane_Shatter_Void_strip_18: -7057630128031389302
+      Arcane_Shatter_Void_strip_19: 7263995932007705097
+      Arcane_Shatter_Void_strip_2: 8462897430051102042
+      Arcane_Shatter_Void_strip_20: 2596073325564209189
+      Arcane_Shatter_Void_strip_21: 8508767533026964118
+      Arcane_Shatter_Void_strip_22: 8369581750235469109
+      Arcane_Shatter_Void_strip_23: 4574304354200373080
+      Arcane_Shatter_Void_strip_24: -5591202033753374000
+      Arcane_Shatter_Void_strip_25: -6694952668211050674
+      Arcane_Shatter_Void_strip_26: -5587920597671257039
+      Arcane_Shatter_Void_strip_27: -3119303462439799667
+      Arcane_Shatter_Void_strip_28: 4804483227836533397
+      Arcane_Shatter_Void_strip_29: -5209167048191935766
+      Arcane_Shatter_Void_strip_3: 8853033753887533202
+      Arcane_Shatter_Void_strip_30: 3903228029378928279
+      Arcane_Shatter_Void_strip_31: 8265748597747187251
+      Arcane_Shatter_Void_strip_32: -370475594641259419
+      Arcane_Shatter_Void_strip_33: -3156347102519259077
+      Arcane_Shatter_Void_strip_34: 260408252382922507
+      Arcane_Shatter_Void_strip_35: 1189485559288278397
+      Arcane_Shatter_Void_strip_36: 1178667949906236454
+      Arcane_Shatter_Void_strip_37: 5789868654487734239
+      Arcane_Shatter_Void_strip_38: -6207656018055663018
+      Arcane_Shatter_Void_strip_39: 6858034585635797887
+      Arcane_Shatter_Void_strip_4: -5926773658399949131
+      Arcane_Shatter_Void_strip_40: -3844426383982581559
+      Arcane_Shatter_Void_strip_41: -2929489434015096309
+      Arcane_Shatter_Void_strip_42: -2035072548036304174
+      Arcane_Shatter_Void_strip_43: 5883714066783310098
+      Arcane_Shatter_Void_strip_44: -2921273305271195836
+      Arcane_Shatter_Void_strip_45: 6436357414433848436
+      Arcane_Shatter_Void_strip_46: 1648447938645100142
+      Arcane_Shatter_Void_strip_47: -873062402194118167
+      Arcane_Shatter_Void_strip_48: 6372779505971917537
+      Arcane_Shatter_Void_strip_49: 4141217539731724979
+      Arcane_Shatter_Void_strip_5: -3705315574707239569
+      Arcane_Shatter_Void_strip_50: 4658501872694353017
+      Arcane_Shatter_Void_strip_51: -5776852323549120245
+      Arcane_Shatter_Void_strip_52: 6963124420985146068
+      Arcane_Shatter_Void_strip_53: -7323777606734255389
+      Arcane_Shatter_Void_strip_54: 420093235930714313
+      Arcane_Shatter_Void_strip_55: 9129934548794251050
+      Arcane_Shatter_Void_strip_56: 4193927655458947728
+      Arcane_Shatter_Void_strip_57: 1973900240857131028
+      Arcane_Shatter_Void_strip_58: 8518051494129688150
+      Arcane_Shatter_Void_strip_59: 4091225032130947268
+      Arcane_Shatter_Void_strip_6: -8208130744034909430
+      Arcane_Shatter_Void_strip_60: 4660811528545853469
+      Arcane_Shatter_Void_strip_61: -5342005890761456557
+      Arcane_Shatter_Void_strip_62: -7515742357404942131
+      Arcane_Shatter_Void_strip_63: 8934317207255820209
+      Arcane_Shatter_Void_strip_64: -8011292097510150996
+      Arcane_Shatter_Void_strip_65: 7894827480218601615
+      Arcane_Shatter_Void_strip_66: 4019149380168901807
+      Arcane_Shatter_Void_strip_67: 8369304716436181452
+      Arcane_Shatter_Void_strip_68: 1613837872501444073
+      Arcane_Shatter_Void_strip_69: -7571730101771314053
+      Arcane_Shatter_Void_strip_7: 4826941461012870053
+      Arcane_Shatter_Void_strip_70: -5616930517855230799
+      Arcane_Shatter_Void_strip_71: 1131546250613408817
+      Arcane_Shatter_Void_strip_72: -8137331881164704825
+      Arcane_Shatter_Void_strip_73: 9177510556457447989
+      Arcane_Shatter_Void_strip_74: 2600661276638661836
+      Arcane_Shatter_Void_strip_75: -2770336313252144270
+      Arcane_Shatter_Void_strip_76: -3145545565755151265
+      Arcane_Shatter_Void_strip_77: -904269538577978597
+      Arcane_Shatter_Void_strip_78: 619237301980647144
+      Arcane_Shatter_Void_strip_79: 3642048943099585950
+      Arcane_Shatter_Void_strip_8: 168690855707970679
+      Arcane_Shatter_Void_strip_80: 4365713992394810801
+      Arcane_Shatter_Void_strip_81: 1842170610772222067
+      Arcane_Shatter_Void_strip_82: -9143898439369177543
+      Arcane_Shatter_Void_strip_83: 6978884210881841772
+      Arcane_Shatter_Void_strip_84: 7143864246394977571
+      Arcane_Shatter_Void_strip_85: 5894833627437368245
+      Arcane_Shatter_Void_strip_86: -7421439577190153753
+      Arcane_Shatter_Void_strip_87: 4350562708618899879
+      Arcane_Shatter_Void_strip_88: 3815777445554358007
+      Arcane_Shatter_Void_strip_89: -7777044097952423474
+      Arcane_Shatter_Void_strip_9: 6202518278873436198
+      Arcane_Shatter_Void_strip_90: 2034096322350778790
+      Arcane_Shatter_Void_strip_91: -3802338455635645386
+      Arcane_Shatter_Void_strip_92: 8081073999870546875
+      Arcane_Shatter_Void_strip_93: 7618828171452650326
+      Arcane_Shatter_Void_strip_94: 4505866601251858586
+      Arcane_Shatter_Void_strip_95: -1495320927009408596
+      Arcane_Shatter_Void_strip_96: 8137302384194249089
+      Arcane_Shatter_Void_strip_97: 2673243435046533858
+      Arcane_Shatter_Void_strip_98: 5747293817856583481
+      Arcane_Shatter_Void_strip_99: 3699696822667909645
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

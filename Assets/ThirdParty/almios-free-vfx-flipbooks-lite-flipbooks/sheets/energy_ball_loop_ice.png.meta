@@ -1,0 +1,3679 @@
+fileFormatVersion: 2
+guid: 30f0dc5e30c7b4a4f8820f3e86dc5c1e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8291206923379402392
+    second: energy_ball_loop_ice_0
+  - first:
+      213: -2146838125312896211
+    second: energy_ball_loop_ice_1
+  - first:
+      213: -7484096779818856174
+    second: energy_ball_loop_ice_2
+  - first:
+      213: -1960292428614993750
+    second: energy_ball_loop_ice_3
+  - first:
+      213: 7465352761247217982
+    second: energy_ball_loop_ice_4
+  - first:
+      213: 6888732259879705014
+    second: energy_ball_loop_ice_5
+  - first:
+      213: 6720158966318227902
+    second: energy_ball_loop_ice_6
+  - first:
+      213: 7790416223534603790
+    second: energy_ball_loop_ice_7
+  - first:
+      213: -1990303982421948594
+    second: energy_ball_loop_ice_8
+  - first:
+      213: 2309462813202396019
+    second: energy_ball_loop_ice_9
+  - first:
+      213: 7738724467780497016
+    second: energy_ball_loop_ice_10
+  - first:
+      213: 689674597930469993
+    second: energy_ball_loop_ice_11
+  - first:
+      213: -7313304060351838357
+    second: energy_ball_loop_ice_12
+  - first:
+      213: -6312330528125075688
+    second: energy_ball_loop_ice_13
+  - first:
+      213: 8094390460344492846
+    second: energy_ball_loop_ice_14
+  - first:
+      213: 1546348999181555411
+    second: energy_ball_loop_ice_15
+  - first:
+      213: 401150603214839558
+    second: energy_ball_loop_ice_16
+  - first:
+      213: 2742899440498861114
+    second: energy_ball_loop_ice_17
+  - first:
+      213: -2744911881244485534
+    second: energy_ball_loop_ice_18
+  - first:
+      213: -2723636053727174255
+    second: energy_ball_loop_ice_19
+  - first:
+      213: 2662033048286521707
+    second: energy_ball_loop_ice_20
+  - first:
+      213: -2059915331882100509
+    second: energy_ball_loop_ice_21
+  - first:
+      213: 7414030351300791850
+    second: energy_ball_loop_ice_22
+  - first:
+      213: -727846691374435502
+    second: energy_ball_loop_ice_23
+  - first:
+      213: 6315100100437488982
+    second: energy_ball_loop_ice_24
+  - first:
+      213: 945903599703394719
+    second: energy_ball_loop_ice_25
+  - first:
+      213: 4977505713348804803
+    second: energy_ball_loop_ice_26
+  - first:
+      213: -4285207644208516052
+    second: energy_ball_loop_ice_27
+  - first:
+      213: 7530077344574072637
+    second: energy_ball_loop_ice_28
+  - first:
+      213: -6322494709191640509
+    second: energy_ball_loop_ice_29
+  - first:
+      213: -4771901047541478850
+    second: energy_ball_loop_ice_30
+  - first:
+      213: -4383761479741677778
+    second: energy_ball_loop_ice_31
+  - first:
+      213: 8776140886592568888
+    second: energy_ball_loop_ice_32
+  - first:
+      213: 8485885130264563025
+    second: energy_ball_loop_ice_33
+  - first:
+      213: 4445638777464957698
+    second: energy_ball_loop_ice_34
+  - first:
+      213: 6062407251489144092
+    second: energy_ball_loop_ice_35
+  - first:
+      213: 8065342190275723637
+    second: energy_ball_loop_ice_36
+  - first:
+      213: 3795447977295632843
+    second: energy_ball_loop_ice_37
+  - first:
+      213: 5733725081497394555
+    second: energy_ball_loop_ice_38
+  - first:
+      213: -5737855942846991421
+    second: energy_ball_loop_ice_39
+  - first:
+      213: -70674742755036348
+    second: energy_ball_loop_ice_40
+  - first:
+      213: -5260264646587711295
+    second: energy_ball_loop_ice_41
+  - first:
+      213: 4349381873696104207
+    second: energy_ball_loop_ice_42
+  - first:
+      213: 4528198601033757868
+    second: energy_ball_loop_ice_43
+  - first:
+      213: -5330360067980389661
+    second: energy_ball_loop_ice_44
+  - first:
+      213: -2207702539776183278
+    second: energy_ball_loop_ice_45
+  - first:
+      213: 3658723371484362394
+    second: energy_ball_loop_ice_46
+  - first:
+      213: -2814349835533903229
+    second: energy_ball_loop_ice_47
+  - first:
+      213: 8409793315519320265
+    second: energy_ball_loop_ice_48
+  - first:
+      213: 5469357645313385128
+    second: energy_ball_loop_ice_49
+  - first:
+      213: 903167847657322904
+    second: energy_ball_loop_ice_50
+  - first:
+      213: -7387842079239012836
+    second: energy_ball_loop_ice_51
+  - first:
+      213: 2952932760173884172
+    second: energy_ball_loop_ice_52
+  - first:
+      213: -985875832006054797
+    second: energy_ball_loop_ice_53
+  - first:
+      213: -1295054765269330366
+    second: energy_ball_loop_ice_54
+  - first:
+      213: -5880544752984172054
+    second: energy_ball_loop_ice_55
+  - first:
+      213: -436262544482730228
+    second: energy_ball_loop_ice_56
+  - first:
+      213: -8749444542928802299
+    second: energy_ball_loop_ice_57
+  - first:
+      213: 1498023208745143888
+    second: energy_ball_loop_ice_58
+  - first:
+      213: -8658031563338853521
+    second: energy_ball_loop_ice_59
+  - first:
+      213: 7178464768842379723
+    second: energy_ball_loop_ice_60
+  - first:
+      213: 8482636505687680201
+    second: energy_ball_loop_ice_61
+  - first:
+      213: 7057689855295650967
+    second: energy_ball_loop_ice_62
+  - first:
+      213: 5113414082324290407
+    second: energy_ball_loop_ice_63
+  - first:
+      213: 8955668634565369245
+    second: energy_ball_loop_ice_64
+  - first:
+      213: -5314796505767976581
+    second: energy_ball_loop_ice_65
+  - first:
+      213: 7719974661318883645
+    second: energy_ball_loop_ice_66
+  - first:
+      213: 2951299552505193345
+    second: energy_ball_loop_ice_67
+  - first:
+      213: 3094139921767205469
+    second: energy_ball_loop_ice_68
+  - first:
+      213: 7203886492930271987
+    second: energy_ball_loop_ice_69
+  - first:
+      213: 6738560446507253621
+    second: energy_ball_loop_ice_70
+  - first:
+      213: 2085292414266622031
+    second: energy_ball_loop_ice_71
+  - first:
+      213: 5338909129293293564
+    second: energy_ball_loop_ice_72
+  - first:
+      213: -9221569408487576848
+    second: energy_ball_loop_ice_73
+  - first:
+      213: -6848269624580411322
+    second: energy_ball_loop_ice_74
+  - first:
+      213: -637840159452138571
+    second: energy_ball_loop_ice_75
+  - first:
+      213: -6350731382903468263
+    second: energy_ball_loop_ice_76
+  - first:
+      213: 1840024453089519681
+    second: energy_ball_loop_ice_77
+  - first:
+      213: -8047992597683151551
+    second: energy_ball_loop_ice_78
+  - first:
+      213: -3172344649620669094
+    second: energy_ball_loop_ice_79
+  - first:
+      213: -2438082945575385334
+    second: energy_ball_loop_ice_80
+  - first:
+      213: -7904990573829894220
+    second: energy_ball_loop_ice_81
+  - first:
+      213: 9145179542091399336
+    second: energy_ball_loop_ice_82
+  - first:
+      213: 1376087913614632002
+    second: energy_ball_loop_ice_83
+  - first:
+      213: 1846137837496631335
+    second: energy_ball_loop_ice_84
+  - first:
+      213: 1963193287544591583
+    second: energy_ball_loop_ice_85
+  - first:
+      213: 4787885006570597172
+    second: energy_ball_loop_ice_86
+  - first:
+      213: 5526365724037188037
+    second: energy_ball_loop_ice_87
+  - first:
+      213: 4646882781830545926
+    second: energy_ball_loop_ice_88
+  - first:
+      213: 3588333300708087993
+    second: energy_ball_loop_ice_89
+  - first:
+      213: 446479142164400675
+    second: energy_ball_loop_ice_90
+  - first:
+      213: -3976345218590796863
+    second: energy_ball_loop_ice_91
+  - first:
+      213: 5525240349592012812
+    second: energy_ball_loop_ice_92
+  - first:
+      213: 8582113904754259957
+    second: energy_ball_loop_ice_93
+  - first:
+      213: -3300884326908038836
+    second: energy_ball_loop_ice_94
+  - first:
+      213: 8083122840469080559
+    second: energy_ball_loop_ice_95
+  - first:
+      213: 5001855051569769296
+    second: energy_ball_loop_ice_96
+  - first:
+      213: -6082898662451996291
+    second: energy_ball_loop_ice_97
+  - first:
+      213: -2738479861965482453
+    second: energy_ball_loop_ice_98
+  - first:
+      213: 4955958731306637911
+    second: energy_ball_loop_ice_99
+  - first:
+      213: 2689325129136725838
+    second: energy_ball_loop_ice_100
+  - first:
+      213: 8490683104177587001
+    second: energy_ball_loop_ice_101
+  - first:
+      213: 1466357238658026215
+    second: energy_ball_loop_ice_102
+  - first:
+      213: 4721706825091068734
+    second: energy_ball_loop_ice_103
+  - first:
+      213: -3430146559452803238
+    second: energy_ball_loop_ice_104
+  - first:
+      213: 5682935376083810723
+    second: energy_ball_loop_ice_105
+  - first:
+      213: 1749260685647019929
+    second: energy_ball_loop_ice_106
+  - first:
+      213: 6335196595681947580
+    second: energy_ball_loop_ice_107
+  - first:
+      213: 2547159369901419475
+    second: energy_ball_loop_ice_108
+  - first:
+      213: 2049383417600966694
+    second: energy_ball_loop_ice_109
+  - first:
+      213: -8167684764378549565
+    second: energy_ball_loop_ice_110
+  - first:
+      213: 7592410142024807663
+    second: energy_ball_loop_ice_111
+  - first:
+      213: -4094722246063144878
+    second: energy_ball_loop_ice_112
+  - first:
+      213: 1696766709429523323
+    second: energy_ball_loop_ice_113
+  - first:
+      213: -7650425415482821387
+    second: energy_ball_loop_ice_114
+  - first:
+      213: -3970454230405668512
+    second: energy_ball_loop_ice_115
+  - first:
+      213: -5598005728301739155
+    second: energy_ball_loop_ice_116
+  - first:
+      213: -6381516051828930106
+    second: energy_ball_loop_ice_117
+  - first:
+      213: -4784019919217967612
+    second: energy_ball_loop_ice_118
+  - first:
+      213: -6248271517281634373
+    second: energy_ball_loop_ice_119
+  - first:
+      213: 8286455298678361022
+    second: energy_ball_loop_ice_120
+  - first:
+      213: 6626453590058026618
+    second: energy_ball_loop_ice_121
+  - first:
+      213: 1075911367620964316
+    second: energy_ball_loop_ice_122
+  - first:
+      213: -985756113581316607
+    second: energy_ball_loop_ice_123
+  - first:
+      213: 5434157889231244199
+    second: energy_ball_loop_ice_124
+  - first:
+      213: -6826238573118076824
+    second: energy_ball_loop_ice_125
+  - first:
+      213: 1339370819809953122
+    second: energy_ball_loop_ice_126
+  - first:
+      213: 1376785381362053978
+    second: energy_ball_loop_ice_127
+  - first:
+      213: 3501088080418739210
+    second: energy_ball_loop_ice_128
+  - first:
+      213: 3832433367294651073
+    second: energy_ball_loop_ice_129
+  - first:
+      213: -8169216173339652116
+    second: energy_ball_loop_ice_130
+  - first:
+      213: -9090671605131083133
+    second: energy_ball_loop_ice_131
+  - first:
+      213: -7043929107785711571
+    second: energy_ball_loop_ice_132
+  - first:
+      213: 7223014162006890569
+    second: energy_ball_loop_ice_133
+  - first:
+      213: -4150403780015114572
+    second: energy_ball_loop_ice_134
+  - first:
+      213: -8961329566237983357
+    second: energy_ball_loop_ice_135
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_0
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 1320
+        width: 155
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 896e943a4c8401370800000000000000
+      internalID: 8291206923379402392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_1
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 1353
+        width: 86
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2395767916e432e0800000000000000
+      internalID: -2146838125312896211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_2
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 1352
+        width: 112
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 211904691a5232890800000000000000
+      internalID: -7484096779818856174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1360
+        width: 127
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa8f3881c64abc4e0800000000000000
+      internalID: -1960292428614993750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_4
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 1320
+        width: 156
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e393f1188c24a9760800000000000000
+      internalID: 7465352761247217982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_5
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 1354
+        width: 91
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b957e60e71b99f50800000000000000
+      internalID: 6888732259879705014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_6
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 1352
+        width: 112
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb1ed8599fcc24d50800000000000000
+      internalID: 6720158966318227902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_7
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 1355
+        width: 121
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0e5838a74e1d1c60800000000000000
+      internalID: 7790416223534603790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_8
+      rect:
+        serializedVersion: 2
+        x: 554
+        y: 1320
+        width: 152
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e47c1b4b2150164e0800000000000000
+      internalID: -1990303982421948594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_9
+      rect:
+        serializedVersion: 2
+        x: 557
+        y: 1356
+        width: 97
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37337ea413cdc0020800000000000000
+      internalID: 2309462813202396019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_10
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 1351
+        width: 114
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87e2ea4e6e8756b60800000000000000
+      internalID: 7738724467780497016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_11
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 1350
+        width: 118
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96a814c8467329900800000000000000
+      internalID: 689674597930469993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_12
+      rect:
+        serializedVersion: 2
+        x: 807
+        y: 1320
+        width: 155
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b678e4464bce18a90800000000000000
+      internalID: -7313304060351838357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_13
+      rect:
+        serializedVersion: 2
+        x: 814
+        y: 1358
+        width: 101
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81f304e24d81668a0800000000000000
+      internalID: -6312330528125075688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_14
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 1350
+        width: 116
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e23e42edc3d055070800000000000000
+      internalID: 8094390460344492846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_15
+      rect:
+        serializedVersion: 2
+        x: 873
+        y: 1346
+        width: 115
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d65ffac83cb57510800000000000000
+      internalID: 1546348999181555411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_16
+      rect:
+        serializedVersion: 2
+        x: 1061
+        y: 1320
+        width: 159
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60fdd06295c219500800000000000000
+      internalID: 401150603214839558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_17
+      rect:
+        serializedVersion: 2
+        x: 1070
+        y: 1360
+        width: 106
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a346d85328cb01620800000000000000
+      internalID: 2742899440498861114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_18
+      rect:
+        serializedVersion: 2
+        x: 1094
+        y: 1350
+        width: 116
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2685caaef2d18e9d0800000000000000
+      internalID: -2744911881244485534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_19
+      rect:
+        serializedVersion: 2
+        x: 1132
+        y: 1342
+        width: 112
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19125288073b33ad0800000000000000
+      internalID: -2723636053727174255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_20
+      rect:
+        serializedVersion: 2
+        x: 1316
+        y: 1321
+        width: 155
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b69e77f04f071f420800000000000000
+      internalID: 2662033048286521707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_21
+      rect:
+        serializedVersion: 2
+        x: 1327
+        y: 1363
+        width: 111
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e859c76be5b963e0800000000000000
+      internalID: -2059915331882100509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_22
+      rect:
+        serializedVersion: 2
+        x: 1350
+        y: 1350
+        width: 116
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2e8f33c25de3e660800000000000000
+      internalID: 7414030351300791850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_23
+      rect:
+        serializedVersion: 2
+        x: 1392
+        y: 1338
+        width: 108
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 253fead5a4b26e5f0800000000000000
+      internalID: -727846691374435502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_24
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 1066
+        width: 155
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6553c9f151eb3a750800000000000000
+      internalID: 6315100100437488982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_25
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 1109
+        width: 115
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f998514ff46802d00800000000000000
+      internalID: 945903599703394719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_26
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 1079
+        width: 103
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c002a70317a31540800000000000000
+      internalID: 4977505713348804803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_27
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 1067
+        width: 153
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c24b9220a52e784c0800000000000000
+      internalID: -4285207644208516052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_28
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 1113
+        width: 118
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d37ed86e275308860800000000000000
+      internalID: 7530077344574072637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_29
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 1095
+        width: 114
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34a785c5f8cf148a0800000000000000
+      internalID: -6322494709191640509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_30
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 1076
+        width: 99
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3ac9f5a74dc6cdb0800000000000000
+      internalID: -4771901047541478850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_31
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 1068
+        width: 151
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2fd4fb0920c923c0800000000000000
+      internalID: -4383761479741677778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_32
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 1116
+        width: 121
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83eb12c63ad1bc970800000000000000
+      internalID: 8776140886592568888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_33
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 1096
+        width: 112
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15d403ad09be3c570800000000000000
+      internalID: 8485885130264563025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_34
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 1073
+        width: 94
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20b20820ae412bd30800000000000000
+      internalID: 4445638777464957698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_35
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 1069
+        width: 147
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1d33c4764ff12450800000000000000
+      internalID: 6062407251489144092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_36
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 1120
+        width: 124
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5710b537df9ddef60800000000000000
+      internalID: 8065342190275723637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_37
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 1096
+        width: 112
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc95e2283d32ca430800000000000000
+      internalID: 3795447977295632843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_38
+      rect:
+        serializedVersion: 2
+        x: 895
+        y: 1071
+        width: 89
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7d56624598429f40800000000000000
+      internalID: 5733725081497394555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_39
+      rect:
+        serializedVersion: 2
+        x: 1060
+        y: 1071
+        width: 145
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c3bd32ab6a0f50b0800000000000000
+      internalID: -5737855942846991421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_40
+      rect:
+        serializedVersion: 2
+        x: 1078
+        y: 1123
+        width: 126
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4437e7722b9e40ff0800000000000000
+      internalID: -70674742755036348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_41
+      rect:
+        serializedVersion: 2
+        x: 1097
+        y: 1097
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c0089b8c29cff6b0800000000000000
+      internalID: -5260264646587711295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_42
+      rect:
+        serializedVersion: 2
+        x: 1154
+        y: 1070
+        width: 87
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0fdd2625cb1c5c30800000000000000
+      internalID: 4349381873696104207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_43
+      rect:
+        serializedVersion: 2
+        x: 1317
+        y: 1072
+        width: 141
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca4b90fd2a467de30800000000000000
+      internalID: 4528198601033757868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_44
+      rect:
+        serializedVersion: 2
+        x: 1335
+        y: 1127
+        width: 129
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e21a1772c1c606b0800000000000000
+      internalID: -5330360067980389661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_45
+      rect:
+        serializedVersion: 2
+        x: 1354
+        y: 1098
+        width: 108
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 214b9eaac3aac51e0800000000000000
+      internalID: -2207702539776183278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_46
+      rect:
+        serializedVersion: 2
+        x: 1413
+        y: 1068
+        width: 81
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a96beb8858566c230800000000000000
+      internalID: 3658723371484362394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_47
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 817
+        width: 139
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38a92535cbb61f8d0800000000000000
+      internalID: -2814349835533903229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_48
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 842
+        width: 132
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c0dbf5a67695b470800000000000000
+      internalID: 8409793315519320265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_49
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 811
+        width: 77
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a2a87eeccf07eb40800000000000000
+      internalID: 5469357645313385128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_50
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 818
+        width: 135
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8993b2c4f52b88c00800000000000000
+      internalID: 903167847657322904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_51
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 877
+        width: 136
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1e764a75cc197990800000000000000
+      internalID: -7387842079239012836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_52
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 842
+        width: 108
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0337c733bceaf820800000000000000
+      internalID: 2952932760173884172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_53
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 809
+        width: 72
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37ce2a877277152f0800000000000000
+      internalID: -985875832006054797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_54
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 819
+        width: 157
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 246d17f6d8a070ee0800000000000000
+      internalID: -1295054765269330366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_55
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 808
+        width: 68
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae9579024bb146ea0800000000000000
+      internalID: -5880544752984172054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_56
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 819
+        width: 130
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0f7c47f68512f9f0800000000000000
+      internalID: -436262544482730228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_57
+      rect:
+        serializedVersion: 2
+        x: 827
+        y: 884
+        width: 139
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50eafb47b8ab39680800000000000000
+      internalID: -8749444542928802299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_58
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 842
+        width: 108
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05e8b86eb2c0ac410800000000000000
+      internalID: 1498023208745143888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_59
+      rect:
+        serializedVersion: 2
+        x: 908
+        y: 807
+        width: 71
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6351155a2e78d780800000000000000
+      internalID: -8658031563338853521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_60
+      rect:
+        serializedVersion: 2
+        x: 1058
+        y: 820
+        width: 132
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc1b1839ca70f9360800000000000000
+      internalID: 7178464768842379723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_61
+      rect:
+        serializedVersion: 2
+        x: 1084
+        y: 888
+        width: 142
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c4664085f068b570800000000000000
+      internalID: 8482636505687680201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_62
+      rect:
+        serializedVersion: 2
+        x: 1098
+        y: 842
+        width: 108
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79c76c7b783f1f160800000000000000
+      internalID: 7057689855295650967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_63
+      rect:
+        serializedVersion: 2
+        x: 1159
+        y: 806
+        width: 76
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76b5b6e040f76f640800000000000000
+      internalID: 5113414082324290407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_64
+      rect:
+        serializedVersion: 2
+        x: 1312
+        y: 820
+        width: 131
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9d50698c2de84c70800000000000000
+      internalID: 8955668634565369245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_65
+      rect:
+        serializedVersion: 2
+        x: 1340
+        y: 891
+        width: 145
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b71663cacbc0e36b0800000000000000
+      internalID: -5314796505767976581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_66
+      rect:
+        serializedVersion: 2
+        x: 1353
+        y: 841
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d39bde26d0cd22b60800000000000000
+      internalID: 7719974661318883645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_67
+      rect:
+        serializedVersion: 2
+        x: 1410
+        y: 805
+        width: 81
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18367dc6e4f15f820800000000000000
+      internalID: 2951299552505193345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_68
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 564
+        width: 127
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5a0a4a8dd790fa20800000000000000
+      internalID: 3094139921767205469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_69
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 639
+        width: 148
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fae755f89859f360800000000000000
+      internalID: 7203886492930271987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_70
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 584
+        width: 112
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57fff8f060d248d50800000000000000
+      internalID: 6738560446507253621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_71
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 548
+        width: 86
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f40cd25076270fc10800000000000000
+      internalID: 2085292414266622031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_72
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 564
+        width: 121
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf7ed9bf09d971a40800000000000000
+      internalID: 5338909129293293564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_73
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 642
+        width: 151
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fa2d7f1b77660080800000000000000
+      internalID: -9221569408487576848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_74
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 584
+        width: 112
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64079c46f0f06f0a0800000000000000
+      internalID: -6848269624580411322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_75
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 547
+        width: 91
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b3706021cfe527f0800000000000000
+      internalID: -637840159452138571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_76
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 565
+        width: 118
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91f0d12747badd7a0800000000000000
+      internalID: -6350731382903468263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_77
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 646
+        width: 152
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 148ee60cd74198910800000000000000
+      internalID: 1840024453089519681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_78
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 583
+        width: 114
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14d5f1c5f59cf4090800000000000000
+      internalID: -8047992597683151551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_79
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 546
+        width: 97
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5dbf36595199f3d0800000000000000
+      internalID: -3172344649620669094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_80
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 565
+        width: 115
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a078a008a703a2ed0800000000000000
+      internalID: -2438082945575385334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_81
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 649
+        width: 155
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bfce0e94f4db4290800000000000000
+      internalID: -7904990573829894220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_82
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 582
+        width: 116
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a0078d17543aee70800000000000000
+      internalID: 9145179542091399336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_83
+      rect:
+        serializedVersion: 2
+        x: 877
+        y: 546
+        width: 101
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24465b6aaa8d81310800000000000000
+      internalID: 1376087913614632002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_84
+      rect:
+        serializedVersion: 2
+        x: 1060
+        y: 566
+        width: 112
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 720056af49cce9910800000000000000
+      internalID: 1846137837496631335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_85
+      rect:
+        serializedVersion: 2
+        x: 1084
+        y: 653
+        width: 159
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd4d681c4e9ae3b10800000000000000
+      internalID: 1963193287544591583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_86
+      rect:
+        serializedVersion: 2
+        x: 1094
+        y: 582
+        width: 116
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43b2f02db0cf17240800000000000000
+      internalID: 4787885006570597172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_87
+      rect:
+        serializedVersion: 2
+        x: 1128
+        y: 546
+        width: 106
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c98128985891bc40800000000000000
+      internalID: 5526365724037188037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_88
+      rect:
+        serializedVersion: 2
+        x: 1316
+        y: 567
+        width: 108
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60283e3154b0d7040800000000000000
+      internalID: 4646882781830545926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_89
+      rect:
+        serializedVersion: 2
+        x: 1345
+        y: 656
+        width: 155
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b8196c00225cc130800000000000000
+      internalID: 3588333300708087993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_90
+      rect:
+        serializedVersion: 2
+        x: 1350
+        y: 582
+        width: 116
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32a845c0a66323600800000000000000
+      internalID: 446479142164400675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_91
+      rect:
+        serializedVersion: 2
+        x: 1378
+        y: 546
+        width: 111
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c3929d571f21d8c0800000000000000
+      internalID: -3976345218590796863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_92
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 312
+        width: 103
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c084610f2d89dac40800000000000000
+      internalID: 5525240349592012812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_93
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 396
+        width: 155
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f771da502bc91770800000000000000
+      internalID: 8582113904754259957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_94
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 326
+        width: 116
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c41fdf98137e032d0800000000000000
+      internalID: -3300884326908038836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_95
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 290
+        width: 115
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe9810ea5650d2070800000000000000
+      internalID: 8083122840469080559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_96
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 313
+        width: 99
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05b2fce1ba82a6540800000000000000
+      internalID: 5001855051569769296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_97
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 391
+        width: 153
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7999d325e3359ba0800000000000000
+      internalID: -6082898662451996291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_98
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 327
+        width: 114
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b269cfa1317fef9d0800000000000000
+      internalID: -2738479861965482453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_99
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 291
+        width: 118
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75a1705553a17c440800000000000000
+      internalID: 4955958731306637911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_100
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 315
+        width: 94
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4fd9bfc4f6625520800000000000000
+      internalID: 2689325129136725838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_101
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 386
+        width: 151
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9338ae43c47f4d570800000000000000
+      internalID: 8490683104177587001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_102
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 328
+        width: 112
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7eac804b32c895410800000000000000
+      internalID: 1466357238658026215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_103
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 292
+        width: 121
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e33371b375fd68140800000000000000
+      internalID: 4721706825091068734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_104
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 317
+        width: 89
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5f894cb0eba560d0800000000000000
+      internalID: -3430146559452803238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_105
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 328
+        width: 112
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a9f9f47d97ddde40800000000000000
+      internalID: 5682935376083810723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_106
+      rect:
+        serializedVersion: 2
+        x: 841
+        y: 381
+        width: 147
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99ffb8b535f964810800000000000000
+      internalID: 1749260685647019929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_107
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 293
+        width: 124
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbfe2eb0db32be750800000000000000
+      internalID: 6335196595681947580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_108
+      rect:
+        serializedVersion: 2
+        x: 1065
+        y: 318
+        width: 85
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3db284593f3595320800000000000000
+      internalID: 2547159369901419475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_109
+      rect:
+        serializedVersion: 2
+        x: 1097
+        y: 329
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6208ea63c5fd07c10800000000000000
+      internalID: 2049383417600966694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_110
+      rect:
+        serializedVersion: 2
+        x: 1099
+        y: 376
+        width: 145
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c2b8d52bfd86ae80800000000000000
+      internalID: -8167684764378549565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_111
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 294
+        width: 126
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe436704cc8ad5960800000000000000
+      internalID: 7592410142024807663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_112
+      rect:
+        serializedVersion: 2
+        x: 1322
+        y: 320
+        width: 81
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 250448ddfcf9c27c0800000000000000
+      internalID: -4094722246063144878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_113
+      rect:
+        serializedVersion: 2
+        x: 1352
+        y: 295
+        width: 129
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b73514615502c8710800000000000000
+      internalID: 1696766709429523323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_114
+      rect:
+        serializedVersion: 2
+        x: 1354
+        y: 330
+        width: 108
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f4b6894e9a34d590800000000000000
+      internalID: -7650425415482821387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_115
+      rect:
+        serializedVersion: 2
+        x: 1358
+        y: 371
+        width: 141
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06129bfe9ec16e8c0800000000000000
+      internalID: -3970454230405668512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_116
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 66
+        width: 77
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6319f91373ef42b0800000000000000
+      internalID: -5598005728301739155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_117
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 39
+        width: 131
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c9884a26fc4077a0800000000000000
+      internalID: -6381516051828930106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_118
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 110
+        width: 139
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40ebe94fa3fbb9db0800000000000000
+      internalID: -4784019919217967612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_119
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 67
+        width: 72
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb7bc38e82ea949a0800000000000000
+      internalID: -6248271517281634373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_120
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 40
+        width: 136
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebb80ecc0376ff270800000000000000
+      internalID: 8286455298678361022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_121
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 74
+        width: 108
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7645048e64e5fb50800000000000000
+      internalID: 6626453590058026618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_122
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 105
+        width: 135
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdf2adc30b76eee00800000000000000
+      internalID: 1075911367620964316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_123
+      rect:
+        serializedVersion: 2
+        x: 557
+        y: 68
+        width: 68
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 106e0d69904e152f0800000000000000
+      internalID: -985756113581316607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_124
+      rect:
+        serializedVersion: 2
+        x: 573
+        y: 40
+        width: 157
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7abc3011fc10a6b40800000000000000
+      internalID: 5434157889231244199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_125
+      rect:
+        serializedVersion: 2
+        x: 813
+        y: 69
+        width: 137
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8684a394f245441a0800000000000000
+      internalID: -6826238573118076824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_126
+      rect:
+        serializedVersion: 2
+        x: 826
+        y: 41
+        width: 139
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 265cb411aa6669210800000000000000
+      internalID: 1339370819809953122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_127
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 95
+        width: 130
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a53390482035b1310800000000000000
+      internalID: 1376785381362053978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_128
+      rect:
+        serializedVersion: 2
+        x: 1069
+        y: 69
+        width: 76
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0496b04f0d569030800000000000000
+      internalID: 3501088080418739210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_129
+      rect:
+        serializedVersion: 2
+        x: 1078
+        y: 41
+        width: 142
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1caa3faa7d98f2530800000000000000
+      internalID: 3832433367294651073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_130
+      rect:
+        serializedVersion: 2
+        x: 1098
+        y: 74
+        width: 108
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cefc6b63c2d11ae80800000000000000
+      internalID: -8169216173339652116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_131
+      rect:
+        serializedVersion: 2
+        x: 1114
+        y: 90
+        width: 132
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3828e6ee65277d180800000000000000
+      internalID: -9090671605131083133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_132
+      rect:
+        serializedVersion: 2
+        x: 1325
+        y: 71
+        width: 81
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d20066bfbcfee3e90800000000000000
+      internalID: -7043929107785711571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_133
+      rect:
+        serializedVersion: 2
+        x: 1330
+        y: 40
+        width: 146
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94859067c1d4d3460800000000000000
+      internalID: 7223014162006890569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_134
+      rect:
+        serializedVersion: 2
+        x: 1353
+        y: 73
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b6b2c970cdc666c0800000000000000
+      internalID: -4150403780015114572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_ice_135
+      rect:
+        serializedVersion: 2
+        x: 1373
+        y: 85
+        width: 131
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38dfd291d36f2a380800000000000000
+      internalID: -8961329566237983357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      energy_ball_loop_ice_0: 8291206923379402392
+      energy_ball_loop_ice_1: -2146838125312896211
+      energy_ball_loop_ice_10: 7738724467780497016
+      energy_ball_loop_ice_100: 2689325129136725838
+      energy_ball_loop_ice_101: 8490683104177587001
+      energy_ball_loop_ice_102: 1466357238658026215
+      energy_ball_loop_ice_103: 4721706825091068734
+      energy_ball_loop_ice_104: -3430146559452803238
+      energy_ball_loop_ice_105: 5682935376083810723
+      energy_ball_loop_ice_106: 1749260685647019929
+      energy_ball_loop_ice_107: 6335196595681947580
+      energy_ball_loop_ice_108: 2547159369901419475
+      energy_ball_loop_ice_109: 2049383417600966694
+      energy_ball_loop_ice_11: 689674597930469993
+      energy_ball_loop_ice_110: -8167684764378549565
+      energy_ball_loop_ice_111: 7592410142024807663
+      energy_ball_loop_ice_112: -4094722246063144878
+      energy_ball_loop_ice_113: 1696766709429523323
+      energy_ball_loop_ice_114: -7650425415482821387
+      energy_ball_loop_ice_115: -3970454230405668512
+      energy_ball_loop_ice_116: -5598005728301739155
+      energy_ball_loop_ice_117: -6381516051828930106
+      energy_ball_loop_ice_118: -4784019919217967612
+      energy_ball_loop_ice_119: -6248271517281634373
+      energy_ball_loop_ice_12: -7313304060351838357
+      energy_ball_loop_ice_120: 8286455298678361022
+      energy_ball_loop_ice_121: 6626453590058026618
+      energy_ball_loop_ice_122: 1075911367620964316
+      energy_ball_loop_ice_123: -985756113581316607
+      energy_ball_loop_ice_124: 5434157889231244199
+      energy_ball_loop_ice_125: -6826238573118076824
+      energy_ball_loop_ice_126: 1339370819809953122
+      energy_ball_loop_ice_127: 1376785381362053978
+      energy_ball_loop_ice_128: 3501088080418739210
+      energy_ball_loop_ice_129: 3832433367294651073
+      energy_ball_loop_ice_13: -6312330528125075688
+      energy_ball_loop_ice_130: -8169216173339652116
+      energy_ball_loop_ice_131: -9090671605131083133
+      energy_ball_loop_ice_132: -7043929107785711571
+      energy_ball_loop_ice_133: 7223014162006890569
+      energy_ball_loop_ice_134: -4150403780015114572
+      energy_ball_loop_ice_135: -8961329566237983357
+      energy_ball_loop_ice_14: 8094390460344492846
+      energy_ball_loop_ice_15: 1546348999181555411
+      energy_ball_loop_ice_16: 401150603214839558
+      energy_ball_loop_ice_17: 2742899440498861114
+      energy_ball_loop_ice_18: -2744911881244485534
+      energy_ball_loop_ice_19: -2723636053727174255
+      energy_ball_loop_ice_2: -7484096779818856174
+      energy_ball_loop_ice_20: 2662033048286521707
+      energy_ball_loop_ice_21: -2059915331882100509
+      energy_ball_loop_ice_22: 7414030351300791850
+      energy_ball_loop_ice_23: -727846691374435502
+      energy_ball_loop_ice_24: 6315100100437488982
+      energy_ball_loop_ice_25: 945903599703394719
+      energy_ball_loop_ice_26: 4977505713348804803
+      energy_ball_loop_ice_27: -4285207644208516052
+      energy_ball_loop_ice_28: 7530077344574072637
+      energy_ball_loop_ice_29: -6322494709191640509
+      energy_ball_loop_ice_3: -1960292428614993750
+      energy_ball_loop_ice_30: -4771901047541478850
+      energy_ball_loop_ice_31: -4383761479741677778
+      energy_ball_loop_ice_32: 8776140886592568888
+      energy_ball_loop_ice_33: 8485885130264563025
+      energy_ball_loop_ice_34: 4445638777464957698
+      energy_ball_loop_ice_35: 6062407251489144092
+      energy_ball_loop_ice_36: 8065342190275723637
+      energy_ball_loop_ice_37: 3795447977295632843
+      energy_ball_loop_ice_38: 5733725081497394555
+      energy_ball_loop_ice_39: -5737855942846991421
+      energy_ball_loop_ice_4: 7465352761247217982
+      energy_ball_loop_ice_40: -70674742755036348
+      energy_ball_loop_ice_41: -5260264646587711295
+      energy_ball_loop_ice_42: 4349381873696104207
+      energy_ball_loop_ice_43: 4528198601033757868
+      energy_ball_loop_ice_44: -5330360067980389661
+      energy_ball_loop_ice_45: -2207702539776183278
+      energy_ball_loop_ice_46: 3658723371484362394
+      energy_ball_loop_ice_47: -2814349835533903229
+      energy_ball_loop_ice_48: 8409793315519320265
+      energy_ball_loop_ice_49: 5469357645313385128
+      energy_ball_loop_ice_5: 6888732259879705014
+      energy_ball_loop_ice_50: 903167847657322904
+      energy_ball_loop_ice_51: -7387842079239012836
+      energy_ball_loop_ice_52: 2952932760173884172
+      energy_ball_loop_ice_53: -985875832006054797
+      energy_ball_loop_ice_54: -1295054765269330366
+      energy_ball_loop_ice_55: -5880544752984172054
+      energy_ball_loop_ice_56: -436262544482730228
+      energy_ball_loop_ice_57: -8749444542928802299
+      energy_ball_loop_ice_58: 1498023208745143888
+      energy_ball_loop_ice_59: -8658031563338853521
+      energy_ball_loop_ice_6: 6720158966318227902
+      energy_ball_loop_ice_60: 7178464768842379723
+      energy_ball_loop_ice_61: 8482636505687680201
+      energy_ball_loop_ice_62: 7057689855295650967
+      energy_ball_loop_ice_63: 5113414082324290407
+      energy_ball_loop_ice_64: 8955668634565369245
+      energy_ball_loop_ice_65: -5314796505767976581
+      energy_ball_loop_ice_66: 7719974661318883645
+      energy_ball_loop_ice_67: 2951299552505193345
+      energy_ball_loop_ice_68: 3094139921767205469
+      energy_ball_loop_ice_69: 7203886492930271987
+      energy_ball_loop_ice_7: 7790416223534603790
+      energy_ball_loop_ice_70: 6738560446507253621
+      energy_ball_loop_ice_71: 2085292414266622031
+      energy_ball_loop_ice_72: 5338909129293293564
+      energy_ball_loop_ice_73: -9221569408487576848
+      energy_ball_loop_ice_74: -6848269624580411322
+      energy_ball_loop_ice_75: -637840159452138571
+      energy_ball_loop_ice_76: -6350731382903468263
+      energy_ball_loop_ice_77: 1840024453089519681
+      energy_ball_loop_ice_78: -8047992597683151551
+      energy_ball_loop_ice_79: -3172344649620669094
+      energy_ball_loop_ice_8: -1990303982421948594
+      energy_ball_loop_ice_80: -2438082945575385334
+      energy_ball_loop_ice_81: -7904990573829894220
+      energy_ball_loop_ice_82: 9145179542091399336
+      energy_ball_loop_ice_83: 1376087913614632002
+      energy_ball_loop_ice_84: 1846137837496631335
+      energy_ball_loop_ice_85: 1963193287544591583
+      energy_ball_loop_ice_86: 4787885006570597172
+      energy_ball_loop_ice_87: 5526365724037188037
+      energy_ball_loop_ice_88: 4646882781830545926
+      energy_ball_loop_ice_89: 3588333300708087993
+      energy_ball_loop_ice_9: 2309462813202396019
+      energy_ball_loop_ice_90: 446479142164400675
+      energy_ball_loop_ice_91: -3976345218590796863
+      energy_ball_loop_ice_92: 5525240349592012812
+      energy_ball_loop_ice_93: 8582113904754259957
+      energy_ball_loop_ice_94: -3300884326908038836
+      energy_ball_loop_ice_95: 8083122840469080559
+      energy_ball_loop_ice_96: 5001855051569769296
+      energy_ball_loop_ice_97: -6082898662451996291
+      energy_ball_loop_ice_98: -2738479861965482453
+      energy_ball_loop_ice_99: 4955958731306637911
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,1079 @@
+fileFormatVersion: 2
+guid: 123ae8b65dcfa64429a465bc1cef42d5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2277678199842225389
+    second: Arcane_Nova_Infernal_strip_0
+  - first:
+      213: 4572716598561970925
+    second: Arcane_Nova_Infernal_strip_1
+  - first:
+      213: 2822434937328025786
+    second: Arcane_Nova_Infernal_strip_2
+  - first:
+      213: -1247020221786080249
+    second: Arcane_Nova_Infernal_strip_3
+  - first:
+      213: 6900347816355330641
+    second: Arcane_Nova_Infernal_strip_4
+  - first:
+      213: -2448377924622822885
+    second: Arcane_Nova_Infernal_strip_5
+  - first:
+      213: -4340155710370326635
+    second: Arcane_Nova_Infernal_strip_6
+  - first:
+      213: 5061921605670095968
+    second: Arcane_Nova_Infernal_strip_7
+  - first:
+      213: -8121344881294287131
+    second: Arcane_Nova_Infernal_strip_8
+  - first:
+      213: -5535173846215356793
+    second: Arcane_Nova_Infernal_strip_9
+  - first:
+      213: -2605463729205411052
+    second: Arcane_Nova_Infernal_strip_10
+  - first:
+      213: 3524555523473001241
+    second: Arcane_Nova_Infernal_strip_11
+  - first:
+      213: 5025560092908452989
+    second: Arcane_Nova_Infernal_strip_12
+  - first:
+      213: 2187951048783337
+    second: Arcane_Nova_Infernal_strip_13
+  - first:
+      213: -1699436087876488648
+    second: Arcane_Nova_Infernal_strip_14
+  - first:
+      213: 7711259117025580372
+    second: Arcane_Nova_Infernal_strip_15
+  - first:
+      213: -3409968273970576825
+    second: Arcane_Nova_Infernal_strip_16
+  - first:
+      213: -4067638078173253197
+    second: Arcane_Nova_Infernal_strip_17
+  - first:
+      213: 7251779492916437538
+    second: Arcane_Nova_Infernal_strip_18
+  - first:
+      213: 1786954196330842236
+    second: Arcane_Nova_Infernal_strip_19
+  - first:
+      213: -3302751371831688655
+    second: Arcane_Nova_Infernal_strip_20
+  - first:
+      213: -3441652000969059717
+    second: Arcane_Nova_Infernal_strip_21
+  - first:
+      213: 7033476774622978997
+    second: Arcane_Nova_Infernal_strip_22
+  - first:
+      213: -1085233878412033466
+    second: Arcane_Nova_Infernal_strip_23
+  - first:
+      213: -1519161073517054538
+    second: Arcane_Nova_Infernal_strip_24
+  - first:
+      213: 4759239030587035853
+    second: Arcane_Nova_Infernal_strip_25
+  - first:
+      213: 4637323453920766019
+    second: Arcane_Nova_Infernal_strip_26
+  - first:
+      213: 8346677534588668224
+    second: Arcane_Nova_Infernal_strip_27
+  - first:
+      213: 4352582380477190016
+    second: Arcane_Nova_Infernal_strip_28
+  - first:
+      213: -3802684615772738660
+    second: Arcane_Nova_Infernal_strip_29
+  - first:
+      213: 1482343466932513772
+    second: Arcane_Nova_Infernal_strip_30
+  - first:
+      213: -1601670082194302860
+    second: Arcane_Nova_Infernal_strip_31
+  - first:
+      213: -7394607333369239157
+    second: Arcane_Nova_Infernal_strip_32
+  - first:
+      213: 3165125811761090175
+    second: Arcane_Nova_Infernal_strip_33
+  - first:
+      213: 4604969184121524967
+    second: Arcane_Nova_Infernal_strip_34
+  - first:
+      213: 4123902984429903909
+    second: Arcane_Nova_Infernal_strip_35
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Arcane_Nova_Infernal_strip_0
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 46
+        width: 43
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dec3f3e4140fb9f10800000000000000
+      internalID: 2277678199842225389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Infernal_strip_1
+      rect:
+        serializedVersion: 2
+        x: 681
+        y: 44
+        width: 48
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dea91d3e48d857f30800000000000000
+      internalID: 4572716598561970925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Infernal_strip_2
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 42
+        width: 54
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab0c6112f9d4b2720800000000000000
+      internalID: 2822434937328025786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Infernal_strip_3
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 39
+        width: 57
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70c36bc17b1b1bee0800000000000000
+      internalID: -1247020221786080249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Infernal_strip_4
+      rect:
+        serializedVersion: 2
+        x: 1058
+        y: 38
+        width: 63
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15a708487c5f2cf50800000000000000
+      internalID: 6900347816355330641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Infernal_strip_5
+      rect:
+        serializedVersion: 2
+        x: 1184
+        y: 37
+        width: 67
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b12d2f6ef3d950ed0800000000000000
+      internalID: -2448377924622822885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Infernal_strip_6
+      rect:
+        serializedVersion: 2
+        x: 1309
+        y: 36
+        width: 72
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5975e75606ba4c3c0800000000000000
+      internalID: -4340155710370326635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Infernal_strip_7
+      rect:
+        serializedVersion: 2
+        x: 1435
+        y: 34
+        width: 74
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06c47d291ee8f3640800000000000000
+      internalID: 5061921605670095968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Infernal_strip_8
+      rect:
+        serializedVersion: 2
+        x: 1561
+        y: 33
+        width: 78
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ee5404fbdf2b4f80800000000000000
+      internalID: -8121344881294287131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Infernal_strip_9
+      rect:
+        serializedVersion: 2
+        x: 1687
+        y: 32
+        width: 81
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78e0d46a6bc1f23b0800000000000000
+      internalID: -5535173846215356793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Infernal_strip_10
+      rect:
+        serializedVersion: 2
+        x: 1814
+        y: 31
+        width: 83
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4130c89ea8887dbd0800000000000000
+      internalID: -2605463729205411052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Infernal_strip_11
+      rect:
+        serializedVersion: 2
+        x: 1940
+        y: 30
+        width: 87
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91bcfbf139cb9e030800000000000000
+      internalID: 3524555523473001241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Infernal_strip_12
+      rect:
+        serializedVersion: 2
+        x: 2067
+        y: 29
+        width: 88
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7cff2727406eb540800000000000000
+      internalID: 5025560092908452989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Infernal_strip_13
+      rect:
+        serializedVersion: 2
+        x: 2199
+        y: 73
+        width: 28
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e57c0d0ee5c70000800000000000000
+      internalID: 2187951048783337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Infernal_strip_14
+      rect:
+        serializedVersion: 2
+        x: 2226
+        y: 81
+        width: 38
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83274afc1e36a68e0800000000000000
+      internalID: -1699436087876488648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Infernal_strip_15
+      rect:
+        serializedVersion: 2
+        x: 2259
+        y: 40
+        width: 23
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4555d499f45e30b60800000000000000
+      internalID: 7711259117025580372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Infernal_strip_16
+      rect:
+        serializedVersion: 2
+        x: 2326
+        y: 70
+        width: 27
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 742c1aeebeb5da0d0800000000000000
+      internalID: -3409968273970576825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Infernal_strip_17
+      rect:
+        serializedVersion: 2
+        x: 2352
+        y: 81
+        width: 40
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b171ab18b8dc87c0800000000000000
+      internalID: -4067638078173253197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Infernal_strip_18
+      rect:
+        serializedVersion: 2
+        x: 2391
+        y: 44
+        width: 20
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2222fb8f60f73a460800000000000000
+      internalID: 7251779492916437538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Infernal_strip_19
+      rect:
+        serializedVersion: 2
+        x: 2459
+        y: 75
+        width: 30
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c788136bf598cc810800000000000000
+      internalID: 1786954196330842236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Infernal_strip_20
+      rect:
+        serializedVersion: 2
+        x: 2510
+        y: 81
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 132c98440254a22d0800000000000000
+      internalID: -3302751371831688655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Infernal_strip_21
+      rect:
+        serializedVersion: 2
+        x: 2517
+        y: 44
+        width: 23
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b721ab16dbbcc30d0800000000000000
+      internalID: -3441652000969059717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Infernal_strip_22
+      rect:
+        serializedVersion: 2
+        x: 2586
+        y: 78
+        width: 22
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b3ec5f8cddeb9160800000000000000
+      internalID: 7033476774622978997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Infernal_strip_23
+      rect:
+        serializedVersion: 2
+        x: 2608
+        y: 81
+        width: 43
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6420803998970f0f0800000000000000
+      internalID: -1085233878412033466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Infernal_strip_24
+      rect:
+        serializedVersion: 2
+        x: 2652
+        y: 44
+        width: 15
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b53a607d0bdaeae0800000000000000
+      internalID: -1519161073517054538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Infernal_strip_25
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 55
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc0905bcea63c0240800000000000000
+      internalID: 4759239030587035853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Infernal_strip_26
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 53
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 348e88b9c151b5040800000000000000
+      internalID: 4637323453920766019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Infernal_strip_27
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 50
+        width: 37
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04904efbefa55d370800000000000000
+      internalID: 8346677534588668224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Infernal_strip_28
+      rect:
+        serializedVersion: 2
+        x: 2198
+        y: 49
+        width: 13
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08f87f33d9a776c30800000000000000
+      internalID: 4352582380477190016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Infernal_strip_29
+      rect:
+        serializedVersion: 2
+        x: 2326
+        y: 49
+        width: 12
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9be50c4d762a3bc0800000000000000
+      internalID: -3802684615772738660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Infernal_strip_30
+      rect:
+        serializedVersion: 2
+        x: 2451
+        y: 49
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ceb22a58787529410800000000000000
+      internalID: 1482343466932513772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Infernal_strip_31
+      rect:
+        serializedVersion: 2
+        x: 2581
+        y: 42
+        width: 23
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4781077db89b5c9e0800000000000000
+      internalID: -1601670082194302860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Infernal_strip_32
+      rect:
+        serializedVersion: 2
+        x: 2202
+        y: 33
+        width: 56
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8927010fc3116990800000000000000
+      internalID: -7394607333369239157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Infernal_strip_33
+      rect:
+        serializedVersion: 2
+        x: 2336
+        y: 33
+        width: 50
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7e807ff729cceb20800000000000000
+      internalID: 3165125811761090175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Infernal_strip_34
+      rect:
+        serializedVersion: 2
+        x: 2464
+        y: 33
+        width: 43
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e21f25231328ef30800000000000000
+      internalID: 4604969184121524967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Infernal_strip_35
+      rect:
+        serializedVersion: 2
+        x: 2617
+        y: 32
+        width: 25
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5202e1b3aeb0b3930800000000000000
+      internalID: 4123902984429903909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Arcane_Nova_Infernal_strip_0: 2277678199842225389
+      Arcane_Nova_Infernal_strip_1: 4572716598561970925
+      Arcane_Nova_Infernal_strip_10: -2605463729205411052
+      Arcane_Nova_Infernal_strip_11: 3524555523473001241
+      Arcane_Nova_Infernal_strip_12: 5025560092908452989
+      Arcane_Nova_Infernal_strip_13: 2187951048783337
+      Arcane_Nova_Infernal_strip_14: -1699436087876488648
+      Arcane_Nova_Infernal_strip_15: 7711259117025580372
+      Arcane_Nova_Infernal_strip_16: -3409968273970576825
+      Arcane_Nova_Infernal_strip_17: -4067638078173253197
+      Arcane_Nova_Infernal_strip_18: 7251779492916437538
+      Arcane_Nova_Infernal_strip_19: 1786954196330842236
+      Arcane_Nova_Infernal_strip_2: 2822434937328025786
+      Arcane_Nova_Infernal_strip_20: -3302751371831688655
+      Arcane_Nova_Infernal_strip_21: -3441652000969059717
+      Arcane_Nova_Infernal_strip_22: 7033476774622978997
+      Arcane_Nova_Infernal_strip_23: -1085233878412033466
+      Arcane_Nova_Infernal_strip_24: -1519161073517054538
+      Arcane_Nova_Infernal_strip_25: 4759239030587035853
+      Arcane_Nova_Infernal_strip_26: 4637323453920766019
+      Arcane_Nova_Infernal_strip_27: 8346677534588668224
+      Arcane_Nova_Infernal_strip_28: 4352582380477190016
+      Arcane_Nova_Infernal_strip_29: -3802684615772738660
+      Arcane_Nova_Infernal_strip_3: -1247020221786080249
+      Arcane_Nova_Infernal_strip_30: 1482343466932513772
+      Arcane_Nova_Infernal_strip_31: -1601670082194302860
+      Arcane_Nova_Infernal_strip_32: -7394607333369239157
+      Arcane_Nova_Infernal_strip_33: 3165125811761090175
+      Arcane_Nova_Infernal_strip_34: 4604969184121524967
+      Arcane_Nova_Infernal_strip_35: 4123902984429903909
+      Arcane_Nova_Infernal_strip_4: 6900347816355330641
+      Arcane_Nova_Infernal_strip_5: -2448377924622822885
+      Arcane_Nova_Infernal_strip_6: -4340155710370326635
+      Arcane_Nova_Infernal_strip_7: 5061921605670095968
+      Arcane_Nova_Infernal_strip_8: -8121344881294287131
+      Arcane_Nova_Infernal_strip_9: -5535173846215356793
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,2405 @@
+fileFormatVersion: 2
+guid: 809e814a0cc597047b9727dfb066b7ed
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4092524742671082726
+    second: shockwave_toxic_0
+  - first:
+      213: -9183505554140117220
+    second: shockwave_toxic_1
+  - first:
+      213: -7118194296125388451
+    second: shockwave_toxic_2
+  - first:
+      213: 7459938254426910158
+    second: shockwave_toxic_3
+  - first:
+      213: 4769777825430876994
+    second: shockwave_toxic_4
+  - first:
+      213: 3685786733323857375
+    second: shockwave_toxic_5
+  - first:
+      213: 2835098512458293102
+    second: shockwave_toxic_6
+  - first:
+      213: 2626588481285188582
+    second: shockwave_toxic_7
+  - first:
+      213: -7038305058532091055
+    second: shockwave_toxic_8
+  - first:
+      213: 1356326983344233818
+    second: shockwave_toxic_9
+  - first:
+      213: 2292105466656523003
+    second: shockwave_toxic_10
+  - first:
+      213: -8115682264938495985
+    second: shockwave_toxic_11
+  - first:
+      213: -8925024025603697173
+    second: shockwave_toxic_12
+  - first:
+      213: 483019121370125498
+    second: shockwave_toxic_13
+  - first:
+      213: -1051405823148392708
+    second: shockwave_toxic_14
+  - first:
+      213: 631540401478363897
+    second: shockwave_toxic_15
+  - first:
+      213: 2316926894989129305
+    second: shockwave_toxic_16
+  - first:
+      213: 3603320816193780387
+    second: shockwave_toxic_17
+  - first:
+      213: 1418409458016506761
+    second: shockwave_toxic_18
+  - first:
+      213: -5310999978344365157
+    second: shockwave_toxic_19
+  - first:
+      213: 399621354328910054
+    second: shockwave_toxic_20
+  - first:
+      213: -1373188858472162458
+    second: shockwave_toxic_21
+  - first:
+      213: 3036398895598965309
+    second: shockwave_toxic_22
+  - first:
+      213: -564518973280511026
+    second: shockwave_toxic_23
+  - first:
+      213: -8940152323086434505
+    second: shockwave_toxic_24
+  - first:
+      213: 7067595509804956488
+    second: shockwave_toxic_25
+  - first:
+      213: 8324990160263171427
+    second: shockwave_toxic_26
+  - first:
+      213: -8710697576929921958
+    second: shockwave_toxic_27
+  - first:
+      213: 9084414012715379185
+    second: shockwave_toxic_28
+  - first:
+      213: -7620654767593437615
+    second: shockwave_toxic_29
+  - first:
+      213: 2634600389442678424
+    second: shockwave_toxic_30
+  - first:
+      213: 4104923957089363660
+    second: shockwave_toxic_31
+  - first:
+      213: 5496568503513729329
+    second: shockwave_toxic_32
+  - first:
+      213: 6908672732643230931
+    second: shockwave_toxic_33
+  - first:
+      213: 8184115683804864160
+    second: shockwave_toxic_34
+  - first:
+      213: 8659541308115013619
+    second: shockwave_toxic_35
+  - first:
+      213: -5137217889771757736
+    second: shockwave_toxic_36
+  - first:
+      213: -48600889149395128
+    second: shockwave_toxic_37
+  - first:
+      213: 8050856351219194582
+    second: shockwave_toxic_38
+  - first:
+      213: 9209489699893404426
+    second: shockwave_toxic_39
+  - first:
+      213: 3460407243981533384
+    second: shockwave_toxic_40
+  - first:
+      213: -2964962314150579056
+    second: shockwave_toxic_41
+  - first:
+      213: 6642665292065266896
+    second: shockwave_toxic_42
+  - first:
+      213: -6208873214794602559
+    second: shockwave_toxic_43
+  - first:
+      213: 1694879634323167232
+    second: shockwave_toxic_44
+  - first:
+      213: -7247584694476252416
+    second: shockwave_toxic_45
+  - first:
+      213: 3959299451418562438
+    second: shockwave_toxic_46
+  - first:
+      213: -2482353209651340361
+    second: shockwave_toxic_47
+  - first:
+      213: -2396711783532773480
+    second: shockwave_toxic_48
+  - first:
+      213: 5009780074446507610
+    second: shockwave_toxic_49
+  - first:
+      213: 6986279875700125184
+    second: shockwave_toxic_50
+  - first:
+      213: 3187124551270335396
+    second: shockwave_toxic_51
+  - first:
+      213: -6197314980401635247
+    second: shockwave_toxic_52
+  - first:
+      213: -5832088975649629017
+    second: shockwave_toxic_53
+  - first:
+      213: 1756290339998713556
+    second: shockwave_toxic_54
+  - first:
+      213: -490267458128279286
+    second: shockwave_toxic_55
+  - first:
+      213: 3087602848786778312
+    second: shockwave_toxic_56
+  - first:
+      213: 4971179784535004977
+    second: shockwave_toxic_57
+  - first:
+      213: -4058044508987639420
+    second: shockwave_toxic_58
+  - first:
+      213: 405071477649347572
+    second: shockwave_toxic_59
+  - first:
+      213: -1493113433419271972
+    second: shockwave_toxic_60
+  - first:
+      213: 3294091384824866533
+    second: shockwave_toxic_61
+  - first:
+      213: -1523063255820386694
+    second: shockwave_toxic_62
+  - first:
+      213: 6968620884178655327
+    second: shockwave_toxic_63
+  - first:
+      213: -6467778552692059319
+    second: shockwave_toxic_64
+  - first:
+      213: -6460070633045160731
+    second: shockwave_toxic_65
+  - first:
+      213: -64264195637002996
+    second: shockwave_toxic_66
+  - first:
+      213: -5840218188589632033
+    second: shockwave_toxic_67
+  - first:
+      213: -6351391104342368530
+    second: shockwave_toxic_68
+  - first:
+      213: 4309912496930525830
+    second: shockwave_toxic_69
+  - first:
+      213: 8805291372129172878
+    second: shockwave_toxic_70
+  - first:
+      213: -616271057500770842
+    second: shockwave_toxic_71
+  - first:
+      213: 5224007184778424174
+    second: shockwave_toxic_72
+  - first:
+      213: 5973072582430764012
+    second: shockwave_toxic_73
+  - first:
+      213: -3276408671616420593
+    second: shockwave_toxic_74
+  - first:
+      213: -5655033477279006684
+    second: shockwave_toxic_75
+  - first:
+      213: 210099800062176567
+    second: shockwave_toxic_76
+  - first:
+      213: -9146281386853164975
+    second: shockwave_toxic_77
+  - first:
+      213: -5535709854903213670
+    second: shockwave_toxic_78
+  - first:
+      213: 6227300879791473101
+    second: shockwave_toxic_79
+  - first:
+      213: 7465114768923297850
+    second: shockwave_toxic_80
+  - first:
+      213: -9211307653400537922
+    second: shockwave_toxic_81
+  - first:
+      213: -3603494751333489875
+    second: shockwave_toxic_82
+  - first:
+      213: -1051116464045758137
+    second: shockwave_toxic_83
+  - first:
+      213: -5895403442884071302
+    second: shockwave_toxic_84
+  - first:
+      213: 5227760889334627850
+    second: shockwave_toxic_85
+  - first:
+      213: 5619627947441095655
+    second: shockwave_toxic_86
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: shockwave_toxic_0
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 1336
+        width: 100
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e4286102919bc830800000000000000
+      internalID: 4092524742671082726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_toxic_1
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 1345
+        width: 84
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c17c6a4da52ad8080800000000000000
+      internalID: -9183505554140117220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_toxic_2
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 1353
+        width: 86
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d590c316008173d90800000000000000
+      internalID: -7118194296125388451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_toxic_3
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 1358
+        width: 103
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecda6756156078760800000000000000
+      internalID: 7459938254426910158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_toxic_4
+      rect:
+        serializedVersion: 2
+        x: 1096
+        y: 1356
+        width: 119
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 243b75e29a7a13240800000000000000
+      internalID: 4769777825430876994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_toxic_5
+      rect:
+        serializedVersion: 2
+        x: 1346
+        y: 1351
+        width: 133
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fddad9d718b862330800000000000000
+      internalID: 3685786733323857375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_toxic_6
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 1091
+        width: 147
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6f905a731b485720800000000000000
+      internalID: 2835098512458293102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_toxic_7
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 1088
+        width: 159
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ebe226be44837420800000000000000
+      internalID: 2626588481285188582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_toxic_8
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 1086
+        width: 170
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15b1c5df6dae25e90800000000000000
+      internalID: -7038305058532091055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_toxic_9
+      rect:
+        serializedVersion: 2
+        x: 813
+        y: 1084
+        width: 179
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5d92898434a2d210800000000000000
+      internalID: 1356326983344233818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_toxic_10
+      rect:
+        serializedVersion: 2
+        x: 1065
+        y: 1083
+        width: 187
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf20bcf17c13fcf10800000000000000
+      internalID: 2292105466656523003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_toxic_11
+      rect:
+        serializedVersion: 2
+        x: 1317
+        y: 1083
+        width: 194
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0047609afd4f5f80800000000000000
+      internalID: -8115682264938495985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_toxic_12
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 826
+        width: 200
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be5901e7fe1f32480800000000000000
+      internalID: -8925024025603697173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_toxic_13
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 826
+        width: 205
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab4dcfce45704b600800000000000000
+      internalID: 483019121370125498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_toxic_14
+      rect:
+        serializedVersion: 2
+        x: 542
+        y: 825
+        width: 210
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfe767479f7a861f0800000000000000
+      internalID: -1051405823148392708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_toxic_15
+      rect:
+        serializedVersion: 2
+        x: 795
+        y: 825
+        width: 215
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9faec6b26aea3c800800000000000000
+      internalID: 631540401478363897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_toxic_16
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 825
+        width: 218
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95630624cb0672020800000000000000
+      internalID: 2316926894989129305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_toxic_17
+      rect:
+        serializedVersion: 2
+        x: 1304
+        y: 825
+        width: 221
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3aa300de031910230800000000000000
+      internalID: 3603320816193780387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_toxic_18
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 569
+        width: 223
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 983d02313e33fa310800000000000000
+      internalID: 1418409458016506761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_toxic_19
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 570
+        width: 225
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b934da898a98b46b0800000000000000
+      internalID: -5310999978344365157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_toxic_20
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 571
+        width: 225
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e86f65218dbb8500800000000000000
+      internalID: 399621354328910054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_toxic_21
+      rect:
+        serializedVersion: 2
+        x: 789
+        y: 572
+        width: 227
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66b1e39320471fce0800000000000000
+      internalID: -1373188858472162458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_toxic_22
+      rect:
+        serializedVersion: 2
+        x: 1045
+        y: 573
+        width: 227
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d32909045b4732a20800000000000000
+      internalID: 3036398895598965309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_toxic_23
+      rect:
+        serializedVersion: 2
+        x: 1301
+        y: 574
+        width: 226
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecb95a81cfc6a28f0800000000000000
+      internalID: -564518973280511026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_toxic_24
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 318
+        width: 226
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73fbc8044d23ee380800000000000000
+      internalID: -8940152323086434505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_toxic_25
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 318
+        width: 226
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84bf112aba4251260800000000000000
+      internalID: 7067595509804956488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_toxic_26
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 318
+        width: 224
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36dcb1d617e488370800000000000000
+      internalID: 8324990160263171427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_toxic_27
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 384
+        width: 57
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a547c3d74b26d1780800000000000000
+      internalID: -8710697576929921958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_toxic_28
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 319
+        width: 223
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f92b7cc962521e70800000000000000
+      internalID: 9084414012715379185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_toxic_29
+      rect:
+        serializedVersion: 2
+        x: 827
+        y: 385
+        width: 55
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 156c4b56ddefd3690800000000000000
+      internalID: -7620654767593437615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_toxic_30
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 375
+        width: 25
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89e26d1781bff8420800000000000000
+      internalID: 2634600389442678424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_toxic_31
+      rect:
+        serializedVersion: 2
+        x: 1083
+        y: 386
+        width: 55
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc66d44179e97f830800000000000000
+      internalID: 4104923957089363660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_toxic_32
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 393
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 139498f8eebb74c40800000000000000
+      internalID: 5496568503513729329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_toxic_33
+      rect:
+        serializedVersion: 2
+        x: 1188
+        y: 344
+        width: 81
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d480a22f3980ef50800000000000000
+      internalID: 6908672732643230931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_toxic_34
+      rect:
+        serializedVersion: 2
+        x: 1313
+        y: 375
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ae54e56ad1d39170800000000000000
+      internalID: 8184115683804864160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_toxic_35
+      rect:
+        serializedVersion: 2
+        x: 1340
+        y: 386
+        width: 54
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ff440480fedc2870800000000000000
+      internalID: 8659541308115013619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_toxic_36
+      rect:
+        serializedVersion: 2
+        x: 1413
+        y: 393
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85f5f522c8fe4b8b0800000000000000
+      internalID: -5137217889771757736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_toxic_37
+      rect:
+        serializedVersion: 2
+        x: 1444
+        y: 344
+        width: 80
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84f6b72bfb5535ff0800000000000000
+      internalID: -48600889149395128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_toxic_38
+      rect:
+        serializedVersion: 2
+        x: 1046
+        y: 333
+        width: 40
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6da1e1832336abf60800000000000000
+      internalID: 8050856351219194582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_toxic_39
+      rect:
+        serializedVersion: 2
+        x: 1143
+        y: 324
+        width: 76
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a03e3cc861eaecf70800000000000000
+      internalID: 9209489699893404426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_toxic_40
+      rect:
+        serializedVersion: 2
+        x: 1303
+        y: 345
+        width: 26
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c035bbed06d50030800000000000000
+      internalID: 3460407243981533384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_toxic_41
+      rect:
+        serializedVersion: 2
+        x: 1324
+        y: 334
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09472acfb765ad6d0800000000000000
+      internalID: -2964962314150579056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_toxic_42
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 329
+        width: 30
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dcdd5783ec7f2c50800000000000000
+      internalID: 6642665292065266896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_toxic_43
+      rect:
+        serializedVersion: 2
+        x: 1433
+        y: 325
+        width: 41
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c7eab805b6a5d9a0800000000000000
+      internalID: -6208873214794602559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_toxic_44
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 120
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00850ec2c0c658710800000000000000
+      internalID: 1694879634323167232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_toxic_45
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 131
+        width: 53
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00b5f26ae186b6b90800000000000000
+      internalID: -7247584694476252416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_toxic_46
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 138
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68fc331bfd142f630800000000000000
+      internalID: 3959299451418562438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_toxic_47
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 129
+        width: 29
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bb5eab68e8ec8dd0800000000000000
+      internalID: -2482353209651340361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_toxic_48
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 89
+        width: 47
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89f3989c45b2dbed0800000000000000
+      internalID: -2396711783532773480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_toxic_49
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 131
+        width: 52
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5ec63c4f60568540800000000000000
+      internalID: 5009780074446507610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_toxic_50
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 138
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00ee094388044f060800000000000000
+      internalID: 6986279875700125184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_toxic_51
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 130
+        width: 27
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a3056da4e0fa3c20800000000000000
+      internalID: 3187124551270335396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_toxic_52
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 89
+        width: 45
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15024ff2cd6bef9a0800000000000000
+      internalID: -6197314980401635247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_toxic_53
+      rect:
+        serializedVersion: 2
+        x: 581
+        y: 132
+        width: 43
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ac9ee3f9f1401fa0800000000000000
+      internalID: -5832088975649629017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_toxic_54
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 139
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d6c21e42c89f5810800000000000000
+      internalID: 1756290339998713556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_toxic_55
+      rect:
+        serializedVersion: 2
+        x: 678
+        y: 131
+        width: 25
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a09845928583239f0800000000000000
+      internalID: -490267458128279286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_toxic_56
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 90
+        width: 43
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c88b61ae6e59da20800000000000000
+      internalID: 3087602848786778312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_toxic_57
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 133
+        width: 31
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 137dfc3fcad2df440800000000000000
+      internalID: 4971179784535004977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_toxic_58
+      rect:
+        serializedVersion: 2
+        x: 903
+        y: 139
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 489311ff40eeea7c0800000000000000
+      internalID: -4058044508987639420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_toxic_59
+      rect:
+        serializedVersion: 2
+        x: 935
+        y: 132
+        width: 23
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f39eeddc5a1f9500800000000000000
+      internalID: 405071477649347572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_toxic_60
+      rect:
+        serializedVersion: 2
+        x: 968
+        y: 103
+        width: 40
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd03eaf3e35674be0800000000000000
+      internalID: -1493113433419271972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_toxic_61
+      rect:
+        serializedVersion: 2
+        x: 1113
+        y: 142
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e6292269a6f6bd20800000000000000
+      internalID: 3294091384824866533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_toxic_62
+      rect:
+        serializedVersion: 2
+        x: 1202
+        y: 134
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7e3062d90efcdae0800000000000000
+      internalID: -1523063255820386694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_toxic_63
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 121
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5856d7d5c385b060800000000000000
+      internalID: 6968620884178655327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_toxic_64
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 121
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94356e09ca5dd36a0800000000000000
+      internalID: -6467778552692059319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_toxic_65
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 123
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ec09657cf73956a0800000000000000
+      internalID: -6460070633045160731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_toxic_66
+      rect:
+        serializedVersion: 2
+        x: 1225
+        y: 104
+        width: 38
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0db747fd00bb1ff0800000000000000
+      internalID: -64264195637002996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_toxic_67
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 89
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd5f652108063fea0800000000000000
+      internalID: -5840218188589632033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_toxic_68
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 79
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eeed81411735bd7a0800000000000000
+      internalID: -6351391104342368530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_toxic_69
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 74
+        width: 26
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6829f80c492efcb30800000000000000
+      internalID: 4309912496930525830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_toxic_70
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 70
+        width: 38
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8d329bb9dda23a70800000000000000
+      internalID: 8805291372129172878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_toxic_71
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 90
+        width: 24
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6edef440db09277f0800000000000000
+      internalID: -616271057500770842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_toxic_72
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 79
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6f6ec84bd66f7840800000000000000
+      internalID: 5224007184778424174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_toxic_73
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 76
+        width: 23
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ceb2965fddd94e250800000000000000
+      internalID: 5973072582430764012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_toxic_74
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 71
+        width: 37
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f053b4d1cabd782d0800000000000000
+      internalID: -3276408671616420593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_toxic_75
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 90
+        width: 23
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 420c7d993094581b0800000000000000
+      internalID: -5655033477279006684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_toxic_76
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 80
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73d261ea7ac6ae200800000000000000
+      internalID: 210099800062176567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_toxic_77
+      rect:
+        serializedVersion: 2
+        x: 637
+        y: 77
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15899d8a981e11180800000000000000
+      internalID: -9146281386853164975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_toxic_78
+      rect:
+        serializedVersion: 2
+        x: 793
+        y: 91
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a916dd667353d23b0800000000000000
+      internalID: -5535709854903213670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_toxic_79
+      rect:
+        serializedVersion: 2
+        x: 815
+        y: 81
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc1c2711821db6650800000000000000
+      internalID: 6227300879791473101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_toxic_80
+      rect:
+        serializedVersion: 2
+        x: 894
+        y: 79
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a380239945a699760800000000000000
+      internalID: 7465114768923297850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_toxic_81
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 80
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb4593a2e7cda2080800000000000000
+      internalID: -9211307653400537922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_toxic_82
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 73
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2368c4ad90ddfdc0800000000000000
+      internalID: -3603494751333489875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_toxic_83
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 75
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 749ecfe152fa961f0800000000000000
+      internalID: -1051116464045758137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_toxic_84
+      rect:
+        serializedVersion: 2
+        x: 927
+        y: 74
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a70b74bcdc15f2ea0800000000000000
+      internalID: -5895403442884071302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_toxic_85
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 75
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0e787bb4dcbc8840800000000000000
+      internalID: 5227760889334627850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_toxic_86
+      rect:
+        serializedVersion: 2
+        x: 1184
+        y: 76
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e3851918ddecfd40800000000000000
+      internalID: 5619627947441095655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      shockwave_toxic_0: 4092524742671082726
+      shockwave_toxic_1: -9183505554140117220
+      shockwave_toxic_10: 2292105466656523003
+      shockwave_toxic_11: -8115682264938495985
+      shockwave_toxic_12: -8925024025603697173
+      shockwave_toxic_13: 483019121370125498
+      shockwave_toxic_14: -1051405823148392708
+      shockwave_toxic_15: 631540401478363897
+      shockwave_toxic_16: 2316926894989129305
+      shockwave_toxic_17: 3603320816193780387
+      shockwave_toxic_18: 1418409458016506761
+      shockwave_toxic_19: -5310999978344365157
+      shockwave_toxic_2: -7118194296125388451
+      shockwave_toxic_20: 399621354328910054
+      shockwave_toxic_21: -1373188858472162458
+      shockwave_toxic_22: 3036398895598965309
+      shockwave_toxic_23: -564518973280511026
+      shockwave_toxic_24: -8940152323086434505
+      shockwave_toxic_25: 7067595509804956488
+      shockwave_toxic_26: 8324990160263171427
+      shockwave_toxic_27: -8710697576929921958
+      shockwave_toxic_28: 9084414012715379185
+      shockwave_toxic_29: -7620654767593437615
+      shockwave_toxic_3: 7459938254426910158
+      shockwave_toxic_30: 2634600389442678424
+      shockwave_toxic_31: 4104923957089363660
+      shockwave_toxic_32: 5496568503513729329
+      shockwave_toxic_33: 6908672732643230931
+      shockwave_toxic_34: 8184115683804864160
+      shockwave_toxic_35: 8659541308115013619
+      shockwave_toxic_36: -5137217889771757736
+      shockwave_toxic_37: -48600889149395128
+      shockwave_toxic_38: 8050856351219194582
+      shockwave_toxic_39: 9209489699893404426
+      shockwave_toxic_4: 4769777825430876994
+      shockwave_toxic_40: 3460407243981533384
+      shockwave_toxic_41: -2964962314150579056
+      shockwave_toxic_42: 6642665292065266896
+      shockwave_toxic_43: -6208873214794602559
+      shockwave_toxic_44: 1694879634323167232
+      shockwave_toxic_45: -7247584694476252416
+      shockwave_toxic_46: 3959299451418562438
+      shockwave_toxic_47: -2482353209651340361
+      shockwave_toxic_48: -2396711783532773480
+      shockwave_toxic_49: 5009780074446507610
+      shockwave_toxic_5: 3685786733323857375
+      shockwave_toxic_50: 6986279875700125184
+      shockwave_toxic_51: 3187124551270335396
+      shockwave_toxic_52: -6197314980401635247
+      shockwave_toxic_53: -5832088975649629017
+      shockwave_toxic_54: 1756290339998713556
+      shockwave_toxic_55: -490267458128279286
+      shockwave_toxic_56: 3087602848786778312
+      shockwave_toxic_57: 4971179784535004977
+      shockwave_toxic_58: -4058044508987639420
+      shockwave_toxic_59: 405071477649347572
+      shockwave_toxic_6: 2835098512458293102
+      shockwave_toxic_60: -1493113433419271972
+      shockwave_toxic_61: 3294091384824866533
+      shockwave_toxic_62: -1523063255820386694
+      shockwave_toxic_63: 6968620884178655327
+      shockwave_toxic_64: -6467778552692059319
+      shockwave_toxic_65: -6460070633045160731
+      shockwave_toxic_66: -64264195637002996
+      shockwave_toxic_67: -5840218188589632033
+      shockwave_toxic_68: -6351391104342368530
+      shockwave_toxic_69: 4309912496930525830
+      shockwave_toxic_7: 2626588481285188582
+      shockwave_toxic_70: 8805291372129172878
+      shockwave_toxic_71: -616271057500770842
+      shockwave_toxic_72: 5224007184778424174
+      shockwave_toxic_73: 5973072582430764012
+      shockwave_toxic_74: -3276408671616420593
+      shockwave_toxic_75: -5655033477279006684
+      shockwave_toxic_76: 210099800062176567
+      shockwave_toxic_77: -9146281386853164975
+      shockwave_toxic_78: -5535709854903213670
+      shockwave_toxic_79: 6227300879791473101
+      shockwave_toxic_8: -7038305058532091055
+      shockwave_toxic_80: 7465114768923297850
+      shockwave_toxic_81: -9211307653400537922
+      shockwave_toxic_82: -3603494751333489875
+      shockwave_toxic_83: -1051116464045758137
+      shockwave_toxic_84: -5895403442884071302
+      shockwave_toxic_85: 5227760889334627850
+      shockwave_toxic_86: 5619627947441095655
+      shockwave_toxic_9: 1356326983344233818
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

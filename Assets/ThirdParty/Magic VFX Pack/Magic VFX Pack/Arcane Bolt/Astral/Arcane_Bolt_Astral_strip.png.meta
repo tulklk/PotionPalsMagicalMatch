@@ -1,0 +1,767 @@
+fileFormatVersion: 2
+guid: 6ff03e02af081a64c8ac20d0a8d19b44
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2692603606857238223
+    second: Arcane_Bolt_Astral_strip_0
+  - first:
+      213: 237819145298783615
+    second: Arcane_Bolt_Astral_strip_1
+  - first:
+      213: -4889624843413660348
+    second: Arcane_Bolt_Astral_strip_2
+  - first:
+      213: -1946929931271611727
+    second: Arcane_Bolt_Astral_strip_3
+  - first:
+      213: 1512473733458530947
+    second: Arcane_Bolt_Astral_strip_4
+  - first:
+      213: -2160803205657470782
+    second: Arcane_Bolt_Astral_strip_5
+  - first:
+      213: 5748087704182082986
+    second: Arcane_Bolt_Astral_strip_6
+  - first:
+      213: -4581606235707096849
+    second: Arcane_Bolt_Astral_strip_7
+  - first:
+      213: 178530911107758778
+    second: Arcane_Bolt_Astral_strip_8
+  - first:
+      213: 2778795122162690389
+    second: Arcane_Bolt_Astral_strip_9
+  - first:
+      213: -8218524550270853365
+    second: Arcane_Bolt_Astral_strip_10
+  - first:
+      213: -6409622295484447836
+    second: Arcane_Bolt_Astral_strip_11
+  - first:
+      213: -3993046617293453885
+    second: Arcane_Bolt_Astral_strip_12
+  - first:
+      213: 7701789636579724583
+    second: Arcane_Bolt_Astral_strip_13
+  - first:
+      213: -3288957121299535761
+    second: Arcane_Bolt_Astral_strip_14
+  - first:
+      213: 4615073697301186618
+    second: Arcane_Bolt_Astral_strip_15
+  - first:
+      213: 6503759734304262649
+    second: Arcane_Bolt_Astral_strip_16
+  - first:
+      213: 5199424931710399560
+    second: Arcane_Bolt_Astral_strip_17
+  - first:
+      213: -4624546149821295626
+    second: Arcane_Bolt_Astral_strip_18
+  - first:
+      213: -364980857461443380
+    second: Arcane_Bolt_Astral_strip_19
+  - first:
+      213: -635430863438217818
+    second: Arcane_Bolt_Astral_strip_20
+  - first:
+      213: -8741001940896984970
+    second: Arcane_Bolt_Astral_strip_21
+  - first:
+      213: -4272104461089973906
+    second: Arcane_Bolt_Astral_strip_22
+  - first:
+      213: 4987130991695826734
+    second: Arcane_Bolt_Astral_strip_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Arcane_Bolt_Astral_strip_0
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 42
+        width: 94
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc649a3e6bc0e5520800000000000000
+      internalID: 2692603606857238223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Bolt_Astral_strip_1
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 42
+        width: 94
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7d225ca047ec4300800000000000000
+      internalID: 237819145298783615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Bolt_Astral_strip_2
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 42
+        width: 94
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44d576b7c10942cb0800000000000000
+      internalID: -4889624843413660348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Bolt_Astral_strip_3
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 43
+        width: 94
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1badaf3fa8d1bf4e0800000000000000
+      internalID: -1946929931271611727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Bolt_Astral_strip_4
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 43
+        width: 94
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38297eed8d26df410800000000000000
+      internalID: 1512473733458530947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Bolt_Astral_strip_5
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 43
+        width: 94
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c8d241dee84302e0800000000000000
+      internalID: -2160803205657470782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Bolt_Astral_strip_6
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 42
+        width: 94
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aad4091ff4f45cf40800000000000000
+      internalID: 5748087704182082986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Bolt_Astral_strip_7
+      rect:
+        serializedVersion: 2
+        x: 915
+        y: 43
+        width: 94
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe0c6fb276dda60c0800000000000000
+      internalID: -4581606235707096849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Bolt_Astral_strip_8
+      rect:
+        serializedVersion: 2
+        x: 1043
+        y: 43
+        width: 94
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aba3102fae44a7200800000000000000
+      internalID: 178530911107758778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Bolt_Astral_strip_9
+      rect:
+        serializedVersion: 2
+        x: 1171
+        y: 42
+        width: 94
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5596810e073409620800000000000000
+      internalID: 2778795122162690389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Bolt_Astral_strip_10
+      rect:
+        serializedVersion: 2
+        x: 1299
+        y: 42
+        width: 94
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0f5743177fe1fd80800000000000000
+      internalID: -8218524550270853365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Bolt_Astral_strip_11
+      rect:
+        serializedVersion: 2
+        x: 1427
+        y: 42
+        width: 94
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a3c93d5b727c07a0800000000000000
+      internalID: -6409622295484447836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Bolt_Astral_strip_12
+      rect:
+        serializedVersion: 2
+        x: 1555
+        y: 43
+        width: 94
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c506a4f149d598c0800000000000000
+      internalID: -3993046617293453885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Bolt_Astral_strip_13
+      rect:
+        serializedVersion: 2
+        x: 1683
+        y: 43
+        width: 94
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72d8e1f5ed042ea60800000000000000
+      internalID: 7701789636579724583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Bolt_Astral_strip_14
+      rect:
+        serializedVersion: 2
+        x: 1811
+        y: 43
+        width: 94
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f68237f7ce64b52d0800000000000000
+      internalID: -3288957121299535761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Bolt_Astral_strip_15
+      rect:
+        serializedVersion: 2
+        x: 1939
+        y: 43
+        width: 94
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a38c2e373190c0040800000000000000
+      internalID: 4615073697301186618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Bolt_Astral_strip_16
+      rect:
+        serializedVersion: 2
+        x: 2067
+        y: 42
+        width: 94
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f9c1bb150ff14a50800000000000000
+      internalID: 6503759734304262649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Bolt_Astral_strip_17
+      rect:
+        serializedVersion: 2
+        x: 2195
+        y: 43
+        width: 94
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84478ea7d61182840800000000000000
+      internalID: 5199424931710399560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Bolt_Astral_strip_18
+      rect:
+        serializedVersion: 2
+        x: 2323
+        y: 42
+        width: 94
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f3508457cf42dfb0800000000000000
+      internalID: -4624546149821295626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Bolt_Astral_strip_19
+      rect:
+        serializedVersion: 2
+        x: 2451
+        y: 42
+        width: 94
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc4713908d35feaf0800000000000000
+      internalID: -364980857461443380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Bolt_Astral_strip_20
+      rect:
+        serializedVersion: 2
+        x: 2579
+        y: 42
+        width: 94
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6adf1711ffe7e27f0800000000000000
+      internalID: -635430863438217818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Bolt_Astral_strip_21
+      rect:
+        serializedVersion: 2
+        x: 2707
+        y: 44
+        width: 94
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 670d5dbeb09b1b680800000000000000
+      internalID: -8741001940896984970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Bolt_Astral_strip_22
+      rect:
+        serializedVersion: 2
+        x: 2835
+        y: 45
+        width: 94
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e69de5190af66b4c0800000000000000
+      internalID: -4272104461089973906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Bolt_Astral_strip_23
+      rect:
+        serializedVersion: 2
+        x: 2963
+        y: 43
+        width: 94
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2f0f58c639d53540800000000000000
+      internalID: 4987130991695826734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Arcane_Bolt_Astral_strip_0: 2692603606857238223
+      Arcane_Bolt_Astral_strip_1: 237819145298783615
+      Arcane_Bolt_Astral_strip_10: -8218524550270853365
+      Arcane_Bolt_Astral_strip_11: -6409622295484447836
+      Arcane_Bolt_Astral_strip_12: -3993046617293453885
+      Arcane_Bolt_Astral_strip_13: 7701789636579724583
+      Arcane_Bolt_Astral_strip_14: -3288957121299535761
+      Arcane_Bolt_Astral_strip_15: 4615073697301186618
+      Arcane_Bolt_Astral_strip_16: 6503759734304262649
+      Arcane_Bolt_Astral_strip_17: 5199424931710399560
+      Arcane_Bolt_Astral_strip_18: -4624546149821295626
+      Arcane_Bolt_Astral_strip_19: -364980857461443380
+      Arcane_Bolt_Astral_strip_2: -4889624843413660348
+      Arcane_Bolt_Astral_strip_20: -635430863438217818
+      Arcane_Bolt_Astral_strip_21: -8741001940896984970
+      Arcane_Bolt_Astral_strip_22: -4272104461089973906
+      Arcane_Bolt_Astral_strip_23: 4987130991695826734
+      Arcane_Bolt_Astral_strip_3: -1946929931271611727
+      Arcane_Bolt_Astral_strip_4: 1512473733458530947
+      Arcane_Bolt_Astral_strip_5: -2160803205657470782
+      Arcane_Bolt_Astral_strip_6: 5748087704182082986
+      Arcane_Bolt_Astral_strip_7: -4581606235707096849
+      Arcane_Bolt_Astral_strip_8: 178530911107758778
+      Arcane_Bolt_Astral_strip_9: 2778795122162690389
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

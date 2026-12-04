@@ -1,0 +1,44 @@
+[
+ {
+  "name": "Explosion_Fire",
+  "effect": "Explosion",
+  "frames": 14,
+  "fps": 15,
+  "size": 128
+ },
+ {
+  "name": "Smoke_Grey",
+  "effect": "Smoke",
+  "frames": 12,
+  "fps": 15,
+  "size": 128
+ },
+ {
+  "name": "Sparkle_Gold",
+  "effect": "Sparkle",
+  "frames": 12,
+  "fps": 15,
+  "size": 128
+ },
+ {
+  "name": "HitSpark_White",
+  "effect": "HitSpark",
+  "frames": 8,
+  "fps": 15,
+  "size": 128
+ },
+ {
+  "name": "Heal_Green",
+  "effect": "Heal",
+  "frames": 16,
+  "fps": 15,
+  "size": 128
+ },
+ {
+  "name": "Slash_White",
+  "effect": "Slash",
+  "frames": 8,
+  "fps": 15,
+  "size": 128
+ }
+]

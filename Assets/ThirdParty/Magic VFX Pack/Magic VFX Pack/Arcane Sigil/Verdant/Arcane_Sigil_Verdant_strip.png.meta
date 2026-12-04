@@ -1,0 +1,845 @@
+fileFormatVersion: 2
+guid: ae084400200113b4cb03903dd6a5cd5a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 41324021100465091
+    second: Arcane_Sigil_Verdant_strip_0
+  - first:
+      213: 2573643120992667267
+    second: Arcane_Sigil_Verdant_strip_1
+  - first:
+      213: -3772373864950278833
+    second: Arcane_Sigil_Verdant_strip_2
+  - first:
+      213: -4839325636787813635
+    second: Arcane_Sigil_Verdant_strip_3
+  - first:
+      213: -5131787401832118730
+    second: Arcane_Sigil_Verdant_strip_4
+  - first:
+      213: 2001217265431011677
+    second: Arcane_Sigil_Verdant_strip_5
+  - first:
+      213: -4489594539993828191
+    second: Arcane_Sigil_Verdant_strip_6
+  - first:
+      213: -5283935434511034636
+    second: Arcane_Sigil_Verdant_strip_7
+  - first:
+      213: 1229353058425101070
+    second: Arcane_Sigil_Verdant_strip_8
+  - first:
+      213: 3002601275231694785
+    second: Arcane_Sigil_Verdant_strip_9
+  - first:
+      213: -1804952055454225837
+    second: Arcane_Sigil_Verdant_strip_10
+  - first:
+      213: 4249655834075554902
+    second: Arcane_Sigil_Verdant_strip_11
+  - first:
+      213: 7155795828134717294
+    second: Arcane_Sigil_Verdant_strip_12
+  - first:
+      213: 536033233382047966
+    second: Arcane_Sigil_Verdant_strip_13
+  - first:
+      213: 2356150855012332303
+    second: Arcane_Sigil_Verdant_strip_14
+  - first:
+      213: 884845607314499652
+    second: Arcane_Sigil_Verdant_strip_15
+  - first:
+      213: -9057865088443935002
+    second: Arcane_Sigil_Verdant_strip_16
+  - first:
+      213: -2776269045318401789
+    second: Arcane_Sigil_Verdant_strip_17
+  - first:
+      213: -4809348837251092435
+    second: Arcane_Sigil_Verdant_strip_18
+  - first:
+      213: 2158517804411668863
+    second: Arcane_Sigil_Verdant_strip_19
+  - first:
+      213: 8474149425006839873
+    second: Arcane_Sigil_Verdant_strip_20
+  - first:
+      213: -4421284635453404256
+    second: Arcane_Sigil_Verdant_strip_21
+  - first:
+      213: -7551793937768710552
+    second: Arcane_Sigil_Verdant_strip_22
+  - first:
+      213: 3136640617253219952
+    second: Arcane_Sigil_Verdant_strip_23
+  - first:
+      213: -7854209492559722658
+    second: Arcane_Sigil_Verdant_strip_24
+  - first:
+      213: -1681879239702581305
+    second: Arcane_Sigil_Verdant_strip_25
+  - first:
+      213: -4026591788870685004
+    second: Arcane_Sigil_Verdant_strip_26
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Arcane_Sigil_Verdant_strip_0
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 88
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cb426e6affc29000800000000000000
+      internalID: 41324021100465091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Sigil_Verdant_strip_1
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 11
+        width: 57
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 386456568ca67b320800000000000000
+      internalID: 2573643120992667267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Sigil_Verdant_strip_2
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 55
+        width: 29
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f45dbabe4f5d5abc0800000000000000
+      internalID: -3772373864950278833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Sigil_Verdant_strip_3
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 11
+        width: 57
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df242d229f247dcb0800000000000000
+      internalID: -4839325636787813635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Sigil_Verdant_strip_4
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 11
+        width: 102
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 636c8f22c8a38c8b0800000000000000
+      internalID: -5131787401832118730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Sigil_Verdant_strip_5
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 11
+        width: 106
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d51e4600080c5cb10800000000000000
+      internalID: 2001217265431011677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Sigil_Verdant_strip_6
+      rect:
+        serializedVersion: 2
+        x: 905
+        y: 9
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a472228d81c1b1c0800000000000000
+      internalID: -4489594539993828191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Sigil_Verdant_strip_7
+      rect:
+        serializedVersion: 2
+        x: 1032
+        y: 8
+        width: 112
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f6ded1c7b0bba6b0800000000000000
+      internalID: -5283935434511034636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Sigil_Verdant_strip_8
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 8
+        width: 112
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0bd7fed71a8f0110800000000000000
+      internalID: 1229353058425101070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Sigil_Verdant_strip_9
+      rect:
+        serializedVersion: 2
+        x: 1288
+        y: 8
+        width: 112
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cfe15c83f16ba920800000000000000
+      internalID: 3002601275231694785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Sigil_Verdant_strip_10
+      rect:
+        serializedVersion: 2
+        x: 1416
+        y: 8
+        width: 112
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35a2a0a2ba583f6e0800000000000000
+      internalID: -1804952055454225837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Sigil_Verdant_strip_11
+      rect:
+        serializedVersion: 2
+        x: 1544
+        y: 8
+        width: 112
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6546db7277fc9fa30800000000000000
+      internalID: 4249655834075554902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Sigil_Verdant_strip_12
+      rect:
+        serializedVersion: 2
+        x: 1672
+        y: 8
+        width: 112
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e672135846e7e4360800000000000000
+      internalID: 7155795828134717294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Sigil_Verdant_strip_13
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 8
+        width: 112
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed08a8fb26f507700800000000000000
+      internalID: 536033233382047966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Sigil_Verdant_strip_14
+      rect:
+        serializedVersion: 2
+        x: 1928
+        y: 8
+        width: 112
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f033e3e18bab2b020800000000000000
+      internalID: 2356150855012332303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Sigil_Verdant_strip_15
+      rect:
+        serializedVersion: 2
+        x: 2056
+        y: 8
+        width: 112
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 448ab09446a974c00800000000000000
+      internalID: 884845607314499652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Sigil_Verdant_strip_16
+      rect:
+        serializedVersion: 2
+        x: 2184
+        y: 8
+        width: 112
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e613e351bffb4280800000000000000
+      internalID: -9057865088443935002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Sigil_Verdant_strip_17
+      rect:
+        serializedVersion: 2
+        x: 2312
+        y: 8
+        width: 112
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30142e83306b879d0800000000000000
+      internalID: -2776269045318401789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Sigil_Verdant_strip_18
+      rect:
+        serializedVersion: 2
+        x: 2440
+        y: 8
+        width: 112
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d20f5baa6b2c14db0800000000000000
+      internalID: -4809348837251092435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Sigil_Verdant_strip_19
+      rect:
+        serializedVersion: 2
+        x: 2568
+        y: 8
+        width: 112
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f79405db18894fd10800000000000000
+      internalID: 2158517804411668863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Sigil_Verdant_strip_20
+      rect:
+        serializedVersion: 2
+        x: 2697
+        y: 9
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1480d1b010a3a9570800000000000000
+      internalID: 8474149425006839873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Sigil_Verdant_strip_21
+      rect:
+        serializedVersion: 2
+        x: 2825
+        y: 9
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ab48ec8c0174a2c0800000000000000
+      internalID: -4421284635453404256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Sigil_Verdant_strip_22
+      rect:
+        serializedVersion: 2
+        x: 2953
+        y: 9
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86ef85abc63a23790800000000000000
+      internalID: -7551793937768710552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Sigil_Verdant_strip_23
+      rect:
+        serializedVersion: 2
+        x: 3082
+        y: 10
+        width: 108
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07ea073d506978b20800000000000000
+      internalID: 3136640617253219952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Sigil_Verdant_strip_24
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 11
+        width: 48
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e570a74741e300390800000000000000
+      internalID: -7854209492559722658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Sigil_Verdant_strip_25
+      rect:
+        serializedVersion: 2
+        x: 557
+        y: 36
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cf6c621eb3c8a8e0800000000000000
+      internalID: -1681879239702581305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Sigil_Verdant_strip_26
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 12
+        width: 20
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4beabd01a1cae18c0800000000000000
+      internalID: -4026591788870685004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Arcane_Sigil_Verdant_strip_0: 41324021100465091
+      Arcane_Sigil_Verdant_strip_1: 2573643120992667267
+      Arcane_Sigil_Verdant_strip_10: -1804952055454225837
+      Arcane_Sigil_Verdant_strip_11: 4249655834075554902
+      Arcane_Sigil_Verdant_strip_12: 7155795828134717294
+      Arcane_Sigil_Verdant_strip_13: 536033233382047966
+      Arcane_Sigil_Verdant_strip_14: 2356150855012332303
+      Arcane_Sigil_Verdant_strip_15: 884845607314499652
+      Arcane_Sigil_Verdant_strip_16: -9057865088443935002
+      Arcane_Sigil_Verdant_strip_17: -2776269045318401789
+      Arcane_Sigil_Verdant_strip_18: -4809348837251092435
+      Arcane_Sigil_Verdant_strip_19: 2158517804411668863
+      Arcane_Sigil_Verdant_strip_2: -3772373864950278833
+      Arcane_Sigil_Verdant_strip_20: 8474149425006839873
+      Arcane_Sigil_Verdant_strip_21: -4421284635453404256
+      Arcane_Sigil_Verdant_strip_22: -7551793937768710552
+      Arcane_Sigil_Verdant_strip_23: 3136640617253219952
+      Arcane_Sigil_Verdant_strip_24: -7854209492559722658
+      Arcane_Sigil_Verdant_strip_25: -1681879239702581305
+      Arcane_Sigil_Verdant_strip_26: -4026591788870685004
+      Arcane_Sigil_Verdant_strip_3: -4839325636787813635
+      Arcane_Sigil_Verdant_strip_4: -5131787401832118730
+      Arcane_Sigil_Verdant_strip_5: 2001217265431011677
+      Arcane_Sigil_Verdant_strip_6: -4489594539993828191
+      Arcane_Sigil_Verdant_strip_7: -5283935434511034636
+      Arcane_Sigil_Verdant_strip_8: 1229353058425101070
+      Arcane_Sigil_Verdant_strip_9: 3002601275231694785
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

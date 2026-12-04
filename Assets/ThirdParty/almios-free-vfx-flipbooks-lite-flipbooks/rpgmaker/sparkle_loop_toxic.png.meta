@@ -1,0 +1,4251 @@
+fileFormatVersion: 2
+guid: 3e11bb865c4de4b42aa538fce3c5f35f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8996122978761931284
+    second: sparkle_loop_toxic_0
+  - first:
+      213: 2375838921813653653
+    second: sparkle_loop_toxic_1
+  - first:
+      213: -253524126889278839
+    second: sparkle_loop_toxic_2
+  - first:
+      213: -3247646620479854659
+    second: sparkle_loop_toxic_3
+  - first:
+      213: 4512328738145310345
+    second: sparkle_loop_toxic_4
+  - first:
+      213: -109273916682272183
+    second: sparkle_loop_toxic_5
+  - first:
+      213: 8750266814651774190
+    second: sparkle_loop_toxic_6
+  - first:
+      213: 394522150740418348
+    second: sparkle_loop_toxic_7
+  - first:
+      213: 3769813133854678392
+    second: sparkle_loop_toxic_8
+  - first:
+      213: 5908384358740183574
+    second: sparkle_loop_toxic_9
+  - first:
+      213: 1319358875483261995
+    second: sparkle_loop_toxic_10
+  - first:
+      213: 2702458236008656390
+    second: sparkle_loop_toxic_11
+  - first:
+      213: -7469145055810160561
+    second: sparkle_loop_toxic_12
+  - first:
+      213: -1781268597621012709
+    second: sparkle_loop_toxic_13
+  - first:
+      213: -7674997984284246582
+    second: sparkle_loop_toxic_14
+  - first:
+      213: 8128889258350675569
+    second: sparkle_loop_toxic_15
+  - first:
+      213: 7456458425381818213
+    second: sparkle_loop_toxic_16
+  - first:
+      213: -6009859287880595176
+    second: sparkle_loop_toxic_17
+  - first:
+      213: 5681130563359728905
+    second: sparkle_loop_toxic_18
+  - first:
+      213: 7534839282015732445
+    second: sparkle_loop_toxic_19
+  - first:
+      213: 2724241826645215647
+    second: sparkle_loop_toxic_20
+  - first:
+      213: 8520839790416426242
+    second: sparkle_loop_toxic_21
+  - first:
+      213: -1152680113263025308
+    second: sparkle_loop_toxic_22
+  - first:
+      213: -8811932433380448178
+    second: sparkle_loop_toxic_23
+  - first:
+      213: -5622078031625444529
+    second: sparkle_loop_toxic_24
+  - first:
+      213: -18558612415146774
+    second: sparkle_loop_toxic_25
+  - first:
+      213: -1242830041874463122
+    second: sparkle_loop_toxic_26
+  - first:
+      213: 479056457584016206
+    second: sparkle_loop_toxic_27
+  - first:
+      213: 1055296192480603576
+    second: sparkle_loop_toxic_28
+  - first:
+      213: 7077369856521466533
+    second: sparkle_loop_toxic_29
+  - first:
+      213: 4683639409324043387
+    second: sparkle_loop_toxic_30
+  - first:
+      213: 476449141036636289
+    second: sparkle_loop_toxic_31
+  - first:
+      213: -6274157788742650
+    second: sparkle_loop_toxic_32
+  - first:
+      213: 3191982246156511383
+    second: sparkle_loop_toxic_33
+  - first:
+      213: -5252860202327512890
+    second: sparkle_loop_toxic_34
+  - first:
+      213: 6654503194679494046
+    second: sparkle_loop_toxic_35
+  - first:
+      213: 5465488561414202652
+    second: sparkle_loop_toxic_36
+  - first:
+      213: -4399178928638774393
+    second: sparkle_loop_toxic_37
+  - first:
+      213: -8778584349516473598
+    second: sparkle_loop_toxic_38
+  - first:
+      213: -3066711652258999706
+    second: sparkle_loop_toxic_39
+  - first:
+      213: -6240208679254667646
+    second: sparkle_loop_toxic_40
+  - first:
+      213: -8075374916414130092
+    second: sparkle_loop_toxic_41
+  - first:
+      213: -5818596893512077532
+    second: sparkle_loop_toxic_42
+  - first:
+      213: 745514157483606618
+    second: sparkle_loop_toxic_43
+  - first:
+      213: 7975723102205708660
+    second: sparkle_loop_toxic_44
+  - first:
+      213: 4136944910466659974
+    second: sparkle_loop_toxic_45
+  - first:
+      213: 8581818688936185928
+    second: sparkle_loop_toxic_46
+  - first:
+      213: -7948562005648107055
+    second: sparkle_loop_toxic_47
+  - first:
+      213: -4119796952875410692
+    second: sparkle_loop_toxic_48
+  - first:
+      213: -2021777760855173896
+    second: sparkle_loop_toxic_49
+  - first:
+      213: 8882811584120694445
+    second: sparkle_loop_toxic_50
+  - first:
+      213: 5015967672905533592
+    second: sparkle_loop_toxic_51
+  - first:
+      213: -3009672920692799091
+    second: sparkle_loop_toxic_52
+  - first:
+      213: -2805824132235984573
+    second: sparkle_loop_toxic_53
+  - first:
+      213: 549852005076816950
+    second: sparkle_loop_toxic_54
+  - first:
+      213: -3925184067096490505
+    second: sparkle_loop_toxic_55
+  - first:
+      213: -6299861505612809866
+    second: sparkle_loop_toxic_56
+  - first:
+      213: 8280015482419523118
+    second: sparkle_loop_toxic_57
+  - first:
+      213: 1717050875224929099
+    second: sparkle_loop_toxic_58
+  - first:
+      213: -7634670101662064096
+    second: sparkle_loop_toxic_59
+  - first:
+      213: 2969095591405701309
+    second: sparkle_loop_toxic_60
+  - first:
+      213: -6545672158137482547
+    second: sparkle_loop_toxic_61
+  - first:
+      213: 5839810798099579548
+    second: sparkle_loop_toxic_62
+  - first:
+      213: -3722425031933740259
+    second: sparkle_loop_toxic_63
+  - first:
+      213: -2025984594227994854
+    second: sparkle_loop_toxic_64
+  - first:
+      213: 5115508471507143254
+    second: sparkle_loop_toxic_65
+  - first:
+      213: 4654177024326546701
+    second: sparkle_loop_toxic_66
+  - first:
+      213: 4725710860300493476
+    second: sparkle_loop_toxic_67
+  - first:
+      213: -8805614984248306849
+    second: sparkle_loop_toxic_68
+  - first:
+      213: 7959637590679390990
+    second: sparkle_loop_toxic_69
+  - first:
+      213: -2823867810462483439
+    second: sparkle_loop_toxic_70
+  - first:
+      213: -483924587618245158
+    second: sparkle_loop_toxic_71
+  - first:
+      213: -7684475573079008208
+    second: sparkle_loop_toxic_72
+  - first:
+      213: -8512425063750258088
+    second: sparkle_loop_toxic_73
+  - first:
+      213: -5969275131430223774
+    second: sparkle_loop_toxic_74
+  - first:
+      213: -2146529520436682729
+    second: sparkle_loop_toxic_75
+  - first:
+      213: -944868824036389116
+    second: sparkle_loop_toxic_76
+  - first:
+      213: 2364981629715102473
+    second: sparkle_loop_toxic_77
+  - first:
+      213: -277747547704112730
+    second: sparkle_loop_toxic_78
+  - first:
+      213: 1184539584076549067
+    second: sparkle_loop_toxic_79
+  - first:
+      213: 6746107359175391464
+    second: sparkle_loop_toxic_80
+  - first:
+      213: 5366247515054855461
+    second: sparkle_loop_toxic_81
+  - first:
+      213: 4190287112718818449
+    second: sparkle_loop_toxic_82
+  - first:
+      213: -3808075984648965894
+    second: sparkle_loop_toxic_83
+  - first:
+      213: -7792930046972564858
+    second: sparkle_loop_toxic_84
+  - first:
+      213: 7475351961833652617
+    second: sparkle_loop_toxic_85
+  - first:
+      213: 2474714148431710555
+    second: sparkle_loop_toxic_86
+  - first:
+      213: -3495359982601815615
+    second: sparkle_loop_toxic_87
+  - first:
+      213: 1575015935889383909
+    second: sparkle_loop_toxic_88
+  - first:
+      213: 3607626777972387579
+    second: sparkle_loop_toxic_89
+  - first:
+      213: 8048846677274586568
+    second: sparkle_loop_toxic_90
+  - first:
+      213: 8353950208956136073
+    second: sparkle_loop_toxic_91
+  - first:
+      213: 8111387688106976236
+    second: sparkle_loop_toxic_92
+  - first:
+      213: 583953736795616203
+    second: sparkle_loop_toxic_93
+  - first:
+      213: -3770972911281723711
+    second: sparkle_loop_toxic_94
+  - first:
+      213: -6302997273064363172
+    second: sparkle_loop_toxic_95
+  - first:
+      213: -686365437189473202
+    second: sparkle_loop_toxic_96
+  - first:
+      213: 1992268234153031171
+    second: sparkle_loop_toxic_97
+  - first:
+      213: -3224059969620781214
+    second: sparkle_loop_toxic_98
+  - first:
+      213: 5688010774390909874
+    second: sparkle_loop_toxic_99
+  - first:
+      213: -2049888375032223007
+    second: sparkle_loop_toxic_100
+  - first:
+      213: -8105654171310841021
+    second: sparkle_loop_toxic_101
+  - first:
+      213: 8178613693191514652
+    second: sparkle_loop_toxic_102
+  - first:
+      213: -1470054797425027257
+    second: sparkle_loop_toxic_103
+  - first:
+      213: 6449321102130767490
+    second: sparkle_loop_toxic_104
+  - first:
+      213: 1155283807037933514
+    second: sparkle_loop_toxic_105
+  - first:
+      213: -6764761446421619024
+    second: sparkle_loop_toxic_106
+  - first:
+      213: 3541027957950351803
+    second: sparkle_loop_toxic_107
+  - first:
+      213: 5401056921204882882
+    second: sparkle_loop_toxic_108
+  - first:
+      213: 4983850425073122142
+    second: sparkle_loop_toxic_109
+  - first:
+      213: -2440371594296589066
+    second: sparkle_loop_toxic_110
+  - first:
+      213: 4882319574482846161
+    second: sparkle_loop_toxic_111
+  - first:
+      213: -6048426858265670442
+    second: sparkle_loop_toxic_112
+  - first:
+      213: 3313011238800888211
+    second: sparkle_loop_toxic_113
+  - first:
+      213: -6352527490620138751
+    second: sparkle_loop_toxic_114
+  - first:
+      213: 330303494920334267
+    second: sparkle_loop_toxic_115
+  - first:
+      213: -1133971553967304764
+    second: sparkle_loop_toxic_116
+  - first:
+      213: 115859360322865170
+    second: sparkle_loop_toxic_117
+  - first:
+      213: -521621487995842714
+    second: sparkle_loop_toxic_118
+  - first:
+      213: -4424047897807010799
+    second: sparkle_loop_toxic_119
+  - first:
+      213: -5437345317198584892
+    second: sparkle_loop_toxic_120
+  - first:
+      213: 1861718000954437893
+    second: sparkle_loop_toxic_121
+  - first:
+      213: -8823922488384943947
+    second: sparkle_loop_toxic_122
+  - first:
+      213: -1082056128523343557
+    second: sparkle_loop_toxic_123
+  - first:
+      213: -20367159965353743
+    second: sparkle_loop_toxic_124
+  - first:
+      213: 8263425336605176012
+    second: sparkle_loop_toxic_125
+  - first:
+      213: -2276928260437559313
+    second: sparkle_loop_toxic_126
+  - first:
+      213: -7545316183624150719
+    second: sparkle_loop_toxic_127
+  - first:
+      213: 5494220935675603210
+    second: sparkle_loop_toxic_128
+  - first:
+      213: 7014118810182606468
+    second: sparkle_loop_toxic_129
+  - first:
+      213: 6444392950716198005
+    second: sparkle_loop_toxic_130
+  - first:
+      213: 4335399775210486539
+    second: sparkle_loop_toxic_131
+  - first:
+      213: -233156976759885682
+    second: sparkle_loop_toxic_132
+  - first:
+      213: 6553283887879332917
+    second: sparkle_loop_toxic_133
+  - first:
+      213: 4870410766818195283
+    second: sparkle_loop_toxic_134
+  - first:
+      213: -5980182886265030049
+    second: sparkle_loop_toxic_135
+  - first:
+      213: 5821826479931477270
+    second: sparkle_loop_toxic_136
+  - first:
+      213: 8605809825572129710
+    second: sparkle_loop_toxic_137
+  - first:
+      213: -8918340924644865986
+    second: sparkle_loop_toxic_138
+  - first:
+      213: 7515878878671112109
+    second: sparkle_loop_toxic_139
+  - first:
+      213: -6513442795061977247
+    second: sparkle_loop_toxic_140
+  - first:
+      213: -8803083330024758664
+    second: sparkle_loop_toxic_141
+  - first:
+      213: 5633828132780884095
+    second: sparkle_loop_toxic_142
+  - first:
+      213: -8859768632251632844
+    second: sparkle_loop_toxic_143
+  - first:
+      213: 3171522074935757140
+    second: sparkle_loop_toxic_144
+  - first:
+      213: 3777995969918343826
+    second: sparkle_loop_toxic_145
+  - first:
+      213: 6792564409484790800
+    second: sparkle_loop_toxic_146
+  - first:
+      213: 8773341079081125319
+    second: sparkle_loop_toxic_147
+  - first:
+      213: 6732063148080844538
+    second: sparkle_loop_toxic_148
+  - first:
+      213: -8737779237777176503
+    second: sparkle_loop_toxic_149
+  - first:
+      213: -1503994306197437385
+    second: sparkle_loop_toxic_150
+  - first:
+      213: -8968714267826511262
+    second: sparkle_loop_toxic_151
+  - first:
+      213: -1938933277439182930
+    second: sparkle_loop_toxic_152
+  - first:
+      213: 1642888008672376348
+    second: sparkle_loop_toxic_153
+  - first:
+      213: 8191669406465786312
+    second: sparkle_loop_toxic_154
+  - first:
+      213: 8582118897806004357
+    second: sparkle_loop_toxic_155
+  - first:
+      213: -9020646984381809567
+    second: sparkle_loop_toxic_156
+  - first:
+      213: 539907078912411280
+    second: sparkle_loop_toxic_157
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_0
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 712
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41a75d88f26a8dc70800000000000000
+      internalID: 8996122978761931284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_1
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 715
+        width: 25
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 598ff3269eca8f020800000000000000
+      internalID: 2375838921813653653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_2
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 695
+        width: 24
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98206ca562d4b7cf0800000000000000
+      internalID: -253524126889278839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_3
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 711
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db7ec4efa9a0ee2d0800000000000000
+      internalID: -3247646620479854659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_4
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 717
+        width: 25
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98610fa74130f9e30800000000000000
+      internalID: 4512328738145310345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_5
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 698
+        width: 21
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94200f4a3f7cb7ef0800000000000000
+      internalID: -109273916682272183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_6
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 710
+        width: 32
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee435399e413f6970800000000000000
+      internalID: 8750266814651774190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_7
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 718
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2fd7ea4ecf997500800000000000000
+      internalID: 394522150740418348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_8
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 715
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87d92096211115430800000000000000
+      internalID: 3769813133854678392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_9
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 710
+        width: 34
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61ace23354ccef150800000000000000
+      internalID: 5908384358740183574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_10
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 720
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2c407038ed4f4210800000000000000
+      internalID: 1319358875483261995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_11
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 710
+        width: 34
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60eef99827f018520800000000000000
+      internalID: 2702458236008656390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_12
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 721
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f48f19c1524485890800000000000000
+      internalID: -7469145055810160561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_13
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 693
+        width: 23
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b17cd35e5a9a747e0800000000000000
+      internalID: -1781268597621012709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_14
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 695
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acdf5e64ffdec7590800000000000000
+      internalID: -7674997984284246582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_15
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 696
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1760b7636bd9fc070800000000000000
+      internalID: 8128889258350675569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_16
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 687
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56f0a5f8e69aa7760800000000000000
+      internalID: 7456458425381818213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_17
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 700
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8198bcbb1d0b89ca0800000000000000
+      internalID: -6009859287880595176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_18
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 698
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 905ebafb52e67de40800000000000000
+      internalID: 5681130563359728905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_19
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 686
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd2053cd760219860800000000000000
+      internalID: 7534839282015732445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_20
+      rect:
+        serializedVersion: 2
+        x: 717
+        y: 703
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f990377f1837ec520800000000000000
+      internalID: 2724241826645215647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_21
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 701
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 205f8cfd4aa104670800000000000000
+      internalID: 8520839790416426242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_22
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 686
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 463ec4d4b8bd000f0800000000000000
+      internalID: -1152680113263025308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_23
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 665
+        width: 34
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e486d93b32ab5b580800000000000000
+      internalID: -8811932433380448178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_24
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 668
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f43207931dd5af1b0800000000000000
+      internalID: -5622078031625444529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_25
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 687
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae498735a011ebff0800000000000000
+      internalID: -18558612415146774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_26
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 670
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6683e569a490cee0800000000000000
+      internalID: -1242830041874463122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_27
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 672
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4bf6ad5f43f5a600800000000000000
+      internalID: 479056457584016206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_28
+      rect:
+        serializedVersion: 2
+        x: 817
+        y: 675
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bde0adbb4a25ae00800000000000000
+      internalID: 1055296192480603576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_29
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 644
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a2f402136ed73260800000000000000
+      internalID: 7077369856521466533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_30
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 640
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7ca7c05a31aff040800000000000000
+      internalID: 4683639409324043387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_31
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 637
+        width: 40
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 188570d28ffac9600800000000000000
+      internalID: 476449141036636289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_32
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 646
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60cbcbdcfa5b9eff0800000000000000
+      internalID: -6274157788742650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_33
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 642
+        width: 24
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7982387e0f23c4c20800000000000000
+      internalID: 3191982246156511383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_34
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 636
+        width: 40
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c86b711a771a17b0800000000000000
+      internalID: -5252860202327512890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_35
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 644
+        width: 24
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e95c293066b895c50800000000000000
+      internalID: 6654503194679494046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_36
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 636
+        width: 40
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c15ed03a3e059db40800000000000000
+      internalID: 5465488561414202652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_37
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 644
+        width: 25
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7833a1f721af2f2c0800000000000000
+      internalID: -4399178928638774393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_38
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 636
+        width: 39
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20b54488b043c2680800000000000000
+      internalID: -8778584349516473598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_39
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 632
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6621d8a100ad075d0800000000000000
+      internalID: -3066711652258999706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_40
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 643
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28e47bca4435669a0800000000000000
+      internalID: -6240208679254667646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_41
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 637
+        width: 38
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45839077c418eef80800000000000000
+      internalID: -8075374916414130092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_42
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 589
+        width: 106
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42f650f14f0304fa0800000000000000
+      internalID: -5818596893512077532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_43
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 589
+        width: 110
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a52c5d32d29985a00800000000000000
+      internalID: 745514157483606618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_44
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 588
+        width: 112
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47909dd77e57fae60800000000000000
+      internalID: 7975723102205708660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_45
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 588
+        width: 110
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 686b9b34a71696930800000000000000
+      internalID: 4136944910466659974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_46
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 589
+        width: 108
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84099d011aeb81770800000000000000
+      internalID: 8581818688936185928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_47
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 519
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d99d2a18f801b190800000000000000
+      internalID: -7948562005648107055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_48
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 527
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfadf1dbf7a83d6c0800000000000000
+      internalID: -4119796952875410692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_49
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 521
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f4517d96d331f3e0800000000000000
+      internalID: -2021777760855173896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_50
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 526
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da62d369216164b70800000000000000
+      internalID: 8882811584120694445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_51
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 523
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8988064d50c4c9540800000000000000
+      internalID: 5015967672905533592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_52
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 525
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d894effac6e7b36d0800000000000000
+      internalID: -3009672920692799091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_53
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 494
+        width: 25
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3410bdf41d5bf09d0800000000000000
+      internalID: -2805824132235984573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_54
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 525
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 634d3a14c7771a700800000000000000
+      internalID: 549852005076816950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_55
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 525
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fdc0b233e1f689c0800000000000000
+      internalID: -3925184067096490505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_56
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 493
+        width: 29
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6797ac7b6556298a0800000000000000
+      internalID: -6299861505612809866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_57
+      rect:
+        serializedVersion: 2
+        x: 805
+        y: 527
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2ea95c363688e270800000000000000
+      internalID: 8280015482419523118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_58
+      rect:
+        serializedVersion: 2
+        x: 845
+        y: 525
+        width: 31
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b433e077ca034d710800000000000000
+      internalID: 1717050875224929099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_59
+      rect:
+        serializedVersion: 2
+        x: 901
+        y: 492
+        width: 33
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02223252ef33c0690800000000000000
+      internalID: -7634670101662064096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_60
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 513
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db84aed95b8543920800000000000000
+      internalID: 2969095591405701309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_61
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 494
+        width: 29
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc20d064ad91925a0800000000000000
+      internalID: -6545672158137482547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_62
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 510
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c924730fafc2b0150800000000000000
+      internalID: 5839810798099579548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_63
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 494
+        width: 26
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1b319cd72a475cc0800000000000000
+      internalID: -3722425031933740259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_64
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 496
+        width: 20
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1f50a4eeb142e3e0800000000000000
+      internalID: -2025984594227994854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_65
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 494
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65a4fa90adfedf640800000000000000
+      internalID: 5115508471507143254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_66
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 496
+        width: 33
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d05b4c04855f69040800000000000000
+      internalID: 4654177024326546701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_67
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 496
+        width: 34
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a2aa635df8159140800000000000000
+      internalID: 4725710860300493476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_68
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 486
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f53d50373db2cc580800000000000000
+      internalID: -8805614984248306849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_69
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 497
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0b8a4d7730567e60800000000000000
+      internalID: 7959637590679390990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_70
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 489
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11c39b8103b9fc8d0800000000000000
+      internalID: -2823867810462483439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_71
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 450
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad5efe8c621c849f0800000000000000
+      internalID: -483924587618245158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_72
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 446
+        width: 36
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03c957d2e224b5590800000000000000
+      internalID: -7684475573079008208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_73
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 450
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 852b80a518acdd980800000000000000
+      internalID: -8512425063750258088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_74
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 448
+        width: 29
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 260478005efd82da0800000000000000
+      internalID: -5969275131430223774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_75
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 450
+        width: 34
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7106b7226cef532e0800000000000000
+      internalID: -2146529520436682729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_76
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 450
+        width: 34
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40f48f78fc623e2f0800000000000000
+      internalID: -944868824036389116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_77
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 476
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90b3e73134a12d020800000000000000
+      internalID: 2364981629715102473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_78
+      rect:
+        serializedVersion: 2
+        x: 636
+        y: 438
+        width: 48
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a94cd1b31e352cf0800000000000000
+      internalID: -277747547704112730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_79
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 450
+        width: 34
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcb854bc974507010800000000000000
+      internalID: 1184539584076549067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_80
+      rect:
+        serializedVersion: 2
+        x: 819
+        y: 474
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e83c4896ecfe9d50800000000000000
+      internalID: 6746107359175391464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_81
+      rect:
+        serializedVersion: 2
+        x: 827
+        y: 438
+        width: 49
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 525daafeeadb87a40800000000000000
+      internalID: 5366247515054855461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_82
+      rect:
+        serializedVersion: 2
+        x: 894
+        y: 449
+        width: 35
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19c908c8de3e62a30800000000000000
+      internalID: 4190287112718818449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_83
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 440
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af07d49611ff62bc0800000000000000
+      internalID: -3808075984648965894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_84
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 439
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68a6bb63963f9d390800000000000000
+      internalID: -7792930046972564858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_85
+      rect:
+        serializedVersion: 2
+        x: 445
+        y: 438
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9814d10d009cdb760800000000000000
+      internalID: 7475351961833652617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_86
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 442
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b59c7e90863f75220800000000000000
+      internalID: 2474714148431710555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_87
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 397
+        width: 104
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c937e27d9cfd7fc0800000000000000
+      internalID: -3495359982601815615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_88
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 398
+        width: 100
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e1244e16a49bd510800000000000000
+      internalID: 1575015935889383909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_89
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 398
+        width: 100
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfe2b37c07dd01230800000000000000
+      internalID: 3607626777972387579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_90
+      rect:
+        serializedVersion: 2
+        x: 621
+        y: 397
+        width: 102
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cde88a886f33bf60800000000000000
+      internalID: 8048846677274586568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_91
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 397
+        width: 106
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98a712434713fe370800000000000000
+      internalID: 8353950208956136073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_92
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 337
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce3e7195020719070800000000000000
+      internalID: 8111387688106976236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_93
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 333
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc3f6f664de9a1800800000000000000
+      internalID: 583953736795616203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_94
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 300
+        width: 35
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c6ae6ddd10daabc0800000000000000
+      internalID: -3770972911281723711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_95
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 340
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5b2eb6ff514788a0800000000000000
+      internalID: -6302997273064363172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_96
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 331
+        width: 32
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4c373a754a8976f0800000000000000
+      internalID: -686365437189473202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_97
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 300
+        width: 36
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3067cf94765f5ab10800000000000000
+      internalID: 1992268234153031171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_98
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 342
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26752381a86d143d0800000000000000
+      internalID: -3224059969620781214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_99
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 331
+        width: 30
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bb2a26b9afdfee40800000000000000
+      internalID: 5688010774390909874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_100
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 300
+        width: 37
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ea600932655d83e0800000000000000
+      internalID: -2049888375032223007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_101
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 345
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 343aade0a7ee28f80800000000000000
+      internalID: -8105654171310841021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_102
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 330
+        width: 27
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1a63d162d5408170800000000000000
+      internalID: 8178613693191514652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_103
+      rect:
+        serializedVersion: 2
+        x: 707
+        y: 302
+        width: 36
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7475f1f43f0599be0800000000000000
+      internalID: -1470054797425027257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_104
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 330
+        width: 25
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2866fe65f57908950800000000000000
+      internalID: 6449321102130767490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_105
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 303
+        width: 34
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac7c1456084680010800000000000000
+      internalID: 1155283807037933514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_106
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 304
+        width: 34
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0be18c34e4dbe12a0800000000000000
+      internalID: -6764761446421619024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_107
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 279
+        width: 26
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb98b55aa22442130800000000000000
+      internalID: 3541027957950351803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_108
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 303
+        width: 35
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cdf41067a864fa40800000000000000
+      internalID: 5401056921204882882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_109
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 277
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5bb9285e813a2540800000000000000
+      internalID: 4983850425073122142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_110
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 303
+        width: 36
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f48ff1f6fe022ed0800000000000000
+      internalID: -2440371594296589066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_111
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 276
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d18cfc09cb71c340800000000000000
+      internalID: 4882319574482846161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_112
+      rect:
+        serializedVersion: 2
+        x: 646
+        y: 302
+        width: 36
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dc842f71dbaf0ca0800000000000000
+      internalID: -6048426858265670442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_113
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 275
+        width: 38
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3919a992b2e2afd20800000000000000
+      internalID: 3313011238800888211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_114
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 303
+        width: 35
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10bdea787e947d7a0800000000000000
+      internalID: -6352527490620138751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_115
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 283
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbbebc25749759400800000000000000
+      internalID: 330303494920334267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_116
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 281
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cf816431e25340f0800000000000000
+      internalID: -1133971553967304764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_117
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 246
+        width: 52
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 218c2ff697d9b9100800000000000000
+      internalID: 115859360322865170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_118
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 256
+        width: 36
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66f0cc43504d2c8f0800000000000000
+      internalID: -521621487995842714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_119
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 247
+        width: 53
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11446e560ef9a92c0800000000000000
+      internalID: -4424047897807010799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_120
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 256
+        width: 35
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c3ae370e3baa84b0800000000000000
+      internalID: -5437345317198584892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_121
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 247
+        width: 53
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 501f6d678a626d910800000000000000
+      internalID: 1861718000954437893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_122
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 255
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b80c3a7f312b8580800000000000000
+      internalID: -8823922488384943947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_123
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 248
+        width: 32
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b39e4502fa3cbf0f0800000000000000
+      internalID: -1082056128523343557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_124
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 255
+        width: 34
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f87e290d24a7bff0800000000000000
+      internalID: -20367159965353743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_125
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 249
+        width: 30
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc07058ef859da270800000000000000
+      internalID: 8263425336605176012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_126
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 256
+        width: 37
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe732919fc9b660e0800000000000000
+      internalID: -2276928260437559313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_127
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 269
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 141931568e6a94790800000000000000
+      internalID: -7545316183624150719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_128
+      rect:
+        serializedVersion: 2
+        x: 636
+        y: 250
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a096574d4d46f3c40800000000000000
+      internalID: 5494220935675603210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_129
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 252
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48ed15d35e7275160800000000000000
+      internalID: 7014118810182606468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_130
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 205
+        width: 110
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57c687cae351f6950800000000000000
+      internalID: 6444392950716198005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_131
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 204
+        width: 112
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0bbab8202f6a2c30800000000000000
+      internalID: 4335399775210486539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_132
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 204
+        width: 110
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e80b25707f8a3ccf0800000000000000
+      internalID: -233156976759885682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_133
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 205
+        width: 108
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 534a659a9f0f1fa50800000000000000
+      internalID: 6553283887879332917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_134
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 205
+        width: 104
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 357bf62b9cc279340800000000000000
+      internalID: 4870410766818195283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_135
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 139
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5a7d4c695f120da0800000000000000
+      internalID: -5980182886265030049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_136
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 112
+        width: 33
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61d474096584bc050800000000000000
+      internalID: 5821826479931477270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_137
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 138
+        width: 24
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eab0bc9d07afd6770800000000000000
+      internalID: 8605809825572129710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_138
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 113
+        width: 31
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e38c6b03e20bb3480800000000000000
+      internalID: -8918340924644865986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_139
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 85
+        width: 65
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da78d02f404cd4860800000000000000
+      internalID: 7515878878671112109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_140
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 116
+        width: 29
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16fd08f994a9b95a0800000000000000
+      internalID: -6513442795061977247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_141
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 137
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87226b12a5a25d580800000000000000
+      internalID: -8803083330024758664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_142
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 86
+        width: 64
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f70c10466d06f2e40800000000000000
+      internalID: 5633828132780884095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_143
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 117
+        width: 26
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4333e7abe57cb0580800000000000000
+      internalID: -8859768632251632844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_144
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 84
+        width: 40
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4590bd11682830c20800000000000000
+      internalID: 3171522074935757140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_145
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 58
+        width: 29
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29a17d561532e6430800000000000000
+      internalID: 3777995969918343826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_146
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 64
+        width: 39
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01c4d458759044e50800000000000000
+      internalID: 6792564409484790800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_147
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 84
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c509ff6a3b21c970800000000000000
+      internalID: 8773341079081125319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_148
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 60
+        width: 26
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afe4bd2e3c71d6d50800000000000000
+      internalID: 6732063148080844538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_149
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 63
+        width: 40
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9480286f31c2db680800000000000000
+      internalID: -8737779237777176503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_150
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 62
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73444e2a52db02be0800000000000000
+      internalID: -1503994306197437385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_151
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 62
+        width: 40
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 262293644e9b88380800000000000000
+      internalID: -8968714267826511262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_152
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 62
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea7bd0305768715e0800000000000000
+      internalID: -1938933277439182930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_153
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 63
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c167aa280f5bcc610800000000000000
+      internalID: 1642888008672376348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_154
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 65
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c104d18ce7aea170800000000000000
+      internalID: 8191669406465786312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_155
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 14
+        width: 100
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 580d4e3eaafc91770800000000000000
+      internalID: 8582118897806004357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_156
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 14
+        width: 100
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16c39b37c5930d280800000000000000
+      internalID: -9020646984381809567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_toxic_157
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 13
+        width: 102
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0960b42b0a22e7700800000000000000
+      internalID: 539907078912411280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      sparkle_loop_toxic_0: 8996122978761931284
+      sparkle_loop_toxic_1: 2375838921813653653
+      sparkle_loop_toxic_10: 1319358875483261995
+      sparkle_loop_toxic_100: -2049888375032223007
+      sparkle_loop_toxic_101: -8105654171310841021
+      sparkle_loop_toxic_102: 8178613693191514652
+      sparkle_loop_toxic_103: -1470054797425027257
+      sparkle_loop_toxic_104: 6449321102130767490
+      sparkle_loop_toxic_105: 1155283807037933514
+      sparkle_loop_toxic_106: -6764761446421619024
+      sparkle_loop_toxic_107: 3541027957950351803
+      sparkle_loop_toxic_108: 5401056921204882882
+      sparkle_loop_toxic_109: 4983850425073122142
+      sparkle_loop_toxic_11: 2702458236008656390
+      sparkle_loop_toxic_110: -2440371594296589066
+      sparkle_loop_toxic_111: 4882319574482846161
+      sparkle_loop_toxic_112: -6048426858265670442
+      sparkle_loop_toxic_113: 3313011238800888211
+      sparkle_loop_toxic_114: -6352527490620138751
+      sparkle_loop_toxic_115: 330303494920334267
+      sparkle_loop_toxic_116: -1133971553967304764
+      sparkle_loop_toxic_117: 115859360322865170
+      sparkle_loop_toxic_118: -521621487995842714
+      sparkle_loop_toxic_119: -4424047897807010799
+      sparkle_loop_toxic_12: -7469145055810160561
+      sparkle_loop_toxic_120: -5437345317198584892
+      sparkle_loop_toxic_121: 1861718000954437893
+      sparkle_loop_toxic_122: -8823922488384943947
+      sparkle_loop_toxic_123: -1082056128523343557
+      sparkle_loop_toxic_124: -20367159965353743
+      sparkle_loop_toxic_125: 8263425336605176012
+      sparkle_loop_toxic_126: -2276928260437559313
+      sparkle_loop_toxic_127: -7545316183624150719
+      sparkle_loop_toxic_128: 5494220935675603210
+      sparkle_loop_toxic_129: 7014118810182606468
+      sparkle_loop_toxic_13: -1781268597621012709
+      sparkle_loop_toxic_130: 6444392950716198005
+      sparkle_loop_toxic_131: 4335399775210486539
+      sparkle_loop_toxic_132: -233156976759885682
+      sparkle_loop_toxic_133: 6553283887879332917
+      sparkle_loop_toxic_134: 4870410766818195283
+      sparkle_loop_toxic_135: -5980182886265030049
+      sparkle_loop_toxic_136: 5821826479931477270
+      sparkle_loop_toxic_137: 8605809825572129710
+      sparkle_loop_toxic_138: -8918340924644865986
+      sparkle_loop_toxic_139: 7515878878671112109
+      sparkle_loop_toxic_14: -7674997984284246582
+      sparkle_loop_toxic_140: -6513442795061977247
+      sparkle_loop_toxic_141: -8803083330024758664
+      sparkle_loop_toxic_142: 5633828132780884095
+      sparkle_loop_toxic_143: -8859768632251632844
+      sparkle_loop_toxic_144: 3171522074935757140
+      sparkle_loop_toxic_145: 3777995969918343826
+      sparkle_loop_toxic_146: 6792564409484790800
+      sparkle_loop_toxic_147: 8773341079081125319
+      sparkle_loop_toxic_148: 6732063148080844538
+      sparkle_loop_toxic_149: -8737779237777176503
+      sparkle_loop_toxic_15: 8128889258350675569
+      sparkle_loop_toxic_150: -1503994306197437385
+      sparkle_loop_toxic_151: -8968714267826511262
+      sparkle_loop_toxic_152: -1938933277439182930
+      sparkle_loop_toxic_153: 1642888008672376348
+      sparkle_loop_toxic_154: 8191669406465786312
+      sparkle_loop_toxic_155: 8582118897806004357
+      sparkle_loop_toxic_156: -9020646984381809567
+      sparkle_loop_toxic_157: 539907078912411280
+      sparkle_loop_toxic_16: 7456458425381818213
+      sparkle_loop_toxic_17: -6009859287880595176
+      sparkle_loop_toxic_18: 5681130563359728905
+      sparkle_loop_toxic_19: 7534839282015732445
+      sparkle_loop_toxic_2: -253524126889278839
+      sparkle_loop_toxic_20: 2724241826645215647
+      sparkle_loop_toxic_21: 8520839790416426242
+      sparkle_loop_toxic_22: -1152680113263025308
+      sparkle_loop_toxic_23: -8811932433380448178
+      sparkle_loop_toxic_24: -5622078031625444529
+      sparkle_loop_toxic_25: -18558612415146774
+      sparkle_loop_toxic_26: -1242830041874463122
+      sparkle_loop_toxic_27: 479056457584016206
+      sparkle_loop_toxic_28: 1055296192480603576
+      sparkle_loop_toxic_29: 7077369856521466533
+      sparkle_loop_toxic_3: -3247646620479854659
+      sparkle_loop_toxic_30: 4683639409324043387
+      sparkle_loop_toxic_31: 476449141036636289
+      sparkle_loop_toxic_32: -6274157788742650
+      sparkle_loop_toxic_33: 3191982246156511383
+      sparkle_loop_toxic_34: -5252860202327512890
+      sparkle_loop_toxic_35: 6654503194679494046
+      sparkle_loop_toxic_36: 5465488561414202652
+      sparkle_loop_toxic_37: -4399178928638774393
+      sparkle_loop_toxic_38: -8778584349516473598
+      sparkle_loop_toxic_39: -3066711652258999706
+      sparkle_loop_toxic_4: 4512328738145310345
+      sparkle_loop_toxic_40: -6240208679254667646
+      sparkle_loop_toxic_41: -8075374916414130092
+      sparkle_loop_toxic_42: -5818596893512077532
+      sparkle_loop_toxic_43: 745514157483606618
+      sparkle_loop_toxic_44: 7975723102205708660
+      sparkle_loop_toxic_45: 4136944910466659974
+      sparkle_loop_toxic_46: 8581818688936185928
+      sparkle_loop_toxic_47: -7948562005648107055
+      sparkle_loop_toxic_48: -4119796952875410692
+      sparkle_loop_toxic_49: -2021777760855173896
+      sparkle_loop_toxic_5: -109273916682272183
+      sparkle_loop_toxic_50: 8882811584120694445
+      sparkle_loop_toxic_51: 5015967672905533592
+      sparkle_loop_toxic_52: -3009672920692799091
+      sparkle_loop_toxic_53: -2805824132235984573
+      sparkle_loop_toxic_54: 549852005076816950
+      sparkle_loop_toxic_55: -3925184067096490505
+      sparkle_loop_toxic_56: -6299861505612809866
+      sparkle_loop_toxic_57: 8280015482419523118
+      sparkle_loop_toxic_58: 1717050875224929099
+      sparkle_loop_toxic_59: -7634670101662064096
+      sparkle_loop_toxic_6: 8750266814651774190
+      sparkle_loop_toxic_60: 2969095591405701309
+      sparkle_loop_toxic_61: -6545672158137482547
+      sparkle_loop_toxic_62: 5839810798099579548
+      sparkle_loop_toxic_63: -3722425031933740259
+      sparkle_loop_toxic_64: -2025984594227994854
+      sparkle_loop_toxic_65: 5115508471507143254
+      sparkle_loop_toxic_66: 4654177024326546701
+      sparkle_loop_toxic_67: 4725710860300493476
+      sparkle_loop_toxic_68: -8805614984248306849
+      sparkle_loop_toxic_69: 7959637590679390990
+      sparkle_loop_toxic_7: 394522150740418348
+      sparkle_loop_toxic_70: -2823867810462483439
+      sparkle_loop_toxic_71: -483924587618245158
+      sparkle_loop_toxic_72: -7684475573079008208
+      sparkle_loop_toxic_73: -8512425063750258088
+      sparkle_loop_toxic_74: -5969275131430223774
+      sparkle_loop_toxic_75: -2146529520436682729
+      sparkle_loop_toxic_76: -944868824036389116
+      sparkle_loop_toxic_77: 2364981629715102473
+      sparkle_loop_toxic_78: -277747547704112730
+      sparkle_loop_toxic_79: 1184539584076549067
+      sparkle_loop_toxic_8: 3769813133854678392
+      sparkle_loop_toxic_80: 6746107359175391464
+      sparkle_loop_toxic_81: 5366247515054855461
+      sparkle_loop_toxic_82: 4190287112718818449
+      sparkle_loop_toxic_83: -3808075984648965894
+      sparkle_loop_toxic_84: -7792930046972564858
+      sparkle_loop_toxic_85: 7475351961833652617
+      sparkle_loop_toxic_86: 2474714148431710555
+      sparkle_loop_toxic_87: -3495359982601815615
+      sparkle_loop_toxic_88: 1575015935889383909
+      sparkle_loop_toxic_89: 3607626777972387579
+      sparkle_loop_toxic_9: 5908384358740183574
+      sparkle_loop_toxic_90: 8048846677274586568
+      sparkle_loop_toxic_91: 8353950208956136073
+      sparkle_loop_toxic_92: 8111387688106976236
+      sparkle_loop_toxic_93: 583953736795616203
+      sparkle_loop_toxic_94: -3770972911281723711
+      sparkle_loop_toxic_95: -6302997273064363172
+      sparkle_loop_toxic_96: -686365437189473202
+      sparkle_loop_toxic_97: 1992268234153031171
+      sparkle_loop_toxic_98: -3224059969620781214
+      sparkle_loop_toxic_99: 5688010774390909874
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

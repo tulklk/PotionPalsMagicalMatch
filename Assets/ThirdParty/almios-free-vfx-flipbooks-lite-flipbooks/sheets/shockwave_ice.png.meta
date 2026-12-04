@@ -1,0 +1,2405 @@
+fileFormatVersion: 2
+guid: 0c54c24f78a256345893ff5f05514088
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7785273547264615485
+    second: shockwave_ice_0
+  - first:
+      213: -7688154855488414393
+    second: shockwave_ice_1
+  - first:
+      213: 2699472381419744544
+    second: shockwave_ice_2
+  - first:
+      213: 26312495221355261
+    second: shockwave_ice_3
+  - first:
+      213: 7927521067518655887
+    second: shockwave_ice_4
+  - first:
+      213: 4431012587706399910
+    second: shockwave_ice_5
+  - first:
+      213: -625045958585712111
+    second: shockwave_ice_6
+  - first:
+      213: 1594107284019546259
+    second: shockwave_ice_7
+  - first:
+      213: -536391180882146305
+    second: shockwave_ice_8
+  - first:
+      213: 3538592347849709589
+    second: shockwave_ice_9
+  - first:
+      213: 4792421080528606195
+    second: shockwave_ice_10
+  - first:
+      213: -4638798240491088816
+    second: shockwave_ice_11
+  - first:
+      213: -9133877745943168264
+    second: shockwave_ice_12
+  - first:
+      213: -6023480519757151529
+    second: shockwave_ice_13
+  - first:
+      213: 6238753218525432546
+    second: shockwave_ice_14
+  - first:
+      213: -4934283060345641037
+    second: shockwave_ice_15
+  - first:
+      213: 8488211027245515776
+    second: shockwave_ice_16
+  - first:
+      213: -7748011806290603445
+    second: shockwave_ice_17
+  - first:
+      213: -8443525682245162514
+    second: shockwave_ice_18
+  - first:
+      213: 3367636502134177602
+    second: shockwave_ice_19
+  - first:
+      213: 5525752063542670027
+    second: shockwave_ice_20
+  - first:
+      213: -3396642160223638962
+    second: shockwave_ice_21
+  - first:
+      213: 1290525819902087591
+    second: shockwave_ice_22
+  - first:
+      213: 7106501249035790497
+    second: shockwave_ice_23
+  - first:
+      213: 3454012700834258569
+    second: shockwave_ice_24
+  - first:
+      213: -152137719485281444
+    second: shockwave_ice_25
+  - first:
+      213: 5050246334701154526
+    second: shockwave_ice_26
+  - first:
+      213: 3980586770874192208
+    second: shockwave_ice_27
+  - first:
+      213: -1292605703818272284
+    second: shockwave_ice_28
+  - first:
+      213: 1839576529707903790
+    second: shockwave_ice_29
+  - first:
+      213: 5502707602898711747
+    second: shockwave_ice_30
+  - first:
+      213: 2072830901769090319
+    second: shockwave_ice_31
+  - first:
+      213: 3515900581624202125
+    second: shockwave_ice_32
+  - first:
+      213: 6151929129302921628
+    second: shockwave_ice_33
+  - first:
+      213: -9102642224115947392
+    second: shockwave_ice_34
+  - first:
+      213: 8311836910964600424
+    second: shockwave_ice_35
+  - first:
+      213: -2995530879936796010
+    second: shockwave_ice_36
+  - first:
+      213: -8892686425514513598
+    second: shockwave_ice_37
+  - first:
+      213: -886080116821617505
+    second: shockwave_ice_38
+  - first:
+      213: 7498056636938681847
+    second: shockwave_ice_39
+  - first:
+      213: -7133079430755558417
+    second: shockwave_ice_40
+  - first:
+      213: -269782800180299640
+    second: shockwave_ice_41
+  - first:
+      213: -8497946608682808948
+    second: shockwave_ice_42
+  - first:
+      213: -570545740073275345
+    second: shockwave_ice_43
+  - first:
+      213: -2289743210180576545
+    second: shockwave_ice_44
+  - first:
+      213: -892759038107772336
+    second: shockwave_ice_45
+  - first:
+      213: 7388992046394607178
+    second: shockwave_ice_46
+  - first:
+      213: -2926572120467351607
+    second: shockwave_ice_47
+  - first:
+      213: -6940658460991011573
+    second: shockwave_ice_48
+  - first:
+      213: -8053431617836650632
+    second: shockwave_ice_49
+  - first:
+      213: -1189030635792123634
+    second: shockwave_ice_50
+  - first:
+      213: -6084467786069554174
+    second: shockwave_ice_51
+  - first:
+      213: -2369104272203071460
+    second: shockwave_ice_52
+  - first:
+      213: 2500118574412748353
+    second: shockwave_ice_53
+  - first:
+      213: -2361952855992930689
+    second: shockwave_ice_54
+  - first:
+      213: 8456832042159700076
+    second: shockwave_ice_55
+  - first:
+      213: 8601800206413513090
+    second: shockwave_ice_56
+  - first:
+      213: -7778825013524821446
+    second: shockwave_ice_57
+  - first:
+      213: 1214653892031325740
+    second: shockwave_ice_58
+  - first:
+      213: -7342127321403624929
+    second: shockwave_ice_59
+  - first:
+      213: 3088552851564309580
+    second: shockwave_ice_60
+  - first:
+      213: 4318752206387956375
+    second: shockwave_ice_61
+  - first:
+      213: 1765244083189090480
+    second: shockwave_ice_62
+  - first:
+      213: -8953685258681179292
+    second: shockwave_ice_63
+  - first:
+      213: 7674998502522443402
+    second: shockwave_ice_64
+  - first:
+      213: 4857832011654319890
+    second: shockwave_ice_65
+  - first:
+      213: 3119844771780741041
+    second: shockwave_ice_66
+  - first:
+      213: -4688079736318908823
+    second: shockwave_ice_67
+  - first:
+      213: -5418880218369667250
+    second: shockwave_ice_68
+  - first:
+      213: -5398738887630186950
+    second: shockwave_ice_69
+  - first:
+      213: 7221587868281417581
+    second: shockwave_ice_70
+  - first:
+      213: 3521692807484003512
+    second: shockwave_ice_71
+  - first:
+      213: -3605386098997732366
+    second: shockwave_ice_72
+  - first:
+      213: -5639071121456741649
+    second: shockwave_ice_73
+  - first:
+      213: -5124132727201884189
+    second: shockwave_ice_74
+  - first:
+      213: 4262629764687720656
+    second: shockwave_ice_75
+  - first:
+      213: 189753748185469014
+    second: shockwave_ice_76
+  - first:
+      213: 7976362167889477737
+    second: shockwave_ice_77
+  - first:
+      213: 6695030212874431741
+    second: shockwave_ice_78
+  - first:
+      213: -8495992398935359406
+    second: shockwave_ice_79
+  - first:
+      213: 3375346979603201678
+    second: shockwave_ice_80
+  - first:
+      213: -6278960955657112594
+    second: shockwave_ice_81
+  - first:
+      213: 4752521134808110122
+    second: shockwave_ice_82
+  - first:
+      213: -4931543153105137006
+    second: shockwave_ice_83
+  - first:
+      213: 5185795032317931568
+    second: shockwave_ice_84
+  - first:
+      213: 7627874503627167466
+    second: shockwave_ice_85
+  - first:
+      213: -7667645057137949728
+    second: shockwave_ice_86
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: shockwave_ice_0
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 1336
+        width: 100
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d34e3f70b09da0c60800000000000000
+      internalID: 7785273547264615485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_ice_1
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 1345
+        width: 84
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74d1b6c74ef2e4590800000000000000
+      internalID: -7688154855488414393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_ice_2
+      rect:
+        serializedVersion: 2
+        x: 597
+        y: 1353
+        width: 86
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02d608714d3767520800000000000000
+      internalID: 2699472381419744544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_ice_3
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 1358
+        width: 103
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df2b2d2331b7d5000800000000000000
+      internalID: 26312495221355261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_ice_4
+      rect:
+        serializedVersion: 2
+        x: 1096
+        y: 1356
+        width: 119
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8dffdab866340e60800000000000000
+      internalID: 7927521067518655887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_ice_5
+      rect:
+        serializedVersion: 2
+        x: 1346
+        y: 1351
+        width: 133
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ac3685d87e1e7d30800000000000000
+      internalID: 4431012587706399910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_ice_6
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 1091
+        width: 147
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 112843623046357f0800000000000000
+      internalID: -625045958585712111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_ice_7
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 1088
+        width: 159
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39809ddf0286f1610800000000000000
+      internalID: 1594107284019546259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_ice_8
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 1086
+        width: 170
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffb0eda101b5e88f0800000000000000
+      internalID: -536391180882146305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_ice_9
+      rect:
+        serializedVersion: 2
+        x: 813
+        y: 1084
+        width: 179
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5185f7afdfa9b1130800000000000000
+      internalID: 3538592347849709589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_ice_10
+      rect:
+        serializedVersion: 2
+        x: 1065
+        y: 1083
+        width: 187
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f35007d499128240800000000000000
+      internalID: 4792421080528606195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_ice_11
+      rect:
+        serializedVersion: 2
+        x: 1317
+        y: 1083
+        width: 194
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05452d2e39daf9fb0800000000000000
+      internalID: -4638798240491088816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_ice_12
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 826
+        width: 200
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fa363b5592fd3180800000000000000
+      internalID: -9133877745943168264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_ice_13
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 826
+        width: 205
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d2c36c816c486ca0800000000000000
+      internalID: -6023480519757151529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_ice_14
+      rect:
+        serializedVersion: 2
+        x: 542
+        y: 825
+        width: 210
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ea88877ff0849650800000000000000
+      internalID: 6238753218525432546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_ice_15
+      rect:
+        serializedVersion: 2
+        x: 795
+        y: 825
+        width: 215
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b7eed613b7e58bb0800000000000000
+      internalID: -4934283060345641037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_ice_16
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 825
+        width: 218
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 004c581f4fe2cc570800000000000000
+      internalID: 8488211027245515776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_ice_17
+      rect:
+        serializedVersion: 2
+        x: 1304
+        y: 825
+        width: 221
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b42148a1058897490800000000000000
+      internalID: -7748011806290603445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_ice_18
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 569
+        width: 223
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee9a3e1b02292da80800000000000000
+      internalID: -8443525682245162514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_ice_19
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 570
+        width: 225
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24fb8526e8f3cbe20800000000000000
+      internalID: 3367636502134177602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_ice_20
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 571
+        width: 225
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc2b750a93a6fac40800000000000000
+      internalID: 5525752063542670027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_ice_21
+      rect:
+        serializedVersion: 2
+        x: 789
+        y: 572
+        width: 227
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4a21c293f3bcd0d0800000000000000
+      internalID: -3396642160223638962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_ice_22
+      rect:
+        serializedVersion: 2
+        x: 1045
+        y: 573
+        width: 227
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a1dbbc456ed8e110800000000000000
+      internalID: 1290525819902087591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_ice_23
+      rect:
+        serializedVersion: 2
+        x: 1301
+        y: 574
+        width: 226
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a8e5a0fb3d5f9260800000000000000
+      internalID: 7106501249035790497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_ice_24
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 318
+        width: 226
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98ed9e2504e1fef20800000000000000
+      internalID: 3454012700834258569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_ice_25
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 318
+        width: 226
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5b4429dc8f73edf0800000000000000
+      internalID: -152137719485281444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_ice_26
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 318
+        width: 224
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed0b418b844161640800000000000000
+      internalID: 5050246334701154526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_ice_27
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 384
+        width: 57
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 051539bf392ed3730800000000000000
+      internalID: 3980586770874192208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_ice_28
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 319
+        width: 223
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e1a44df5fdbf0ee0800000000000000
+      internalID: -1292605703818272284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_ice_29
+      rect:
+        serializedVersion: 2
+        x: 827
+        y: 385
+        width: 55
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2ba2667b1d778910800000000000000
+      internalID: 1839576529707903790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_ice_30
+      rect:
+        serializedVersion: 2
+        x: 1056
+        y: 375
+        width: 25
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c47e95096b8d5c40800000000000000
+      internalID: 5502707602898711747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_ice_31
+      rect:
+        serializedVersion: 2
+        x: 1083
+        y: 386
+        width: 55
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f05366b09bc24cc10800000000000000
+      internalID: 2072830901769090319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_ice_32
+      rect:
+        serializedVersion: 2
+        x: 1157
+        y: 393
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d83cc4173fcfac030800000000000000
+      internalID: 3515900581624202125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_ice_33
+      rect:
+        serializedVersion: 2
+        x: 1188
+        y: 344
+        width: 81
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c919a73e2fa006550800000000000000
+      internalID: 6151929129302921628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_ice_34
+      rect:
+        serializedVersion: 2
+        x: 1313
+        y: 375
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 088e812002beca180800000000000000
+      internalID: -9102642224115947392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_ice_35
+      rect:
+        serializedVersion: 2
+        x: 1340
+        y: 386
+        width: 54
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86e660de1a3995370800000000000000
+      internalID: 8311836910964600424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_ice_36
+      rect:
+        serializedVersion: 2
+        x: 1413
+        y: 393
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69a67a3298cbd66d0800000000000000
+      internalID: -2995530879936796010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_ice_37
+      rect:
+        serializedVersion: 2
+        x: 1444
+        y: 344
+        width: 80
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24be44cbfc4d69480800000000000000
+      internalID: -8892686425514513598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_ice_38
+      rect:
+        serializedVersion: 2
+        x: 1046
+        y: 333
+        width: 40
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f949f4214d204b3f0800000000000000
+      internalID: -886080116821617505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_ice_39
+      rect:
+        serializedVersion: 2
+        x: 1143
+        y: 324
+        width: 76
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fd7d7ee8c27e0860800000000000000
+      internalID: 7498056636938681847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_ice_40
+      rect:
+        serializedVersion: 2
+        x: 1303
+        y: 345
+        width: 26
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: feb5b27ec06320d90800000000000000
+      internalID: -7133079430755558417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_ice_41
+      rect:
+        serializedVersion: 2
+        x: 1324
+        y: 334
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8883ebcf8f9814cf0800000000000000
+      internalID: -269782800180299640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_ice_42
+      rect:
+        serializedVersion: 2
+        x: 1400
+        y: 329
+        width: 30
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c89c93d559a311a80800000000000000
+      internalID: -8497946608682808948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_ice_43
+      rect:
+        serializedVersion: 2
+        x: 1433
+        y: 325
+        width: 41
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f20f1da1ca30518f0800000000000000
+      internalID: -570545740073275345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_ice_44
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 120
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdaf2529ea23930e0800000000000000
+      internalID: -2289743210180576545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_ice_45
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 131
+        width: 53
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05a119782684c93f0800000000000000
+      internalID: -892759038107772336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_ice_46
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 138
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a46898d1e19fa8660800000000000000
+      internalID: 7388992046394607178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_ice_47
+      rect:
+        serializedVersion: 2
+        x: 165
+        y: 129
+        width: 29
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c75bfd792ab267d0800000000000000
+      internalID: -2926572120467351607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_ice_48
+      rect:
+        serializedVersion: 2
+        x: 196
+        y: 89
+        width: 47
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b05425527e3ddaf90800000000000000
+      internalID: -6940658460991011573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_ice_49
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 131
+        width: 52
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87f62fbcc967c3090800000000000000
+      internalID: -8053431617836650632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_ice_50
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 138
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e09bd8ebfe6bf7fe0800000000000000
+      internalID: -1189030635792123634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_ice_51
+      rect:
+        serializedVersion: 2
+        x: 421
+        y: 130
+        width: 27
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20c440419c0af8ba0800000000000000
+      internalID: -6084467786069554174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_ice_52
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 89
+        width: 45
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c10c97b67304f1fd0800000000000000
+      internalID: -2369104272203071460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_ice_53
+      rect:
+        serializedVersion: 2
+        x: 581
+        y: 132
+        width: 43
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1465a34e89432b220800000000000000
+      internalID: 2500118574412748353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_ice_54
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 139
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7e62524468a83fd0800000000000000
+      internalID: -2361952855992930689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_ice_55
+      rect:
+        serializedVersion: 2
+        x: 678
+        y: 131
+        width: 25
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c68f116afe3bc5570800000000000000
+      internalID: 8456832042159700076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_ice_56
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 90
+        width: 43
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 281c824a6bbbf5770800000000000000
+      internalID: 8601800206413513090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_ice_57
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 133
+        width: 31
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3a0eea3ddf0c0490800000000000000
+      internalID: -7778825013524821446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_ice_58
+      rect:
+        serializedVersion: 2
+        x: 903
+        y: 139
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c26a29f77415bd010800000000000000
+      internalID: 1214653892031325740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_ice_59
+      rect:
+        serializedVersion: 2
+        x: 935
+        y: 132
+        width: 23
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f12fb08f9168b1a90800000000000000
+      internalID: -7342127321403624929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_ice_60
+      rect:
+        serializedVersion: 2
+        x: 968
+        y: 103
+        width: 40
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4ca283647ebcda20800000000000000
+      internalID: 3088552851564309580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_ice_61
+      rect:
+        serializedVersion: 2
+        x: 1113
+        y: 142
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79a40beff3a4feb30800000000000000
+      internalID: 4318752206387956375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_ice_62
+      rect:
+        serializedVersion: 2
+        x: 1202
+        y: 134
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b8885814286f7810800000000000000
+      internalID: 1765244083189090480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_ice_63
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 121
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46328a522be1eb380800000000000000
+      internalID: -8953685258681179292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_ice_64
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 121
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8651826972138a60800000000000000
+      internalID: 7674998502522443402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_ice_65
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 123
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21f4d290a7c7a6340800000000000000
+      internalID: 4857832011654319890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_ice_66
+      rect:
+        serializedVersion: 2
+        x: 1225
+        y: 104
+        width: 38
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b7c9505a4aeb4b20800000000000000
+      internalID: 3119844771780741041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_ice_67
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 89
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 966210e715890feb0800000000000000
+      internalID: -4688079736318908823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_ice_68
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 79
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4f4fafd6254cc4b0800000000000000
+      internalID: -5418880218369667250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_ice_69
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 74
+        width: 26
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3617bfd593d315b0800000000000000
+      internalID: -5398738887630186950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_ice_70
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 70
+        width: 38
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6f2f2397eb383460800000000000000
+      internalID: 7221587868281417581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_ice_71
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 90
+        width: 24
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b4d12e13f09fd030800000000000000
+      internalID: 3521692807484003512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_ice_72
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 79
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fbdb13f17817fdc0800000000000000
+      internalID: -3605386098997732366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_ice_73
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 76
+        width: 23
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe2486e21befdb1b0800000000000000
+      internalID: -5639071121456741649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_ice_74
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 71
+        width: 37
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e79d25fe6c63e8b0800000000000000
+      internalID: -5124132727201884189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_ice_75
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 90
+        width: 23
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d0f735cf27e72b30800000000000000
+      internalID: 4262629764687720656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_ice_76
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 80
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 650d463570422a200800000000000000
+      internalID: 189753748185469014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_ice_77
+      rect:
+        serializedVersion: 2
+        x: 637
+        y: 77
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 960cae0912bb1be60800000000000000
+      internalID: 7976362167889477737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_ice_78
+      rect:
+        serializedVersion: 2
+        x: 793
+        y: 91
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfc63eeb18689ec50800000000000000
+      internalID: 6695030212874431741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_ice_79
+      rect:
+        serializedVersion: 2
+        x: 815
+        y: 81
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2500a074deb281a80800000000000000
+      internalID: -8495992398935359406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_ice_80
+      rect:
+        serializedVersion: 2
+        x: 894
+        y: 79
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8ebfe0d134a7de20800000000000000
+      internalID: 3375346979603201678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_ice_81
+      rect:
+        serializedVersion: 2
+        x: 1152
+        y: 80
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee3b2873746acd8a0800000000000000
+      internalID: -6278960955657112594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_ice_82
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 73
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2416cbcac854f140800000000000000
+      internalID: 4752521134808110122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_ice_83
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 75
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29298a471a3af8bb0800000000000000
+      internalID: -4931543153105137006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_ice_84
+      rect:
+        serializedVersion: 2
+        x: 927
+        y: 74
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 030bb4b3b15a7f740800000000000000
+      internalID: 5185795032317931568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_ice_85
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 75
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae6d4f36277abd960800000000000000
+      internalID: 7627874503627167466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_ice_86
+      rect:
+        serializedVersion: 2
+        x: 1184
+        y: 76
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e34389027d079590800000000000000
+      internalID: -7667645057137949728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      shockwave_ice_0: 7785273547264615485
+      shockwave_ice_1: -7688154855488414393
+      shockwave_ice_10: 4792421080528606195
+      shockwave_ice_11: -4638798240491088816
+      shockwave_ice_12: -9133877745943168264
+      shockwave_ice_13: -6023480519757151529
+      shockwave_ice_14: 6238753218525432546
+      shockwave_ice_15: -4934283060345641037
+      shockwave_ice_16: 8488211027245515776
+      shockwave_ice_17: -7748011806290603445
+      shockwave_ice_18: -8443525682245162514
+      shockwave_ice_19: 3367636502134177602
+      shockwave_ice_2: 2699472381419744544
+      shockwave_ice_20: 5525752063542670027
+      shockwave_ice_21: -3396642160223638962
+      shockwave_ice_22: 1290525819902087591
+      shockwave_ice_23: 7106501249035790497
+      shockwave_ice_24: 3454012700834258569
+      shockwave_ice_25: -152137719485281444
+      shockwave_ice_26: 5050246334701154526
+      shockwave_ice_27: 3980586770874192208
+      shockwave_ice_28: -1292605703818272284
+      shockwave_ice_29: 1839576529707903790
+      shockwave_ice_3: 26312495221355261
+      shockwave_ice_30: 5502707602898711747
+      shockwave_ice_31: 2072830901769090319
+      shockwave_ice_32: 3515900581624202125
+      shockwave_ice_33: 6151929129302921628
+      shockwave_ice_34: -9102642224115947392
+      shockwave_ice_35: 8311836910964600424
+      shockwave_ice_36: -2995530879936796010
+      shockwave_ice_37: -8892686425514513598
+      shockwave_ice_38: -886080116821617505
+      shockwave_ice_39: 7498056636938681847
+      shockwave_ice_4: 7927521067518655887
+      shockwave_ice_40: -7133079430755558417
+      shockwave_ice_41: -269782800180299640
+      shockwave_ice_42: -8497946608682808948
+      shockwave_ice_43: -570545740073275345
+      shockwave_ice_44: -2289743210180576545
+      shockwave_ice_45: -892759038107772336
+      shockwave_ice_46: 7388992046394607178
+      shockwave_ice_47: -2926572120467351607
+      shockwave_ice_48: -6940658460991011573
+      shockwave_ice_49: -8053431617836650632
+      shockwave_ice_5: 4431012587706399910
+      shockwave_ice_50: -1189030635792123634
+      shockwave_ice_51: -6084467786069554174
+      shockwave_ice_52: -2369104272203071460
+      shockwave_ice_53: 2500118574412748353
+      shockwave_ice_54: -2361952855992930689
+      shockwave_ice_55: 8456832042159700076
+      shockwave_ice_56: 8601800206413513090
+      shockwave_ice_57: -7778825013524821446
+      shockwave_ice_58: 1214653892031325740
+      shockwave_ice_59: -7342127321403624929
+      shockwave_ice_6: -625045958585712111
+      shockwave_ice_60: 3088552851564309580
+      shockwave_ice_61: 4318752206387956375
+      shockwave_ice_62: 1765244083189090480
+      shockwave_ice_63: -8953685258681179292
+      shockwave_ice_64: 7674998502522443402
+      shockwave_ice_65: 4857832011654319890
+      shockwave_ice_66: 3119844771780741041
+      shockwave_ice_67: -4688079736318908823
+      shockwave_ice_68: -5418880218369667250
+      shockwave_ice_69: -5398738887630186950
+      shockwave_ice_7: 1594107284019546259
+      shockwave_ice_70: 7221587868281417581
+      shockwave_ice_71: 3521692807484003512
+      shockwave_ice_72: -3605386098997732366
+      shockwave_ice_73: -5639071121456741649
+      shockwave_ice_74: -5124132727201884189
+      shockwave_ice_75: 4262629764687720656
+      shockwave_ice_76: 189753748185469014
+      shockwave_ice_77: 7976362167889477737
+      shockwave_ice_78: 6695030212874431741
+      shockwave_ice_79: -8495992398935359406
+      shockwave_ice_8: -536391180882146305
+      shockwave_ice_80: 3375346979603201678
+      shockwave_ice_81: -6278960955657112594
+      shockwave_ice_82: 4752521134808110122
+      shockwave_ice_83: -4931543153105137006
+      shockwave_ice_84: 5185795032317931568
+      shockwave_ice_85: 7627874503627167466
+      shockwave_ice_86: -7667645057137949728
+      shockwave_ice_9: 3538592347849709589
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

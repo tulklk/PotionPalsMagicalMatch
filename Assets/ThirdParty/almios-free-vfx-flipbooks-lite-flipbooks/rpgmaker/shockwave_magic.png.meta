@@ -1,0 +1,1157 @@
+fileFormatVersion: 2
+guid: e0bb4b278fc9eb2429fbb65f0c3e6b37
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5058540040321331613
+    second: shockwave_magic_0
+  - first:
+      213: 4791800524248937177
+    second: shockwave_magic_1
+  - first:
+      213: -8414412496461683640
+    second: shockwave_magic_2
+  - first:
+      213: -1812261414898505505
+    second: shockwave_magic_3
+  - first:
+      213: 4177764285418179494
+    second: shockwave_magic_4
+  - first:
+      213: 1048371282723271067
+    second: shockwave_magic_5
+  - first:
+      213: 4221115532837803938
+    second: shockwave_magic_6
+  - first:
+      213: 3632408942972288967
+    second: shockwave_magic_7
+  - first:
+      213: 7027562578194537694
+    second: shockwave_magic_8
+  - first:
+      213: 7960064795215390415
+    second: shockwave_magic_9
+  - first:
+      213: -3402891549965735362
+    second: shockwave_magic_10
+  - first:
+      213: -8266661701097697601
+    second: shockwave_magic_11
+  - first:
+      213: 7027709538051682944
+    second: shockwave_magic_12
+  - first:
+      213: 1243870536264518579
+    second: shockwave_magic_13
+  - first:
+      213: 4994791720483361181
+    second: shockwave_magic_14
+  - first:
+      213: 4876418861052103321
+    second: shockwave_magic_15
+  - first:
+      213: -8431887554171372895
+    second: shockwave_magic_16
+  - first:
+      213: 7976645527794759300
+    second: shockwave_magic_17
+  - first:
+      213: 3879804686293706108
+    second: shockwave_magic_18
+  - first:
+      213: 1868961987337152829
+    second: shockwave_magic_19
+  - first:
+      213: -2878559056514155260
+    second: shockwave_magic_20
+  - first:
+      213: -6776282398823425819
+    second: shockwave_magic_21
+  - first:
+      213: 717728190117323075
+    second: shockwave_magic_22
+  - first:
+      213: 5409174055916915785
+    second: shockwave_magic_23
+  - first:
+      213: -2209850452908689353
+    second: shockwave_magic_24
+  - first:
+      213: -5136961194244437917
+    second: shockwave_magic_25
+  - first:
+      213: -1243311604716744799
+    second: shockwave_magic_26
+  - first:
+      213: 8533855658036042573
+    second: shockwave_magic_27
+  - first:
+      213: 1761370378806375402
+    second: shockwave_magic_28
+  - first:
+      213: -9196112733421651453
+    second: shockwave_magic_29
+  - first:
+      213: 6707680065881438019
+    second: shockwave_magic_30
+  - first:
+      213: -51963268835726834
+    second: shockwave_magic_31
+  - first:
+      213: -2681794774676929613
+    second: shockwave_magic_32
+  - first:
+      213: -124018222918913235
+    second: shockwave_magic_33
+  - first:
+      213: -7016588012603467975
+    second: shockwave_magic_34
+  - first:
+      213: -4721432108878005674
+    second: shockwave_magic_35
+  - first:
+      213: 8744188235526123954
+    second: shockwave_magic_36
+  - first:
+      213: 4895335040097334959
+    second: shockwave_magic_37
+  - first:
+      213: 8451490028801469062
+    second: shockwave_magic_38
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: shockwave_magic_0
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 622
+        width: 68
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9171798d5b833640800000000000000
+      internalID: 5058540040321331613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_magic_1
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 632
+        width: 82
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d273625035ef7240800000000000000
+      internalID: 4791800524248937177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_magic_2
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 627
+        width: 105
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8442bca7a600a3b80800000000000000
+      internalID: -8414412496461683640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_magic_3
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 622
+        width: 125
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd8e3dc48dd89d6e0800000000000000
+      internalID: -1812261414898505505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_magic_4
+      rect:
+        serializedVersion: 2
+        x: 799
+        y: 619
+        width: 139
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ab0aab9b766af930800000000000000
+      internalID: 4177764285418179494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_magic_5
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 425
+        width: 150
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b91f07b80209c8e00800000000000000
+      internalID: 1048371282723271067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_magic_6
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 425
+        width: 159
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a75ea2763a649a30800000000000000
+      internalID: 4221115532837803938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_magic_7
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 424
+        width: 166
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cfb0d430b8e86230800000000000000
+      internalID: 3632408942972288967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_magic_8
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 424
+        width: 171
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edc1d166eeae68160800000000000000
+      internalID: 7027562578194537694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_magic_9
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 425
+        width: 174
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc6e7ebc1c4d77e60800000000000000
+      internalID: 7960064795215390415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_magic_10
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 234
+        width: 175
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3a2d132a2086c0d0800000000000000
+      internalID: -3402891549965735362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_magic_11
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 236
+        width: 175
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbeceb34bfae64d80800000000000000
+      internalID: -8266661701097697601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_magic_12
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 236
+        width: 174
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 082f1382790778160800000000000000
+      internalID: 7027709538051682944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_magic_13
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 236
+        width: 173
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bb0f9499ad134110800000000000000
+      internalID: 1243870536264518579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_magic_14
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 279
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9119723b90115540800000000000000
+      internalID: 4994791720483361181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_magic_15
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 287
+        width: 45
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99a86052e158ca340800000000000000
+      internalID: 4876418861052103321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_magic_16
+      rect:
+        serializedVersion: 2
+        x: 865
+        y: 292
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1aaf39b81faebfa80800000000000000
+      internalID: -8431887554171372895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_magic_17
+      rect:
+        serializedVersion: 2
+        x: 889
+        y: 256
+        width: 64
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4863a6f68dcb2be60800000000000000
+      internalID: 7976645527794759300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_magic_18
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 248
+        width: 35
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c75ae6c5ec5d7d530800000000000000
+      internalID: 3879804686293706108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_magic_19
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 241
+        width: 60
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3960f97603efe910800000000000000
+      internalID: 1868961987337152829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_magic_20
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 88
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40d7d731acd4d08d0800000000000000
+      internalID: -2878559056514155260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_magic_21
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 96
+        width: 44
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e8d5608f0fc5f1a0800000000000000
+      internalID: -6776282398823425819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_magic_22
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 101
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3412a397cf1e5f900800000000000000
+      internalID: 717728190117323075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_magic_23
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 95
+        width: 25
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94ccf23152f311b40800000000000000
+      internalID: 5409174055916915785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_magic_24
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 64
+        width: 39
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73834aba8b80551e0800000000000000
+      internalID: -2209850452908689353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_magic_25
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 90
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3680818b209d5b8b0800000000000000
+      internalID: -5136961194244437917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_magic_26
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 97
+        width: 29
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1afccbfceaedebee0800000000000000
+      internalID: -1243311604716744799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_magic_27
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 102
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4b12b5b1885e6670800000000000000
+      internalID: 8533855658036042573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_magic_28
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 97
+        width: 22
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae336a20705a17810800000000000000
+      internalID: 1761370378806375402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_magic_29
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 75
+        width: 35
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30ab4f92138d06080800000000000000
+      internalID: -9196112733421651453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_magic_30
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 65
+        width: 23
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 347f4d92b77761d50800000000000000
+      internalID: 6707680065881438019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_magic_31
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 57
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0aadabaea3674ff0800000000000000
+      internalID: -51963268835726834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_magic_32
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 54
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b302e67cd958cad0800000000000000
+      internalID: -2681794774676929613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_magic_33
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 51
+        width: 32
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d233e355516674ef0800000000000000
+      internalID: -124018222918913235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_magic_34
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 66
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9379185c06210ae90800000000000000
+      internalID: -7016588012603467975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_magic_35
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 58
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65af33f138a1a7eb0800000000000000
+      internalID: -4721432108878005674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_magic_36
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 56
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b13fab1fd8995970800000000000000
+      internalID: 8744188235526123954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_magic_37
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 53
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa636894849bfe340800000000000000
+      internalID: 4895335040097334959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_magic_38
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 54
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68aa77d3769b94570800000000000000
+      internalID: 8451490028801469062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      shockwave_magic_0: 5058540040321331613
+      shockwave_magic_1: 4791800524248937177
+      shockwave_magic_10: -3402891549965735362
+      shockwave_magic_11: -8266661701097697601
+      shockwave_magic_12: 7027709538051682944
+      shockwave_magic_13: 1243870536264518579
+      shockwave_magic_14: 4994791720483361181
+      shockwave_magic_15: 4876418861052103321
+      shockwave_magic_16: -8431887554171372895
+      shockwave_magic_17: 7976645527794759300
+      shockwave_magic_18: 3879804686293706108
+      shockwave_magic_19: 1868961987337152829
+      shockwave_magic_2: -8414412496461683640
+      shockwave_magic_20: -2878559056514155260
+      shockwave_magic_21: -6776282398823425819
+      shockwave_magic_22: 717728190117323075
+      shockwave_magic_23: 5409174055916915785
+      shockwave_magic_24: -2209850452908689353
+      shockwave_magic_25: -5136961194244437917
+      shockwave_magic_26: -1243311604716744799
+      shockwave_magic_27: 8533855658036042573
+      shockwave_magic_28: 1761370378806375402
+      shockwave_magic_29: -9196112733421651453
+      shockwave_magic_3: -1812261414898505505
+      shockwave_magic_30: 6707680065881438019
+      shockwave_magic_31: -51963268835726834
+      shockwave_magic_32: -2681794774676929613
+      shockwave_magic_33: -124018222918913235
+      shockwave_magic_34: -7016588012603467975
+      shockwave_magic_35: -4721432108878005674
+      shockwave_magic_36: 8744188235526123954
+      shockwave_magic_37: 4895335040097334959
+      shockwave_magic_38: 8451490028801469062
+      shockwave_magic_4: 4177764285418179494
+      shockwave_magic_5: 1048371282723271067
+      shockwave_magic_6: 4221115532837803938
+      shockwave_magic_7: 3632408942972288967
+      shockwave_magic_8: 7027562578194537694
+      shockwave_magic_9: 7960064795215390415
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

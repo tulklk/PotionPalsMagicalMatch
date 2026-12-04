@@ -1,0 +1,1027 @@
+fileFormatVersion: 2
+guid: 721769b439832514eb6af4318e4e4d5d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 8324162311408103834
+    second: Starfall_Impact_Infernal_strip_0
+  - first:
+      213: 7424634856239919210
+    second: Starfall_Impact_Infernal_strip_1
+  - first:
+      213: 1320616514689675631
+    second: Starfall_Impact_Infernal_strip_2
+  - first:
+      213: 6982442624872239107
+    second: Starfall_Impact_Infernal_strip_3
+  - first:
+      213: 5822346336607000435
+    second: Starfall_Impact_Infernal_strip_4
+  - first:
+      213: 8577842875641407249
+    second: Starfall_Impact_Infernal_strip_5
+  - first:
+      213: 2603414717407928831
+    second: Starfall_Impact_Infernal_strip_6
+  - first:
+      213: 5704054213427841776
+    second: Starfall_Impact_Infernal_strip_7
+  - first:
+      213: -8238179996133281092
+    second: Starfall_Impact_Infernal_strip_8
+  - first:
+      213: 7937003697371763862
+    second: Starfall_Impact_Infernal_strip_9
+  - first:
+      213: 52121222699147862
+    second: Starfall_Impact_Infernal_strip_10
+  - first:
+      213: -3574045160169356509
+    second: Starfall_Impact_Infernal_strip_11
+  - first:
+      213: -6578324286595473400
+    second: Starfall_Impact_Infernal_strip_12
+  - first:
+      213: -3759179987797504980
+    second: Starfall_Impact_Infernal_strip_13
+  - first:
+      213: 3249095975314996691
+    second: Starfall_Impact_Infernal_strip_14
+  - first:
+      213: 2632258280393411378
+    second: Starfall_Impact_Infernal_strip_15
+  - first:
+      213: 3923651387756466857
+    second: Starfall_Impact_Infernal_strip_16
+  - first:
+      213: -2118492602708026959
+    second: Starfall_Impact_Infernal_strip_17
+  - first:
+      213: -6236444437909637338
+    second: Starfall_Impact_Infernal_strip_18
+  - first:
+      213: 2656457187826491671
+    second: Starfall_Impact_Infernal_strip_19
+  - first:
+      213: 719134690198112573
+    second: Starfall_Impact_Infernal_strip_20
+  - first:
+      213: -4765534517233579927
+    second: Starfall_Impact_Infernal_strip_21
+  - first:
+      213: -1607115154345478580
+    second: Starfall_Impact_Infernal_strip_22
+  - first:
+      213: -8269832705170284473
+    second: Starfall_Impact_Infernal_strip_23
+  - first:
+      213: 6045175493962321866
+    second: Starfall_Impact_Infernal_strip_24
+  - first:
+      213: 8819186385086624149
+    second: Starfall_Impact_Infernal_strip_25
+  - first:
+      213: 5202322308202325321
+    second: Starfall_Impact_Infernal_strip_26
+  - first:
+      213: 157202494974594061
+    second: Starfall_Impact_Infernal_strip_27
+  - first:
+      213: -2950004291457186943
+    second: Starfall_Impact_Infernal_strip_28
+  - first:
+      213: -8123828660330427441
+    second: Starfall_Impact_Infernal_strip_29
+  - first:
+      213: -6764676504669110553
+    second: Starfall_Impact_Infernal_strip_30
+  - first:
+      213: 7132010601733634713
+    second: Starfall_Impact_Infernal_strip_31
+  - first:
+      213: -3682263560762692000
+    second: Starfall_Impact_Infernal_strip_32
+  - first:
+      213: 8579438336868718285
+    second: Starfall_Impact_Infernal_strip_33
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Starfall_Impact_Infernal_strip_0
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 10
+        width: 101
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a91bc28d48d558370800000000000000
+      internalID: 8324162311408103834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Starfall_Impact_Infernal_strip_1
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 8
+        width: 106
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a60f929701a990760800000000000000
+      internalID: 7424634856239919210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Starfall_Impact_Infernal_strip_2
+      rect:
+        serializedVersion: 2
+        x: 1291
+        y: 6
+        width: 108
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f61b79229b5c35210800000000000000
+      internalID: 1320616514689675631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Starfall_Impact_Infernal_strip_3
+      rect:
+        serializedVersion: 2
+        x: 1482
+        y: 108
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3005e00a29e96e060800000000000000
+      internalID: 6982442624872239107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Starfall_Impact_Infernal_strip_4
+      rect:
+        serializedVersion: 2
+        x: 1610
+        y: 112
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 377d1c025212dc050800000000000000
+      internalID: 5822346336607000435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Starfall_Impact_Infernal_strip_5
+      rect:
+        serializedVersion: 2
+        x: 1739
+        y: 113
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 117a8b5e5ae9a0770800000000000000
+      internalID: 8577842875641407249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Starfall_Impact_Infernal_strip_6
+      rect:
+        serializedVersion: 2
+        x: 1868
+        y: 114
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff1af1a54ef212420800000000000000
+      internalID: 2603414717407928831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Starfall_Impact_Infernal_strip_7
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 41
+        width: 44
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0facfe2f51fd82f40800000000000000
+      internalID: 5704054213427841776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Starfall_Impact_Infernal_strip_8
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 31
+        width: 63
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb23fb6f0fa1cad80800000000000000
+      internalID: -8238179996133281092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Starfall_Impact_Infernal_strip_9
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 25
+        width: 73
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6945eca8fc6e52e60800000000000000
+      internalID: 7937003697371763862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Starfall_Impact_Infernal_strip_10
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 20
+        width: 83
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 652ed34d9fb29b000800000000000000
+      internalID: 52121222699147862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Starfall_Impact_Infernal_strip_11
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 16
+        width: 90
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 323c6e8ecd0766ec0800000000000000
+      internalID: -3574045160169356509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Starfall_Impact_Infernal_strip_12
+      rect:
+        serializedVersion: 2
+        x: 913
+        y: 13
+        width: 96
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 800e6203ae815b4a0800000000000000
+      internalID: -6578324286595473400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Starfall_Impact_Infernal_strip_13
+      rect:
+        serializedVersion: 2
+        x: 1425
+        y: 12
+        width: 97
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2c8294d7b5b4dbc0800000000000000
+      internalID: -3759179987797504980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Starfall_Impact_Infernal_strip_14
+      rect:
+        serializedVersion: 2
+        x: 1550
+        y: 12
+        width: 101
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dd3dc9339b171d20800000000000000
+      internalID: 3249095975314996691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Starfall_Impact_Infernal_strip_15
+      rect:
+        serializedVersion: 2
+        x: 1677
+        y: 11
+        width: 96
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23b0eefa5f8a78420800000000000000
+      internalID: 2632258280393411378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Starfall_Impact_Infernal_strip_16
+      rect:
+        serializedVersion: 2
+        x: 1770
+        y: 84
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a251b5162c937630800000000000000
+      internalID: 3923651387756466857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Starfall_Impact_Infernal_strip_17
+      rect:
+        serializedVersion: 2
+        x: 1809
+        y: 41
+        width: 30
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b99b4cb33a9992e0800000000000000
+      internalID: -2118492602708026959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Starfall_Impact_Infernal_strip_18
+      rect:
+        serializedVersion: 2
+        x: 1821
+        y: 29
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6277fe863d2b379a0800000000000000
+      internalID: -6236444437909637338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Starfall_Impact_Infernal_strip_19
+      rect:
+        serializedVersion: 2
+        x: 1849
+        y: 78
+        width: 50
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7116e61ecb1add420800000000000000
+      internalID: 2656457187826491671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Starfall_Impact_Infernal_strip_20
+      rect:
+        serializedVersion: 2
+        x: 1898
+        y: 85
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d394beac031eaf900800000000000000
+      internalID: 719134690198112573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Starfall_Impact_Infernal_strip_21
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 51
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9680e6ffa9b6dddb0800000000000000
+      internalID: -4765534517233579927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Starfall_Impact_Infernal_strip_22
+      rect:
+        serializedVersion: 2
+        x: 1416
+        y: 61
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c463710384162b9e0800000000000000
+      internalID: -1607115154345478580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Starfall_Impact_Infernal_strip_23
+      rect:
+        serializedVersion: 2
+        x: 1543
+        y: 60
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 740ea6858f6ab3d80800000000000000
+      internalID: -8269832705170284473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Starfall_Impact_Infernal_strip_24
+      rect:
+        serializedVersion: 2
+        x: 1671
+        y: 62
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acf45824517c4e350800000000000000
+      internalID: 6045175493962321866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Starfall_Impact_Infernal_strip_25
+      rect:
+        serializedVersion: 2
+        x: 1799
+        y: 62
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 591bc0b8a4b046a70800000000000000
+      internalID: 8819186385086624149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Starfall_Impact_Infernal_strip_26
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 37
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9456d73839c523840800000000000000
+      internalID: 5202322308202325321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Starfall_Impact_Infernal_strip_27
+      rect:
+        serializedVersion: 2
+        x: 1642
+        y: 37
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0c04c616de7e2200800000000000000
+      internalID: 157202494974594061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Starfall_Impact_Infernal_strip_28
+      rect:
+        serializedVersion: 2
+        x: 1773
+        y: 37
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18301d90aba7f07d0800000000000000
+      internalID: -2950004291457186943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Starfall_Impact_Infernal_strip_29
+      rect:
+        serializedVersion: 2
+        x: 1824
+        y: 15
+        width: 74
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcb0ed410ec524f80800000000000000
+      internalID: -8123828660330427441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Starfall_Impact_Infernal_strip_30
+      rect:
+        serializedVersion: 2
+        x: 1901
+        y: 37
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ee34ce4f8a0f12a0800000000000000
+      internalID: -6764676504669110553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Starfall_Impact_Infernal_strip_31
+      rect:
+        serializedVersion: 2
+        x: 1435
+        y: 13
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99a37a2faddf9f260800000000000000
+      internalID: 7132010601733634713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Starfall_Impact_Infernal_strip_32
+      rect:
+        serializedVersion: 2
+        x: 1819
+        y: 12
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06eef5b0dc8f5ecc0800000000000000
+      internalID: -3682263560762692000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Starfall_Impact_Infernal_strip_33
+      rect:
+        serializedVersion: 2
+        x: 1869
+        y: 11
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc69d6926b9401770800000000000000
+      internalID: 8579438336868718285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Starfall_Impact_Infernal_strip_0: 8324162311408103834
+      Starfall_Impact_Infernal_strip_1: 7424634856239919210
+      Starfall_Impact_Infernal_strip_10: 52121222699147862
+      Starfall_Impact_Infernal_strip_11: -3574045160169356509
+      Starfall_Impact_Infernal_strip_12: -6578324286595473400
+      Starfall_Impact_Infernal_strip_13: -3759179987797504980
+      Starfall_Impact_Infernal_strip_14: 3249095975314996691
+      Starfall_Impact_Infernal_strip_15: 2632258280393411378
+      Starfall_Impact_Infernal_strip_16: 3923651387756466857
+      Starfall_Impact_Infernal_strip_17: -2118492602708026959
+      Starfall_Impact_Infernal_strip_18: -6236444437909637338
+      Starfall_Impact_Infernal_strip_19: 2656457187826491671
+      Starfall_Impact_Infernal_strip_2: 1320616514689675631
+      Starfall_Impact_Infernal_strip_20: 719134690198112573
+      Starfall_Impact_Infernal_strip_21: -4765534517233579927
+      Starfall_Impact_Infernal_strip_22: -1607115154345478580
+      Starfall_Impact_Infernal_strip_23: -8269832705170284473
+      Starfall_Impact_Infernal_strip_24: 6045175493962321866
+      Starfall_Impact_Infernal_strip_25: 8819186385086624149
+      Starfall_Impact_Infernal_strip_26: 5202322308202325321
+      Starfall_Impact_Infernal_strip_27: 157202494974594061
+      Starfall_Impact_Infernal_strip_28: -2950004291457186943
+      Starfall_Impact_Infernal_strip_29: -8123828660330427441
+      Starfall_Impact_Infernal_strip_3: 6982442624872239107
+      Starfall_Impact_Infernal_strip_30: -6764676504669110553
+      Starfall_Impact_Infernal_strip_31: 7132010601733634713
+      Starfall_Impact_Infernal_strip_32: -3682263560762692000
+      Starfall_Impact_Infernal_strip_33: 8579438336868718285
+      Starfall_Impact_Infernal_strip_4: 5822346336607000435
+      Starfall_Impact_Infernal_strip_5: 8577842875641407249
+      Starfall_Impact_Infernal_strip_6: 2603414717407928831
+      Starfall_Impact_Infernal_strip_7: 5704054213427841776
+      Starfall_Impact_Infernal_strip_8: -8238179996133281092
+      Starfall_Impact_Infernal_strip_9: 7937003697371763862
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

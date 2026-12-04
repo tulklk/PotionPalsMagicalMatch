@@ -1,0 +1,1079 @@
+fileFormatVersion: 2
+guid: a6127f0d74a7a0043a0594cea1571edf
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4460823871293320506
+    second: Arcane_Nova_Astral_strip_0
+  - first:
+      213: -847518518196887977
+    second: Arcane_Nova_Astral_strip_1
+  - first:
+      213: -8280811686282673070
+    second: Arcane_Nova_Astral_strip_2
+  - first:
+      213: -4565849155354091120
+    second: Arcane_Nova_Astral_strip_3
+  - first:
+      213: 9132889509493599407
+    second: Arcane_Nova_Astral_strip_4
+  - first:
+      213: -2271975506766845701
+    second: Arcane_Nova_Astral_strip_5
+  - first:
+      213: 1049527927447413775
+    second: Arcane_Nova_Astral_strip_6
+  - first:
+      213: 7348590962062478328
+    second: Arcane_Nova_Astral_strip_7
+  - first:
+      213: -6078331087330390064
+    second: Arcane_Nova_Astral_strip_8
+  - first:
+      213: 7997037032850377320
+    second: Arcane_Nova_Astral_strip_9
+  - first:
+      213: 6886388127445454513
+    second: Arcane_Nova_Astral_strip_10
+  - first:
+      213: -4467304632316533091
+    second: Arcane_Nova_Astral_strip_11
+  - first:
+      213: 1774654552558780883
+    second: Arcane_Nova_Astral_strip_12
+  - first:
+      213: 3595650502399848355
+    second: Arcane_Nova_Astral_strip_13
+  - first:
+      213: 8857477788347137371
+    second: Arcane_Nova_Astral_strip_14
+  - first:
+      213: 2372742125274397876
+    second: Arcane_Nova_Astral_strip_15
+  - first:
+      213: -4789604140680298638
+    second: Arcane_Nova_Astral_strip_16
+  - first:
+      213: -4549531576232922120
+    second: Arcane_Nova_Astral_strip_17
+  - first:
+      213: 2613458649726589300
+    second: Arcane_Nova_Astral_strip_18
+  - first:
+      213: -5082552530415438644
+    second: Arcane_Nova_Astral_strip_19
+  - first:
+      213: 1479859748522172872
+    second: Arcane_Nova_Astral_strip_20
+  - first:
+      213: -2385362866683161203
+    second: Arcane_Nova_Astral_strip_21
+  - first:
+      213: 4680193807586882947
+    second: Arcane_Nova_Astral_strip_22
+  - first:
+      213: 732504098640883669
+    second: Arcane_Nova_Astral_strip_23
+  - first:
+      213: 7523847564382578249
+    second: Arcane_Nova_Astral_strip_24
+  - first:
+      213: -2760500117334562223
+    second: Arcane_Nova_Astral_strip_25
+  - first:
+      213: 875841465569447883
+    second: Arcane_Nova_Astral_strip_26
+  - first:
+      213: 3817730658198432572
+    second: Arcane_Nova_Astral_strip_27
+  - first:
+      213: 7133686460355085924
+    second: Arcane_Nova_Astral_strip_28
+  - first:
+      213: -10142351995542312
+    second: Arcane_Nova_Astral_strip_29
+  - first:
+      213: 1926692009065737162
+    second: Arcane_Nova_Astral_strip_30
+  - first:
+      213: 5895286690596675166
+    second: Arcane_Nova_Astral_strip_31
+  - first:
+      213: -5406621636729684085
+    second: Arcane_Nova_Astral_strip_32
+  - first:
+      213: 6992199328769228975
+    second: Arcane_Nova_Astral_strip_33
+  - first:
+      213: -2919127731119014280
+    second: Arcane_Nova_Astral_strip_34
+  - first:
+      213: 6014723158842789125
+    second: Arcane_Nova_Astral_strip_35
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Arcane_Nova_Astral_strip_0
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 46
+        width: 43
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c29af1d258f712c0800000000000000
+      internalID: -4460823871293320506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Astral_strip_1
+      rect:
+        serializedVersion: 2
+        x: 681
+        y: 44
+        width: 48
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75e1f46e5620d34f0800000000000000
+      internalID: -847518518196887977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Astral_strip_2
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 42
+        width: 54
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 254c73b15a5a41d80800000000000000
+      internalID: -8280811686282673070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Astral_strip_3
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 39
+        width: 57
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0912a155268d2a0c0800000000000000
+      internalID: -4565849155354091120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Astral_strip_4
+      rect:
+        serializedVersion: 2
+        x: 1058
+        y: 38
+        width: 63
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: face14aee9a8ebe70800000000000000
+      internalID: 9132889509493599407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Astral_strip_5
+      rect:
+        serializedVersion: 2
+        x: 1184
+        y: 37
+        width: 67
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf826c460525870e0800000000000000
+      internalID: -2271975506766845701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Astral_strip_6
+      rect:
+        serializedVersion: 2
+        x: 1309
+        y: 36
+        width: 72
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f04ea51e61ca09e00800000000000000
+      internalID: 1049527927447413775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Astral_strip_7
+      rect:
+        serializedVersion: 2
+        x: 1435
+        y: 34
+        width: 74
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fb4165ab807bf560800000000000000
+      internalID: 7348590962062478328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Astral_strip_8
+      rect:
+        serializedVersion: 2
+        x: 1561
+        y: 33
+        width: 78
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0df4578941e65aba0800000000000000
+      internalID: -6078331087330390064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Astral_strip_9
+      rect:
+        serializedVersion: 2
+        x: 1687
+        y: 32
+        width: 81
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86ac0beafce2bfe60800000000000000
+      internalID: 7997037032850377320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Astral_strip_10
+      rect:
+        serializedVersion: 2
+        x: 1814
+        y: 31
+        width: 83
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1be8ad9248d519f50800000000000000
+      internalID: 6886388127445454513
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Astral_strip_11
+      rect:
+        serializedVersion: 2
+        x: 1940
+        y: 30
+        width: 87
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d96e05f0b12f002c0800000000000000
+      internalID: -4467304632316533091
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Astral_strip_12
+      rect:
+        serializedVersion: 2
+        x: 2067
+        y: 29
+        width: 88
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d1cb4cb9e6d0a810800000000000000
+      internalID: 1774654552558780883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Astral_strip_13
+      rect:
+        serializedVersion: 2
+        x: 2199
+        y: 73
+        width: 28
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3af6ff3d41156e130800000000000000
+      internalID: 3595650502399848355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Astral_strip_14
+      rect:
+        serializedVersion: 2
+        x: 2226
+        y: 81
+        width: 38
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5df75c9e151cea70800000000000000
+      internalID: 8857477788347137371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Astral_strip_15
+      rect:
+        serializedVersion: 2
+        x: 2259
+        y: 40
+        width: 23
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bcf590446cade020800000000000000
+      internalID: 2372742125274397876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Astral_strip_16
+      rect:
+        serializedVersion: 2
+        x: 2326
+        y: 70
+        width: 27
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27fb2041968e78db0800000000000000
+      internalID: -4789604140680298638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Astral_strip_17
+      rect:
+        serializedVersion: 2
+        x: 2352
+        y: 81
+        width: 40
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f3b638c221dcd0c0800000000000000
+      internalID: -4549531576232922120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Astral_strip_18
+      rect:
+        serializedVersion: 2
+        x: 2391
+        y: 44
+        width: 20
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47910249bced44420800000000000000
+      internalID: 2613458649726589300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Astral_strip_19
+      rect:
+        serializedVersion: 2
+        x: 2459
+        y: 75
+        width: 30
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc43350f6652779b0800000000000000
+      internalID: -5082552530415438644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Astral_strip_20
+      rect:
+        serializedVersion: 2
+        x: 2510
+        y: 81
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c12014c994898410800000000000000
+      internalID: 1479859748522172872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Astral_strip_21
+      rect:
+        serializedVersion: 2
+        x: 2517
+        y: 44
+        width: 23
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8551f66c1d75eed0800000000000000
+      internalID: -2385362866683161203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Astral_strip_22
+      rect:
+        serializedVersion: 2
+        x: 2586
+        y: 78
+        width: 22
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 385f235a87363f040800000000000000
+      internalID: 4680193807586882947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Astral_strip_23
+      rect:
+        serializedVersion: 2
+        x: 2608
+        y: 81
+        width: 43
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dfe104c8906a2a00800000000000000
+      internalID: 732504098640883669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Astral_strip_24
+      rect:
+        serializedVersion: 2
+        x: 2652
+        y: 44
+        width: 15
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 946263b2f731a6860800000000000000
+      internalID: 7523847564382578249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Astral_strip_25
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 55
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15a69dfd4cbb0b9d0800000000000000
+      internalID: -2760500117334562223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Astral_strip_26
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 53
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcf03da2c2d972c00800000000000000
+      internalID: 875841465569447883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Astral_strip_27
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 50
+        width: 37
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3b29027ecd4bf430800000000000000
+      internalID: 3817730658198432572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Astral_strip_28
+      rect:
+        serializedVersion: 2
+        x: 2198
+        y: 49
+        width: 13
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4668a703a02fff260800000000000000
+      internalID: 7133686460355085924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Astral_strip_29
+      rect:
+        serializedVersion: 2
+        x: 2326
+        y: 49
+        width: 12
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d46e18a597fbdff0800000000000000
+      internalID: -10142351995542312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Astral_strip_30
+      rect:
+        serializedVersion: 2
+        x: 2451
+        y: 49
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acb62f79c2cfcba10800000000000000
+      internalID: 1926692009065737162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Astral_strip_31
+      rect:
+        serializedVersion: 2
+        x: 2581
+        y: 42
+        width: 23
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5e5a12b20440d150800000000000000
+      internalID: 5895286690596675166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Astral_strip_32
+      rect:
+        serializedVersion: 2
+        x: 2202
+        y: 33
+        width: 56
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8f39c35442d7f4b0800000000000000
+      internalID: -5406621636729684085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Astral_strip_33
+      rect:
+        serializedVersion: 2
+        x: 2336
+        y: 33
+        width: 50
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa0c3064e38490160800000000000000
+      internalID: 6992199328769228975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Astral_strip_34
+      rect:
+        serializedVersion: 2
+        x: 2464
+        y: 33
+        width: 43
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87eb8a47bcc2d77d0800000000000000
+      internalID: -2919127731119014280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Astral_strip_35
+      rect:
+        serializedVersion: 2
+        x: 2617
+        y: 32
+        width: 25
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50dc32978d6987350800000000000000
+      internalID: 6014723158842789125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Arcane_Nova_Astral_strip_0: -4460823871293320506
+      Arcane_Nova_Astral_strip_1: -847518518196887977
+      Arcane_Nova_Astral_strip_10: 6886388127445454513
+      Arcane_Nova_Astral_strip_11: -4467304632316533091
+      Arcane_Nova_Astral_strip_12: 1774654552558780883
+      Arcane_Nova_Astral_strip_13: 3595650502399848355
+      Arcane_Nova_Astral_strip_14: 8857477788347137371
+      Arcane_Nova_Astral_strip_15: 2372742125274397876
+      Arcane_Nova_Astral_strip_16: -4789604140680298638
+      Arcane_Nova_Astral_strip_17: -4549531576232922120
+      Arcane_Nova_Astral_strip_18: 2613458649726589300
+      Arcane_Nova_Astral_strip_19: -5082552530415438644
+      Arcane_Nova_Astral_strip_2: -8280811686282673070
+      Arcane_Nova_Astral_strip_20: 1479859748522172872
+      Arcane_Nova_Astral_strip_21: -2385362866683161203
+      Arcane_Nova_Astral_strip_22: 4680193807586882947
+      Arcane_Nova_Astral_strip_23: 732504098640883669
+      Arcane_Nova_Astral_strip_24: 7523847564382578249
+      Arcane_Nova_Astral_strip_25: -2760500117334562223
+      Arcane_Nova_Astral_strip_26: 875841465569447883
+      Arcane_Nova_Astral_strip_27: 3817730658198432572
+      Arcane_Nova_Astral_strip_28: 7133686460355085924
+      Arcane_Nova_Astral_strip_29: -10142351995542312
+      Arcane_Nova_Astral_strip_3: -4565849155354091120
+      Arcane_Nova_Astral_strip_30: 1926692009065737162
+      Arcane_Nova_Astral_strip_31: 5895286690596675166
+      Arcane_Nova_Astral_strip_32: -5406621636729684085
+      Arcane_Nova_Astral_strip_33: 6992199328769228975
+      Arcane_Nova_Astral_strip_34: -2919127731119014280
+      Arcane_Nova_Astral_strip_35: 6014723158842789125
+      Arcane_Nova_Astral_strip_4: 9132889509493599407
+      Arcane_Nova_Astral_strip_5: -2271975506766845701
+      Arcane_Nova_Astral_strip_6: 1049527927447413775
+      Arcane_Nova_Astral_strip_7: 7348590962062478328
+      Arcane_Nova_Astral_strip_8: -6078331087330390064
+      Arcane_Nova_Astral_strip_9: 7997037032850377320
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

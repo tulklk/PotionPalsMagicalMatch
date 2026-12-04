@@ -1,0 +1,819 @@
+fileFormatVersion: 2
+guid: 17781271503ee3746a08be3490f72861
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6610130500686772080
+    second: Magic_Rift_Verdant_strip_0
+  - first:
+      213: -4699205228462190557
+    second: Magic_Rift_Verdant_strip_1
+  - first:
+      213: -3277119566139716832
+    second: Magic_Rift_Verdant_strip_2
+  - first:
+      213: 1716568667270467413
+    second: Magic_Rift_Verdant_strip_3
+  - first:
+      213: 7253390202629069633
+    second: Magic_Rift_Verdant_strip_4
+  - first:
+      213: 2996718373901315619
+    second: Magic_Rift_Verdant_strip_5
+  - first:
+      213: 1251784600502861259
+    second: Magic_Rift_Verdant_strip_6
+  - first:
+      213: 5011102886224523266
+    second: Magic_Rift_Verdant_strip_7
+  - first:
+      213: 4864263262986940140
+    second: Magic_Rift_Verdant_strip_8
+  - first:
+      213: -5380863460465035925
+    second: Magic_Rift_Verdant_strip_9
+  - first:
+      213: 5384965193443490453
+    second: Magic_Rift_Verdant_strip_10
+  - first:
+      213: -342536468993229765
+    second: Magic_Rift_Verdant_strip_11
+  - first:
+      213: 8915840244609673600
+    second: Magic_Rift_Verdant_strip_12
+  - first:
+      213: -5974414390252753931
+    second: Magic_Rift_Verdant_strip_13
+  - first:
+      213: 4458987216830222003
+    second: Magic_Rift_Verdant_strip_14
+  - first:
+      213: -8831959111878671530
+    second: Magic_Rift_Verdant_strip_15
+  - first:
+      213: -3909218990629845630
+    second: Magic_Rift_Verdant_strip_16
+  - first:
+      213: 6076534988310983981
+    second: Magic_Rift_Verdant_strip_17
+  - first:
+      213: 3896064996489899777
+    second: Magic_Rift_Verdant_strip_18
+  - first:
+      213: -867622942154412029
+    second: Magic_Rift_Verdant_strip_19
+  - first:
+      213: 3438608208640615598
+    second: Magic_Rift_Verdant_strip_20
+  - first:
+      213: 5882919075863630658
+    second: Magic_Rift_Verdant_strip_21
+  - first:
+      213: 5829668301482717708
+    second: Magic_Rift_Verdant_strip_22
+  - first:
+      213: 2075968957020093556
+    second: Magic_Rift_Verdant_strip_23
+  - first:
+      213: 1442182123724376712
+    second: Magic_Rift_Verdant_strip_24
+  - first:
+      213: -1815530794501700881
+    second: Magic_Rift_Verdant_strip_25
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Magic_Rift_Verdant_strip_0
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 16
+        width: 67
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 077f86c1ba6ebbb50800000000000000
+      internalID: 6610130500686772080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Verdant_strip_1
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 15
+        width: 68
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3205adefdb119ceb0800000000000000
+      internalID: -4699205228462190557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Verdant_strip_2
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 15
+        width: 68
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02b82c51e155582d0800000000000000
+      internalID: -3277119566139716832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Verdant_strip_3
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 15
+        width: 67
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55fc83dab1a72d710800000000000000
+      internalID: 1716568667270467413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Verdant_strip_4
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 14
+        width: 69
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14b110d85f739a460800000000000000
+      internalID: 7253390202629069633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Verdant_strip_5
+      rect:
+        serializedVersion: 2
+        x: 797
+        y: 14
+        width: 71
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32e2648db7b769920800000000000000
+      internalID: 2996718373901315619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Verdant_strip_6
+      rect:
+        serializedVersion: 2
+        x: 925
+        y: 14
+        width: 72
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcdf640467b3f5110800000000000000
+      internalID: 1251784600502861259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Verdant_strip_7
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 14
+        width: 75
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 200f85a66830b8540800000000000000
+      internalID: 5011102886224523266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Verdant_strip_8
+      rect:
+        serializedVersion: 2
+        x: 1179
+        y: 14
+        width: 76
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ceea15c6aa5518340800000000000000
+      internalID: 4864263262986940140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Verdant_strip_9
+      rect:
+        serializedVersion: 2
+        x: 1306
+        y: 14
+        width: 77
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b653a1611355355b0800000000000000
+      internalID: -5380863460465035925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Verdant_strip_10
+      rect:
+        serializedVersion: 2
+        x: 1434
+        y: 14
+        width: 77
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59aba0b005d3bba40800000000000000
+      internalID: 5384965193443490453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Verdant_strip_11
+      rect:
+        serializedVersion: 2
+        x: 1562
+        y: 14
+        width: 78
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3cba0375e01f3bf0800000000000000
+      internalID: -342536468993229765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Verdant_strip_12
+      rect:
+        serializedVersion: 2
+        x: 1690
+        y: 14
+        width: 78
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 089671ed67d6bbb70800000000000000
+      internalID: 8915840244609673600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Verdant_strip_13
+      rect:
+        serializedVersion: 2
+        x: 1818
+        y: 14
+        width: 78
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fba00014cd961da0800000000000000
+      internalID: -5974414390252753931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Verdant_strip_14
+      rect:
+        serializedVersion: 2
+        x: 1946
+        y: 14
+        width: 78
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3be4c2dbf3181ed30800000000000000
+      internalID: 4458987216830222003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Verdant_strip_15
+      rect:
+        serializedVersion: 2
+        x: 2074
+        y: 14
+        width: 77
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65382b14bf39e6580800000000000000
+      internalID: -8831959111878671530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Verdant_strip_16
+      rect:
+        serializedVersion: 2
+        x: 2203
+        y: 14
+        width: 76
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2850c4a3a0aafb9c0800000000000000
+      internalID: -3909218990629845630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Verdant_strip_17
+      rect:
+        serializedVersion: 2
+        x: 2332
+        y: 14
+        width: 74
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2532838060345450800000000000000
+      internalID: 6076534988310983981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Verdant_strip_18
+      rect:
+        serializedVersion: 2
+        x: 2461
+        y: 14
+        width: 72
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10f2d99d87a911630800000000000000
+      internalID: 3896064996489899777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Verdant_strip_19
+      rect:
+        serializedVersion: 2
+        x: 2591
+        y: 14
+        width: 68
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30038ede78595f3f0800000000000000
+      internalID: -867622942154412029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Verdant_strip_20
+      rect:
+        serializedVersion: 2
+        x: 2719
+        y: 15
+        width: 66
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea424cd72f368bf20800000000000000
+      internalID: 3438608208640615598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Verdant_strip_21
+      rect:
+        serializedVersion: 2
+        x: 2847
+        y: 15
+        width: 66
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 243983ffab354a150800000000000000
+      internalID: 5882919075863630658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Verdant_strip_22
+      rect:
+        serializedVersion: 2
+        x: 2975
+        y: 15
+        width: 66
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c027b3cee6427e050800000000000000
+      internalID: 5829668301482717708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Verdant_strip_23
+      rect:
+        serializedVersion: 2
+        x: 3103
+        y: 15
+        width: 66
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47cbbe774c25fcc10800000000000000
+      internalID: 2075968957020093556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Verdant_strip_24
+      rect:
+        serializedVersion: 2
+        x: 3231
+        y: 15
+        width: 66
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88a82022009a30410800000000000000
+      internalID: 1442182123724376712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Verdant_strip_25
+      rect:
+        serializedVersion: 2
+        x: 3361
+        y: 16
+        width: 63
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe281fa8c50fdc6e0800000000000000
+      internalID: -1815530794501700881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Magic_Rift_Verdant_strip_0: 6610130500686772080
+      Magic_Rift_Verdant_strip_1: -4699205228462190557
+      Magic_Rift_Verdant_strip_10: 5384965193443490453
+      Magic_Rift_Verdant_strip_11: -342536468993229765
+      Magic_Rift_Verdant_strip_12: 8915840244609673600
+      Magic_Rift_Verdant_strip_13: -5974414390252753931
+      Magic_Rift_Verdant_strip_14: 4458987216830222003
+      Magic_Rift_Verdant_strip_15: -8831959111878671530
+      Magic_Rift_Verdant_strip_16: -3909218990629845630
+      Magic_Rift_Verdant_strip_17: 6076534988310983981
+      Magic_Rift_Verdant_strip_18: 3896064996489899777
+      Magic_Rift_Verdant_strip_19: -867622942154412029
+      Magic_Rift_Verdant_strip_2: -3277119566139716832
+      Magic_Rift_Verdant_strip_20: 3438608208640615598
+      Magic_Rift_Verdant_strip_21: 5882919075863630658
+      Magic_Rift_Verdant_strip_22: 5829668301482717708
+      Magic_Rift_Verdant_strip_23: 2075968957020093556
+      Magic_Rift_Verdant_strip_24: 1442182123724376712
+      Magic_Rift_Verdant_strip_25: -1815530794501700881
+      Magic_Rift_Verdant_strip_3: 1716568667270467413
+      Magic_Rift_Verdant_strip_4: 7253390202629069633
+      Magic_Rift_Verdant_strip_5: 2996718373901315619
+      Magic_Rift_Verdant_strip_6: 1251784600502861259
+      Magic_Rift_Verdant_strip_7: 5011102886224523266
+      Magic_Rift_Verdant_strip_8: 4864263262986940140
+      Magic_Rift_Verdant_strip_9: -5380863460465035925
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

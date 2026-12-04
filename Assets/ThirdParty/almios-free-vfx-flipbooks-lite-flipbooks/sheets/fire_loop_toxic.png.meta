@@ -1,0 +1,2561 @@
+fileFormatVersion: 2
+guid: 62d70fde7329a374699aee84bbca789b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3305624356774916864
+    second: fire_loop_toxic_0
+  - first:
+      213: -4751744296841094677
+    second: fire_loop_toxic_1
+  - first:
+      213: -854313327240827665
+    second: fire_loop_toxic_2
+  - first:
+      213: 5883192841306287997
+    second: fire_loop_toxic_3
+  - first:
+      213: 6373378405785398697
+    second: fire_loop_toxic_4
+  - first:
+      213: 5388296814501578848
+    second: fire_loop_toxic_5
+  - first:
+      213: 4169448107930908285
+    second: fire_loop_toxic_6
+  - first:
+      213: -6708417202600548186
+    second: fire_loop_toxic_7
+  - first:
+      213: 569747940058468499
+    second: fire_loop_toxic_8
+  - first:
+      213: -1628407865285922617
+    second: fire_loop_toxic_9
+  - first:
+      213: 7376923728106774855
+    second: fire_loop_toxic_10
+  - first:
+      213: -8271587139192859132
+    second: fire_loop_toxic_11
+  - first:
+      213: 7229184480832888128
+    second: fire_loop_toxic_12
+  - first:
+      213: -2316854654820804514
+    second: fire_loop_toxic_13
+  - first:
+      213: -4067121746002113252
+    second: fire_loop_toxic_14
+  - first:
+      213: 1257413239642948833
+    second: fire_loop_toxic_15
+  - first:
+      213: -980562042682539586
+    second: fire_loop_toxic_16
+  - first:
+      213: -6986685407067921143
+    second: fire_loop_toxic_17
+  - first:
+      213: -6371504130597934136
+    second: fire_loop_toxic_18
+  - first:
+      213: 1340976661317922056
+    second: fire_loop_toxic_19
+  - first:
+      213: 4032886082519300198
+    second: fire_loop_toxic_20
+  - first:
+      213: -8123901009939008351
+    second: fire_loop_toxic_21
+  - first:
+      213: 8816285141468798258
+    second: fire_loop_toxic_22
+  - first:
+      213: -4357615463134712493
+    second: fire_loop_toxic_23
+  - first:
+      213: -7938134999526008729
+    second: fire_loop_toxic_24
+  - first:
+      213: -4942529028862086157
+    second: fire_loop_toxic_25
+  - first:
+      213: 3114323948678655587
+    second: fire_loop_toxic_26
+  - first:
+      213: 6181559382875755287
+    second: fire_loop_toxic_27
+  - first:
+      213: -1332099759162412681
+    second: fire_loop_toxic_28
+  - first:
+      213: 3690410887989937082
+    second: fire_loop_toxic_29
+  - first:
+      213: 8356709435242750292
+    second: fire_loop_toxic_30
+  - first:
+      213: 2669650769298603640
+    second: fire_loop_toxic_31
+  - first:
+      213: 1731202883700868790
+    second: fire_loop_toxic_32
+  - first:
+      213: -3159664209723365155
+    second: fire_loop_toxic_33
+  - first:
+      213: 2950078224640439986
+    second: fire_loop_toxic_34
+  - first:
+      213: 5658499665321546356
+    second: fire_loop_toxic_35
+  - first:
+      213: -6368989524254323223
+    second: fire_loop_toxic_36
+  - first:
+      213: 1758937115118814822
+    second: fire_loop_toxic_37
+  - first:
+      213: -1280023000231099743
+    second: fire_loop_toxic_38
+  - first:
+      213: 1501380012982802697
+    second: fire_loop_toxic_39
+  - first:
+      213: -5987858622489645470
+    second: fire_loop_toxic_40
+  - first:
+      213: -131638931393323821
+    second: fire_loop_toxic_41
+  - first:
+      213: -8834345453332174682
+    second: fire_loop_toxic_42
+  - first:
+      213: -1407692266143554166
+    second: fire_loop_toxic_43
+  - first:
+      213: 1902890410635165662
+    second: fire_loop_toxic_44
+  - first:
+      213: 1577520261177547692
+    second: fire_loop_toxic_45
+  - first:
+      213: -9548770113813938
+    second: fire_loop_toxic_46
+  - first:
+      213: 7788665893018798094
+    second: fire_loop_toxic_47
+  - first:
+      213: 738591115711982334
+    second: fire_loop_toxic_48
+  - first:
+      213: 1774961593215304558
+    second: fire_loop_toxic_49
+  - first:
+      213: -2146286937404733808
+    second: fire_loop_toxic_50
+  - first:
+      213: 3584686306074634818
+    second: fire_loop_toxic_51
+  - first:
+      213: 5884880399328818232
+    second: fire_loop_toxic_52
+  - first:
+      213: 142187000708741174
+    second: fire_loop_toxic_53
+  - first:
+      213: -7578174005136330801
+    second: fire_loop_toxic_54
+  - first:
+      213: 3352315212157303842
+    second: fire_loop_toxic_55
+  - first:
+      213: -8372863755248574467
+    second: fire_loop_toxic_56
+  - first:
+      213: 3360359649374762123
+    second: fire_loop_toxic_57
+  - first:
+      213: -6007402785861075068
+    second: fire_loop_toxic_58
+  - first:
+      213: -6490147719499191664
+    second: fire_loop_toxic_59
+  - first:
+      213: 5115823500560950664
+    second: fire_loop_toxic_60
+  - first:
+      213: -3806113229032529266
+    second: fire_loop_toxic_61
+  - first:
+      213: 2533731363675074928
+    second: fire_loop_toxic_62
+  - first:
+      213: -1347729660129537082
+    second: fire_loop_toxic_63
+  - first:
+      213: 8879672202072250552
+    second: fire_loop_toxic_64
+  - first:
+      213: -3272340624512511333
+    second: fire_loop_toxic_65
+  - first:
+      213: -7756503557050859355
+    second: fire_loop_toxic_66
+  - first:
+      213: -6622970368563379607
+    second: fire_loop_toxic_67
+  - first:
+      213: 5496319358282020925
+    second: fire_loop_toxic_68
+  - first:
+      213: 5004033496424751575
+    second: fire_loop_toxic_69
+  - first:
+      213: 2361673390312432060
+    second: fire_loop_toxic_70
+  - first:
+      213: 2146053884805842396
+    second: fire_loop_toxic_71
+  - first:
+      213: -861951806276001492
+    second: fire_loop_toxic_72
+  - first:
+      213: 881298666882040136
+    second: fire_loop_toxic_73
+  - first:
+      213: -1647653921839256340
+    second: fire_loop_toxic_74
+  - first:
+      213: -1279833846292535715
+    second: fire_loop_toxic_75
+  - first:
+      213: -2326492346561106820
+    second: fire_loop_toxic_76
+  - first:
+      213: -1388198874976389335
+    second: fire_loop_toxic_77
+  - first:
+      213: -3176365179128014098
+    second: fire_loop_toxic_78
+  - first:
+      213: 438295275860347507
+    second: fire_loop_toxic_79
+  - first:
+      213: -550597375911952399
+    second: fire_loop_toxic_80
+  - first:
+      213: -993618595009739154
+    second: fire_loop_toxic_81
+  - first:
+      213: 781266083310201048
+    second: fire_loop_toxic_82
+  - first:
+      213: 1629724229343953833
+    second: fire_loop_toxic_83
+  - first:
+      213: -5944416097894214559
+    second: fire_loop_toxic_84
+  - first:
+      213: 461115962790981454
+    second: fire_loop_toxic_85
+  - first:
+      213: 1364736774679929130
+    second: fire_loop_toxic_86
+  - first:
+      213: -8809669280671212906
+    second: fire_loop_toxic_87
+  - first:
+      213: 5656559934896420957
+    second: fire_loop_toxic_88
+  - first:
+      213: 1579405208300557769
+    second: fire_loop_toxic_89
+  - first:
+      213: 7567009525232203347
+    second: fire_loop_toxic_90
+  - first:
+      213: -7398176751444602235
+    second: fire_loop_toxic_91
+  - first:
+      213: 5818907697928262323
+    second: fire_loop_toxic_92
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: fire_loop_toxic_0
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 1485
+        width: 18
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 003b27aa6dfefdd20800000000000000
+      internalID: 3305624356774916864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_toxic_1
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 1500
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be95c43ecb96e0eb0800000000000000
+      internalID: -4751744296841094677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_toxic_2
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 1486
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fecade22e8ed424f0800000000000000
+      internalID: -854313327240827665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_toxic_3
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 1501
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7fae2bf7bc45a150800000000000000
+      internalID: 5883192841306287997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_toxic_4
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 1285
+        width: 131
+        height: 218
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9adebf774e9c27850800000000000000
+      internalID: 6373378405785398697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_toxic_5
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 1487
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0684cb4876317ca40800000000000000
+      internalID: 5388296814501578848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_toxic_6
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 1502
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7675a6a6fadcd930800000000000000
+      internalID: 4169448107930908285
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_toxic_7
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 1285
+        width: 131
+        height: 223
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a8efd1d81ae6e2a0800000000000000
+      internalID: -6708417202600548186
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_toxic_8
+      rect:
+        serializedVersion: 2
+        x: 881
+        y: 1488
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39012ba9bb628e700800000000000000
+      internalID: 569747940058468499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_toxic_9
+      rect:
+        serializedVersion: 2
+        x: 913
+        y: 1503
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c03e289cabb669e0800000000000000
+      internalID: -1628407865285922617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_toxic_10
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 1285
+        width: 131
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74164fccb09106660800000000000000
+      internalID: 7376923728106774855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_toxic_11
+      rect:
+        serializedVersion: 2
+        x: 1137
+        y: 1489
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40658b7525b653d80800000000000000
+      internalID: -8271587139192859132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_toxic_12
+      rect:
+        serializedVersion: 2
+        x: 1345
+        y: 1285
+        width: 130
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04d9fc3cbf8335460800000000000000
+      internalID: 7229184480832888128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_toxic_13
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 1285
+        width: 130
+        height: 198
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e58123777f0e8dfd0800000000000000
+      internalID: -2316854654820804514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_toxic_14
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 1285
+        width: 130
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1d074f025eae87c0800000000000000
+      internalID: -4067121746002113252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_toxic_15
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 1029
+        width: 129
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e48accedaa337110800000000000000
+      internalID: 1257413239642948833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_toxic_16
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 1237
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb10da574085462f0800000000000000
+      internalID: -980562042682539586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_toxic_17
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 1220
+        width: 24
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 905af4aa3ae4a0f90800000000000000
+      internalID: -6986685407067921143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_toxic_18
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 1238
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cba6ca30ced397a0800000000000000
+      internalID: -6371504130597934136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_toxic_19
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 1222
+        width: 24
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80da1fd2b2b1c9210800000000000000
+      internalID: 1340976661317922056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_toxic_20
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 1239
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 668fd206680b7f730800000000000000
+      internalID: 4032886082519300198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_toxic_21
+      rect:
+        serializedVersion: 2
+        x: 889
+        y: 1223
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a4f520e21b124f80800000000000000
+      internalID: -8123901009939008351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_toxic_22
+      rect:
+        serializedVersion: 2
+        x: 1128
+        y: 1241
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23d5dcf10acb95a70800000000000000
+      internalID: 8816285141468798258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_toxic_23
+      rect:
+        serializedVersion: 2
+        x: 1144
+        y: 1224
+        width: 22
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35d2b1ce2d3a683c0800000000000000
+      internalID: -4357615463134712493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_toxic_24
+      rect:
+        serializedVersion: 2
+        x: 1383
+        y: 1242
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7681826a64416d190800000000000000
+      internalID: -7938134999526008729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_toxic_25
+      rect:
+        serializedVersion: 2
+        x: 1398
+        y: 1225
+        width: 21
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f37e9ee80c986bb0800000000000000
+      internalID: -4942529028862086157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_toxic_26
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 1029
+        width: 130
+        height: 200
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36eab74812d483b20800000000000000
+      internalID: 3114323948678655587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_toxic_27
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 1029
+        width: 130
+        height: 191
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 713da46e18f49c550800000000000000
+      internalID: 6181559382875755287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_toxic_28
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 1029
+        width: 130
+        height: 184
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 771bdb9a35e638de0800000000000000
+      internalID: -1332099759162412681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_toxic_29
+      rect:
+        serializedVersion: 2
+        x: 1089
+        y: 1029
+        width: 130
+        height: 180
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab3cfd56629f63330800000000000000
+      internalID: 3690410887989937082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_toxic_30
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 1029
+        width: 131
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 451acc2a4fef8f370800000000000000
+      internalID: 8356709435242750292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_toxic_31
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 987
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87e3462fa318c0520800000000000000
+      internalID: 2669650769298603640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_toxic_32
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 961
+        width: 26
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b64f15b9d7760810800000000000000
+      internalID: 1731202883700868790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_toxic_33
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 988
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd86ce1542e9624d0800000000000000
+      internalID: -3159664209723365155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_toxic_34
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 962
+        width: 29
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b6fe4fd388c0f820800000000000000
+      internalID: 2950078224640439986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_toxic_35
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 989
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47258213777078e40800000000000000
+      internalID: 5658499665321546356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_toxic_36
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 962
+        width: 31
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ed03a4a5cdcc97a0800000000000000
+      internalID: -6368989524254323223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_toxic_37
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 991
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66648e8acfff86810800000000000000
+      internalID: 1758937115118814822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_toxic_38
+      rect:
+        serializedVersion: 2
+        x: 886
+        y: 962
+        width: 33
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a245e6fcd17c3ee0800000000000000
+      internalID: -1280023000231099743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_toxic_39
+      rect:
+        serializedVersion: 2
+        x: 1133
+        y: 992
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90916baca29f5d410800000000000000
+      internalID: 1501380012982802697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_toxic_40
+      rect:
+        serializedVersion: 2
+        x: 1144
+        y: 964
+        width: 33
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26eae31de4ad6eca0800000000000000
+      internalID: -5987858622489645470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_toxic_41
+      rect:
+        serializedVersion: 2
+        x: 1402
+        y: 965
+        width: 33
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dc50bfd6135c2ef0800000000000000
+      internalID: -131638931393323821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_toxic_42
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 773
+        width: 131
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a86c07dd99166580800000000000000
+      internalID: -8834345453332174682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_toxic_43
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 773
+        width: 131
+        height: 180
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a85e27b975fd67ce0800000000000000
+      internalID: -1407692266143554166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_toxic_44
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 773
+        width: 131
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edff76c1fbc686a10800000000000000
+      internalID: 1902890410635165662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_toxic_45
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 773
+        width: 130
+        height: 183
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cab1879c15a74e510800000000000000
+      internalID: 1577520261177547692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_toxic_46
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 773
+        width: 129
+        height: 184
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e420355b1731edff0800000000000000
+      internalID: -9548770113813938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_toxic_47
+      rect:
+        serializedVersion: 2
+        x: 1345
+        y: 773
+        width: 127
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0806931d56e61c60800000000000000
+      internalID: 7788665893018798094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_toxic_48
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 722
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efaa54ed4b0004a00800000000000000
+      internalID: 738591115711982334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_toxic_49
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 710
+        width: 18
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e634f853a2ee1a810800000000000000
+      internalID: 1774961593215304558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_toxic_50
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 723
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0960ee5e66bd632e0800000000000000
+      internalID: -2146286937404733808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_toxic_51
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 711
+        width: 19
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24a29c0f33d5fb130800000000000000
+      internalID: 3584686306074634818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_toxic_52
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 712
+        width: 29
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83437a33b8b4ba150800000000000000
+      internalID: 5884880399328818232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_toxic_53
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 517
+        width: 128
+        height: 230
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6383ce4e25629f100800000000000000
+      internalID: 142187000708741174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_toxic_54
+      rect:
+        serializedVersion: 2
+        x: 1089
+        y: 517
+        width: 129
+        height: 230
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcfefb9a4eae4d690800000000000000
+      internalID: -7578174005136330801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_toxic_55
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 517
+        width: 131
+        height: 230
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22c36c39ce0d58e20800000000000000
+      internalID: 3352315212157303842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_toxic_56
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 517
+        width: 127
+        height: 189
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dff5aa3a6cc9dcb80800000000000000
+      internalID: -8372863755248574467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_toxic_57
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 517
+        width: 127
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b84f9821c4562ae20800000000000000
+      internalID: 3360359649374762123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_toxic_58
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 517
+        width: 127
+        height: 198
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48ffe0eaefa61aca0800000000000000
+      internalID: -6007402785861075068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_toxic_59
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 461
+        width: 22
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09a607f090d5ee5a0800000000000000
+      internalID: -6490147719499191664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_toxic_60
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 462
+        width: 20
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 885e7847e5e0ff640800000000000000
+      internalID: 5115823500560950664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_toxic_61
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 464
+        width: 20
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e82e9901f28fd2bc0800000000000000
+      internalID: -3806113229032529266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_toxic_62
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 261
+        width: 133
+        height: 220
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0717e10404f992320800000000000000
+      internalID: 2533731363675074928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_toxic_63
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 465
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c398b2c307eb4de0800000000000000
+      internalID: -1347729660129537082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_toxic_64
+      rect:
+        serializedVersion: 2
+        x: 1123
+        y: 451
+        width: 22
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b85d6e32deea3b70800000000000000
+      internalID: 8879672202072250552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_toxic_65
+      rect:
+        serializedVersion: 2
+        x: 1150
+        y: 466
+        width: 19
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b921ad32a8f4692d0800000000000000
+      internalID: -3272340624512511333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_toxic_66
+      rect:
+        serializedVersion: 2
+        x: 1379
+        y: 452
+        width: 21
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a00eee4c1d5b5490800000000000000
+      internalID: -7756503557050859355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_toxic_67
+      rect:
+        serializedVersion: 2
+        x: 1404
+        y: 480
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96287df2a8b7614a0800000000000000
+      internalID: -6622970368563379607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_toxic_68
+      rect:
+        serializedVersion: 2
+        x: 1410
+        y: 467
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d38b08ae559d64c40800000000000000
+      internalID: 5496319358282020925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_toxic_69
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 261
+        width: 133
+        height: 218
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d1ad86d3f5e17540800000000000000
+      internalID: 5004033496424751575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_toxic_70
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 261
+        width: 133
+        height: 217
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb1a0119f6956c020800000000000000
+      internalID: 2361673390312432060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_toxic_71
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 261
+        width: 133
+        height: 216
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd503b053a058cd10800000000000000
+      internalID: 2146053884805842396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_toxic_72
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 261
+        width: 132
+        height: 191
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c21a965266bb904f0800000000000000
+      internalID: -861951806276001492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_toxic_73
+      rect:
+        serializedVersion: 2
+        x: 1345
+        y: 261
+        width: 130
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 841878cd7700b3c00800000000000000
+      internalID: 881298666882040136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_toxic_74
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 197
+        width: 21
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cecedfbdc7b5229e0800000000000000
+      internalID: -1647653921839256340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_toxic_75
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 225
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d56263cc5ed1d3ee0800000000000000
+      internalID: -1279833846292535715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_toxic_76
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 212
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7c6f8e7983a6bfd0800000000000000
+      internalID: -2326492346561106820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_toxic_77
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 198
+        width: 20
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9277f6b6a702cbce0800000000000000
+      internalID: -1388198874976389335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_toxic_78
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 214
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eea972dd2b84be3d0800000000000000
+      internalID: -3176365179128014098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_toxic_79
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 200
+        width: 20
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37a43603b33251600800000000000000
+      internalID: 438295275860347507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_toxic_80
+      rect:
+        serializedVersion: 2
+        x: 645
+        y: 215
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ff71829a92eb58f0800000000000000
+      internalID: -550597375911952399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_toxic_81
+      rect:
+        serializedVersion: 2
+        x: 870
+        y: 201
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e66c83af625f532f0800000000000000
+      internalID: -993618595009739154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_toxic_82
+      rect:
+        serializedVersion: 2
+        x: 903
+        y: 216
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d8e3ca0d5d97da00800000000000000
+      internalID: 781266083310201048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_toxic_83
+      rect:
+        serializedVersion: 2
+        x: 1128
+        y: 202
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a3c4eb4d81fd9610800000000000000
+      internalID: 1629724229343953833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_toxic_84
+      rect:
+        serializedVersion: 2
+        x: 1161
+        y: 217
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 164d6e7cd01318da0800000000000000
+      internalID: -5944416097894214559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_toxic_85
+      rect:
+        serializedVersion: 2
+        x: 1387
+        y: 203
+        width: 18
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4f2b6a6686366600800000000000000
+      internalID: 461115962790981454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_toxic_86
+      rect:
+        serializedVersion: 2
+        x: 1420
+        y: 218
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a21a5baadd480f210800000000000000
+      internalID: 1364736774679929130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_toxic_87
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 5
+        width: 128
+        height: 169
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69adbe00774cdb580800000000000000
+      internalID: -8809669280671212906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_toxic_88
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 5
+        width: 127
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5835328a43208e40800000000000000
+      internalID: 5656559934896420957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_toxic_89
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 5
+        width: 127
+        height: 167
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c5182d3bac2be510800000000000000
+      internalID: 1579405208300557769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_toxic_90
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 5
+        width: 127
+        height: 170
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 356767b421b630960800000000000000
+      internalID: 7567009525232203347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_toxic_91
+      rect:
+        serializedVersion: 2
+        x: 1089
+        y: 5
+        width: 128
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58257981175645990800000000000000
+      internalID: -7398176751444602235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_toxic_92
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 5
+        width: 129
+        height: 185
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b2dccba8b9e0c050800000000000000
+      internalID: 5818907697928262323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      fire_loop_toxic_0: 3305624356774916864
+      fire_loop_toxic_1: -4751744296841094677
+      fire_loop_toxic_10: 7376923728106774855
+      fire_loop_toxic_11: -8271587139192859132
+      fire_loop_toxic_12: 7229184480832888128
+      fire_loop_toxic_13: -2316854654820804514
+      fire_loop_toxic_14: -4067121746002113252
+      fire_loop_toxic_15: 1257413239642948833
+      fire_loop_toxic_16: -980562042682539586
+      fire_loop_toxic_17: -6986685407067921143
+      fire_loop_toxic_18: -6371504130597934136
+      fire_loop_toxic_19: 1340976661317922056
+      fire_loop_toxic_2: -854313327240827665
+      fire_loop_toxic_20: 4032886082519300198
+      fire_loop_toxic_21: -8123901009939008351
+      fire_loop_toxic_22: 8816285141468798258
+      fire_loop_toxic_23: -4357615463134712493
+      fire_loop_toxic_24: -7938134999526008729
+      fire_loop_toxic_25: -4942529028862086157
+      fire_loop_toxic_26: 3114323948678655587
+      fire_loop_toxic_27: 6181559382875755287
+      fire_loop_toxic_28: -1332099759162412681
+      fire_loop_toxic_29: 3690410887989937082
+      fire_loop_toxic_3: 5883192841306287997
+      fire_loop_toxic_30: 8356709435242750292
+      fire_loop_toxic_31: 2669650769298603640
+      fire_loop_toxic_32: 1731202883700868790
+      fire_loop_toxic_33: -3159664209723365155
+      fire_loop_toxic_34: 2950078224640439986
+      fire_loop_toxic_35: 5658499665321546356
+      fire_loop_toxic_36: -6368989524254323223
+      fire_loop_toxic_37: 1758937115118814822
+      fire_loop_toxic_38: -1280023000231099743
+      fire_loop_toxic_39: 1501380012982802697
+      fire_loop_toxic_4: 6373378405785398697
+      fire_loop_toxic_40: -5987858622489645470
+      fire_loop_toxic_41: -131638931393323821
+      fire_loop_toxic_42: -8834345453332174682
+      fire_loop_toxic_43: -1407692266143554166
+      fire_loop_toxic_44: 1902890410635165662
+      fire_loop_toxic_45: 1577520261177547692
+      fire_loop_toxic_46: -9548770113813938
+      fire_loop_toxic_47: 7788665893018798094
+      fire_loop_toxic_48: 738591115711982334
+      fire_loop_toxic_49: 1774961593215304558
+      fire_loop_toxic_5: 5388296814501578848
+      fire_loop_toxic_50: -2146286937404733808
+      fire_loop_toxic_51: 3584686306074634818
+      fire_loop_toxic_52: 5884880399328818232
+      fire_loop_toxic_53: 142187000708741174
+      fire_loop_toxic_54: -7578174005136330801
+      fire_loop_toxic_55: 3352315212157303842
+      fire_loop_toxic_56: -8372863755248574467
+      fire_loop_toxic_57: 3360359649374762123
+      fire_loop_toxic_58: -6007402785861075068
+      fire_loop_toxic_59: -6490147719499191664
+      fire_loop_toxic_6: 4169448107930908285
+      fire_loop_toxic_60: 5115823500560950664
+      fire_loop_toxic_61: -3806113229032529266
+      fire_loop_toxic_62: 2533731363675074928
+      fire_loop_toxic_63: -1347729660129537082
+      fire_loop_toxic_64: 8879672202072250552
+      fire_loop_toxic_65: -3272340624512511333
+      fire_loop_toxic_66: -7756503557050859355
+      fire_loop_toxic_67: -6622970368563379607
+      fire_loop_toxic_68: 5496319358282020925
+      fire_loop_toxic_69: 5004033496424751575
+      fire_loop_toxic_7: -6708417202600548186
+      fire_loop_toxic_70: 2361673390312432060
+      fire_loop_toxic_71: 2146053884805842396
+      fire_loop_toxic_72: -861951806276001492
+      fire_loop_toxic_73: 881298666882040136
+      fire_loop_toxic_74: -1647653921839256340
+      fire_loop_toxic_75: -1279833846292535715
+      fire_loop_toxic_76: -2326492346561106820
+      fire_loop_toxic_77: -1388198874976389335
+      fire_loop_toxic_78: -3176365179128014098
+      fire_loop_toxic_79: 438295275860347507
+      fire_loop_toxic_8: 569747940058468499
+      fire_loop_toxic_80: -550597375911952399
+      fire_loop_toxic_81: -993618595009739154
+      fire_loop_toxic_82: 781266083310201048
+      fire_loop_toxic_83: 1629724229343953833
+      fire_loop_toxic_84: -5944416097894214559
+      fire_loop_toxic_85: 461115962790981454
+      fire_loop_toxic_86: 1364736774679929130
+      fire_loop_toxic_87: -8809669280671212906
+      fire_loop_toxic_88: 5656559934896420957
+      fire_loop_toxic_89: 1579405208300557769
+      fire_loop_toxic_9: -1628407865285922617
+      fire_loop_toxic_90: 7567009525232203347
+      fire_loop_toxic_91: -7398176751444602235
+      fire_loop_toxic_92: 5818907697928262323
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

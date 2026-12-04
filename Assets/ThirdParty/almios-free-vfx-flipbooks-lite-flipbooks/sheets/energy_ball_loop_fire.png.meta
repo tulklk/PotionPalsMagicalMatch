@@ -1,0 +1,3679 @@
+fileFormatVersion: 2
+guid: 84512ff579403904faf21855f95a1df8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3320527373831575667
+    second: energy_ball_loop_fire_0
+  - first:
+      213: 6396408050464747123
+    second: energy_ball_loop_fire_1
+  - first:
+      213: 5472996339571701052
+    second: energy_ball_loop_fire_2
+  - first:
+      213: 5910286712153033726
+    second: energy_ball_loop_fire_3
+  - first:
+      213: -1955796519119449286
+    second: energy_ball_loop_fire_4
+  - first:
+      213: -610479979576754245
+    second: energy_ball_loop_fire_5
+  - first:
+      213: -8652527440531546508
+    second: energy_ball_loop_fire_6
+  - first:
+      213: -5425173147078563780
+    second: energy_ball_loop_fire_7
+  - first:
+      213: -4257376590949122166
+    second: energy_ball_loop_fire_8
+  - first:
+      213: 4941711182531307999
+    second: energy_ball_loop_fire_9
+  - first:
+      213: -890261682442082890
+    second: energy_ball_loop_fire_10
+  - first:
+      213: 5951917451606005870
+    second: energy_ball_loop_fire_11
+  - first:
+      213: -2208549794159103986
+    second: energy_ball_loop_fire_12
+  - first:
+      213: -1804870936079025395
+    second: energy_ball_loop_fire_13
+  - first:
+      213: 1599231968361343924
+    second: energy_ball_loop_fire_14
+  - first:
+      213: -1106336593937613563
+    second: energy_ball_loop_fire_15
+  - first:
+      213: -6297403117356249707
+    second: energy_ball_loop_fire_16
+  - first:
+      213: -4295127895960458473
+    second: energy_ball_loop_fire_17
+  - first:
+      213: -4704126899828317551
+    second: energy_ball_loop_fire_18
+  - first:
+      213: -2256756000439981761
+    second: energy_ball_loop_fire_19
+  - first:
+      213: 3830625417214982631
+    second: energy_ball_loop_fire_20
+  - first:
+      213: 3908095705669386903
+    second: energy_ball_loop_fire_21
+  - first:
+      213: 5484114472060207925
+    second: energy_ball_loop_fire_22
+  - first:
+      213: -3307093499493487775
+    second: energy_ball_loop_fire_23
+  - first:
+      213: 5291972286125675884
+    second: energy_ball_loop_fire_24
+  - first:
+      213: -9178848867370193018
+    second: energy_ball_loop_fire_25
+  - first:
+      213: 6352942852792215001
+    second: energy_ball_loop_fire_26
+  - first:
+      213: -4633661635310422246
+    second: energy_ball_loop_fire_27
+  - first:
+      213: 1459284615181633661
+    second: energy_ball_loop_fire_28
+  - first:
+      213: 4931600040314492473
+    second: energy_ball_loop_fire_29
+  - first:
+      213: 3294149870226319600
+    second: energy_ball_loop_fire_30
+  - first:
+      213: -2547426584953431515
+    second: energy_ball_loop_fire_31
+  - first:
+      213: 5477233455541238197
+    second: energy_ball_loop_fire_32
+  - first:
+      213: 314739145750601165
+    second: energy_ball_loop_fire_33
+  - first:
+      213: 8974710354492811725
+    second: energy_ball_loop_fire_34
+  - first:
+      213: 8142044820856709722
+    second: energy_ball_loop_fire_35
+  - first:
+      213: 1411955478017328685
+    second: energy_ball_loop_fire_36
+  - first:
+      213: -1847201375119891651
+    second: energy_ball_loop_fire_37
+  - first:
+      213: 6872664717882588324
+    second: energy_ball_loop_fire_38
+  - first:
+      213: -2018000071418676249
+    second: energy_ball_loop_fire_39
+  - first:
+      213: -5153864700401996469
+    second: energy_ball_loop_fire_40
+  - first:
+      213: 3422219799579451685
+    second: energy_ball_loop_fire_41
+  - first:
+      213: 614139977699408362
+    second: energy_ball_loop_fire_42
+  - first:
+      213: 7545698195158991787
+    second: energy_ball_loop_fire_43
+  - first:
+      213: 7829559353124749638
+    second: energy_ball_loop_fire_44
+  - first:
+      213: 6987871964327712179
+    second: energy_ball_loop_fire_45
+  - first:
+      213: -8600796811851696667
+    second: energy_ball_loop_fire_46
+  - first:
+      213: 7065953768479664318
+    second: energy_ball_loop_fire_47
+  - first:
+      213: 5741839678971580460
+    second: energy_ball_loop_fire_48
+  - first:
+      213: 754313452689207923
+    second: energy_ball_loop_fire_49
+  - first:
+      213: 8955047587954695519
+    second: energy_ball_loop_fire_50
+  - first:
+      213: 5243027106668132542
+    second: energy_ball_loop_fire_51
+  - first:
+      213: -4973823100681261633
+    second: energy_ball_loop_fire_52
+  - first:
+      213: 4629215858235514959
+    second: energy_ball_loop_fire_53
+  - first:
+      213: -1006220855982817002
+    second: energy_ball_loop_fire_54
+  - first:
+      213: -3906321229269095766
+    second: energy_ball_loop_fire_55
+  - first:
+      213: -2619347327805261722
+    second: energy_ball_loop_fire_56
+  - first:
+      213: -8121745066933535851
+    second: energy_ball_loop_fire_57
+  - first:
+      213: -310019493566260045
+    second: energy_ball_loop_fire_58
+  - first:
+      213: 7011390470305805797
+    second: energy_ball_loop_fire_59
+  - first:
+      213: 1655909319322769327
+    second: energy_ball_loop_fire_60
+  - first:
+      213: -7101825496564829803
+    second: energy_ball_loop_fire_61
+  - first:
+      213: 372993072881205944
+    second: energy_ball_loop_fire_62
+  - first:
+      213: -5645309043387872250
+    second: energy_ball_loop_fire_63
+  - first:
+      213: 3301922530928021229
+    second: energy_ball_loop_fire_64
+  - first:
+      213: 8868894382017874308
+    second: energy_ball_loop_fire_65
+  - first:
+      213: -4204354118852174719
+    second: energy_ball_loop_fire_66
+  - first:
+      213: 8170964550272764222
+    second: energy_ball_loop_fire_67
+  - first:
+      213: 7882998737648872993
+    second: energy_ball_loop_fire_68
+  - first:
+      213: -1701135811510761138
+    second: energy_ball_loop_fire_69
+  - first:
+      213: -6159769805983308178
+    second: energy_ball_loop_fire_70
+  - first:
+      213: -4195581724972684008
+    second: energy_ball_loop_fire_71
+  - first:
+      213: -1061068534944485837
+    second: energy_ball_loop_fire_72
+  - first:
+      213: -6737984377595502861
+    second: energy_ball_loop_fire_73
+  - first:
+      213: 8674372583558055800
+    second: energy_ball_loop_fire_74
+  - first:
+      213: 4024683048500984724
+    second: energy_ball_loop_fire_75
+  - first:
+      213: -7593709769204553026
+    second: energy_ball_loop_fire_76
+  - first:
+      213: 1692019200044764131
+    second: energy_ball_loop_fire_77
+  - first:
+      213: -1002887895379992570
+    second: energy_ball_loop_fire_78
+  - first:
+      213: -1920342019755573570
+    second: energy_ball_loop_fire_79
+  - first:
+      213: -6415545744826399665
+    second: energy_ball_loop_fire_80
+  - first:
+      213: -8452393679542230722
+    second: energy_ball_loop_fire_81
+  - first:
+      213: -2666843868156247253
+    second: energy_ball_loop_fire_82
+  - first:
+      213: -4619917338756668736
+    second: energy_ball_loop_fire_83
+  - first:
+      213: -4811795083300636087
+    second: energy_ball_loop_fire_84
+  - first:
+      213: -8796475531001725550
+    second: energy_ball_loop_fire_85
+  - first:
+      213: 1829966093661037047
+    second: energy_ball_loop_fire_86
+  - first:
+      213: -3178896390694590088
+    second: energy_ball_loop_fire_87
+  - first:
+      213: 9109847045573053338
+    second: energy_ball_loop_fire_88
+  - first:
+      213: 3336205894995495669
+    second: energy_ball_loop_fire_89
+  - first:
+      213: -5265289148365189062
+    second: energy_ball_loop_fire_90
+  - first:
+      213: -551416269196948885
+    second: energy_ball_loop_fire_91
+  - first:
+      213: -960464518927372114
+    second: energy_ball_loop_fire_92
+  - first:
+      213: -9199984358278009356
+    second: energy_ball_loop_fire_93
+  - first:
+      213: -1553968782604854876
+    second: energy_ball_loop_fire_94
+  - first:
+      213: 641429897323405017
+    second: energy_ball_loop_fire_95
+  - first:
+      213: 3329577614574978185
+    second: energy_ball_loop_fire_96
+  - first:
+      213: 7509176304675168690
+    second: energy_ball_loop_fire_97
+  - first:
+      213: 1385311560661622961
+    second: energy_ball_loop_fire_98
+  - first:
+      213: -902492038742448178
+    second: energy_ball_loop_fire_99
+  - first:
+      213: -7225144922645490978
+    second: energy_ball_loop_fire_100
+  - first:
+      213: 3741481478718016335
+    second: energy_ball_loop_fire_101
+  - first:
+      213: -5348088863777041648
+    second: energy_ball_loop_fire_102
+  - first:
+      213: -7652281636365323713
+    second: energy_ball_loop_fire_103
+  - first:
+      213: -5508683097590556425
+    second: energy_ball_loop_fire_104
+  - first:
+      213: -8696844738414882456
+    second: energy_ball_loop_fire_105
+  - first:
+      213: 2332628485071758167
+    second: energy_ball_loop_fire_106
+  - first:
+      213: -3786511244828234933
+    second: energy_ball_loop_fire_107
+  - first:
+      213: 3114977827688234444
+    second: energy_ball_loop_fire_108
+  - first:
+      213: 5445696585971438124
+    second: energy_ball_loop_fire_109
+  - first:
+      213: -434602141345572481
+    second: energy_ball_loop_fire_110
+  - first:
+      213: 4567810404279080547
+    second: energy_ball_loop_fire_111
+  - first:
+      213: -2606310895934353893
+    second: energy_ball_loop_fire_112
+  - first:
+      213: 1706506537565280065
+    second: energy_ball_loop_fire_113
+  - first:
+      213: 7469772831964618709
+    second: energy_ball_loop_fire_114
+  - first:
+      213: 4493155033482873555
+    second: energy_ball_loop_fire_115
+  - first:
+      213: -727692901034557777
+    second: energy_ball_loop_fire_116
+  - first:
+      213: 6606141083148243196
+    second: energy_ball_loop_fire_117
+  - first:
+      213: 4576955478225551567
+    second: energy_ball_loop_fire_118
+  - first:
+      213: -6959950343623668195
+    second: energy_ball_loop_fire_119
+  - first:
+      213: 4610150121919275111
+    second: energy_ball_loop_fire_120
+  - first:
+      213: 5379220226205043768
+    second: energy_ball_loop_fire_121
+  - first:
+      213: 7069334680449282051
+    second: energy_ball_loop_fire_122
+  - first:
+      213: -4851720845398527163
+    second: energy_ball_loop_fire_123
+  - first:
+      213: -2724730591183130741
+    second: energy_ball_loop_fire_124
+  - first:
+      213: -619585311343748933
+    second: energy_ball_loop_fire_125
+  - first:
+      213: -8842333596112196287
+    second: energy_ball_loop_fire_126
+  - first:
+      213: -6350793021063296692
+    second: energy_ball_loop_fire_127
+  - first:
+      213: -456758309960125736
+    second: energy_ball_loop_fire_128
+  - first:
+      213: -4363268656321131771
+    second: energy_ball_loop_fire_129
+  - first:
+      213: 5425724654464303334
+    second: energy_ball_loop_fire_130
+  - first:
+      213: -2218849307336750858
+    second: energy_ball_loop_fire_131
+  - first:
+      213: -2319394828029856240
+    second: energy_ball_loop_fire_132
+  - first:
+      213: -4932534190177103505
+    second: energy_ball_loop_fire_133
+  - first:
+      213: 9073910562206984597
+    second: energy_ball_loop_fire_134
+  - first:
+      213: 2516344335371867454
+    second: energy_ball_loop_fire_135
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_0
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 1320
+        width: 155
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3781138bd02e41e20800000000000000
+      internalID: 3320527373831575667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_1
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 1353
+        width: 86
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37e66667b3b94c850800000000000000
+      internalID: 6396408050464747123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_2
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 1352
+        width: 112
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c353f257c2df3fb40800000000000000
+      internalID: 5472996339571701052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_3
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 1360
+        width: 127
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efbc79e537e850250800000000000000
+      internalID: 5910286712153033726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_4
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 1320
+        width: 156
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3390f89d6d9bd4e0800000000000000
+      internalID: -1955796519119449286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_5
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 1354
+        width: 91
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbff6da61b32787f0800000000000000
+      internalID: -610479979576754245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_6
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 1352
+        width: 112
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47e1cc9c22c0ce780800000000000000
+      internalID: -8652527440531546508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_7
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 1355
+        width: 121
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c38e46b34c9e5b4b0800000000000000
+      internalID: -5425173147078563780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_8
+      rect:
+        serializedVersion: 2
+        x: 554
+        y: 1320
+        width: 152
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8ff96d0c82cae4c0800000000000000
+      internalID: -4257376590949122166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_9
+      rect:
+        serializedVersion: 2
+        x: 557
+        y: 1356
+        width: 97
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd9aa51632c749440800000000000000
+      internalID: 4941711182531307999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_10
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 1351
+        width: 114
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b5e5e477b725a3f0800000000000000
+      internalID: -890261682442082890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_11
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 1350
+        width: 118
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e689c6b3365799250800000000000000
+      internalID: 5951917451606005870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_12
+      rect:
+        serializedVersion: 2
+        x: 807
+        y: 1320
+        width: 155
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e007262e9a7a951e0800000000000000
+      internalID: -2208549794159103986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_13
+      rect:
+        serializedVersion: 2
+        x: 814
+        y: 1358
+        width: 101
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0b359d327fc3f6e0800000000000000
+      internalID: -1804870936079025395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_14
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 1350
+        width: 116
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bb60ab800d913610800000000000000
+      internalID: 1599231968361343924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_15
+      rect:
+        serializedVersion: 2
+        x: 873
+        y: 1346
+        width: 115
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50d355cbab085a0f0800000000000000
+      internalID: -1106336593937613563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_16
+      rect:
+        serializedVersion: 2
+        x: 1061
+        y: 1320
+        width: 159
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59d0b86da312b98a0800000000000000
+      internalID: -6297403117356249707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_17
+      rect:
+        serializedVersion: 2
+        x: 1070
+        y: 1360
+        width: 106
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71be7686fe3a464c0800000000000000
+      internalID: -4295127895960458473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_18
+      rect:
+        serializedVersion: 2
+        x: 1094
+        y: 1350
+        width: 116
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 192af55128597beb0800000000000000
+      internalID: -4704126899828317551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_19
+      rect:
+        serializedVersion: 2
+        x: 1132
+        y: 1342
+        width: 112
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f392b09df546ea0e0800000000000000
+      internalID: -2256756000439981761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_20
+      rect:
+        serializedVersion: 2
+        x: 1316
+        y: 1321
+        width: 155
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e97eac758d192530800000000000000
+      internalID: 3830625417214982631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_21
+      rect:
+        serializedVersion: 2
+        x: 1327
+        y: 1363
+        width: 111
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79247ac96585c3630800000000000000
+      internalID: 3908095705669386903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_22
+      rect:
+        serializedVersion: 2
+        x: 1350
+        y: 1350
+        width: 116
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5334ab66e0d7b1c40800000000000000
+      internalID: 5484114472060207925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_23
+      rect:
+        serializedVersion: 2
+        x: 1392
+        y: 1338
+        width: 108
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16befa3ebf7da12d0800000000000000
+      internalID: -3307093499493487775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_24
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 1066
+        width: 155
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c659bb391ccd07940800000000000000
+      internalID: 5291972286125675884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_25
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 1109
+        width: 115
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68f2765369d2e9080800000000000000
+      internalID: -9178848867370193018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_26
+      rect:
+        serializedVersion: 2
+        x: 116
+        y: 1079
+        width: 103
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d569038ddf2a2850800000000000000
+      internalID: 6352942852792215001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_27
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 1067
+        width: 153
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1777f9fa4de1bfb0800000000000000
+      internalID: -4633661635310422246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_28
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 1113
+        width: 118
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d78081a30ab604410800000000000000
+      internalID: 1459284615181633661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_29
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 1095
+        width: 114
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9365f31ab10907440800000000000000
+      internalID: 4931600040314492473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_30
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 1076
+        width: 99
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f82db39adb27bd20800000000000000
+      internalID: 3294149870226319600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_31
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 1068
+        width: 151
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52ad6709409b5acd0800000000000000
+      internalID: -2547426584953431515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_32
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 1116
+        width: 121
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b9bb65eeca030c40800000000000000
+      internalID: 5477233455541238197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_33
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 1096
+        width: 112
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcddf53e59d2e5400800000000000000
+      internalID: 314739145750601165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_34
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 1073
+        width: 94
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc9609174839c8c70800000000000000
+      internalID: 8974710354492811725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_35
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 1069
+        width: 147
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a52297c40aa5ef070800000000000000
+      internalID: 8142044820856709722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_36
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 1120
+        width: 124
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d26c3e1c606489310800000000000000
+      internalID: 1411955478017328685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_37
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 1096
+        width: 112
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d33ad5fd22c6d56e0800000000000000
+      internalID: -1847201375119891651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_38
+      rect:
+        serializedVersion: 2
+        x: 895
+        y: 1071
+        width: 89
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ac70c1e52c906f50800000000000000
+      internalID: 6872664717882588324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_39
+      rect:
+        serializedVersion: 2
+        x: 1060
+        y: 1071
+        width: 145
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7eb706a70af9ef3e0800000000000000
+      internalID: -2018000071418676249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_40
+      rect:
+        serializedVersion: 2
+        x: 1078
+        y: 1123
+        width: 126
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4d2d108c5bc978b0800000000000000
+      internalID: -5153864700401996469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_41
+      rect:
+        serializedVersion: 2
+        x: 1097
+        y: 1097
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 521ed39a6ca2e7f20800000000000000
+      internalID: 3422219799579451685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_42
+      rect:
+        serializedVersion: 2
+        x: 1154
+        y: 1070
+        width: 87
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae9b32d4e0dd58800800000000000000
+      internalID: 614139977699408362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_43
+      rect:
+        serializedVersion: 2
+        x: 1317
+        y: 1072
+        width: 141
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba302c89784b7b860800000000000000
+      internalID: 7545698195158991787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_44
+      rect:
+        serializedVersion: 2
+        x: 1335
+        y: 1127
+        width: 129
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64186d6bfbe28ac60800000000000000
+      internalID: 7829559353124749638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_45
+      rect:
+        serializedVersion: 2
+        x: 1354
+        y: 1098
+        width: 108
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b51aa93788e9f060800000000000000
+      internalID: 6987871964327712179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_46
+      rect:
+        serializedVersion: 2
+        x: 1413
+        y: 1068
+        width: 81
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e5744c5ed4d3a880800000000000000
+      internalID: -8600796811851696667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_47
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 817
+        width: 139
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb82091f38f4f0260800000000000000
+      internalID: 7065953768479664318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_48
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 842
+        width: 132
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c20185634cc1faf40800000000000000
+      internalID: 5741839678971580460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_49
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 811
+        width: 77
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 372b6d4b61cd77a00800000000000000
+      internalID: 754313452689207923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_50
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 818
+        width: 135
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5d12cad558b64c70800000000000000
+      internalID: 8955047587954695519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_51
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 877
+        width: 136
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb8b2b0ff59f2c840800000000000000
+      internalID: 5243027106668132542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_52
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 842
+        width: 108
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbde24c0e3e69fab0800000000000000
+      internalID: -4973823100681261633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_53
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 809
+        width: 72
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f40abb2eb474e3040800000000000000
+      internalID: 4629215858235514959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_54
+      rect:
+        serializedVersion: 2
+        x: 550
+        y: 819
+        width: 157
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6110e81767f2902f0800000000000000
+      internalID: -1006220855982817002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_55
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 808
+        width: 68
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaa29ded985f9c9c0800000000000000
+      internalID: -3906321229269095766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_56
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 819
+        width: 130
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6687cc6bb7536abd0800000000000000
+      internalID: -2619347327805261722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_57
+      rect:
+        serializedVersion: 2
+        x: 827
+        y: 884
+        width: 139
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59b352974e3c94f80800000000000000
+      internalID: -8121745066933535851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_58
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 842
+        width: 108
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bc5984c9e692bbf0800000000000000
+      internalID: -310019493566260045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_59
+      rect:
+        serializedVersion: 2
+        x: 908
+        y: 807
+        width: 71
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e5f22c1c767d4160800000000000000
+      internalID: 7011390470305805797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_60
+      rect:
+        serializedVersion: 2
+        x: 1058
+        y: 820
+        width: 132
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa71e76a0c8faf610800000000000000
+      internalID: 1655909319322769327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_61
+      rect:
+        serializedVersion: 2
+        x: 1084
+        y: 888
+        width: 142
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 591f074865f317d90800000000000000
+      internalID: -7101825496564829803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_62
+      rect:
+        serializedVersion: 2
+        x: 1098
+        y: 842
+        width: 108
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b204cc39332d2500800000000000000
+      internalID: 372993072881205944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_63
+      rect:
+        serializedVersion: 2
+        x: 1159
+        y: 806
+        width: 76
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60cc09dc555d7a1b0800000000000000
+      internalID: -5645309043387872250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_64
+      rect:
+        serializedVersion: 2
+        x: 1312
+        y: 820
+        width: 131
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: deec2db2c09c2dd20800000000000000
+      internalID: 3301922530928021229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_65
+      rect:
+        serializedVersion: 2
+        x: 1340
+        y: 891
+        width: 145
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48902a67374a41b70800000000000000
+      internalID: 8868894382017874308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_66
+      rect:
+        serializedVersion: 2
+        x: 1353
+        y: 841
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18c9ddb543227a5c0800000000000000
+      internalID: -4204354118852174719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_67
+      rect:
+        serializedVersion: 2
+        x: 1410
+        y: 805
+        width: 81
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e39415387f8156170800000000000000
+      internalID: 8170964550272764222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_68
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 564
+        width: 127
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12ee9620699066d60800000000000000
+      internalID: 7882998737648872993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_69
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 639
+        width: 148
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4984301ef95468e0800000000000000
+      internalID: -1701135811510761138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_70
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 584
+        width: 112
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6620305ff9148aa0800000000000000
+      internalID: -6159769805983308178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_71
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 548
+        width: 86
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81de1e876ac46c5c0800000000000000
+      internalID: -4195581724972684008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_72
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 564
+        width: 121
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33e2a4c0ac35641f0800000000000000
+      internalID: -1061068534944485837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_73
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 642
+        width: 151
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fed94f68eedd72a0800000000000000
+      internalID: -6737984377595502861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_74
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 584
+        width: 112
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8778d5ce7ef816870800000000000000
+      internalID: 8674372583558055800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_75
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 547
+        width: 91
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49bff6fa8eb8ad730800000000000000
+      internalID: 4024683048500984724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_76
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 565
+        width: 118
+        height: 133
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eba2627b239bd9690800000000000000
+      internalID: -7593709769204553026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_77
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 646
+        width: 152
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eb0fcb6f724b7710800000000000000
+      internalID: 1692019200044764131
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_78
+      rect:
+        serializedVersion: 2
+        x: 583
+        y: 583
+        width: 114
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 600265ec5c60512f0800000000000000
+      internalID: -1002887895379992570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_79
+      rect:
+        serializedVersion: 2
+        x: 626
+        y: 546
+        width: 97
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebe76318b139955e0800000000000000
+      internalID: -1920342019755573570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_80
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 565
+        width: 115
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f448a57d22767f6a0800000000000000
+      internalID: -6415545744826399665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_81
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 649
+        width: 155
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e31e02d2bb013ba80800000000000000
+      internalID: -8452393679542230722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_82
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 582
+        width: 116
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b234e17a1a77dfad0800000000000000
+      internalID: -2666843868156247253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_83
+      rect:
+        serializedVersion: 2
+        x: 877
+        y: 546
+        width: 101
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c2adb368a1c2efb0800000000000000
+      internalID: -4619917338756668736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_84
+      rect:
+        serializedVersion: 2
+        x: 1060
+        y: 566
+        width: 112
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94af4ef9dd1193db0800000000000000
+      internalID: -4811795083300636087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_85
+      rect:
+        serializedVersion: 2
+        x: 1084
+        y: 653
+        width: 159
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29df93b3c14ace580800000000000000
+      internalID: -8796475531001725550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_86
+      rect:
+        serializedVersion: 2
+        x: 1094
+        y: 582
+        width: 116
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f1eca37778556910800000000000000
+      internalID: 1829966093661037047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_87
+      rect:
+        serializedVersion: 2
+        x: 1128
+        y: 546
+        width: 106
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 879a0ee339a42e3d0800000000000000
+      internalID: -3178896390694590088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_88
+      rect:
+        serializedVersion: 2
+        x: 1316
+        y: 567
+        width: 108
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9b06853f9dac6e70800000000000000
+      internalID: 9109847045573053338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_89
+      rect:
+        serializedVersion: 2
+        x: 1345
+        y: 656
+        width: 155
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fa45c4e5959c4e20800000000000000
+      internalID: 3336205894995495669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_90
+      rect:
+        serializedVersion: 2
+        x: 1350
+        y: 582
+        width: 116
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3059ff8a6fede6b0800000000000000
+      internalID: -5265289148365189062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_91
+      rect:
+        serializedVersion: 2
+        x: 1378
+        y: 546
+        width: 111
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6a052f13d9f858f0800000000000000
+      internalID: -551416269196948885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_92
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 312
+        width: 103
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea0b7f9db9ebba2f0800000000000000
+      internalID: -960464518927372114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_93
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 396
+        width: 155
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fd60b148f6135080800000000000000
+      internalID: -9199984358278009356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_94
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 326
+        width: 116
+        height: 116
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a99ac020a13f6ae0800000000000000
+      internalID: -1553968782604854876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_95
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 290
+        width: 115
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ded64ad711d6e800800000000000000
+      internalID: 641429897323405017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_96
+      rect:
+        serializedVersion: 2
+        x: 294
+        y: 313
+        width: 99
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98485d81339053e20800000000000000
+      internalID: 3329577614574978185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_97
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 391
+        width: 153
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b1a1f35014f53860800000000000000
+      internalID: 7509176304675168690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_98
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 327
+        width: 114
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b06a74568d993310800000000000000
+      internalID: 1385311560661622961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_99
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 291
+        width: 118
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec7632ab544b973f0800000000000000
+      internalID: -902492038742448178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_100
+      rect:
+        serializedVersion: 2
+        x: 551
+        y: 315
+        width: 94
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed29ffa29f02bbb90800000000000000
+      internalID: -7225144922645490978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_101
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 386
+        width: 151
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4bc0b8e4996ce330800000000000000
+      internalID: 3741481478718016335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_102
+      rect:
+        serializedVersion: 2
+        x: 584
+        y: 328
+        width: 112
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 013d8578385c7c5b0800000000000000
+      internalID: -5348088863777041648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_103
+      rect:
+        serializedVersion: 2
+        x: 596
+        y: 292
+        width: 121
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f32333f2562adc590800000000000000
+      internalID: -7652281636365323713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_104
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 317
+        width: 89
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f89ae3b8e93d83b0800000000000000
+      internalID: -5508683097590556425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_105
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 328
+        width: 112
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8615e0cc9c99e4780800000000000000
+      internalID: -8696844738414882456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_106
+      rect:
+        serializedVersion: 2
+        x: 841
+        y: 381
+        width: 147
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 753e8a59f392f5020800000000000000
+      internalID: 2332628485071758167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_107
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 293
+        width: 124
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4badf9a51c937bc0800000000000000
+      internalID: -3786511244828234933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_108
+      rect:
+        serializedVersion: 2
+        x: 1065
+        y: 318
+        width: 85
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccd339694df9a3b20800000000000000
+      internalID: 3114977827688234444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_109
+      rect:
+        serializedVersion: 2
+        x: 1097
+        y: 329
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2292614130039b40800000000000000
+      internalID: 5445696585971438124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_110
+      rect:
+        serializedVersion: 2
+        x: 1099
+        y: 376
+        width: 145
+        height: 89
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f791972b7abf7f9f0800000000000000
+      internalID: -434602141345572481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_111
+      rect:
+        serializedVersion: 2
+        x: 1100
+        y: 294
+        width: 126
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36653648c5f146f30800000000000000
+      internalID: 4567810404279080547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_112
+      rect:
+        serializedVersion: 2
+        x: 1322
+        y: 320
+        width: 81
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1e4a998c0684dbd0800000000000000
+      internalID: -2606310895934353893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_113
+      rect:
+        serializedVersion: 2
+        x: 1352
+        y: 295
+        width: 129
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 147d57a87aabea710800000000000000
+      internalID: 1706506537565280065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_114
+      rect:
+        serializedVersion: 2
+        x: 1354
+        y: 330
+        width: 108
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5df5d1a60d6f9a760800000000000000
+      internalID: 7469772831964618709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_115
+      rect:
+        serializedVersion: 2
+        x: 1358
+        y: 371
+        width: 141
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3da418b72b4ea5e30800000000000000
+      internalID: 4493155033482873555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_116
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 66
+        width: 77
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faef2487927b6e5f0800000000000000
+      internalID: -727692901034557777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_117
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 39
+        width: 131
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf05a25705abdab50800000000000000
+      internalID: 6606141083148243196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_118
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 110
+        width: 139
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc08968f1cc948f30800000000000000
+      internalID: 4576955478225551567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_119
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 67
+        width: 72
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1e04f1b90a496f90800000000000000
+      internalID: -6959950343623668195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_120
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 40
+        width: 136
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 760e83a3c1b8aff30800000000000000
+      internalID: 4610150121919275111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_121
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 74
+        width: 108
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83c4c8f9b44d6aa40800000000000000
+      internalID: 5379220226205043768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_122
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 105
+        width: 135
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 300778adf625b1260800000000000000
+      internalID: 7069334680449282051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_123
+      rect:
+        serializedVersion: 2
+        x: 557
+        y: 68
+        width: 68
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 543b9acb8993bacb0800000000000000
+      internalID: -4851720845398527163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_124
+      rect:
+        serializedVersion: 2
+        x: 573
+        y: 40
+        width: 157
+        height: 165
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8fa3eba6ffcf2ad0800000000000000
+      internalID: -2724730591183130741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_125
+      rect:
+        serializedVersion: 2
+        x: 813
+        y: 69
+        width: 137
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb85e49217ac667f0800000000000000
+      internalID: -619585311343748933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_126
+      rect:
+        serializedVersion: 2
+        x: 826
+        y: 41
+        width: 139
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14dea3a6178b94580800000000000000
+      internalID: -8842333596112196287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_127
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 95
+        width: 130
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c490e7135637dd7a0800000000000000
+      internalID: -6350793021063296692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_128
+      rect:
+        serializedVersion: 2
+        x: 1069
+        y: 69
+        width: 76
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d27e92bcb449a9f0800000000000000
+      internalID: -456758309960125736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_129
+      rect:
+        serializedVersion: 2
+        x: 1078
+        y: 41
+        width: 142
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50b0260564e8273c0800000000000000
+      internalID: -4363268656321131771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_130
+      rect:
+        serializedVersion: 2
+        x: 1098
+        y: 74
+        width: 108
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e08c6693db0c4b40800000000000000
+      internalID: 5425724654464303334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_131
+      rect:
+        serializedVersion: 2
+        x: 1114
+        y: 90
+        width: 132
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f8421a9f401531e0800000000000000
+      internalID: -2218849307336750858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_132
+      rect:
+        serializedVersion: 2
+        x: 1325
+        y: 71
+        width: 81
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 016f66d41badfcfd0800000000000000
+      internalID: -2319394828029856240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_133
+      rect:
+        serializedVersion: 2
+        x: 1330
+        y: 40
+        width: 146
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f615608a94e1c8bb0800000000000000
+      internalID: -4932534190177103505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_134
+      rect:
+        serializedVersion: 2
+        x: 1353
+        y: 73
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5992308a4910ded70800000000000000
+      internalID: 9073910562206984597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_fire_135
+      rect:
+        serializedVersion: 2
+        x: 1373
+        y: 85
+        width: 131
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e35186247d9dbe220800000000000000
+      internalID: 2516344335371867454
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      energy_ball_loop_fire_0: 3320527373831575667
+      energy_ball_loop_fire_1: 6396408050464747123
+      energy_ball_loop_fire_10: -890261682442082890
+      energy_ball_loop_fire_100: -7225144922645490978
+      energy_ball_loop_fire_101: 3741481478718016335
+      energy_ball_loop_fire_102: -5348088863777041648
+      energy_ball_loop_fire_103: -7652281636365323713
+      energy_ball_loop_fire_104: -5508683097590556425
+      energy_ball_loop_fire_105: -8696844738414882456
+      energy_ball_loop_fire_106: 2332628485071758167
+      energy_ball_loop_fire_107: -3786511244828234933
+      energy_ball_loop_fire_108: 3114977827688234444
+      energy_ball_loop_fire_109: 5445696585971438124
+      energy_ball_loop_fire_11: 5951917451606005870
+      energy_ball_loop_fire_110: -434602141345572481
+      energy_ball_loop_fire_111: 4567810404279080547
+      energy_ball_loop_fire_112: -2606310895934353893
+      energy_ball_loop_fire_113: 1706506537565280065
+      energy_ball_loop_fire_114: 7469772831964618709
+      energy_ball_loop_fire_115: 4493155033482873555
+      energy_ball_loop_fire_116: -727692901034557777
+      energy_ball_loop_fire_117: 6606141083148243196
+      energy_ball_loop_fire_118: 4576955478225551567
+      energy_ball_loop_fire_119: -6959950343623668195
+      energy_ball_loop_fire_12: -2208549794159103986
+      energy_ball_loop_fire_120: 4610150121919275111
+      energy_ball_loop_fire_121: 5379220226205043768
+      energy_ball_loop_fire_122: 7069334680449282051
+      energy_ball_loop_fire_123: -4851720845398527163
+      energy_ball_loop_fire_124: -2724730591183130741
+      energy_ball_loop_fire_125: -619585311343748933
+      energy_ball_loop_fire_126: -8842333596112196287
+      energy_ball_loop_fire_127: -6350793021063296692
+      energy_ball_loop_fire_128: -456758309960125736
+      energy_ball_loop_fire_129: -4363268656321131771
+      energy_ball_loop_fire_13: -1804870936079025395
+      energy_ball_loop_fire_130: 5425724654464303334
+      energy_ball_loop_fire_131: -2218849307336750858
+      energy_ball_loop_fire_132: -2319394828029856240
+      energy_ball_loop_fire_133: -4932534190177103505
+      energy_ball_loop_fire_134: 9073910562206984597
+      energy_ball_loop_fire_135: 2516344335371867454
+      energy_ball_loop_fire_14: 1599231968361343924
+      energy_ball_loop_fire_15: -1106336593937613563
+      energy_ball_loop_fire_16: -6297403117356249707
+      energy_ball_loop_fire_17: -4295127895960458473
+      energy_ball_loop_fire_18: -4704126899828317551
+      energy_ball_loop_fire_19: -2256756000439981761
+      energy_ball_loop_fire_2: 5472996339571701052
+      energy_ball_loop_fire_20: 3830625417214982631
+      energy_ball_loop_fire_21: 3908095705669386903
+      energy_ball_loop_fire_22: 5484114472060207925
+      energy_ball_loop_fire_23: -3307093499493487775
+      energy_ball_loop_fire_24: 5291972286125675884
+      energy_ball_loop_fire_25: -9178848867370193018
+      energy_ball_loop_fire_26: 6352942852792215001
+      energy_ball_loop_fire_27: -4633661635310422246
+      energy_ball_loop_fire_28: 1459284615181633661
+      energy_ball_loop_fire_29: 4931600040314492473
+      energy_ball_loop_fire_3: 5910286712153033726
+      energy_ball_loop_fire_30: 3294149870226319600
+      energy_ball_loop_fire_31: -2547426584953431515
+      energy_ball_loop_fire_32: 5477233455541238197
+      energy_ball_loop_fire_33: 314739145750601165
+      energy_ball_loop_fire_34: 8974710354492811725
+      energy_ball_loop_fire_35: 8142044820856709722
+      energy_ball_loop_fire_36: 1411955478017328685
+      energy_ball_loop_fire_37: -1847201375119891651
+      energy_ball_loop_fire_38: 6872664717882588324
+      energy_ball_loop_fire_39: -2018000071418676249
+      energy_ball_loop_fire_4: -1955796519119449286
+      energy_ball_loop_fire_40: -5153864700401996469
+      energy_ball_loop_fire_41: 3422219799579451685
+      energy_ball_loop_fire_42: 614139977699408362
+      energy_ball_loop_fire_43: 7545698195158991787
+      energy_ball_loop_fire_44: 7829559353124749638
+      energy_ball_loop_fire_45: 6987871964327712179
+      energy_ball_loop_fire_46: -8600796811851696667
+      energy_ball_loop_fire_47: 7065953768479664318
+      energy_ball_loop_fire_48: 5741839678971580460
+      energy_ball_loop_fire_49: 754313452689207923
+      energy_ball_loop_fire_5: -610479979576754245
+      energy_ball_loop_fire_50: 8955047587954695519
+      energy_ball_loop_fire_51: 5243027106668132542
+      energy_ball_loop_fire_52: -4973823100681261633
+      energy_ball_loop_fire_53: 4629215858235514959
+      energy_ball_loop_fire_54: -1006220855982817002
+      energy_ball_loop_fire_55: -3906321229269095766
+      energy_ball_loop_fire_56: -2619347327805261722
+      energy_ball_loop_fire_57: -8121745066933535851
+      energy_ball_loop_fire_58: -310019493566260045
+      energy_ball_loop_fire_59: 7011390470305805797
+      energy_ball_loop_fire_6: -8652527440531546508
+      energy_ball_loop_fire_60: 1655909319322769327
+      energy_ball_loop_fire_61: -7101825496564829803
+      energy_ball_loop_fire_62: 372993072881205944
+      energy_ball_loop_fire_63: -5645309043387872250
+      energy_ball_loop_fire_64: 3301922530928021229
+      energy_ball_loop_fire_65: 8868894382017874308
+      energy_ball_loop_fire_66: -4204354118852174719
+      energy_ball_loop_fire_67: 8170964550272764222
+      energy_ball_loop_fire_68: 7882998737648872993
+      energy_ball_loop_fire_69: -1701135811510761138
+      energy_ball_loop_fire_7: -5425173147078563780
+      energy_ball_loop_fire_70: -6159769805983308178
+      energy_ball_loop_fire_71: -4195581724972684008
+      energy_ball_loop_fire_72: -1061068534944485837
+      energy_ball_loop_fire_73: -6737984377595502861
+      energy_ball_loop_fire_74: 8674372583558055800
+      energy_ball_loop_fire_75: 4024683048500984724
+      energy_ball_loop_fire_76: -7593709769204553026
+      energy_ball_loop_fire_77: 1692019200044764131
+      energy_ball_loop_fire_78: -1002887895379992570
+      energy_ball_loop_fire_79: -1920342019755573570
+      energy_ball_loop_fire_8: -4257376590949122166
+      energy_ball_loop_fire_80: -6415545744826399665
+      energy_ball_loop_fire_81: -8452393679542230722
+      energy_ball_loop_fire_82: -2666843868156247253
+      energy_ball_loop_fire_83: -4619917338756668736
+      energy_ball_loop_fire_84: -4811795083300636087
+      energy_ball_loop_fire_85: -8796475531001725550
+      energy_ball_loop_fire_86: 1829966093661037047
+      energy_ball_loop_fire_87: -3178896390694590088
+      energy_ball_loop_fire_88: 9109847045573053338
+      energy_ball_loop_fire_89: 3336205894995495669
+      energy_ball_loop_fire_9: 4941711182531307999
+      energy_ball_loop_fire_90: -5265289148365189062
+      energy_ball_loop_fire_91: -551416269196948885
+      energy_ball_loop_fire_92: -960464518927372114
+      energy_ball_loop_fire_93: -9199984358278009356
+      energy_ball_loop_fire_94: -1553968782604854876
+      energy_ball_loop_fire_95: 641429897323405017
+      energy_ball_loop_fire_96: 3329577614574978185
+      energy_ball_loop_fire_97: 7509176304675168690
+      energy_ball_loop_fire_98: 1385311560661622961
+      energy_ball_loop_fire_99: -902492038742448178
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

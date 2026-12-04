@@ -1,0 +1,1027 @@
+fileFormatVersion: 2
+guid: 473cef39767a19341a5215f5ce111c2f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6983437340277573067
+    second: Starfall_Impact_Verdant_strip_0
+  - first:
+      213: -7099974302497765119
+    second: Starfall_Impact_Verdant_strip_1
+  - first:
+      213: 2634463878520304621
+    second: Starfall_Impact_Verdant_strip_2
+  - first:
+      213: 149034144286148654
+    second: Starfall_Impact_Verdant_strip_3
+  - first:
+      213: -398893757756182602
+    second: Starfall_Impact_Verdant_strip_4
+  - first:
+      213: 4790066393453011421
+    second: Starfall_Impact_Verdant_strip_5
+  - first:
+      213: -2978139745974228674
+    second: Starfall_Impact_Verdant_strip_6
+  - first:
+      213: -4898619471327544482
+    second: Starfall_Impact_Verdant_strip_7
+  - first:
+      213: -8255335948381123708
+    second: Starfall_Impact_Verdant_strip_8
+  - first:
+      213: 6810158513779515193
+    second: Starfall_Impact_Verdant_strip_9
+  - first:
+      213: 6696191607433629648
+    second: Starfall_Impact_Verdant_strip_10
+  - first:
+      213: 6608584279726389561
+    second: Starfall_Impact_Verdant_strip_11
+  - first:
+      213: 6602129214428763342
+    second: Starfall_Impact_Verdant_strip_12
+  - first:
+      213: -8955039319775792303
+    second: Starfall_Impact_Verdant_strip_13
+  - first:
+      213: -7311850174700871015
+    second: Starfall_Impact_Verdant_strip_14
+  - first:
+      213: -2907503518864976855
+    second: Starfall_Impact_Verdant_strip_15
+  - first:
+      213: -8071179901200407693
+    second: Starfall_Impact_Verdant_strip_16
+  - first:
+      213: 4731168948116838268
+    second: Starfall_Impact_Verdant_strip_17
+  - first:
+      213: 3021823528636797180
+    second: Starfall_Impact_Verdant_strip_18
+  - first:
+      213: -5183313100703953557
+    second: Starfall_Impact_Verdant_strip_19
+  - first:
+      213: -7648326650684937082
+    second: Starfall_Impact_Verdant_strip_20
+  - first:
+      213: -4906585574855644356
+    second: Starfall_Impact_Verdant_strip_21
+  - first:
+      213: 4870647116770579372
+    second: Starfall_Impact_Verdant_strip_22
+  - first:
+      213: -7346494319618951737
+    second: Starfall_Impact_Verdant_strip_23
+  - first:
+      213: -1064823510479555983
+    second: Starfall_Impact_Verdant_strip_24
+  - first:
+      213: -781370324040125180
+    second: Starfall_Impact_Verdant_strip_25
+  - first:
+      213: -2531261748981109834
+    second: Starfall_Impact_Verdant_strip_26
+  - first:
+      213: -2019859413160351530
+    second: Starfall_Impact_Verdant_strip_27
+  - first:
+      213: -8143935549964234728
+    second: Starfall_Impact_Verdant_strip_28
+  - first:
+      213: 6100117432001205087
+    second: Starfall_Impact_Verdant_strip_29
+  - first:
+      213: 8952704292063572559
+    second: Starfall_Impact_Verdant_strip_30
+  - first:
+      213: 1430496913120365172
+    second: Starfall_Impact_Verdant_strip_31
+  - first:
+      213: -3522706733012188939
+    second: Starfall_Impact_Verdant_strip_32
+  - first:
+      213: -8529597754336421247
+    second: Starfall_Impact_Verdant_strip_33
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Starfall_Impact_Verdant_strip_0
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 10
+        width: 101
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53a7e852db8d51f90800000000000000
+      internalID: -6983437340277573067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Starfall_Impact_Verdant_strip_1
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 8
+        width: 106
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10908393df2d77d90800000000000000
+      internalID: -7099974302497765119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Starfall_Impact_Verdant_strip_2
+      rect:
+        serializedVersion: 2
+        x: 1291
+        y: 6
+        width: 108
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de3fcc480fe7f8420800000000000000
+      internalID: 2634463878520304621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Starfall_Impact_Verdant_strip_3
+      rect:
+        serializedVersion: 2
+        x: 1482
+        y: 108
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e28849db3c9711200800000000000000
+      internalID: 149034144286148654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Starfall_Impact_Verdant_strip_4
+      rect:
+        serializedVersion: 2
+        x: 1610
+        y: 112
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bf62d1ad38d67af0800000000000000
+      internalID: -398893757756182602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Starfall_Impact_Verdant_strip_5
+      rect:
+        serializedVersion: 2
+        x: 1739
+        y: 113
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd1ad48810cb97240800000000000000
+      internalID: 4790066393453011421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Starfall_Impact_Verdant_strip_6
+      rect:
+        serializedVersion: 2
+        x: 1868
+        y: 114
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e39ebbd0ea58ba6d0800000000000000
+      internalID: -2978139745974228674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Starfall_Impact_Verdant_strip_7
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 41
+        width: 44
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5bb5b97b8b940cb0800000000000000
+      internalID: -4898619471327544482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Starfall_Impact_Verdant_strip_8
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 31
+        width: 63
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48b0b3f81b72f6d80800000000000000
+      internalID: -8255335948381123708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Starfall_Impact_Verdant_strip_9
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 25
+        width: 73
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93f1ee5261b828e50800000000000000
+      internalID: 6810158513779515193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Starfall_Impact_Verdant_strip_10
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 20
+        width: 83
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0df880df9c6adec50800000000000000
+      internalID: 6696191607433629648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Starfall_Impact_Verdant_strip_11
+      rect:
+        serializedVersion: 2
+        x: 788
+        y: 16
+        width: 90
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 939725d736866bb50800000000000000
+      internalID: 6608584279726389561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Starfall_Impact_Verdant_strip_12
+      rect:
+        serializedVersion: 2
+        x: 913
+        y: 13
+        width: 96
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec4514b7a897f9b50800000000000000
+      internalID: 6602129214428763342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Starfall_Impact_Verdant_strip_13
+      rect:
+        serializedVersion: 2
+        x: 1425
+        y: 12
+        width: 97
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 153bb1b3f2f49b380800000000000000
+      internalID: -8955039319775792303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Starfall_Impact_Verdant_strip_14
+      rect:
+        serializedVersion: 2
+        x: 1550
+        y: 12
+        width: 101
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 992a3168107178a90800000000000000
+      internalID: -7311850174700871015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Starfall_Impact_Verdant_strip_15
+      rect:
+        serializedVersion: 2
+        x: 1677
+        y: 11
+        width: 96
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 924dad644f876a7d0800000000000000
+      internalID: -2907503518864976855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Starfall_Impact_Verdant_strip_16
+      rect:
+        serializedVersion: 2
+        x: 1770
+        y: 84
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3736dae84a86dff80800000000000000
+      internalID: -8071179901200407693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Starfall_Impact_Verdant_strip_17
+      rect:
+        serializedVersion: 2
+        x: 1809
+        y: 41
+        width: 30
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c77dcdc671d78a140800000000000000
+      internalID: 4731168948116838268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Starfall_Impact_Verdant_strip_18
+      rect:
+        serializedVersion: 2
+        x: 1821
+        y: 29
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf0505e2d7cafe920800000000000000
+      internalID: 3021823528636797180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Starfall_Impact_Verdant_strip_19
+      rect:
+        serializedVersion: 2
+        x: 1849
+        y: 78
+        width: 50
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6d89e0823c2118b0800000000000000
+      internalID: -5183313100703953557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Starfall_Impact_Verdant_strip_20
+      rect:
+        serializedVersion: 2
+        x: 1898
+        y: 85
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68c65cb0f6fabd590800000000000000
+      internalID: -7648326650684937082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Starfall_Impact_Verdant_strip_21
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 51
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3b6ca67a6e48ebb0800000000000000
+      internalID: -4906585574855644356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Starfall_Impact_Verdant_strip_22
+      rect:
+        serializedVersion: 2
+        x: 1416
+        y: 61
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca314653fb3089340800000000000000
+      internalID: 4870647116770579372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Starfall_Impact_Verdant_strip_23
+      rect:
+        serializedVersion: 2
+        x: 1543
+        y: 60
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c5ffa6f6520c0a90800000000000000
+      internalID: -7346494319618951737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Starfall_Impact_Verdant_strip_24
+      rect:
+        serializedVersion: 2
+        x: 1671
+        y: 62
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 172b16da8acf831f0800000000000000
+      internalID: -1064823510479555983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Starfall_Impact_Verdant_strip_25
+      rect:
+        serializedVersion: 2
+        x: 1799
+        y: 62
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4057e8584d30825f0800000000000000
+      internalID: -781370324040125180
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Starfall_Impact_Verdant_strip_26
+      rect:
+        serializedVersion: 2
+        x: 1512
+        y: 37
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bb627ab9d62fdcd0800000000000000
+      internalID: -2531261748981109834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Starfall_Impact_Verdant_strip_27
+      rect:
+        serializedVersion: 2
+        x: 1642
+        y: 37
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d8295eb09408f3e0800000000000000
+      internalID: -2019859413160351530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Starfall_Impact_Verdant_strip_28
+      rect:
+        serializedVersion: 2
+        x: 1773
+        y: 37
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 810d4b604cdeafe80800000000000000
+      internalID: -8143935549964234728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Starfall_Impact_Verdant_strip_29
+      rect:
+        serializedVersion: 2
+        x: 1824
+        y: 15
+        width: 74
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f53999e0c78f7a450800000000000000
+      internalID: 6100117432001205087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Starfall_Impact_Verdant_strip_30
+      rect:
+        serializedVersion: 2
+        x: 1901
+        y: 37
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f427093ce156e3c70800000000000000
+      internalID: 8952704292063572559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Starfall_Impact_Verdant_strip_31
+      rect:
+        serializedVersion: 2
+        x: 1435
+        y: 13
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47a05d60d552ad310800000000000000
+      internalID: 1430496913120365172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Starfall_Impact_Verdant_strip_32
+      rect:
+        serializedVersion: 2
+        x: 1819
+        y: 12
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f08ee2f3e4dc1fc0800000000000000
+      internalID: -3522706733012188939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Starfall_Impact_Verdant_strip_33
+      rect:
+        serializedVersion: 2
+        x: 1869
+        y: 11
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18adecfb808c0a980800000000000000
+      internalID: -8529597754336421247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Starfall_Impact_Verdant_strip_0: -6983437340277573067
+      Starfall_Impact_Verdant_strip_1: -7099974302497765119
+      Starfall_Impact_Verdant_strip_10: 6696191607433629648
+      Starfall_Impact_Verdant_strip_11: 6608584279726389561
+      Starfall_Impact_Verdant_strip_12: 6602129214428763342
+      Starfall_Impact_Verdant_strip_13: -8955039319775792303
+      Starfall_Impact_Verdant_strip_14: -7311850174700871015
+      Starfall_Impact_Verdant_strip_15: -2907503518864976855
+      Starfall_Impact_Verdant_strip_16: -8071179901200407693
+      Starfall_Impact_Verdant_strip_17: 4731168948116838268
+      Starfall_Impact_Verdant_strip_18: 3021823528636797180
+      Starfall_Impact_Verdant_strip_19: -5183313100703953557
+      Starfall_Impact_Verdant_strip_2: 2634463878520304621
+      Starfall_Impact_Verdant_strip_20: -7648326650684937082
+      Starfall_Impact_Verdant_strip_21: -4906585574855644356
+      Starfall_Impact_Verdant_strip_22: 4870647116770579372
+      Starfall_Impact_Verdant_strip_23: -7346494319618951737
+      Starfall_Impact_Verdant_strip_24: -1064823510479555983
+      Starfall_Impact_Verdant_strip_25: -781370324040125180
+      Starfall_Impact_Verdant_strip_26: -2531261748981109834
+      Starfall_Impact_Verdant_strip_27: -2019859413160351530
+      Starfall_Impact_Verdant_strip_28: -8143935549964234728
+      Starfall_Impact_Verdant_strip_29: 6100117432001205087
+      Starfall_Impact_Verdant_strip_3: 149034144286148654
+      Starfall_Impact_Verdant_strip_30: 8952704292063572559
+      Starfall_Impact_Verdant_strip_31: 1430496913120365172
+      Starfall_Impact_Verdant_strip_32: -3522706733012188939
+      Starfall_Impact_Verdant_strip_33: -8529597754336421247
+      Starfall_Impact_Verdant_strip_4: -398893757756182602
+      Starfall_Impact_Verdant_strip_5: 4790066393453011421
+      Starfall_Impact_Verdant_strip_6: -2978139745974228674
+      Starfall_Impact_Verdant_strip_7: -4898619471327544482
+      Starfall_Impact_Verdant_strip_8: -8255335948381123708
+      Starfall_Impact_Verdant_strip_9: 6810158513779515193
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

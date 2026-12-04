@@ -1,0 +1,845 @@
+fileFormatVersion: 2
+guid: d087a50e64603b048b325ed85fd429fe
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6226074067740607900
+    second: Arcane_Sigil_Void_strip_0
+  - first:
+      213: -1113320413606559986
+    second: Arcane_Sigil_Void_strip_1
+  - first:
+      213: -5363388844363858235
+    second: Arcane_Sigil_Void_strip_2
+  - first:
+      213: -8747791292211137358
+    second: Arcane_Sigil_Void_strip_3
+  - first:
+      213: 7518332271418104951
+    second: Arcane_Sigil_Void_strip_4
+  - first:
+      213: 5617340111682725464
+    second: Arcane_Sigil_Void_strip_5
+  - first:
+      213: 5911829720057233077
+    second: Arcane_Sigil_Void_strip_6
+  - first:
+      213: -8369268362849100696
+    second: Arcane_Sigil_Void_strip_7
+  - first:
+      213: 6929510516743813607
+    second: Arcane_Sigil_Void_strip_8
+  - first:
+      213: 2701996864413216681
+    second: Arcane_Sigil_Void_strip_9
+  - first:
+      213: -262636580428378896
+    second: Arcane_Sigil_Void_strip_10
+  - first:
+      213: -6253740954503205762
+    second: Arcane_Sigil_Void_strip_11
+  - first:
+      213: 8210467811537728418
+    second: Arcane_Sigil_Void_strip_12
+  - first:
+      213: 4383231917189809098
+    second: Arcane_Sigil_Void_strip_13
+  - first:
+      213: 6479796269341811244
+    second: Arcane_Sigil_Void_strip_14
+  - first:
+      213: -8429562441009808072
+    second: Arcane_Sigil_Void_strip_15
+  - first:
+      213: -8075029365963119987
+    second: Arcane_Sigil_Void_strip_16
+  - first:
+      213: 4059965365837726445
+    second: Arcane_Sigil_Void_strip_17
+  - first:
+      213: -3485040479163046512
+    second: Arcane_Sigil_Void_strip_18
+  - first:
+      213: 2126844219590062070
+    second: Arcane_Sigil_Void_strip_19
+  - first:
+      213: 2080550543427245885
+    second: Arcane_Sigil_Void_strip_20
+  - first:
+      213: -5169692759040353716
+    second: Arcane_Sigil_Void_strip_21
+  - first:
+      213: 5872387005225622732
+    second: Arcane_Sigil_Void_strip_22
+  - first:
+      213: -7146937033842634140
+    second: Arcane_Sigil_Void_strip_23
+  - first:
+      213: 8139322439897971086
+    second: Arcane_Sigil_Void_strip_24
+  - first:
+      213: 5011197146666059361
+    second: Arcane_Sigil_Void_strip_25
+  - first:
+      213: 1879777169239350116
+    second: Arcane_Sigil_Void_strip_26
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Arcane_Sigil_Void_strip_0
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 88
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9543f0a065776650800000000000000
+      internalID: 6226074067740607900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Sigil_Void_strip_1
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 11
+        width: 57
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0f3ac18bf0bc80f0800000000000000
+      internalID: -1113320413606559986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Sigil_Void_strip_2
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 55
+        width: 29
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ce3663334a6195b0800000000000000
+      internalID: -5363388844363858235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Sigil_Void_strip_3
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 11
+        width: 57
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b4ff72ea2a999680800000000000000
+      internalID: -8747791292211137358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Sigil_Void_strip_4
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 11
+        width: 102
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77c5b35fd5b765860800000000000000
+      internalID: 7518332271418104951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Sigil_Void_strip_5
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 11
+        width: 106
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 856e663d11dc4fd40800000000000000
+      internalID: 5617340111682725464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Sigil_Void_strip_6
+      rect:
+        serializedVersion: 2
+        x: 905
+        y: 9
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bebb94eec90b0250800000000000000
+      internalID: 5911829720057233077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Sigil_Void_strip_7
+      rect:
+        serializedVersion: 2
+        x: 1032
+        y: 8
+        width: 112
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86cd67a24c26adb80800000000000000
+      internalID: -8369268362849100696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Sigil_Void_strip_8
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 8
+        width: 112
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e939d1d9119a2060800000000000000
+      internalID: 6929510516743813607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Sigil_Void_strip_9
+      rect:
+        serializedVersion: 2
+        x: 1288
+        y: 8
+        width: 112
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9afa19715db6f7520800000000000000
+      internalID: 2701996864413216681
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Sigil_Void_strip_10
+      rect:
+        serializedVersion: 2
+        x: 1416
+        y: 8
+        width: 112
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fc0b8eeb6dea5cf0800000000000000
+      internalID: -262636580428378896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Sigil_Void_strip_11
+      rect:
+        serializedVersion: 2
+        x: 1544
+        y: 8
+        width: 112
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7c26815cbf3639a0800000000000000
+      internalID: -6253740954503205762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Sigil_Void_strip_12
+      rect:
+        serializedVersion: 2
+        x: 1672
+        y: 8
+        width: 112
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a33c7249f071f170800000000000000
+      internalID: 8210467811537728418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Sigil_Void_strip_13
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 8
+        width: 112
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac3c040943e54dc30800000000000000
+      internalID: 4383231917189809098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Sigil_Void_strip_14
+      rect:
+        serializedVersion: 2
+        x: 1928
+        y: 8
+        width: 112
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c222503206cdce950800000000000000
+      internalID: 6479796269341811244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Sigil_Void_strip_15
+      rect:
+        serializedVersion: 2
+        x: 2056
+        y: 8
+        width: 112
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83db2a32f9d240b80800000000000000
+      internalID: -8429562441009808072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Sigil_Void_strip_16
+      rect:
+        serializedVersion: 2
+        x: 2184
+        y: 8
+        width: 112
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d82abe2339bbfef80800000000000000
+      internalID: -8075029365963119987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Sigil_Void_strip_17
+      rect:
+        serializedVersion: 2
+        x: 2312
+        y: 8
+        width: 112
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de285275df4e75830800000000000000
+      internalID: 4059965365837726445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Sigil_Void_strip_18
+      rect:
+        serializedVersion: 2
+        x: 2440
+        y: 8
+        width: 112
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09521a31626a2afc0800000000000000
+      internalID: -3485040479163046512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Sigil_Void_strip_19
+      rect:
+        serializedVersion: 2
+        x: 2568
+        y: 8
+        width: 112
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ff22499c81148d10800000000000000
+      internalID: 2126844219590062070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Sigil_Void_strip_20
+      rect:
+        serializedVersion: 2
+        x: 2697
+        y: 9
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d371a3e22b99fdc10800000000000000
+      internalID: 2080550543427245885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Sigil_Void_strip_21
+      rect:
+        serializedVersion: 2
+        x: 2825
+        y: 9
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4a9d7b63df8148b0800000000000000
+      internalID: -5169692759040353716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Sigil_Void_strip_22
+      rect:
+        serializedVersion: 2
+        x: 2953
+        y: 9
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cccd7163ed8ee7150800000000000000
+      internalID: 5872387005225622732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Sigil_Void_strip_23
+      rect:
+        serializedVersion: 2
+        x: 3082
+        y: 10
+        width: 108
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 462d9b142aaf0dc90800000000000000
+      internalID: -7146937033842634140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Sigil_Void_strip_24
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 11
+        width: 48
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e89fb7692aea4f070800000000000000
+      internalID: 8139322439897971086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Sigil_Void_strip_25
+      rect:
+        serializedVersion: 2
+        x: 557
+        y: 36
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1664b7221495b8540800000000000000
+      internalID: 5011197146666059361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Sigil_Void_strip_26
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 12
+        width: 20
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46b966d306f461a10800000000000000
+      internalID: 1879777169239350116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Arcane_Sigil_Void_strip_0: 6226074067740607900
+      Arcane_Sigil_Void_strip_1: -1113320413606559986
+      Arcane_Sigil_Void_strip_10: -262636580428378896
+      Arcane_Sigil_Void_strip_11: -6253740954503205762
+      Arcane_Sigil_Void_strip_12: 8210467811537728418
+      Arcane_Sigil_Void_strip_13: 4383231917189809098
+      Arcane_Sigil_Void_strip_14: 6479796269341811244
+      Arcane_Sigil_Void_strip_15: -8429562441009808072
+      Arcane_Sigil_Void_strip_16: -8075029365963119987
+      Arcane_Sigil_Void_strip_17: 4059965365837726445
+      Arcane_Sigil_Void_strip_18: -3485040479163046512
+      Arcane_Sigil_Void_strip_19: 2126844219590062070
+      Arcane_Sigil_Void_strip_2: -5363388844363858235
+      Arcane_Sigil_Void_strip_20: 2080550543427245885
+      Arcane_Sigil_Void_strip_21: -5169692759040353716
+      Arcane_Sigil_Void_strip_22: 5872387005225622732
+      Arcane_Sigil_Void_strip_23: -7146937033842634140
+      Arcane_Sigil_Void_strip_24: 8139322439897971086
+      Arcane_Sigil_Void_strip_25: 5011197146666059361
+      Arcane_Sigil_Void_strip_26: 1879777169239350116
+      Arcane_Sigil_Void_strip_3: -8747791292211137358
+      Arcane_Sigil_Void_strip_4: 7518332271418104951
+      Arcane_Sigil_Void_strip_5: 5617340111682725464
+      Arcane_Sigil_Void_strip_6: 5911829720057233077
+      Arcane_Sigil_Void_strip_7: -8369268362849100696
+      Arcane_Sigil_Void_strip_8: 6929510516743813607
+      Arcane_Sigil_Void_strip_9: 2701996864413216681
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

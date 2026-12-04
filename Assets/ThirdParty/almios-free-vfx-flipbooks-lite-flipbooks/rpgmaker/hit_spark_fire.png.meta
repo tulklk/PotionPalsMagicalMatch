@@ -1,0 +1,2977 @@
+fileFormatVersion: 2
+guid: 7d7924bc76c02964d8de74dc7c8c5d03
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3449812486412356197
+    second: hit_spark_fire_0
+  - first:
+      213: 1018519156473739665
+    second: hit_spark_fire_1
+  - first:
+      213: -4596369826392582961
+    second: hit_spark_fire_2
+  - first:
+      213: 3774069755106331058
+    second: hit_spark_fire_3
+  - first:
+      213: 3075032233548279964
+    second: hit_spark_fire_4
+  - first:
+      213: 8202853221053418959
+    second: hit_spark_fire_5
+  - first:
+      213: -4969220887341827526
+    second: hit_spark_fire_6
+  - first:
+      213: 4350226495890742552
+    second: hit_spark_fire_7
+  - first:
+      213: -8215338698010589877
+    second: hit_spark_fire_8
+  - first:
+      213: -972660416679169773
+    second: hit_spark_fire_9
+  - first:
+      213: -8871479129564555640
+    second: hit_spark_fire_10
+  - first:
+      213: 4890235119282477211
+    second: hit_spark_fire_11
+  - first:
+      213: -2829822512964976779
+    second: hit_spark_fire_12
+  - first:
+      213: -1461479482465876388
+    second: hit_spark_fire_13
+  - first:
+      213: -581837559256972533
+    second: hit_spark_fire_14
+  - first:
+      213: 6645593817279118895
+    second: hit_spark_fire_15
+  - first:
+      213: 6391346051621124352
+    second: hit_spark_fire_16
+  - first:
+      213: 6520795722793598761
+    second: hit_spark_fire_17
+  - first:
+      213: -1649889301051065213
+    second: hit_spark_fire_18
+  - first:
+      213: 1824204136457437752
+    second: hit_spark_fire_19
+  - first:
+      213: -2783811749251650134
+    second: hit_spark_fire_20
+  - first:
+      213: -3592064989123976543
+    second: hit_spark_fire_21
+  - first:
+      213: 3566099645802758181
+    second: hit_spark_fire_22
+  - first:
+      213: -4164016776753871948
+    second: hit_spark_fire_23
+  - first:
+      213: 6107510035561787761
+    second: hit_spark_fire_24
+  - first:
+      213: -5095497568930945989
+    second: hit_spark_fire_25
+  - first:
+      213: 8643932977548341042
+    second: hit_spark_fire_26
+  - first:
+      213: 3967633496084797509
+    second: hit_spark_fire_27
+  - first:
+      213: 8290552342026943017
+    second: hit_spark_fire_28
+  - first:
+      213: -3207310846630521199
+    second: hit_spark_fire_29
+  - first:
+      213: 7699190290411312923
+    second: hit_spark_fire_30
+  - first:
+      213: -4920171636773785632
+    second: hit_spark_fire_31
+  - first:
+      213: 7705429908166404120
+    second: hit_spark_fire_32
+  - first:
+      213: 6695367611275181534
+    second: hit_spark_fire_33
+  - first:
+      213: 8572061040748517997
+    second: hit_spark_fire_34
+  - first:
+      213: 578740021176562613
+    second: hit_spark_fire_35
+  - first:
+      213: -7159194133666289077
+    second: hit_spark_fire_36
+  - first:
+      213: -1030906352698220657
+    second: hit_spark_fire_37
+  - first:
+      213: 2918654959992916705
+    second: hit_spark_fire_38
+  - first:
+      213: 4196357767872424828
+    second: hit_spark_fire_39
+  - first:
+      213: 626718977721029676
+    second: hit_spark_fire_40
+  - first:
+      213: -5429404786317457096
+    second: hit_spark_fire_41
+  - first:
+      213: 1930297776934342637
+    second: hit_spark_fire_42
+  - first:
+      213: 7598565257591705755
+    second: hit_spark_fire_43
+  - first:
+      213: 2272223578458015674
+    second: hit_spark_fire_44
+  - first:
+      213: -2631993375959552748
+    second: hit_spark_fire_45
+  - first:
+      213: -8988990989950615187
+    second: hit_spark_fire_46
+  - first:
+      213: -4629156729460543430
+    second: hit_spark_fire_47
+  - first:
+      213: -2173056099561429934
+    second: hit_spark_fire_48
+  - first:
+      213: -3353616910216679739
+    second: hit_spark_fire_49
+  - first:
+      213: -4623205306324441439
+    second: hit_spark_fire_50
+  - first:
+      213: 7779236325190801304
+    second: hit_spark_fire_51
+  - first:
+      213: -5307767662017160251
+    second: hit_spark_fire_52
+  - first:
+      213: -2004557036054135439
+    second: hit_spark_fire_53
+  - first:
+      213: 524299534038628695
+    second: hit_spark_fire_54
+  - first:
+      213: -932718231187680617
+    second: hit_spark_fire_55
+  - first:
+      213: 8915386817057428896
+    second: hit_spark_fire_56
+  - first:
+      213: -504876011473442355
+    second: hit_spark_fire_57
+  - first:
+      213: -3356443245145460928
+    second: hit_spark_fire_58
+  - first:
+      213: -8515309663724062384
+    second: hit_spark_fire_59
+  - first:
+      213: -8413030671721274447
+    second: hit_spark_fire_60
+  - first:
+      213: 6640409098258781126
+    second: hit_spark_fire_61
+  - first:
+      213: -8726896155884615376
+    second: hit_spark_fire_62
+  - first:
+      213: 5104682792000677323
+    second: hit_spark_fire_63
+  - first:
+      213: -9210930690222931075
+    second: hit_spark_fire_64
+  - first:
+      213: -4027322257393838659
+    second: hit_spark_fire_65
+  - first:
+      213: -6934740459190398301
+    second: hit_spark_fire_66
+  - first:
+      213: -1464362338179728826
+    second: hit_spark_fire_67
+  - first:
+      213: -2954149789410492325
+    second: hit_spark_fire_68
+  - first:
+      213: -8918530457311116164
+    second: hit_spark_fire_69
+  - first:
+      213: -576830061945799808
+    second: hit_spark_fire_70
+  - first:
+      213: 421676658601434911
+    second: hit_spark_fire_71
+  - first:
+      213: -3447682601847273804
+    second: hit_spark_fire_72
+  - first:
+      213: 7270294054186205873
+    second: hit_spark_fire_73
+  - first:
+      213: 8620175152058600848
+    second: hit_spark_fire_74
+  - first:
+      213: -5778826083883575699
+    second: hit_spark_fire_75
+  - first:
+      213: -2552461954899812163
+    second: hit_spark_fire_76
+  - first:
+      213: -8055348322590950035
+    second: hit_spark_fire_77
+  - first:
+      213: 5707600387181160153
+    second: hit_spark_fire_78
+  - first:
+      213: 3116473604820101297
+    second: hit_spark_fire_79
+  - first:
+      213: -1664007112453377269
+    second: hit_spark_fire_80
+  - first:
+      213: 7257027059224887258
+    second: hit_spark_fire_81
+  - first:
+      213: -157498382649968110
+    second: hit_spark_fire_82
+  - first:
+      213: -8198323524515898459
+    second: hit_spark_fire_83
+  - first:
+      213: 8376415527569544065
+    second: hit_spark_fire_84
+  - first:
+      213: -8551889329691388359
+    second: hit_spark_fire_85
+  - first:
+      213: 807268525586251935
+    second: hit_spark_fire_86
+  - first:
+      213: -9216376291821373320
+    second: hit_spark_fire_87
+  - first:
+      213: 118459429923249840
+    second: hit_spark_fire_88
+  - first:
+      213: -6347032396326199764
+    second: hit_spark_fire_89
+  - first:
+      213: -2075154802484275736
+    second: hit_spark_fire_90
+  - first:
+      213: 3147013571993502520
+    second: hit_spark_fire_91
+  - first:
+      213: -8238124165337870764
+    second: hit_spark_fire_92
+  - first:
+      213: -8797474064234140417
+    second: hit_spark_fire_93
+  - first:
+      213: 503392278922655250
+    second: hit_spark_fire_94
+  - first:
+      213: 5082171398039483665
+    second: hit_spark_fire_95
+  - first:
+      213: -8567646254046521928
+    second: hit_spark_fire_96
+  - first:
+      213: -559064764970502795
+    second: hit_spark_fire_97
+  - first:
+      213: -6054264750961145270
+    second: hit_spark_fire_98
+  - first:
+      213: -5494224776217678022
+    second: hit_spark_fire_99
+  - first:
+      213: 1416635049528372499
+    second: hit_spark_fire_100
+  - first:
+      213: 2320122446602714539
+    second: hit_spark_fire_101
+  - first:
+      213: 338147202974448315
+    second: hit_spark_fire_102
+  - first:
+      213: -4500522530531269408
+    second: hit_spark_fire_103
+  - first:
+      213: 1611745904531598802
+    second: hit_spark_fire_104
+  - first:
+      213: -4776542020921167731
+    second: hit_spark_fire_105
+  - first:
+      213: -2033861880680835550
+    second: hit_spark_fire_106
+  - first:
+      213: -4239356774501074034
+    second: hit_spark_fire_107
+  - first:
+      213: 7985026741469392589
+    second: hit_spark_fire_108
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: hit_spark_fire_0
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 643
+        width: 58
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56ac052bd2230ef20800000000000000
+      internalID: 3449812486412356197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_1
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 625
+        width: 116
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1993c86c6c1822e00800000000000000
+      internalID: 1018519156473739665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_2
+      rect:
+        serializedVersion: 2
+        x: 411
+        y: 615
+        width: 143
+        height: 117
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc4db89def96630c0800000000000000
+      internalID: -4596369826392582961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_3
+      rect:
+        serializedVersion: 2
+        x: 601
+        y: 611
+        width: 145
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b988a64270306430800000000000000
+      internalID: 3774069755106331058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_4
+      rect:
+        serializedVersion: 2
+        x: 793
+        y: 604
+        width: 145
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9075813685bcaa20800000000000000
+      internalID: 3075032233548279964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_5
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 406
+        width: 148
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcdce814b8366d170800000000000000
+      internalID: 8202853221053418959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_6
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 403
+        width: 154
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3af9875ee7c90bb0800000000000000
+      internalID: -4969220887341827526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_7
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 400
+        width: 160
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81d5f0413fb1f5c30800000000000000
+      internalID: 4350226495890742552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_8
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 399
+        width: 162
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b450f8b1bf04dfd80800000000000000
+      internalID: -8215338698010589877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_9
+      rect:
+        serializedVersion: 2
+        x: 823
+        y: 499
+        width: 41
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31131c0218a6082f0800000000000000
+      internalID: -972660416679169773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_10
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 509
+        width: 16
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 886530a1cbc22e480800000000000000
+      internalID: -8871479129564555640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_11
+      rect:
+        serializedVersion: 2
+        x: 872
+        y: 501
+        width: 34
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b98d8f07eea9dd340800000000000000
+      internalID: 4890235119282477211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_12
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 500
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57fb151ea637ab8d0800000000000000
+      internalID: -2829822512964976779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_13
+      rect:
+        serializedVersion: 2
+        x: 793
+        y: 485
+        width: 39
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5689196728c7bbe0800000000000000
+      internalID: -1461479482465876388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_14
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 469
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b03028392d5ece7f0800000000000000
+      internalID: -581837559256972533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_15
+      rect:
+        serializedVersion: 2
+        x: 899
+        y: 462
+        width: 39
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2e3470fd54e93c50800000000000000
+      internalID: 6645593817279118895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_16
+      rect:
+        serializedVersion: 2
+        x: 799
+        y: 439
+        width: 36
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 009f8730f5f92b850800000000000000
+      internalID: 6391346051621124352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_17
+      rect:
+        serializedVersion: 2
+        x: 835
+        y: 422
+        width: 21
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92fbff549258e7a50800000000000000
+      internalID: 6520795722793598761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_18
+      rect:
+        serializedVersion: 2
+        x: 861
+        y: 421
+        width: 17
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38c32241c6a6a19e0800000000000000
+      internalID: -1649889301051065213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_19
+      rect:
+        serializedVersion: 2
+        x: 883
+        y: 428
+        width: 28
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 832085f3fffd05910800000000000000
+      internalID: 1824204136457437752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_20
+      rect:
+        serializedVersion: 2
+        x: 851
+        y: 414
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aadeb4c96f9ed59d0800000000000000
+      internalID: -2783811749251650134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_21
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 307
+        width: 38
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a2e5298ceb662ec0800000000000000
+      internalID: -3592064989123976543
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_22
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 322
+        width: 15
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52048bddbb45d7130800000000000000
+      internalID: 3566099645802758181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_23
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 310
+        width: 24
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b381deadc07636c0800000000000000
+      internalID: -4164016776753871948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_24
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 326
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1713bc3b40c32c450800000000000000
+      internalID: 6107510035561787761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_25
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 328
+        width: 13
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b34210a45f72949b0800000000000000
+      internalID: -5095497568930945989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_26
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 310
+        width: 22
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23fad0dde3b65f770800000000000000
+      internalID: 8643932977548341042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_27
+      rect:
+        serializedVersion: 2
+        x: 439
+        y: 326
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 548531da4addf0730800000000000000
+      internalID: 3967633496084797509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_28
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 334
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92a7c4a0e65fd0370800000000000000
+      internalID: 8290552342026943017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_29
+      rect:
+        serializedVersion: 2
+        x: 508
+        y: 324
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 196945e27c75d73d0800000000000000
+      internalID: -3207310846630521199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_30
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 325
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b175a1ee6c409da60800000000000000
+      internalID: 7699190290411312923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_31
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 324
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ef652ce6f908bbb0800000000000000
+      internalID: -4920171636773785632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_32
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 315
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 818ede52daf2fea60800000000000000
+      internalID: 7705429908166404120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_33
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 309
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edd76be6e59baec50800000000000000
+      internalID: 6695367611275181534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_34
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 307
+        width: 20
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6ad7ce891416f670800000000000000
+      internalID: 8572061040748517997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_35
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 315
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b3f783abf8180800800000000000000
+      internalID: 578740021176562613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_36
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 309
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4aa2c0ddde65ac90800000000000000
+      internalID: -7159194133666289077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_37
+      rect:
+        serializedVersion: 2
+        x: 456
+        y: 307
+        width: 20
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8f9aba522c71b1f0800000000000000
+      internalID: -1030906352698220657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_38
+      rect:
+        serializedVersion: 2
+        x: 457
+        y: 318
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ea4f40f835218820800000000000000
+      internalID: 2918654959992916705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_39
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 315
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7bac7818257c3a30800000000000000
+      internalID: 4196357767872424828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_40
+      rect:
+        serializedVersion: 2
+        x: 501
+        y: 310
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c24de09f69d82b800800000000000000
+      internalID: 626718977721029676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_41
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 308
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8390eb1fc11e6a4b0800000000000000
+      internalID: -5429404786317457096
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_42
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 306
+        width: 20
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: defc5e8d99bc9ca10800000000000000
+      internalID: 1930297776934342637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_43
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 317
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b90d065c7d6837960800000000000000
+      internalID: 7598565257591705755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_44
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 314
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab7c14c4e4f888f10800000000000000
+      internalID: 2272223578458015674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_45
+      rect:
+        serializedVersion: 2
+        x: 694
+        y: 309
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41defbe28f7497bd0800000000000000
+      internalID: -2631993375959552748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_46
+      rect:
+        serializedVersion: 2
+        x: 717
+        y: 307
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d618ec20250b04380800000000000000
+      internalID: -8988990989950615187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_47
+      rect:
+        serializedVersion: 2
+        x: 841
+        y: 316
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3035ea1b7ee1cfb0800000000000000
+      internalID: -4629156729460543430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_48
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 313
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25425a4adf0c7d1e0800000000000000
+      internalID: -2173056099561429934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_49
+      rect:
+        serializedVersion: 2
+        x: 887
+        y: 308
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ceaac9303f8571d0800000000000000
+      internalID: -3353616910216679739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_50
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 295
+        width: 33
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a6a4d8c44317dfb0800000000000000
+      internalID: -4623205306324441439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_51
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 298
+        width: 26
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89710dab83665fb60800000000000000
+      internalID: 7779236325190801304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_52
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 300
+        width: 19
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cb5923ee650756b0800000000000000
+      internalID: -5307767662017160251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_53
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 305
+        width: 20
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17dbbfd0ff16e24e0800000000000000
+      internalID: -2004557036054135439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_54
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 306
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 759764af5afa64700800000000000000
+      internalID: 524299534038628695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_55
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 276
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7921782e5b15e03f0800000000000000
+      internalID: -932718231187680617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_56
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 269
+        width: 33
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a598e90311d9bb70800000000000000
+      internalID: 8915386817057428896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_57
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 274
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc9628841f15ef8f0800000000000000
+      internalID: -504876011473442355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_58
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 267
+        width: 26
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04f6858d6a48b61d0800000000000000
+      internalID: -3356443245145460928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_59
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 273
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 059b6451afa83d980800000000000000
+      internalID: -8515309663724062384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_60
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 265
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b3669f9d29ee3b80800000000000000
+      internalID: -8413030671721274447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_61
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 271
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c39cf874e8772c50800000000000000
+      internalID: 6640409098258781126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_62
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 269
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03986ccee26d3e680800000000000000
+      internalID: -8726896155884615376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_63
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 247
+        width: 33
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc5ef3c14f977d640800000000000000
+      internalID: 5104682792000677323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_64
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 236
+        width: 24
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d73c48eb6533c2080800000000000000
+      internalID: -9210930690222931075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_65
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 247
+        width: 31
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db5140c9eb31c18c0800000000000000
+      internalID: -4027322257393838659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_66
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 247
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a25d605b4ad2cf90800000000000000
+      internalID: -6934740459190398301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_67
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 253
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64a3652463a8dabe0800000000000000
+      internalID: -1464362338179728826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_68
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 250
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5084e41b60c007d0800000000000000
+      internalID: -2954149789410492325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_69
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 262
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c74087d2dc30b3480800000000000000
+      internalID: -8918530457311116164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_70
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 260
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08b34f56d10bef7f0800000000000000
+      internalID: -576830061945799808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_71
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 230
+        width: 18
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1f1306dfa81ad500800000000000000
+      internalID: 421676658601434911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_72
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 229
+        width: 17
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b64992b0fe5720d0800000000000000
+      internalID: -3447682601847273804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_73
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 230
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b247603ce545e460800000000000000
+      internalID: 7270294054186205873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_74
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 225
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09d0a1011a301a770800000000000000
+      internalID: 8620175152058600848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_75
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 236
+        width: 19
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d669b535b4c7dcfa0800000000000000
+      internalID: -5778826083883575699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_76
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 236
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db06f732065d39cd0800000000000000
+      internalID: -2552461954899812163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_77
+      rect:
+        serializedVersion: 2
+        x: 815
+        y: 248
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6d7de13167a53090800000000000000
+      internalID: -8055348322590950035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_78
+      rect:
+        serializedVersion: 2
+        x: 451
+        y: 230
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d6a0dddf48753f40800000000000000
+      internalID: 5707600387181160153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_79
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 222
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b8ee275b30ff3b20800000000000000
+      internalID: 3116473604820101297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_80
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 219
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b033e76f85248e8e0800000000000000
+      internalID: -1664007112453377269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_81
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 217
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adf3f7639a326b460800000000000000
+      internalID: 7257027059224887258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_82
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 213
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21a33713e0470ddf0800000000000000
+      internalID: -157498382649968110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_83
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 209
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ab5087e034b93e80800000000000000
+      internalID: -8198323524515898459
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_84
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 205
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18359dbca810f3470800000000000000
+      internalID: 8376415527569544065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_85
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 216
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9369a49e6f5915980800000000000000
+      internalID: -8551889329691388359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_86
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 202
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f900ce9627ef33b00800000000000000
+      internalID: 807268525586251935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_87
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 131
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 878b7a1d79ad81080800000000000000
+      internalID: -9216376291821373320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_88
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 123
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0beded0593ad4a100800000000000000
+      internalID: 118459429923249840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_89
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 129
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2e941fd9afcae7a0800000000000000
+      internalID: -6347032396326199764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_90
+      rect:
+        serializedVersion: 2
+        x: 266
+        y: 121
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e59af7a3b19333e0800000000000000
+      internalID: -2075154802484275736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_91
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 111
+        width: 19
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 833810e8b207cab20800000000000000
+      internalID: 3147013571993502520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_92
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 119
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45e897518bd4cad80800000000000000
+      internalID: -8238124165337870764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_93
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 114
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffcac9813f719e580800000000000000
+      internalID: -8797474064234140417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_94
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 112
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 216fbdf4c986cf600800000000000000
+      internalID: 503392278922655250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_95
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 109
+        width: 19
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1153bc3c5ff778640800000000000000
+      internalID: 5082171398039483665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_96
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 117
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b5d952102b991980800000000000000
+      internalID: -8567646254046521928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_97
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 113
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 575fe7dee8dcd38f0800000000000000
+      internalID: -559064764970502795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_98
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 110
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4acace294eeafba0800000000000000
+      internalID: -6054264750961145270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_99
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 74
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3f2569fca790c3b0800000000000000
+      internalID: -5494224776217678022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_100
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 66
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31da1876216e8a310800000000000000
+      internalID: 1416635049528372499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_101
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 72
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bad3a29921bb23020800000000000000
+      internalID: 2320122446602714539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_102
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 54
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bba751be61751b400800000000000000
+      internalID: 338147202974448315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_103
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 64
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e4aa007a9eea81c0800000000000000
+      internalID: -4500522530531269408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_104
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 51
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ddebcb5c521e5610800000000000000
+      internalID: 1611745904531598802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_105
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 21
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d807444d65056bdb0800000000000000
+      internalID: -4776542020921167731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_106
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 19
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2269fc7356546c3e0800000000000000
+      internalID: -2033861880680835550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_107
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 7
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8bb7b38977ca25c0800000000000000
+      internalID: -4239356774501074034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_fire_108
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 4
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dce274fc38380de60800000000000000
+      internalID: 7985026741469392589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      hit_spark_fire_0: 3449812486412356197
+      hit_spark_fire_1: 1018519156473739665
+      hit_spark_fire_10: -8871479129564555640
+      hit_spark_fire_100: 1416635049528372499
+      hit_spark_fire_101: 2320122446602714539
+      hit_spark_fire_102: 338147202974448315
+      hit_spark_fire_103: -4500522530531269408
+      hit_spark_fire_104: 1611745904531598802
+      hit_spark_fire_105: -4776542020921167731
+      hit_spark_fire_106: -2033861880680835550
+      hit_spark_fire_107: -4239356774501074034
+      hit_spark_fire_108: 7985026741469392589
+      hit_spark_fire_11: 4890235119282477211
+      hit_spark_fire_12: -2829822512964976779
+      hit_spark_fire_13: -1461479482465876388
+      hit_spark_fire_14: -581837559256972533
+      hit_spark_fire_15: 6645593817279118895
+      hit_spark_fire_16: 6391346051621124352
+      hit_spark_fire_17: 6520795722793598761
+      hit_spark_fire_18: -1649889301051065213
+      hit_spark_fire_19: 1824204136457437752
+      hit_spark_fire_2: -4596369826392582961
+      hit_spark_fire_20: -2783811749251650134
+      hit_spark_fire_21: -3592064989123976543
+      hit_spark_fire_22: 3566099645802758181
+      hit_spark_fire_23: -4164016776753871948
+      hit_spark_fire_24: 6107510035561787761
+      hit_spark_fire_25: -5095497568930945989
+      hit_spark_fire_26: 8643932977548341042
+      hit_spark_fire_27: 3967633496084797509
+      hit_spark_fire_28: 8290552342026943017
+      hit_spark_fire_29: -3207310846630521199
+      hit_spark_fire_3: 3774069755106331058
+      hit_spark_fire_30: 7699190290411312923
+      hit_spark_fire_31: -4920171636773785632
+      hit_spark_fire_32: 7705429908166404120
+      hit_spark_fire_33: 6695367611275181534
+      hit_spark_fire_34: 8572061040748517997
+      hit_spark_fire_35: 578740021176562613
+      hit_spark_fire_36: -7159194133666289077
+      hit_spark_fire_37: -1030906352698220657
+      hit_spark_fire_38: 2918654959992916705
+      hit_spark_fire_39: 4196357767872424828
+      hit_spark_fire_4: 3075032233548279964
+      hit_spark_fire_40: 626718977721029676
+      hit_spark_fire_41: -5429404786317457096
+      hit_spark_fire_42: 1930297776934342637
+      hit_spark_fire_43: 7598565257591705755
+      hit_spark_fire_44: 2272223578458015674
+      hit_spark_fire_45: -2631993375959552748
+      hit_spark_fire_46: -8988990989950615187
+      hit_spark_fire_47: -4629156729460543430
+      hit_spark_fire_48: -2173056099561429934
+      hit_spark_fire_49: -3353616910216679739
+      hit_spark_fire_5: 8202853221053418959
+      hit_spark_fire_50: -4623205306324441439
+      hit_spark_fire_51: 7779236325190801304
+      hit_spark_fire_52: -5307767662017160251
+      hit_spark_fire_53: -2004557036054135439
+      hit_spark_fire_54: 524299534038628695
+      hit_spark_fire_55: -932718231187680617
+      hit_spark_fire_56: 8915386817057428896
+      hit_spark_fire_57: -504876011473442355
+      hit_spark_fire_58: -3356443245145460928
+      hit_spark_fire_59: -8515309663724062384
+      hit_spark_fire_6: -4969220887341827526
+      hit_spark_fire_60: -8413030671721274447
+      hit_spark_fire_61: 6640409098258781126
+      hit_spark_fire_62: -8726896155884615376
+      hit_spark_fire_63: 5104682792000677323
+      hit_spark_fire_64: -9210930690222931075
+      hit_spark_fire_65: -4027322257393838659
+      hit_spark_fire_66: -6934740459190398301
+      hit_spark_fire_67: -1464362338179728826
+      hit_spark_fire_68: -2954149789410492325
+      hit_spark_fire_69: -8918530457311116164
+      hit_spark_fire_7: 4350226495890742552
+      hit_spark_fire_70: -576830061945799808
+      hit_spark_fire_71: 421676658601434911
+      hit_spark_fire_72: -3447682601847273804
+      hit_spark_fire_73: 7270294054186205873
+      hit_spark_fire_74: 8620175152058600848
+      hit_spark_fire_75: -5778826083883575699
+      hit_spark_fire_76: -2552461954899812163
+      hit_spark_fire_77: -8055348322590950035
+      hit_spark_fire_78: 5707600387181160153
+      hit_spark_fire_79: 3116473604820101297
+      hit_spark_fire_8: -8215338698010589877
+      hit_spark_fire_80: -1664007112453377269
+      hit_spark_fire_81: 7257027059224887258
+      hit_spark_fire_82: -157498382649968110
+      hit_spark_fire_83: -8198323524515898459
+      hit_spark_fire_84: 8376415527569544065
+      hit_spark_fire_85: -8551889329691388359
+      hit_spark_fire_86: 807268525586251935
+      hit_spark_fire_87: -9216376291821373320
+      hit_spark_fire_88: 118459429923249840
+      hit_spark_fire_89: -6347032396326199764
+      hit_spark_fire_9: -972660416679169773
+      hit_spark_fire_90: -2075154802484275736
+      hit_spark_fire_91: 3147013571993502520
+      hit_spark_fire_92: -8238124165337870764
+      hit_spark_fire_93: -8797474064234140417
+      hit_spark_fire_94: 503392278922655250
+      hit_spark_fire_95: 5082171398039483665
+      hit_spark_fire_96: -8567646254046521928
+      hit_spark_fire_97: -559064764970502795
+      hit_spark_fire_98: -6054264750961145270
+      hit_spark_fire_99: -5494224776217678022
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

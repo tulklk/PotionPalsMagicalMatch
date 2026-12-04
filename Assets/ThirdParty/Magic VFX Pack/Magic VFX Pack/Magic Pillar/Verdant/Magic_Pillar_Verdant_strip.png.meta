@@ -1,0 +1,845 @@
+fileFormatVersion: 2
+guid: d6ed4b469ea8b984584cd168d27a0247
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2806162423596665927
+    second: Magic_Pillar_Verdant_strip_0
+  - first:
+      213: -8908453788604921943
+    second: Magic_Pillar_Verdant_strip_1
+  - first:
+      213: 8017547438076061355
+    second: Magic_Pillar_Verdant_strip_2
+  - first:
+      213: -8248519282369006918
+    second: Magic_Pillar_Verdant_strip_3
+  - first:
+      213: -7573777231198208387
+    second: Magic_Pillar_Verdant_strip_4
+  - first:
+      213: 6371244123565409066
+    second: Magic_Pillar_Verdant_strip_5
+  - first:
+      213: -5412262812075065024
+    second: Magic_Pillar_Verdant_strip_6
+  - first:
+      213: -3647089358494181351
+    second: Magic_Pillar_Verdant_strip_7
+  - first:
+      213: 8404473185916914578
+    second: Magic_Pillar_Verdant_strip_8
+  - first:
+      213: -4726316993940135507
+    second: Magic_Pillar_Verdant_strip_9
+  - first:
+      213: 4478280781780318689
+    second: Magic_Pillar_Verdant_strip_10
+  - first:
+      213: -576759180595320335
+    second: Magic_Pillar_Verdant_strip_11
+  - first:
+      213: -2120856237319810396
+    second: Magic_Pillar_Verdant_strip_12
+  - first:
+      213: -607723737944388973
+    second: Magic_Pillar_Verdant_strip_13
+  - first:
+      213: 2888600823423271357
+    second: Magic_Pillar_Verdant_strip_14
+  - first:
+      213: 1541995310457820488
+    second: Magic_Pillar_Verdant_strip_15
+  - first:
+      213: 8996624510681371457
+    second: Magic_Pillar_Verdant_strip_16
+  - first:
+      213: 2992940345597437866
+    second: Magic_Pillar_Verdant_strip_17
+  - first:
+      213: 49063021486184968
+    second: Magic_Pillar_Verdant_strip_18
+  - first:
+      213: 7079182889286091185
+    second: Magic_Pillar_Verdant_strip_19
+  - first:
+      213: 6883433217543195466
+    second: Magic_Pillar_Verdant_strip_20
+  - first:
+      213: 1875734145126077729
+    second: Magic_Pillar_Verdant_strip_21
+  - first:
+      213: -6716844662436083239
+    second: Magic_Pillar_Verdant_strip_22
+  - first:
+      213: 5033407277056967699
+    second: Magic_Pillar_Verdant_strip_23
+  - first:
+      213: 4357227339728363971
+    second: Magic_Pillar_Verdant_strip_24
+  - first:
+      213: 1579574956694373988
+    second: Magic_Pillar_Verdant_strip_25
+  - first:
+      213: 253182655142929497
+    second: Magic_Pillar_Verdant_strip_26
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Magic_Pillar_Verdant_strip_0
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 20
+        width: 39
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74c47884bdd71f620800000000000000
+      internalID: 2806162423596665927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Pillar_Verdant_strip_1
+      rect:
+        serializedVersion: 2
+        x: 1068
+        y: 20
+        width: 39
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a788307a70de5480800000000000000
+      internalID: -8908453788604921943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Pillar_Verdant_strip_2
+      rect:
+        serializedVersion: 2
+        x: 1077
+        y: 49
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba6ed588aec044f60800000000000000
+      internalID: 8017547438076061355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Pillar_Verdant_strip_3
+      rect:
+        serializedVersion: 2
+        x: 1196
+        y: 20
+        width: 39
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab27f6b4a6f578d80800000000000000
+      internalID: -8248519282369006918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Pillar_Verdant_strip_4
+      rect:
+        serializedVersion: 2
+        x: 1324
+        y: 20
+        width: 40
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7e3d7e5cb984e690800000000000000
+      internalID: -7573777231198208387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Pillar_Verdant_strip_5
+      rect:
+        serializedVersion: 2
+        x: 1451
+        y: 20
+        width: 41
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a23496a26c43b6850800000000000000
+      internalID: 6371244123565409066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Pillar_Verdant_strip_6
+      rect:
+        serializedVersion: 2
+        x: 1579
+        y: 20
+        width: 42
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0418537d5a7c3e4b0800000000000000
+      internalID: -5412262812075065024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Pillar_Verdant_strip_7
+      rect:
+        serializedVersion: 2
+        x: 1707
+        y: 20
+        width: 41
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 918d8d23d8fe26dc0800000000000000
+      internalID: -3647089358494181351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Pillar_Verdant_strip_8
+      rect:
+        serializedVersion: 2
+        x: 1836
+        y: 20
+        width: 41
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29b8fd275dfa2a470800000000000000
+      internalID: 8404473185916914578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Pillar_Verdant_strip_9
+      rect:
+        serializedVersion: 2
+        x: 1964
+        y: 20
+        width: 40
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da16e403cbfb86eb0800000000000000
+      internalID: -4726316993940135507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Pillar_Verdant_strip_10
+      rect:
+        serializedVersion: 2
+        x: 2092
+        y: 20
+        width: 40
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e97972e4ac062e30800000000000000
+      internalID: 4478280781780318689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Pillar_Verdant_strip_11
+      rect:
+        serializedVersion: 2
+        x: 2220
+        y: 20
+        width: 40
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f9abafb490fef7f0800000000000000
+      internalID: -576759180595320335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Pillar_Verdant_strip_12
+      rect:
+        serializedVersion: 2
+        x: 2348
+        y: 20
+        width: 40
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a291ea2d743192e0800000000000000
+      internalID: -2120856237319810396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Pillar_Verdant_strip_13
+      rect:
+        serializedVersion: 2
+        x: 2476
+        y: 20
+        width: 40
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39a804eea7ee097f0800000000000000
+      internalID: -607723737944388973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Pillar_Verdant_strip_14
+      rect:
+        serializedVersion: 2
+        x: 2603
+        y: 20
+        width: 42
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db18b0af42f561820800000000000000
+      internalID: 2888600823423271357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Pillar_Verdant_strip_15
+      rect:
+        serializedVersion: 2
+        x: 2730
+        y: 20
+        width: 43
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8451825a094466510800000000000000
+      internalID: 1541995310457820488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Pillar_Verdant_strip_16
+      rect:
+        serializedVersion: 2
+        x: 2859
+        y: 20
+        width: 42
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1435cb8835e6adc70800000000000000
+      internalID: 8996624510681371457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Pillar_Verdant_strip_17
+      rect:
+        serializedVersion: 2
+        x: 2987
+        y: 20
+        width: 42
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa72545136f098920800000000000000
+      internalID: 2992940345597437866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Pillar_Verdant_strip_18
+      rect:
+        serializedVersion: 2
+        x: 3116
+        y: 20
+        width: 40
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80a9a4fde8e4ea000800000000000000
+      internalID: 49063021486184968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Pillar_Verdant_strip_19
+      rect:
+        serializedVersion: 2
+        x: 3244
+        y: 20
+        width: 40
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b1cbe7a45f4e3260800000000000000
+      internalID: 7079182889286091185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Pillar_Verdant_strip_20
+      rect:
+        serializedVersion: 2
+        x: 3372
+        y: 20
+        width: 40
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4b49c69a0ed68f50800000000000000
+      internalID: 6883433217543195466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Pillar_Verdant_strip_21
+      rect:
+        serializedVersion: 2
+        x: 3500
+        y: 20
+        width: 39
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1259f455442f70a10800000000000000
+      internalID: 1875734145126077729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Pillar_Verdant_strip_22
+      rect:
+        serializedVersion: 2
+        x: 3629
+        y: 20
+        width: 38
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d9c40ced59f8c2a0800000000000000
+      internalID: -6716844662436083239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Pillar_Verdant_strip_23
+      rect:
+        serializedVersion: 2
+        x: 3757
+        y: 22
+        width: 38
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 314c8d610414ad540800000000000000
+      internalID: 5033407277056967699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Pillar_Verdant_strip_24
+      rect:
+        serializedVersion: 2
+        x: 445
+        y: 23
+        width: 138
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c1212e0e2bf77c30800000000000000
+      internalID: 4357227339728363971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Pillar_Verdant_strip_25
+      rect:
+        serializedVersion: 2
+        x: 686
+        y: 22
+        width: 35
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4660fdddd07cbe510800000000000000
+      internalID: 1579574956694373988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Pillar_Verdant_strip_26
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 20
+        width: 37
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 954a51f884c738300800000000000000
+      internalID: 253182655142929497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Magic_Pillar_Verdant_strip_0: 2806162423596665927
+      Magic_Pillar_Verdant_strip_1: -8908453788604921943
+      Magic_Pillar_Verdant_strip_10: 4478280781780318689
+      Magic_Pillar_Verdant_strip_11: -576759180595320335
+      Magic_Pillar_Verdant_strip_12: -2120856237319810396
+      Magic_Pillar_Verdant_strip_13: -607723737944388973
+      Magic_Pillar_Verdant_strip_14: 2888600823423271357
+      Magic_Pillar_Verdant_strip_15: 1541995310457820488
+      Magic_Pillar_Verdant_strip_16: 8996624510681371457
+      Magic_Pillar_Verdant_strip_17: 2992940345597437866
+      Magic_Pillar_Verdant_strip_18: 49063021486184968
+      Magic_Pillar_Verdant_strip_19: 7079182889286091185
+      Magic_Pillar_Verdant_strip_2: 8017547438076061355
+      Magic_Pillar_Verdant_strip_20: 6883433217543195466
+      Magic_Pillar_Verdant_strip_21: 1875734145126077729
+      Magic_Pillar_Verdant_strip_22: -6716844662436083239
+      Magic_Pillar_Verdant_strip_23: 5033407277056967699
+      Magic_Pillar_Verdant_strip_24: 4357227339728363971
+      Magic_Pillar_Verdant_strip_25: 1579574956694373988
+      Magic_Pillar_Verdant_strip_26: 253182655142929497
+      Magic_Pillar_Verdant_strip_3: -8248519282369006918
+      Magic_Pillar_Verdant_strip_4: -7573777231198208387
+      Magic_Pillar_Verdant_strip_5: 6371244123565409066
+      Magic_Pillar_Verdant_strip_6: -5412262812075065024
+      Magic_Pillar_Verdant_strip_7: -3647089358494181351
+      Magic_Pillar_Verdant_strip_8: 8404473185916914578
+      Magic_Pillar_Verdant_strip_9: -4726316993940135507
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

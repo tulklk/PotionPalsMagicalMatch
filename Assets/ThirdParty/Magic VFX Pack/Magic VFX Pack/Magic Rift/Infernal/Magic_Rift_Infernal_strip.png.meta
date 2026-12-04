@@ -1,0 +1,819 @@
+fileFormatVersion: 2
+guid: 41fe5926e7a368b43b1032557c9baa7c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3530711426494860015
+    second: Magic_Rift_Infernal_strip_0
+  - first:
+      213: 4757556640855973176
+    second: Magic_Rift_Infernal_strip_1
+  - first:
+      213: -6105047300891367585
+    second: Magic_Rift_Infernal_strip_2
+  - first:
+      213: -3827440894233610376
+    second: Magic_Rift_Infernal_strip_3
+  - first:
+      213: -6271921326592428205
+    second: Magic_Rift_Infernal_strip_4
+  - first:
+      213: 3780323901342639440
+    second: Magic_Rift_Infernal_strip_5
+  - first:
+      213: -81400265676445642
+    second: Magic_Rift_Infernal_strip_6
+  - first:
+      213: -594049932822634585
+    second: Magic_Rift_Infernal_strip_7
+  - first:
+      213: 1456063217111218303
+    second: Magic_Rift_Infernal_strip_8
+  - first:
+      213: 3645043321092688724
+    second: Magic_Rift_Infernal_strip_9
+  - first:
+      213: -6036805326749122455
+    second: Magic_Rift_Infernal_strip_10
+  - first:
+      213: 2665780617718436663
+    second: Magic_Rift_Infernal_strip_11
+  - first:
+      213: 3750882338443855061
+    second: Magic_Rift_Infernal_strip_12
+  - first:
+      213: -4180746318514285077
+    second: Magic_Rift_Infernal_strip_13
+  - first:
+      213: -1449158154190112702
+    second: Magic_Rift_Infernal_strip_14
+  - first:
+      213: -1908212062096284579
+    second: Magic_Rift_Infernal_strip_15
+  - first:
+      213: -7730637063540957794
+    second: Magic_Rift_Infernal_strip_16
+  - first:
+      213: -5370080613354324795
+    second: Magic_Rift_Infernal_strip_17
+  - first:
+      213: 2525902644262819804
+    second: Magic_Rift_Infernal_strip_18
+  - first:
+      213: 6648807948017162503
+    second: Magic_Rift_Infernal_strip_19
+  - first:
+      213: 1562550717322686708
+    second: Magic_Rift_Infernal_strip_20
+  - first:
+      213: 3308895251614993897
+    second: Magic_Rift_Infernal_strip_21
+  - first:
+      213: 6571625291803058573
+    second: Magic_Rift_Infernal_strip_22
+  - first:
+      213: -9029124267889263616
+    second: Magic_Rift_Infernal_strip_23
+  - first:
+      213: 4533124995426556740
+    second: Magic_Rift_Infernal_strip_24
+  - first:
+      213: 5197743072608757312
+    second: Magic_Rift_Infernal_strip_25
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Magic_Rift_Infernal_strip_0
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 16
+        width: 67
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fea83acf55b9ff030800000000000000
+      internalID: 3530711426494860015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Infernal_strip_1
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 15
+        width: 68
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83d5509ee8c360240800000000000000
+      internalID: 4757556640855973176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Infernal_strip_2
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 15
+        width: 68
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f57a96563d3864ba0800000000000000
+      internalID: -6105047300891367585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Infernal_strip_3
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 15
+        width: 67
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 877f66c09c232eac0800000000000000
+      internalID: -3827440894233610376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Infernal_strip_4
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 14
+        width: 69
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 357f24598c8a5f8a0800000000000000
+      internalID: -6271921326592428205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Infernal_strip_5
+      rect:
+        serializedVersion: 2
+        x: 797
+        y: 14
+        width: 71
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 055627b2f88667430800000000000000
+      internalID: 3780323901342639440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Infernal_strip_6
+      rect:
+        serializedVersion: 2
+        x: 925
+        y: 14
+        width: 72
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 638abbfb3eecedef0800000000000000
+      internalID: -81400265676445642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Infernal_strip_7
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 14
+        width: 75
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7af1347cbb281c7f0800000000000000
+      internalID: -594049932822634585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Infernal_strip_8
+      rect:
+        serializedVersion: 2
+        x: 1179
+        y: 14
+        width: 76
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f783d6a08c9f43410800000000000000
+      internalID: 1456063217111218303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Infernal_strip_9
+      rect:
+        serializedVersion: 2
+        x: 1306
+        y: 14
+        width: 77
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45bc3a8969bc59230800000000000000
+      internalID: 3645043321092688724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Infernal_strip_10
+      rect:
+        serializedVersion: 2
+        x: 1434
+        y: 14
+        width: 77
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 960cee82a85f83ca0800000000000000
+      internalID: -6036805326749122455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Infernal_strip_11
+      rect:
+        serializedVersion: 2
+        x: 1562
+        y: 14
+        width: 78
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7339a301951cef420800000000000000
+      internalID: 2665780617718436663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Infernal_strip_12
+      rect:
+        serializedVersion: 2
+        x: 1690
+        y: 14
+        width: 78
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d48b312d9fcd0430800000000000000
+      internalID: 3750882338443855061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Infernal_strip_13
+      rect:
+        serializedVersion: 2
+        x: 1818
+        y: 14
+        width: 78
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be51fe4bf510bf5c0800000000000000
+      internalID: -4180746318514285077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Infernal_strip_14
+      rect:
+        serializedVersion: 2
+        x: 1946
+        y: 14
+        width: 78
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2483324365e83ebe0800000000000000
+      internalID: -1449158154190112702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Infernal_strip_15
+      rect:
+        serializedVersion: 2
+        x: 2074
+        y: 14
+        width: 77
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d54a2aa5d3ba485e0800000000000000
+      internalID: -1908212062096284579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Infernal_strip_16
+      rect:
+        serializedVersion: 2
+        x: 2203
+        y: 14
+        width: 76
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9d1c24ac8247b490800000000000000
+      internalID: -7730637063540957794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Infernal_strip_17
+      rect:
+        serializedVersion: 2
+        x: 2332
+        y: 14
+        width: 74
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ccbdc15224a975b0800000000000000
+      internalID: -5370080613354324795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Infernal_strip_18
+      rect:
+        serializedVersion: 2
+        x: 2461
+        y: 14
+        width: 72
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd75188721fcd0320800000000000000
+      internalID: 2525902644262819804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Infernal_strip_19
+      rect:
+        serializedVersion: 2
+        x: 2591
+        y: 14
+        width: 68
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7095b511a9f454c50800000000000000
+      internalID: 6648807948017162503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Infernal_strip_20
+      rect:
+        serializedVersion: 2
+        x: 2719
+        y: 15
+        width: 66
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f0fc81499b4fa510800000000000000
+      internalID: 1562550717322686708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Infernal_strip_21
+      rect:
+        serializedVersion: 2
+        x: 2847
+        y: 15
+        width: 66
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ed0d7733be8bed20800000000000000
+      internalID: 3308895251614993897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Infernal_strip_22
+      rect:
+        serializedVersion: 2
+        x: 2975
+        y: 15
+        width: 66
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d81e4ea826a133b50800000000000000
+      internalID: 6571625291803058573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Infernal_strip_23
+      rect:
+        serializedVersion: 2
+        x: 3103
+        y: 15
+        width: 66
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00cf993115b12b280800000000000000
+      internalID: -9029124267889263616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Infernal_strip_24
+      rect:
+        serializedVersion: 2
+        x: 3231
+        y: 15
+        width: 66
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44b18d27a25e8ee30800000000000000
+      internalID: 4533124995426556740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Infernal_strip_25
+      rect:
+        serializedVersion: 2
+        x: 3361
+        y: 16
+        width: 63
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 046a79429c7122840800000000000000
+      internalID: 5197743072608757312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Magic_Rift_Infernal_strip_0: 3530711426494860015
+      Magic_Rift_Infernal_strip_1: 4757556640855973176
+      Magic_Rift_Infernal_strip_10: -6036805326749122455
+      Magic_Rift_Infernal_strip_11: 2665780617718436663
+      Magic_Rift_Infernal_strip_12: 3750882338443855061
+      Magic_Rift_Infernal_strip_13: -4180746318514285077
+      Magic_Rift_Infernal_strip_14: -1449158154190112702
+      Magic_Rift_Infernal_strip_15: -1908212062096284579
+      Magic_Rift_Infernal_strip_16: -7730637063540957794
+      Magic_Rift_Infernal_strip_17: -5370080613354324795
+      Magic_Rift_Infernal_strip_18: 2525902644262819804
+      Magic_Rift_Infernal_strip_19: 6648807948017162503
+      Magic_Rift_Infernal_strip_2: -6105047300891367585
+      Magic_Rift_Infernal_strip_20: 1562550717322686708
+      Magic_Rift_Infernal_strip_21: 3308895251614993897
+      Magic_Rift_Infernal_strip_22: 6571625291803058573
+      Magic_Rift_Infernal_strip_23: -9029124267889263616
+      Magic_Rift_Infernal_strip_24: 4533124995426556740
+      Magic_Rift_Infernal_strip_25: 5197743072608757312
+      Magic_Rift_Infernal_strip_3: -3827440894233610376
+      Magic_Rift_Infernal_strip_4: -6271921326592428205
+      Magic_Rift_Infernal_strip_5: 3780323901342639440
+      Magic_Rift_Infernal_strip_6: -81400265676445642
+      Magic_Rift_Infernal_strip_7: -594049932822634585
+      Magic_Rift_Infernal_strip_8: 1456063217111218303
+      Magic_Rift_Infernal_strip_9: 3645043321092688724
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

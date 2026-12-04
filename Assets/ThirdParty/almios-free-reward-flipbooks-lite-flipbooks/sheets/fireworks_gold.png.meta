@@ -1,0 +1,1313 @@
+fileFormatVersion: 2
+guid: 8ec45d423eac79945a813384c276a2e3
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6703629232270798743
+    second: fireworks_gold_0
+  - first:
+      213: 3625453581830739347
+    second: fireworks_gold_1
+  - first:
+      213: -6651963746982894846
+    second: fireworks_gold_2
+  - first:
+      213: -6714293223248656039
+    second: fireworks_gold_3
+  - first:
+      213: 7827876794767665744
+    second: fireworks_gold_4
+  - first:
+      213: -1343369817083074972
+    second: fireworks_gold_5
+  - first:
+      213: 2744764725565798403
+    second: fireworks_gold_6
+  - first:
+      213: 2623808668615077396
+    second: fireworks_gold_7
+  - first:
+      213: -5353590798763272557
+    second: fireworks_gold_8
+  - first:
+      213: -860711702258141201
+    second: fireworks_gold_9
+  - first:
+      213: -6962461099548190381
+    second: fireworks_gold_10
+  - first:
+      213: -9061345373325128945
+    second: fireworks_gold_11
+  - first:
+      213: -8795007393602835589
+    second: fireworks_gold_12
+  - first:
+      213: 6632945764656136691
+    second: fireworks_gold_13
+  - first:
+      213: 6110991930394143697
+    second: fireworks_gold_14
+  - first:
+      213: 4664405518181147671
+    second: fireworks_gold_15
+  - first:
+      213: 4483392514186317858
+    second: fireworks_gold_16
+  - first:
+      213: 1161451332146410094
+    second: fireworks_gold_17
+  - first:
+      213: -2789998057527018030
+    second: fireworks_gold_18
+  - first:
+      213: 4159056297761729692
+    second: fireworks_gold_19
+  - first:
+      213: -7448921609462708266
+    second: fireworks_gold_20
+  - first:
+      213: -2937618656874528425
+    second: fireworks_gold_21
+  - first:
+      213: -6110842191319455072
+    second: fireworks_gold_22
+  - first:
+      213: 6702036514328327182
+    second: fireworks_gold_23
+  - first:
+      213: -9219174865927704605
+    second: fireworks_gold_24
+  - first:
+      213: 7340836541079980077
+    second: fireworks_gold_25
+  - first:
+      213: 3245509202558709575
+    second: fireworks_gold_26
+  - first:
+      213: -8550688617365077576
+    second: fireworks_gold_27
+  - first:
+      213: -1299557436667483421
+    second: fireworks_gold_28
+  - first:
+      213: 7877400366894131844
+    second: fireworks_gold_29
+  - first:
+      213: -7592642703675593970
+    second: fireworks_gold_30
+  - first:
+      213: -147181868540890864
+    second: fireworks_gold_31
+  - first:
+      213: 3316862781102206101
+    second: fireworks_gold_32
+  - first:
+      213: -971278255123616341
+    second: fireworks_gold_33
+  - first:
+      213: -8303233994793683568
+    second: fireworks_gold_34
+  - first:
+      213: 4557772755455605428
+    second: fireworks_gold_35
+  - first:
+      213: 3005613154014423488
+    second: fireworks_gold_36
+  - first:
+      213: 1357934939972243380
+    second: fireworks_gold_37
+  - first:
+      213: -2836369429688269245
+    second: fireworks_gold_38
+  - first:
+      213: -7144965865547943576
+    second: fireworks_gold_39
+  - first:
+      213: -7764898425865939628
+    second: fireworks_gold_40
+  - first:
+      213: -2492747389895632036
+    second: fireworks_gold_41
+  - first:
+      213: -6748969747129404394
+    second: fireworks_gold_42
+  - first:
+      213: -8241631448479358611
+    second: fireworks_gold_43
+  - first:
+      213: 1971146093117168931
+    second: fireworks_gold_44
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 1
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: fireworks_gold_0
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 1283
+        width: 62
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96013980bbce7f2a0800000000000000
+      internalID: -6703629232270798743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_gold_1
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 1300
+        width: 62
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39550bef2d2305230800000000000000
+      internalID: 3625453581830739347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_gold_2
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 1300
+        width: 61
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 203ee4a373a7fa3a0800000000000000
+      internalID: -6651963746982894846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_gold_3
+      rect:
+        serializedVersion: 2
+        x: 866
+        y: 1300
+        width: 61
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 959837623e902d2a0800000000000000
+      internalID: -6714293223248656039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_gold_4
+      rect:
+        serializedVersion: 2
+        x: 1121
+        y: 1302
+        width: 61
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05a66a1987432ac60800000000000000
+      internalID: 7827876794767665744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_gold_5
+      rect:
+        serializedVersion: 2
+        x: 1379
+        y: 1306
+        width: 60
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46628c2d4446b5de0800000000000000
+      internalID: -1343369817083074972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_gold_6
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 1075
+        width: 60
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3083f5bb9fc571620800000000000000
+      internalID: 2744764725565798403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_gold_7
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 1082
+        width: 100
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41e64632514a96420800000000000000
+      internalID: 2623808668615077396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_gold_8
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 1096
+        width: 120
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3965ae6788934b5b0800000000000000
+      internalID: -5353590798763272557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_gold_9
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 1105
+        width: 108
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe7b1ec54432e04f0800000000000000
+      internalID: -860711702258141201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_gold_10
+      rect:
+        serializedVersion: 2
+        x: 1098
+        y: 1103
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35954f6c48e506f90800000000000000
+      internalID: -6962461099548190381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_gold_11
+      rect:
+        serializedVersion: 2
+        x: 1345
+        y: 1094
+        width: 128
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0b83db5462af3280800000000000000
+      internalID: -9061345373325128945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_gold_12
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 1064
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7b6e5b9f5bd1f580800000000000000
+      internalID: -8795007393602835589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_gold_13
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 829
+        width: 145
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f1c2c4b705fc0c50800000000000000
+      internalID: 6632945764656136691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_gold_14
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 821
+        width: 160
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dbeb6488ca9ec450800000000000000
+      internalID: 6110991930394143697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_gold_15
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 814
+        width: 174
+        height: 171
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7142f8f0b1c4bb040800000000000000
+      internalID: 4664405518181147671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_gold_16
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 808
+        width: 185
+        height: 183
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22098b4dcb5383e30800000000000000
+      internalID: 4483392514186317858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_gold_17
+      rect:
+        serializedVersion: 2
+        x: 1057
+        y: 802
+        width: 196
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e62bd7c35dd4e1010800000000000000
+      internalID: 1161451332146410094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_gold_18
+      rect:
+        serializedVersion: 2
+        x: 1308
+        y: 797
+        width: 205
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dd72197c8fe749d0800000000000000
+      internalID: -2789998057527018030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_gold_19
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 536
+        width: 212
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9c60fccaafe7b930800000000000000
+      internalID: 4159056297761729692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_gold_20
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 532
+        width: 218
+        height: 216
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d78e34234d10a890800000000000000
+      internalID: -7448921609462708266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_gold_21
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 529
+        width: 224
+        height: 220
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7510f6f456b7b37d0800000000000000
+      internalID: -2937618656874528425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_gold_22
+      rect:
+        serializedVersion: 2
+        x: 785
+        y: 525
+        width: 231
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0aa2fe3576de13ba0800000000000000
+      internalID: -6110842191319455072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_gold_23
+      rect:
+        serializedVersion: 2
+        x: 1035
+        y: 517
+        width: 241
+        height: 233
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e04bc3c63ba620d50800000000000000
+      internalID: 6702036514328327182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_gold_24
+      rect:
+        serializedVersion: 2
+        x: 1288
+        y: 514
+        width: 245
+        height: 238
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ef6b220e49ee0080800000000000000
+      internalID: -9219174865927704605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_gold_25
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 257
+        width: 248
+        height: 239
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d288741d0f3efd560800000000000000
+      internalID: 7340836541079980077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_gold_26
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 257
+        width: 248
+        height: 239
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74fe5cd9c6d5a0d20800000000000000
+      internalID: 3245509202558709575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_gold_27
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 257
+        width: 247
+        height: 238
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b18af8810ad55980800000000000000
+      internalID: -8550688617365077576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_gold_28
+      rect:
+        serializedVersion: 2
+        x: 775
+        y: 256
+        width: 244
+        height: 236
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eaa73e856b07fde0800000000000000
+      internalID: -1299557436667483421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_gold_29
+      rect:
+        serializedVersion: 2
+        x: 1033
+        y: 256
+        width: 227
+        height: 232
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48aa14eb5e5225d60800000000000000
+      internalID: 7877400366894131844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_gold_30
+      rect:
+        serializedVersion: 2
+        x: 1204
+        y: 358
+        width: 66
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0b64f440b381a690800000000000000
+      internalID: -7592642703675593970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_gold_31
+      rect:
+        serializedVersion: 2
+        x: 1293
+        y: 257
+        width: 225
+        height: 221
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 011fd30deda15fdf0800000000000000
+      internalID: -147181868540890864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_gold_32
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 2
+        width: 169
+        height: 198
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59caf4c302dd70e20800000000000000
+      internalID: 3316862781102206101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_gold_33
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 20
+        width: 103
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: badab41b2935582f0800000000000000
+      internalID: -971278255123616341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_gold_34
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 25
+        width: 97
+        height: 170
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 095ff559cacf4cc80800000000000000
+      internalID: -8303233994793683568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_gold_35
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 135
+        width: 55
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ba72e74c26704f30800000000000000
+      internalID: 4557772755455605428
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_gold_36
+      rect:
+        serializedVersion: 2
+        x: 1052
+        y: 144
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c965493d3516b920800000000000000
+      internalID: 3005613154014423488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_gold_37
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 28
+        width: 85
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bf032d12aa58d210800000000000000
+      internalID: 1357934939972243380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_gold_38
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 45
+        width: 28
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34647ab080133a8d0800000000000000
+      internalID: -2836369429688269245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_gold_39
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 27
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86139b3a66bf7dc90800000000000000
+      internalID: -7144965865547943576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_gold_40
+      rect:
+        serializedVersion: 2
+        x: 686
+        y: 28
+        width: 62
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4555549950a8d3490800000000000000
+      internalID: -7764898425865939628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_gold_41
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 60
+        width: 55
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5b1d7eb47bf76dd0800000000000000
+      internalID: -2492747389895632036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_gold_42
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 30
+        width: 55
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6147e76c5c7d652a0800000000000000
+      internalID: -6748969747129404394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_gold_43
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 69
+        width: 35
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6123b71dd7df9d80800000000000000
+      internalID: -8241631448479358611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_gold_44
+      rect:
+        serializedVersion: 2
+        x: 1212
+        y: 40
+        width: 34
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32dd5a89deaea5b10800000000000000
+      internalID: 1971146093117168931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      fireworks_gold_0: -6703629232270798743
+      fireworks_gold_1: 3625453581830739347
+      fireworks_gold_10: -6962461099548190381
+      fireworks_gold_11: -9061345373325128945
+      fireworks_gold_12: -8795007393602835589
+      fireworks_gold_13: 6632945764656136691
+      fireworks_gold_14: 6110991930394143697
+      fireworks_gold_15: 4664405518181147671
+      fireworks_gold_16: 4483392514186317858
+      fireworks_gold_17: 1161451332146410094
+      fireworks_gold_18: -2789998057527018030
+      fireworks_gold_19: 4159056297761729692
+      fireworks_gold_2: -6651963746982894846
+      fireworks_gold_20: -7448921609462708266
+      fireworks_gold_21: -2937618656874528425
+      fireworks_gold_22: -6110842191319455072
+      fireworks_gold_23: 6702036514328327182
+      fireworks_gold_24: -9219174865927704605
+      fireworks_gold_25: 7340836541079980077
+      fireworks_gold_26: 3245509202558709575
+      fireworks_gold_27: -8550688617365077576
+      fireworks_gold_28: -1299557436667483421
+      fireworks_gold_29: 7877400366894131844
+      fireworks_gold_3: -6714293223248656039
+      fireworks_gold_30: -7592642703675593970
+      fireworks_gold_31: -147181868540890864
+      fireworks_gold_32: 3316862781102206101
+      fireworks_gold_33: -971278255123616341
+      fireworks_gold_34: -8303233994793683568
+      fireworks_gold_35: 4557772755455605428
+      fireworks_gold_36: 3005613154014423488
+      fireworks_gold_37: 1357934939972243380
+      fireworks_gold_38: -2836369429688269245
+      fireworks_gold_39: -7144965865547943576
+      fireworks_gold_4: 7827876794767665744
+      fireworks_gold_40: -7764898425865939628
+      fireworks_gold_41: -2492747389895632036
+      fireworks_gold_42: -6748969747129404394
+      fireworks_gold_43: -8241631448479358611
+      fireworks_gold_44: 1971146093117168931
+      fireworks_gold_5: -1343369817083074972
+      fireworks_gold_6: 2744764725565798403
+      fireworks_gold_7: 2623808668615077396
+      fireworks_gold_8: -5353590798763272557
+      fireworks_gold_9: -860711702258141201
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

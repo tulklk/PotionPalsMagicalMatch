@@ -1,0 +1,715 @@
+fileFormatVersion: 2
+guid: 3ae3ff28d6922944baee50c4742985ef
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8817026792807842947
+    second: Chain_Lightning_Astral_strip_0
+  - first:
+      213: 5493713143753091412
+    second: Chain_Lightning_Astral_strip_1
+  - first:
+      213: 7713029174427124105
+    second: Chain_Lightning_Astral_strip_2
+  - first:
+      213: 3746168283317925526
+    second: Chain_Lightning_Astral_strip_3
+  - first:
+      213: 550974128454167194
+    second: Chain_Lightning_Astral_strip_4
+  - first:
+      213: 4233036345727575354
+    second: Chain_Lightning_Astral_strip_5
+  - first:
+      213: -4497621327847757606
+    second: Chain_Lightning_Astral_strip_6
+  - first:
+      213: -4824590499681180629
+    second: Chain_Lightning_Astral_strip_7
+  - first:
+      213: -945737037369855944
+    second: Chain_Lightning_Astral_strip_8
+  - first:
+      213: 8889798309461527022
+    second: Chain_Lightning_Astral_strip_9
+  - first:
+      213: -4053616628727610777
+    second: Chain_Lightning_Astral_strip_10
+  - first:
+      213: -1386905079238843934
+    second: Chain_Lightning_Astral_strip_11
+  - first:
+      213: -8789339467924280355
+    second: Chain_Lightning_Astral_strip_12
+  - first:
+      213: 1769930859526888684
+    second: Chain_Lightning_Astral_strip_13
+  - first:
+      213: -2636953908596462570
+    second: Chain_Lightning_Astral_strip_14
+  - first:
+      213: 7427295653026663743
+    second: Chain_Lightning_Astral_strip_15
+  - first:
+      213: -2522200965735536491
+    second: Chain_Lightning_Astral_strip_16
+  - first:
+      213: 918822106659667128
+    second: Chain_Lightning_Astral_strip_17
+  - first:
+      213: 5664245978231573993
+    second: Chain_Lightning_Astral_strip_18
+  - first:
+      213: 1592434366041178159
+    second: Chain_Lightning_Astral_strip_19
+  - first:
+      213: 1061030668848560147
+    second: Chain_Lightning_Astral_strip_20
+  - first:
+      213: 49641718977427122
+    second: Chain_Lightning_Astral_strip_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Chain_Lightning_Astral_strip_0
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 62
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7b3697b8d0a3a580800000000000000
+      internalID: -8817026792807842947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chain_Lightning_Astral_strip_1
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 60
+        width: 53
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4592c4f4ff69d3c40800000000000000
+      internalID: 5493713143753091412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chain_Lightning_Astral_strip_2
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 57
+        width: 21
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98104f33b2f2a0b60800000000000000
+      internalID: 7713029174427124105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chain_Lightning_Astral_strip_3
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 47
+        width: 94
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 696fff3a4301df330800000000000000
+      internalID: 3746168283317925526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chain_Lightning_Astral_strip_4
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 43
+        width: 101
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9ae0f6fc0475a700800000000000000
+      internalID: 550974128454167194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chain_Lightning_Astral_strip_5
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 43
+        width: 101
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a35e86cf024ceba30800000000000000
+      internalID: 4233036345727575354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chain_Lightning_Astral_strip_6
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 19
+        width: 103
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad8e9635b3d3591c0800000000000000
+      internalID: -4497621327847757606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chain_Lightning_Astral_strip_7
+      rect:
+        serializedVersion: 2
+        x: 908
+        y: 19
+        width: 101
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2467c7908c9b0db0800000000000000
+      internalID: -4824590499681180629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chain_Lightning_Astral_strip_8
+      rect:
+        serializedVersion: 2
+        x: 1033
+        y: 18
+        width: 104
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 830b3acdc2110e2f0800000000000000
+      internalID: -945737037369855944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chain_Lightning_Astral_strip_9
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 19
+        width: 105
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee982585678ee5b70800000000000000
+      internalID: 8889798309461527022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chain_Lightning_Astral_strip_10
+      rect:
+        serializedVersion: 2
+        x: 1294
+        y: 21
+        width: 100
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76203153729aeb7c0800000000000000
+      internalID: -4053616628727610777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chain_Lightning_Astral_strip_11
+      rect:
+        serializedVersion: 2
+        x: 1423
+        y: 42
+        width: 93
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e1a8c6bd29b0cce0800000000000000
+      internalID: -1386905079238843934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chain_Lightning_Astral_strip_12
+      rect:
+        serializedVersion: 2
+        x: 1548
+        y: 37
+        width: 105
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddb6d04625ef50680800000000000000
+      internalID: -8789339467924280355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chain_Lightning_Astral_strip_13
+      rect:
+        serializedVersion: 2
+        x: 1678
+        y: 19
+        width: 103
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cec1a1f3dbe009810800000000000000
+      internalID: 1769930859526888684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chain_Lightning_Astral_strip_14
+      rect:
+        serializedVersion: 2
+        x: 1806
+        y: 19
+        width: 103
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61ca70d2468a76bd0800000000000000
+      internalID: -2636953908596462570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chain_Lightning_Astral_strip_15
+      rect:
+        serializedVersion: 2
+        x: 1934
+        y: 19
+        width: 103
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3d05708b0e031760800000000000000
+      internalID: 7427295653026663743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chain_Lightning_Astral_strip_16
+      rect:
+        serializedVersion: 2
+        x: 2061
+        y: 19
+        width: 104
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 598af29b5975ffcd0800000000000000
+      internalID: -2522200965735536491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chain_Lightning_Astral_strip_17
+      rect:
+        serializedVersion: 2
+        x: 2190
+        y: 20
+        width: 103
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bcb93f76df40cc00800000000000000
+      internalID: 918822106659667128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chain_Lightning_Astral_strip_18
+      rect:
+        serializedVersion: 2
+        x: 2318
+        y: 20
+        width: 107
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ed8dece4b17b9e40800000000000000
+      internalID: 5664245978231573993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chain_Lightning_Astral_strip_19
+      rect:
+        serializedVersion: 2
+        x: 2446
+        y: 20
+        width: 103
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f20420c6e96791610800000000000000
+      internalID: 1592434366041178159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chain_Lightning_Astral_strip_20
+      rect:
+        serializedVersion: 2
+        x: 2574
+        y: 19
+        width: 103
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 318738095c989be00800000000000000
+      internalID: 1061030668848560147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chain_Lightning_Astral_strip_21
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 41
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b670b161ec50b000800000000000000
+      internalID: 49641718977427122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Chain_Lightning_Astral_strip_0: -8817026792807842947
+      Chain_Lightning_Astral_strip_1: 5493713143753091412
+      Chain_Lightning_Astral_strip_10: -4053616628727610777
+      Chain_Lightning_Astral_strip_11: -1386905079238843934
+      Chain_Lightning_Astral_strip_12: -8789339467924280355
+      Chain_Lightning_Astral_strip_13: 1769930859526888684
+      Chain_Lightning_Astral_strip_14: -2636953908596462570
+      Chain_Lightning_Astral_strip_15: 7427295653026663743
+      Chain_Lightning_Astral_strip_16: -2522200965735536491
+      Chain_Lightning_Astral_strip_17: 918822106659667128
+      Chain_Lightning_Astral_strip_18: 5664245978231573993
+      Chain_Lightning_Astral_strip_19: 1592434366041178159
+      Chain_Lightning_Astral_strip_2: 7713029174427124105
+      Chain_Lightning_Astral_strip_20: 1061030668848560147
+      Chain_Lightning_Astral_strip_21: 49641718977427122
+      Chain_Lightning_Astral_strip_3: 3746168283317925526
+      Chain_Lightning_Astral_strip_4: 550974128454167194
+      Chain_Lightning_Astral_strip_5: 4233036345727575354
+      Chain_Lightning_Astral_strip_6: -4497621327847757606
+      Chain_Lightning_Astral_strip_7: -4824590499681180629
+      Chain_Lightning_Astral_strip_8: -945737037369855944
+      Chain_Lightning_Astral_strip_9: 8889798309461527022
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
