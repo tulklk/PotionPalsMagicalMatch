@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7d6b08a9ef17de04fb811427a5fab3f8, type: 3}
+  m_Name: TD_07_FireEssence
+  m_EditorClassIdentifier: PotionPals.Runtime::PotionPals.Gameplay.TileDefinition
+  id: fire_essence
+  displayName: Fire Essence
+  icon: {fileID: 21300000, guid: 4fe8753499409e942a00e1b260bb05b7, type: 3}
+  themeColor: {r: 1, g: 0.5411765, b: 0.12156863, a: 1}
+  vfxColor: {r: 2.2, g: 1.1905884, b: 0.267451, a: 1}

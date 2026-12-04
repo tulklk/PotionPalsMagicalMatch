@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c9d7893a2691e34089d3ef36683912e, type: 3}
+  m_Name: UITheme
+  m_EditorClassIdentifier: PotionPals.Runtime::PotionPals.UI.UITheme
+  deepViolet: {r: 0.1882353, g: 0.1254902, b: 0.3019608, a: 1}
+  magicPurple: {r: 0.4627451, g: 0.33333334, b: 0.7176471, a: 1}
+  lavender: {r: 0.9098039, g: 0.8352941, b: 1, a: 1}
+  goldenGlow: {r: 1, g: 0.7764706, b: 0.42745098, a: 1}
+  mintGreen: {r: 0.45882353, g: 0.8509804, b: 0.70980394, a: 1}
+  creamIvory: {r: 1, g: 0.9529412, b: 0.84705883, a: 1}
+  darkText: {r: 0.28627452, g: 0.1882353, b: 0.30980393, a: 1}
+  titleFont: {fileID: 11400000, guid: bac407ad259339748964ba2262a2cc1b, type: 2}
+  bodyFont: {fileID: 11400000, guid: 6a03edad8b146e9428bcb96f4d450c2f, type: 2}
+  logoMaterial: {fileID: 2100000, guid: a7d2f7a9cd8cd92419eb2beba95878f5, type: 2}
+  buttonLightMaterial: {fileID: 2100000, guid: 1120a51356697db41bd1504cf71c26d9, type: 2}
+  buttonDarkMaterial: {fileID: 2100000, guid: 15efc478e75dd9844876a9dbfebb274f, type: 2}
+  pressScale: 0.92
+  pressDuration: 0.08
+  releaseDuration: 0.35
+  popupInDuration: 0.35
+  popupOutDuration: 0.2

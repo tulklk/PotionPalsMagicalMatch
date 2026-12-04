@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 42ae3070ef028474bb9f92ccd2cbbf54, type: 3}
+  m_Name: MS_Default
+  m_EditorClassIdentifier: PotionPals.Runtime::PotionPals.Core.MotionSettings
+  screenFade: 0.3
+  spawnDuration: 0.35
+  spawnStagger: 0.025
+  spawnEase: 27
+  unblockDuration: 0.2
+  blockedShake: 0.25
+  selectPunch: 0.12
+  flyDuration: 0.28
+  flyEase: 9
+  flyArc: 60
+  trayReorder: 0.16
+  trayReorderEase: 6
+  matchPop: 0.12
+  matchVanish: 0.2
+  progressFill: 0.35
+  resultDelay: 0.35

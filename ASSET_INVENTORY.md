@@ -1,0 +1,104 @@
+# Asset Inventory – Phase 1
+
+Audited from the actual files in `Assets/ThirdParty` (2026-12-04), with licences read from each pack's LICENSE/README.
+**Public repo?** means whether the *source files* may be pushed to a public repository: "No" means the licence forbids redistributing the assets themselves. Using them inside the game is fine.
+
+## Packs
+
+| Pack (folder) | Content | Licence (from pack) | Public repo? | Used in Phase 1 |
+|---|---|---|---|---|
+| `32_free_fantasy_alchemy_icons` | 32 icons × 5 sizes (32–512 px) + RPG Maker sheet | Commercial game use allowed under the [publisher's terms](https://assetsmithy.itch.io/32-free-fantasy-alchemy-icons-rpg-potion-ingredient-inventory-sampler) | **No** (no redistribution of raw files) | ✅ 8 tiles, mascot, floating decor |
+| `ce_freebie_potion_pack_01` | 18 painted potions, 2048 px | **No licence file in the pack** | ⚠ **Unknown, verify at the source** | ✅ shelf props (6) |
+| `cozy-apothecary-ui-kit-hearthbrew-lite-assets` | UI kit (126 sprites ×2 scales), manifest with 9-slice data, fonts | Hearthbrew licence: commercial use OK, credit optional ("UI: Hearthbrew by Brunka Games") | **No** (no redistribution as assets) | ✅ all UI chrome, icons, cauldron |
+| ↳ fonts `Fraunces`, `Andika` | TTF | SIL OFL 1.1 | Yes (ship the licence) | ✅ titles / body text |
+| `kenney_ui-pack` | Flat UI (870 PNG) | CC0 | Yes | ✗ (style does not match the painted kit) |
+| `kenney_fantasy-ui-borders` | Pixel-art borders | CC0 | Yes | ✗ (pixel-art style) |
+| `kenney_particle-pack` | 193 particle PNGs | CC0 | Yes | ✅ sparkles, glows, bubbles |
+| `kenney_light-masks-1.0` | 457 light masks | CC0 | Yes | ✅ mascot ground shadow |
+| `almios-free-vfx-flipbooks-lite-flipbooks` | Flipbooks (energy ball, fire, hit spark …) | Free for own projects, **no redistribution** | **No** | – (Phase VFX) |
+| `almios-free-reward-flipbooks-lite-flipbooks` | Reward flipbooks (coin, fireworks, star burst …) | Free for own projects, **no redistribution** | **No** | – (Phase VFX) |
+| `Magic VFX Pack` (Dolkyns) | 1288 frames, 24 effects | Commercial use OK, **no redistribution** | **No** | – (Phase VFX) |
+| `VFX_2D_Effects_Basics_v1.1` | Sheets + frames | Commercial use OK, **no redistribution** | **No** | – (Phase VFX) |
+| `Witchcraft_and_Potions_SFX` | 40 SFX (WAV+OGG) | Royalty-free, **no redistribution as standalone files**; source recordings CC0 (Kenney) | **No** | – (Phase Audio) |
+| `Witchy_UI_Sounds` | 40 UI SFX | Royalty-free, **no redistribution** | **No** | – (Phase Audio) |
+| `chisper-magic-sound-effects` | 21 SFX | CC0 | Yes | – |
+| `softpop-ui-sounds-free-1.0.0` | 34 UI SFX | CC0 | Yes | – |
+| `kenney_interface-sounds` | 100 UI SFX | CC0 | Yes | – |
+| `kenney_music-jingles` | 86 jingles | CC0 | Yes | – |
+| `puzzle-loops-vol1` | 4 music loops | CC0 | Yes | – |
+| `Fantasy Song Pack Volume 1` | 8 MP3 songs | **No licence file in the pack** | ⚠ **Unknown** | – |
+
+## Selected assets (in use)
+
+The source of truth is `Assets/_PotionPals/Scripts/Editor/PotionPalsArtSelection.cs`. Files are referenced in place and nothing was copied or moved.
+
+| Role | Asset (path under `Assets/ThirdParty/`) | Type | Import | Atlas |
+|---|---|---|---|---|
+| Tile 1 Health Potion | `32_free_fantasy_alchemy_icons/256x256/potions_restoration_01.png` | Sprite 256 | UI rules, max 256 | SA_Tiles (ASTC 4×4) |
+| Tile 2 Charm Elixir | `…/potions_restoration_16.png` | 〃 | 〃 | 〃 |
+| Tile 3 Magic Leaf | `…/herbs_magic_08.png` | 〃 | 〃 | 〃 |
+| Tile 4 Sun Stone | `…/philosopher_stones_06.png` | 〃 | 〃 | 〃 |
+| Tile 5 Storm Mushroom | `…/mushrooms_magic_08.png` | 〃 | 〃 | 〃 |
+| Tile 6 Frost Heart | `…/monster_hearts_03.png` | 〃 | 〃 | 〃 |
+| Tile 7 Mandrake Root | `…/roots_magic_01.png` | 〃 | 〃 | 〃 |
+| Tile 8 Amethyst Thistle | `…/herbs_magic_13.png` | 〃 | 〃 | 〃 |
+| Mascot "Mandrake" | `32_free_fantasy_alchemy_icons/512x512/roots_magic_01.png` | Sprite 512 | max 512 | SA_Characters (ASTC 6×6) |
+| Cauldron | `cozy-apothecary…/2x/icons/tools_crafting/tool_cauldron.png` | Sprite 128 | max 128 | SA_Props (ASTC 6×6) |
+| Shelf potions ×6 | `ce_freebie_potion_pack_01/ce_potion_pack_{blue_02,pink_02,green_01,gold_01,teal_01,red_02}.png` | Sprite 2048 → 256 | max 256 | SA_Props |
+| Glows / sparkles | `kenney_particle-pack/PNG (Transparent)/{star_06,star_01,magic_05,circle_05}.png`, `kenney_light-masks-1.0/Transparent/circle_a.png` | Sprite 512 → 256 | max 256 | SA_Props |
+| UI chrome ×21 | `cozy-apothecary…/2x/{button,panels,icon_button,bar,toggle,slot,dividers}/…` | 9-slice from `manifest.json` | native size | SA_UI (ASTC 4×4) |
+| UI icons ×5 | `cozy-apothecary…/2x/icons/ui_system/{ui_settings,ui_volume_on,ui_volume_off,ui_play,ui_pause}.png` | Sprite 128 | max 128 | SA_UI |
+| Fonts | `cozy-apothecary…/fonts/Fraunces[…].ttf`, `Andika-Regular.ttf` | TMP SDF (dynamic, 1024²) | `Assets/_PotionPals/Art/Fonts` | – |
+| Background | `Assets/_PotionPals/Art/Backgrounds/BG_Workshop_Gradient.png` | **Self-made** (generated by `PotionPalsArtPipeline`) | max 1024, ASTC 4×4 | – |
+
+**Why these 8 tiles:** they come from one illustration style (thick outline, same lighting) and each has its own silhouette (round flask, ornate flask, open leaves, disc, mushroom, heart, figure, spiky plant) and its own hue (red, magenta, mint, gold, navy, ice blue, beige, purple). Three requested types were substituted with closer-fitting items from the pack: Mana Potion → Charm Elixir (a blue round flask would duplicate the Health Potion silhouette), Fire Essence → Mandrake Root (the only fire item, a bomb flask, also duplicates the flask shape), Frost Crystal → Frost Heart.
+
+## Missing / to add later
+
+| Item | Status | Suggestion |
+|---|---|---|
+| Illustrated workshop background | ❌ none in the packs | Commission or create one; the generated gradient, glows and props carry the scene for now |
+| Logo artwork | ❌ | Typographic logo for now (Fraunces + gold gradient + outline); an illustrated logo is recommended |
+| HD cauldron | ⚠ only 128 px | Displayed at 290 px, so slightly soft. Replace with a ≥512 px cauldron |
+| Dedicated mascot character | ⚠ | The mandrake icon (512 px) works as a mascot but has a single pose. Mascot sprites for expressions would be needed for reactions |
+| Fredoka / Nunito | ❌ not in project | Replaced by Fraunces (titles) + Andika (body), both SIL OFL |
+| Licence proof for alchemy icons, potion pack, Fantasy Song Pack | ⚠ | Add the store page and licence text to each folder before submission |
+
+---
+
+## Production Art Replacement (2026-12-05) — official art
+
+`Assets/ThirdParty/PotionPals_Production_Assets/` contains 52 PNG files plus `README.txt` and `Asset_List.csv`.
+This is the art made specifically for Potion Pals, generated with AI assistance (see the pack README). It is **not CC0 and not hand-drawn by the developer**.
+All in-game visuals now use this pack. Older packs stay in the project but are **no longer referenced or packed**, except for audio, particle flipbooks and fonts.
+
+### Audit (measured, not inferred from names)
+| Group | Files | Source size | Notes |
+|---|---|---|---|
+| Character_Props | 8 | 1254² RGBA | Renamed from `1–8` after visual check (GUID and .meta kept): 1 Cauldron_Liquid, 2 Wizard_Cat_Excited, 3 Wizard_Cat_Happy, 4 Wizard_Cat_Idle, 5 Wizard_Cat_Sad, 6 Wizard_Cat_Worried, 7 Cauldron_Base, 8 Cauldron_Glow. The cats are bust crops sharing one frame (visible ≈ 1043–1115 × 896–1011), so expressions swap without moving |
+| Environment | 4 BG + 4 deco | BG **941×1672 RGB**; deco 512² | BGs are **upscaled from small concept art**, so detail is limited (the CSV's 1080×1920 does not match the files). BGs already paint shelves, window and rune circle, so only 2 props are used per screen |
+| Tile | 14 | 256² (Highlight / Shadow 512², Tray_Frame 1024×256) | Icons share a 225 px visible height → uniform icon scale. Tile_Shadow is an ellipse centred in a 512 canvas |
+| UI | 16 | 256–1024 | Icons already include their purple button frame (used directly, no extra frame). Game_Logo already contains "Magical Match" |
+| VFX | 6 | 512² | Procedural, tintable white/neutral textures |
+
+### Where each sprite is used
+| Asset | Used for |
+|---|---|
+| HomeBG / PlayBG / WinBG / DefeatBG | Home backdrop; gameplay backdrop (revealed when HomeBG fades); Result screen (swapped per outcome). Cover-fit with `AspectRatioFitter` Envelope, never stretched |
+| Game_Logo | Home logo (the old typographic logo and the "MAGICAL MATCH" plate were removed) |
+| Wizard_Cat_* | Home mascot (Idle) · gameplay `MascotView` moods (Idle / Happy / Excited / Worried / Sad) · Result icon (Excited / Sad) |
+| Cauldron_Base / Liquid / Glow | Layered cauldron (Glow behind the pot as an additive dome, Base, Liquid in the mouth) on Home and in gameplay; `CauldronView` drives the glow |
+| Deco 02 Books, 03 Lantern | Home bottom corners · **01 Shelf, 04 Mushroom**: Result screen bottom corners |
+| Tile_Base / Base_Blocked / Highlight / Shadow / Icons | `PF_Tile` (Shadow, VisualRoot{Base, BlockedOverlay, IngredientIcon, Highlight}, FXAnchor) + 8 TileDefinitions |
+| Tray_Frame (9-slice) / Tray_Slot | Gameplay tray, 7 equal 120 px slots |
+| Button_Primary / Secondary / Disabled (9-slice) | PLAY, Replay, Done, Home, LEVEL plate · disabled state |
+| Popup_Panel (9-slice) / Popup_Header | Settings and Result popups |
+| Progress_Bar_BG / Fill (9-slice) | Magic progress bar |
+| Toggle_On / Off · Icon_* | Settings toggles (with Music / Sound icons) · Settings, Close, Home, Replay buttons |
+| Glow / Star / Shockwave_Ring / Magic_Trail / Smoke / Confetti | Particle materials (soft, dust, trail · sparks · rings · swoosh streaks · defeat smoke · victory and result confetti) + UI glows and twinkles |
+
+### Tile mapping (existing TileDefinition assets remapped in place → LevelDefinition untouched)
+TD_01 Health Potion · TD_02 Mana Potion · TD_03 Magic Leaf · TD_04 Sun Star · TD_05 Magic Mushroom · TD_06 Frost Crystal · TD_07 Fire Essence · TD_08 Amethyst.
+
+### Atlases (the existing 4, contents replaced)
+SA_Tiles 13 · SA_UI 16 · SA_Characters 3 (cauldron parts) · SA_Props 4 (decorations). Cats, logo, backgrounds and VFX textures are standalone compressed textures (too large to atlas efficiently, or shared with particle materials).

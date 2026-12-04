@@ -74,6 +74,34 @@ google-services.json
 /[Aa]ssets/StreamingAssets/aa.meta
 /[Aa]ssets/StreamingAssets/aa/
 
+# ---- Asset source files excluded from the public repository ----
+/Assets/ThirdParty/32_free_fantasy_alchemy_icons/
+/Assets/ThirdParty/32_free_fantasy_alchemy_icons.meta
+/Assets/ThirdParty/almios-free-reward-flipbooks-lite-flipbooks/
+/Assets/ThirdParty/almios-free-reward-flipbooks-lite-flipbooks.meta
+/Assets/ThirdParty/almios-free-vfx-flipbooks-lite-flipbooks/
+/Assets/ThirdParty/almios-free-vfx-flipbooks-lite-flipbooks.meta
+/Assets/ThirdParty/ce_freebie_potion_pack_01/
+/Assets/ThirdParty/ce_freebie_potion_pack_01.meta
+/Assets/ThirdParty/Fantasy Song Pack Volume 1/
+/Assets/ThirdParty/Fantasy Song Pack Volume 1.meta
+/Assets/ThirdParty/Magic VFX Pack/
+/Assets/ThirdParty/Magic VFX Pack.meta
+/Assets/ThirdParty/VFX_2D_Effects_Basics_v1.1/
+/Assets/ThirdParty/VFX_2D_Effects_Basics_v1.1.meta
+/Assets/ThirdParty/Witchcraft_and_Potions_SFX/
+/Assets/ThirdParty/Witchcraft_and_Potions_SFX.meta
+/Assets/ThirdParty/Witchy_UI_Sounds/
+/Assets/ThirdParty/Witchy_UI_Sounds.meta
+
+# The Hearthbrew fonts and their SIL Open Font License notices may be shared.
+/Assets/ThirdParty/cozy-apothecary-ui-kit-hearthbrew-lite-assets/*
+!/Assets/ThirdParty/cozy-apothecary-ui-kit-hearthbrew-lite-assets/Hearthbrew_Cozy_Apothecary_UI_Lite/
+!/Assets/ThirdParty/cozy-apothecary-ui-kit-hearthbrew-lite-assets/Hearthbrew_Cozy_Apothecary_UI_Lite.meta
+/Assets/ThirdParty/cozy-apothecary-ui-kit-hearthbrew-lite-assets/Hearthbrew_Cozy_Apothecary_UI_Lite/*
+!/Assets/ThirdParty/cozy-apothecary-ui-kit-hearthbrew-lite-assets/Hearthbrew_Cozy_Apothecary_UI_Lite/fonts/
+!/Assets/ThirdParty/cozy-apothecary-ui-kit-hearthbrew-lite-assets/Hearthbrew_Cozy_Apothecary_UI_Lite/fonts.meta
+
 # ---- OS ----
 .DS_Store
 Thumbs.db

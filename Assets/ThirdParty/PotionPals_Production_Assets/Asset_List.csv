@@ -1,0 +1,53 @@
+﻿relative_path,width,height,mode,source,notes
+Environment/BG_Home.png,1080,1920,RGB,"AI concept sheet, crop + upscale",9:16 cover crop; low native resolution; no newly generated high-res detail.
+Environment/BG_Gameplay.png,1080,1920,RGB,"AI concept sheet, crop + upscale",9:16 cover crop; low native resolution; no newly generated high-res detail.
+Environment/BG_Victory.png,1080,1920,RGB,"AI concept sheet, crop + upscale",9:16 cover crop; low native resolution; no newly generated high-res detail.
+Environment/BG_Defeat.png,1080,1920,RGB,"AI concept sheet, crop + upscale",9:16 cover crop; low native resolution; no newly generated high-res detail.
+Environment/Foreground_Decoration_01_AlchemyShelf.png,512,512,RGBA,"AI concept sheet, curated crop + alpha",Upscaled from small source; inspect edge at actual display size.
+Environment/Foreground_Decoration_02_CrystalBooks.png,512,512,RGBA,"AI concept sheet, curated crop + alpha",Upscaled from small source; inspect edge at actual display size.
+Environment/Foreground_Decoration_03_PotionsLantern.png,512,512,RGBA,"AI concept sheet, curated crop + alpha",Upscaled from small source; inspect edge at actual display size.
+Environment/Foreground_Decoration_04_MushroomPlanter.png,512,512,RGBA,"AI concept sheet, curated crop + alpha",Upscaled from small source; inspect edge at actual display size.
+Tile/Tile_Icon_HealthPotion.png,256,256,RGBA,"AI concept sheet, curated crop + alpha",Upscaled from small source; inspect edge at actual display size.
+Tile/Tile_Icon_ManaPotion.png,256,256,RGBA,"AI concept sheet, curated crop + alpha",Upscaled from small source; inspect edge at actual display size.
+Tile/Tile_Icon_MagicLeaf.png,256,256,RGBA,"AI concept sheet, curated crop + alpha",Upscaled from small source; inspect edge at actual display size.
+Tile/Tile_Icon_Amethyst.png,256,256,RGBA,"AI concept sheet, curated crop + alpha",Upscaled from small source; inspect edge at actual display size.
+Tile/Tile_Icon_SunStar.png,256,256,RGBA,"AI concept sheet, curated crop + alpha",Upscaled from small source; inspect edge at actual display size.
+Tile/Tile_Icon_MagicMushroom.png,256,256,RGBA,"AI concept sheet, curated crop + alpha",Upscaled from small source; inspect edge at actual display size.
+Tile/Tile_Icon_FireEssence.png,256,256,RGBA,"AI concept sheet, curated crop + alpha",Upscaled from small source; inspect edge at actual display size.
+Tile/Tile_Icon_FrostCrystal.png,256,256,RGBA,"AI concept sheet, curated crop + alpha",Upscaled from small source; inspect edge at actual display size.
+Tile/Tile_Base.png,256,256,RGBA,"AI concept sheet, curated crop + alpha",Upscaled from small source; inspect edge at actual display size.
+Tile/Tray_Frame.png,1024,256,RGBA,"AI concept sheet, curated crop + alpha",Decorative frame; use 9-slice horizontally for seven slots.
+Tile/Tray_Slot.png,256,256,RGBA,"AI concept sheet, curated crop + alpha",Upscaled from small source; inspect edge at actual display size.
+Character_Props/Wizard_Cat_Idle.png,512,512,RGBA,"AI concept sheet, curated crop + alpha",Upscaled from small source; inspect edge at actual display size.
+Character_Props/Wizard_Cat_Happy.png,512,512,RGBA,"AI concept sheet, curated crop + alpha",Upscaled from small source; inspect edge at actual display size.
+Character_Props/Wizard_Cat_Excited.png,512,512,RGBA,"AI concept sheet, curated crop + alpha",Upscaled from small source; inspect edge at actual display size.
+Character_Props/Wizard_Cat_Worried.png,512,512,RGBA,"AI concept sheet, curated crop + alpha",Upscaled from small source; inspect edge at actual display size.
+Character_Props/Wizard_Cat_Sad.png,512,512,RGBA,"AI concept sheet, curated crop + alpha",Upscaled from small source; inspect edge at actual display size.
+Character_Props/Cauldron_Base.png,768,512,RGBA,"AI concept sheet, curated crop + alpha","Pot body including rim; liquid is a separate overlay, align in Unity."
+Character_Props/Cauldron_Liquid.png,768,384,RGBA,"AI concept sheet, curated crop + alpha",Upscaled from small source; inspect edge at actual display size.
+UI/Game_Logo.png,1024,640,RGBA,"AI concept sheet, curated crop + alpha",Upscaled from small source; inspect edge at actual display size.
+UI/Popup_Panel.png,768,640,RGBA,"AI concept sheet, curated crop + alpha",Decorative frame and panel; set Sprite Editor borders for 9-slice after inspection.
+UI/Popup_Header.png,768,256,RGBA,"AI concept sheet, curated crop + alpha",Upscaled from small source; inspect edge at actual display size.
+UI/Icon_Settings.png,256,256,RGBA,"AI concept sheet, curated crop + alpha",Upscaled from small source; inspect edge at actual display size.
+UI/Icon_Home.png,256,256,RGBA,"AI concept sheet, curated crop + alpha",Upscaled from small source; inspect edge at actual display size.
+UI/Icon_Replay.png,256,256,RGBA,"AI concept sheet, curated crop + alpha",Upscaled from small source; inspect edge at actual display size.
+UI/Icon_Close.png,256,256,RGBA,"AI concept sheet, curated crop + alpha",Upscaled from small source; inspect edge at actual display size.
+UI/Icon_Music.png,256,256,RGBA,"AI concept sheet, curated crop + alpha",Upscaled from small source; inspect edge at actual display size.
+UI/Icon_Sound.png,256,256,RGBA,"AI concept sheet, curated crop + alpha",Upscaled from small source; inspect edge at actual display size.
+UI/Toggle_On.png,384,224,RGBA,"AI concept sheet, curated crop + alpha",Upscaled from small source; inspect edge at actual display size.
+UI/Toggle_Off.png,384,224,RGBA,"AI concept sheet, curated crop + alpha",Upscaled from small source; inspect edge at actual display size.
+UI/Button_Primary.png,768,256,RGBA,Original procedural UI,Blank text area for TextMeshPro; 9-slice candidate.
+UI/Button_Secondary.png,768,256,RGBA,Original procedural UI,Blank text area for TextMeshPro; 9-slice candidate.
+UI/Button_Disabled.png,768,256,RGBA,Original procedural UI,Blank text area for TextMeshPro; 9-slice candidate.
+UI/Progress_Bar_BG.png,768,128,RGBA,Original procedural UI,Track and fill separated; use Image Filled or mask.
+UI/Progress_Bar_Fill.png,768,128,RGBA,Original procedural UI,Track and fill separated; use Image Filled or mask.
+Tile/Tile_Shadow.png,512,512,RGBA,Original procedural texture,Straight alpha texture.
+Tile/Tile_Highlight.png,512,512,RGBA,Original procedural texture,Straight alpha texture.
+Tile/Tile_Base_Blocked.png,256,256,RGBA,Derived from Tile_Base,"Optional 52nd-count variant, dark tint for blocked tiles."
+Character_Props/Cauldron_Glow.png,512,512,RGBA,Original procedural texture,"Separate additive glow, overlay on cauldron opening."
+VFX/Star_Particle.png,512,512,RGBA,Original procedural texture,"Single star texture, tintable with particle color."
+VFX/Glow_Particle.png,512,512,RGBA,Original procedural texture,Neutral soft radial glow for additive materials.
+VFX/Smoke_Particle.png,512,512,RGBA,Original procedural texture,"Soft purple smoke puff, alpha-blended."
+VFX/Magic_Trail.png,512,512,RGBA,Original procedural texture,"Curved soft magic ribbon; static texture, animate with Unity."
+VFX/Shockwave_Ring.png,512,512,RGBA,Original procedural texture,Single radial ring; animate scale and alpha.
+VFX/Confetti.png,512,512,RGBA,Original procedural texture,Single diamond confetti particle; set random start color in Unity.
