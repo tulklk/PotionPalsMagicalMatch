@@ -1,0 +1,7007 @@
+fileFormatVersion: 2
+guid: 63dff4473382b8f45adb92347db49d47
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7880437562245741022
+    second: hit_spark_magic_0
+  - first:
+      213: -5369834630796718780
+    second: hit_spark_magic_1
+  - first:
+      213: 1762532718971333982
+    second: hit_spark_magic_2
+  - first:
+      213: -5292165323710219722
+    second: hit_spark_magic_3
+  - first:
+      213: -3326030840925694570
+    second: hit_spark_magic_4
+  - first:
+      213: -3038306678291821438
+    second: hit_spark_magic_5
+  - first:
+      213: -6350344002717226471
+    second: hit_spark_magic_6
+  - first:
+      213: -229943400535644617
+    second: hit_spark_magic_7
+  - first:
+      213: 140831662299024415
+    second: hit_spark_magic_8
+  - first:
+      213: -973212808994394962
+    second: hit_spark_magic_9
+  - first:
+      213: -472474929552198102
+    second: hit_spark_magic_10
+  - first:
+      213: 6619131944191031532
+    second: hit_spark_magic_11
+  - first:
+      213: 8702953252438424530
+    second: hit_spark_magic_12
+  - first:
+      213: 8984272469236173112
+    second: hit_spark_magic_13
+  - first:
+      213: 6661463307404055037
+    second: hit_spark_magic_14
+  - first:
+      213: 8431979584187330711
+    second: hit_spark_magic_15
+  - first:
+      213: 5389048822646059572
+    second: hit_spark_magic_16
+  - first:
+      213: -5436605044214777400
+    second: hit_spark_magic_17
+  - first:
+      213: 3484609157295538037
+    second: hit_spark_magic_18
+  - first:
+      213: 4938584355036493790
+    second: hit_spark_magic_19
+  - first:
+      213: -2696460409789778344
+    second: hit_spark_magic_20
+  - first:
+      213: -642492153651384264
+    second: hit_spark_magic_21
+  - first:
+      213: -4522606991124195862
+    second: hit_spark_magic_22
+  - first:
+      213: 2888359485609577989
+    second: hit_spark_magic_23
+  - first:
+      213: -6791279239282598035
+    second: hit_spark_magic_24
+  - first:
+      213: -1537208908452501870
+    second: hit_spark_magic_25
+  - first:
+      213: 219007659525959240
+    second: hit_spark_magic_26
+  - first:
+      213: -7827166403472394192
+    second: hit_spark_magic_27
+  - first:
+      213: -7179341420022743057
+    second: hit_spark_magic_28
+  - first:
+      213: -5048971284748030581
+    second: hit_spark_magic_29
+  - first:
+      213: -7007380897172287182
+    second: hit_spark_magic_30
+  - first:
+      213: -2911970220161524310
+    second: hit_spark_magic_31
+  - first:
+      213: -3804535871376471174
+    second: hit_spark_magic_32
+  - first:
+      213: -6968420891063935863
+    second: hit_spark_magic_33
+  - first:
+      213: 8499135016802310138
+    second: hit_spark_magic_34
+  - first:
+      213: -704470266665906636
+    second: hit_spark_magic_35
+  - first:
+      213: 6015902844063658067
+    second: hit_spark_magic_36
+  - first:
+      213: 8880476205853553535
+    second: hit_spark_magic_37
+  - first:
+      213: 121888058971840590
+    second: hit_spark_magic_38
+  - first:
+      213: 6421716242364806780
+    second: hit_spark_magic_39
+  - first:
+      213: 4195967000527884613
+    second: hit_spark_magic_40
+  - first:
+      213: -4062300233755426225
+    second: hit_spark_magic_41
+  - first:
+      213: 727551392936876292
+    second: hit_spark_magic_42
+  - first:
+      213: 6754697233111356876
+    second: hit_spark_magic_43
+  - first:
+      213: 5422064809820872369
+    second: hit_spark_magic_44
+  - first:
+      213: 7062498396563026573
+    second: hit_spark_magic_45
+  - first:
+      213: 2105186581151804542
+    second: hit_spark_magic_46
+  - first:
+      213: 8183622997123610789
+    second: hit_spark_magic_47
+  - first:
+      213: -9153388736958166165
+    second: hit_spark_magic_48
+  - first:
+      213: 2133140483351142938
+    second: hit_spark_magic_49
+  - first:
+      213: 5872968494184322254
+    second: hit_spark_magic_50
+  - first:
+      213: -3741693637088440490
+    second: hit_spark_magic_51
+  - first:
+      213: 8614126868733525904
+    second: hit_spark_magic_52
+  - first:
+      213: -1126899567061014359
+    second: hit_spark_magic_53
+  - first:
+      213: -9071450389247477635
+    second: hit_spark_magic_54
+  - first:
+      213: 4299331976985375667
+    second: hit_spark_magic_55
+  - first:
+      213: 3321155210361867645
+    second: hit_spark_magic_56
+  - first:
+      213: -4423058460703463630
+    second: hit_spark_magic_57
+  - first:
+      213: 5459342710010520254
+    second: hit_spark_magic_58
+  - first:
+      213: 2796173120175830054
+    second: hit_spark_magic_59
+  - first:
+      213: 8579346911804671792
+    second: hit_spark_magic_60
+  - first:
+      213: 6423013434922793314
+    second: hit_spark_magic_61
+  - first:
+      213: 8577312427426275667
+    second: hit_spark_magic_62
+  - first:
+      213: 4010860271845978695
+    second: hit_spark_magic_63
+  - first:
+      213: -163120432225327585
+    second: hit_spark_magic_64
+  - first:
+      213: -904692597253788503
+    second: hit_spark_magic_65
+  - first:
+      213: 2176214014130235058
+    second: hit_spark_magic_66
+  - first:
+      213: 4115025121528265241
+    second: hit_spark_magic_67
+  - first:
+      213: 3910850926700785323
+    second: hit_spark_magic_68
+  - first:
+      213: -5279817979775398603
+    second: hit_spark_magic_69
+  - first:
+      213: 8130430767768427084
+    second: hit_spark_magic_70
+  - first:
+      213: 4547436050600190744
+    second: hit_spark_magic_71
+  - first:
+      213: -4382253732764979231
+    second: hit_spark_magic_72
+  - first:
+      213: 2195706250467366133
+    second: hit_spark_magic_73
+  - first:
+      213: 4977871589695680687
+    second: hit_spark_magic_74
+  - first:
+      213: -9204345393507999229
+    second: hit_spark_magic_75
+  - first:
+      213: 5490984522380373642
+    second: hit_spark_magic_76
+  - first:
+      213: 6058562418145775228
+    second: hit_spark_magic_77
+  - first:
+      213: 9026465120533134274
+    second: hit_spark_magic_78
+  - first:
+      213: -8991732504027541624
+    second: hit_spark_magic_79
+  - first:
+      213: -7581048908519065999
+    second: hit_spark_magic_80
+  - first:
+      213: 440323349406039270
+    second: hit_spark_magic_81
+  - first:
+      213: 5044285763023514344
+    second: hit_spark_magic_82
+  - first:
+      213: 7341951048062236595
+    second: hit_spark_magic_83
+  - first:
+      213: 1306367072539065273
+    second: hit_spark_magic_84
+  - first:
+      213: 2842150306249011429
+    second: hit_spark_magic_85
+  - first:
+      213: 2783108145019880046
+    second: hit_spark_magic_86
+  - first:
+      213: -7294679546924222248
+    second: hit_spark_magic_87
+  - first:
+      213: -5009580044678754328
+    second: hit_spark_magic_88
+  - first:
+      213: 1464469354543073348
+    second: hit_spark_magic_89
+  - first:
+      213: -6362567555927563476
+    second: hit_spark_magic_90
+  - first:
+      213: 6192144129493474950
+    second: hit_spark_magic_91
+  - first:
+      213: -674621854346341080
+    second: hit_spark_magic_92
+  - first:
+      213: -1782202315402867363
+    second: hit_spark_magic_93
+  - first:
+      213: -660682569650265778
+    second: hit_spark_magic_94
+  - first:
+      213: -1406834531578491878
+    second: hit_spark_magic_95
+  - first:
+      213: 8900984588552076212
+    second: hit_spark_magic_96
+  - first:
+      213: -7207183860589787284
+    second: hit_spark_magic_97
+  - first:
+      213: -545076585275961105
+    second: hit_spark_magic_98
+  - first:
+      213: -3866731353053976504
+    second: hit_spark_magic_99
+  - first:
+      213: -1752744175722809365
+    second: hit_spark_magic_100
+  - first:
+      213: -4433509162797659161
+    second: hit_spark_magic_101
+  - first:
+      213: -5918345875233121755
+    second: hit_spark_magic_102
+  - first:
+      213: -2199689559765734520
+    second: hit_spark_magic_103
+  - first:
+      213: -4015900606893801060
+    second: hit_spark_magic_104
+  - first:
+      213: -2119856725941847934
+    second: hit_spark_magic_105
+  - first:
+      213: 8826704332998944475
+    second: hit_spark_magic_106
+  - first:
+      213: -4212126932292249674
+    second: hit_spark_magic_107
+  - first:
+      213: -3256745866844181044
+    second: hit_spark_magic_108
+  - first:
+      213: 3701973513104478271
+    second: hit_spark_magic_109
+  - first:
+      213: -2263743418025843998
+    second: hit_spark_magic_110
+  - first:
+      213: -6804757888804296348
+    second: hit_spark_magic_111
+  - first:
+      213: 4497320834599516838
+    second: hit_spark_magic_112
+  - first:
+      213: 8614999110079372537
+    second: hit_spark_magic_113
+  - first:
+      213: 3942451266051620789
+    second: hit_spark_magic_114
+  - first:
+      213: 2668465295057506891
+    second: hit_spark_magic_115
+  - first:
+      213: -5978148579212898955
+    second: hit_spark_magic_116
+  - first:
+      213: 5679727704389302745
+    second: hit_spark_magic_117
+  - first:
+      213: 21581795142538555
+    second: hit_spark_magic_118
+  - first:
+      213: -2124503723045751208
+    second: hit_spark_magic_119
+  - first:
+      213: 1485725104067853077
+    second: hit_spark_magic_120
+  - first:
+      213: 6066642103413760912
+    second: hit_spark_magic_121
+  - first:
+      213: -7093033084141052178
+    second: hit_spark_magic_122
+  - first:
+      213: -5111143640184132938
+    second: hit_spark_magic_123
+  - first:
+      213: 1166652295666455292
+    second: hit_spark_magic_124
+  - first:
+      213: -2600839252641969909
+    second: hit_spark_magic_125
+  - first:
+      213: -7010825832380312407
+    second: hit_spark_magic_126
+  - first:
+      213: -2866166738451453108
+    second: hit_spark_magic_127
+  - first:
+      213: 470567024068364487
+    second: hit_spark_magic_128
+  - first:
+      213: -3935676226414962445
+    second: hit_spark_magic_129
+  - first:
+      213: 185064752667540778
+    second: hit_spark_magic_130
+  - first:
+      213: 3254170237467703353
+    second: hit_spark_magic_131
+  - first:
+      213: -3719623312444316385
+    second: hit_spark_magic_132
+  - first:
+      213: -8349327373473330639
+    second: hit_spark_magic_133
+  - first:
+      213: 1760796940383939631
+    second: hit_spark_magic_134
+  - first:
+      213: 3694511788831274960
+    second: hit_spark_magic_135
+  - first:
+      213: -6444323939200272484
+    second: hit_spark_magic_136
+  - first:
+      213: 8951151105633898430
+    second: hit_spark_magic_137
+  - first:
+      213: -921081268182164036
+    second: hit_spark_magic_138
+  - first:
+      213: 2484904132150155375
+    second: hit_spark_magic_139
+  - first:
+      213: -865914471535483637
+    second: hit_spark_magic_140
+  - first:
+      213: 351512821105652614
+    second: hit_spark_magic_141
+  - first:
+      213: -150522146011420565
+    second: hit_spark_magic_142
+  - first:
+      213: 8424447677274609363
+    second: hit_spark_magic_143
+  - first:
+      213: 7816183211430319563
+    second: hit_spark_magic_144
+  - first:
+      213: -3656766876993685671
+    second: hit_spark_magic_145
+  - first:
+      213: 6622517420468945541
+    second: hit_spark_magic_146
+  - first:
+      213: -6894592055399662230
+    second: hit_spark_magic_147
+  - first:
+      213: -7723422137280674569
+    second: hit_spark_magic_148
+  - first:
+      213: 1079029868958966284
+    second: hit_spark_magic_149
+  - first:
+      213: -3805065820788355444
+    second: hit_spark_magic_150
+  - first:
+      213: -7798384814940733846
+    second: hit_spark_magic_151
+  - first:
+      213: -1822508835642607254
+    second: hit_spark_magic_152
+  - first:
+      213: -6399459147081928824
+    second: hit_spark_magic_153
+  - first:
+      213: 5390563982392680620
+    second: hit_spark_magic_154
+  - first:
+      213: -1080171885961756623
+    second: hit_spark_magic_155
+  - first:
+      213: 2272769376384952438
+    second: hit_spark_magic_156
+  - first:
+      213: 6149990553984015943
+    second: hit_spark_magic_157
+  - first:
+      213: -1783082714333030518
+    second: hit_spark_magic_158
+  - first:
+      213: 3456006423376352088
+    second: hit_spark_magic_159
+  - first:
+      213: 7833064661903442577
+    second: hit_spark_magic_160
+  - first:
+      213: -3868853459615564334
+    second: hit_spark_magic_161
+  - first:
+      213: 4258867448965101355
+    second: hit_spark_magic_162
+  - first:
+      213: -703947517937316818
+    second: hit_spark_magic_163
+  - first:
+      213: -7133452508063701653
+    second: hit_spark_magic_164
+  - first:
+      213: -1042827623811583535
+    second: hit_spark_magic_165
+  - first:
+      213: -904764684527884367
+    second: hit_spark_magic_166
+  - first:
+      213: 6425740507153432914
+    second: hit_spark_magic_167
+  - first:
+      213: -7531683006163156290
+    second: hit_spark_magic_168
+  - first:
+      213: 8453916859924507496
+    second: hit_spark_magic_169
+  - first:
+      213: 8242646873859807848
+    second: hit_spark_magic_170
+  - first:
+      213: -1513691576930212707
+    second: hit_spark_magic_171
+  - first:
+      213: 6312968830178638407
+    second: hit_spark_magic_172
+  - first:
+      213: 4772749486983694705
+    second: hit_spark_magic_173
+  - first:
+      213: -7178577101217932875
+    second: hit_spark_magic_174
+  - first:
+      213: -8151107586031616646
+    second: hit_spark_magic_175
+  - first:
+      213: -8269754252476981255
+    second: hit_spark_magic_176
+  - first:
+      213: -6334394036458342266
+    second: hit_spark_magic_177
+  - first:
+      213: -6849629041174601330
+    second: hit_spark_magic_178
+  - first:
+      213: -8743781990290019193
+    second: hit_spark_magic_179
+  - first:
+      213: 2753086170272324658
+    second: hit_spark_magic_180
+  - first:
+      213: 7802492042672477905
+    second: hit_spark_magic_181
+  - first:
+      213: -886141679737634008
+    second: hit_spark_magic_182
+  - first:
+      213: 2443122429071243371
+    second: hit_spark_magic_183
+  - first:
+      213: 9101596248955821385
+    second: hit_spark_magic_184
+  - first:
+      213: -998127993279808354
+    second: hit_spark_magic_185
+  - first:
+      213: 7435126685133020950
+    second: hit_spark_magic_186
+  - first:
+      213: -5942960711731975284
+    second: hit_spark_magic_187
+  - first:
+      213: -4042131940283011458
+    second: hit_spark_magic_188
+  - first:
+      213: -4236000258495919361
+    second: hit_spark_magic_189
+  - first:
+      213: 6869985222992224661
+    second: hit_spark_magic_190
+  - first:
+      213: -3946891990560379585
+    second: hit_spark_magic_191
+  - first:
+      213: 1288541750986648929
+    second: hit_spark_magic_192
+  - first:
+      213: 7472958659382918959
+    second: hit_spark_magic_193
+  - first:
+      213: 3053544752513596697
+    second: hit_spark_magic_194
+  - first:
+      213: -863962041357265076
+    second: hit_spark_magic_195
+  - first:
+      213: 8144801412437379446
+    second: hit_spark_magic_196
+  - first:
+      213: 1257816732631164058
+    second: hit_spark_magic_197
+  - first:
+      213: 6102485275019883833
+    second: hit_spark_magic_198
+  - first:
+      213: 4425152653871659860
+    second: hit_spark_magic_199
+  - first:
+      213: 8606455603535530045
+    second: hit_spark_magic_200
+  - first:
+      213: -1179528603424748065
+    second: hit_spark_magic_201
+  - first:
+      213: -5220339485194477090
+    second: hit_spark_magic_202
+  - first:
+      213: 8756308191601723568
+    second: hit_spark_magic_203
+  - first:
+      213: -1435451827304054059
+    second: hit_spark_magic_204
+  - first:
+      213: 3454284028157310711
+    second: hit_spark_magic_205
+  - first:
+      213: 3055619824740197163
+    second: hit_spark_magic_206
+  - first:
+      213: 3856523489908662112
+    second: hit_spark_magic_207
+  - first:
+      213: 1095570733871858864
+    second: hit_spark_magic_208
+  - first:
+      213: 803092282358389772
+    second: hit_spark_magic_209
+  - first:
+      213: 7889428353369518475
+    second: hit_spark_magic_210
+  - first:
+      213: -2930507605916318092
+    second: hit_spark_magic_211
+  - first:
+      213: 6602752873227565704
+    second: hit_spark_magic_212
+  - first:
+      213: 6182544232821831478
+    second: hit_spark_magic_213
+  - first:
+      213: 2744652591551953519
+    second: hit_spark_magic_214
+  - first:
+      213: 1141676792488503582
+    second: hit_spark_magic_215
+  - first:
+      213: 116720423260770591
+    second: hit_spark_magic_216
+  - first:
+      213: -6537656324684556823
+    second: hit_spark_magic_217
+  - first:
+      213: -2497393697629781284
+    second: hit_spark_magic_218
+  - first:
+      213: 8748982456066083598
+    second: hit_spark_magic_219
+  - first:
+      213: 855338861664111094
+    second: hit_spark_magic_220
+  - first:
+      213: 4972881463905749569
+    second: hit_spark_magic_221
+  - first:
+      213: -2047995600253926802
+    second: hit_spark_magic_222
+  - first:
+      213: 2266179360329903829
+    second: hit_spark_magic_223
+  - first:
+      213: 5630849367654707870
+    second: hit_spark_magic_224
+  - first:
+      213: 8633908392906162878
+    second: hit_spark_magic_225
+  - first:
+      213: -3079310392337975458
+    second: hit_spark_magic_226
+  - first:
+      213: 6885508098195321492
+    second: hit_spark_magic_227
+  - first:
+      213: -7899178137044407324
+    second: hit_spark_magic_228
+  - first:
+      213: -7218895111011700953
+    second: hit_spark_magic_229
+  - first:
+      213: 2069189948686762795
+    second: hit_spark_magic_230
+  - first:
+      213: -7328422465221164292
+    second: hit_spark_magic_231
+  - first:
+      213: -2023206508317806682
+    second: hit_spark_magic_232
+  - first:
+      213: 8138603512878448615
+    second: hit_spark_magic_233
+  - first:
+      213: -2798125942592482359
+    second: hit_spark_magic_234
+  - first:
+      213: -7608298532449268510
+    second: hit_spark_magic_235
+  - first:
+      213: -8498896527778192291
+    second: hit_spark_magic_236
+  - first:
+      213: -1356085789858723779
+    second: hit_spark_magic_237
+  - first:
+      213: -2014960825396399266
+    second: hit_spark_magic_238
+  - first:
+      213: 2393180668710456334
+    second: hit_spark_magic_239
+  - first:
+      213: -7719195648452317636
+    second: hit_spark_magic_240
+  - first:
+      213: -4127608682982507120
+    second: hit_spark_magic_241
+  - first:
+      213: -5469802502173132719
+    second: hit_spark_magic_242
+  - first:
+      213: -3271037987576929027
+    second: hit_spark_magic_243
+  - first:
+      213: 1150924640448484107
+    second: hit_spark_magic_244
+  - first:
+      213: 719074147606119688
+    second: hit_spark_magic_245
+  - first:
+      213: 620678652877885965
+    second: hit_spark_magic_246
+  - first:
+      213: 4038538535883794282
+    second: hit_spark_magic_247
+  - first:
+      213: 8788376888615749046
+    second: hit_spark_magic_248
+  - first:
+      213: -9006127255373508252
+    second: hit_spark_magic_249
+  - first:
+      213: 8396476402402223556
+    second: hit_spark_magic_250
+  - first:
+      213: 4578969231271332203
+    second: hit_spark_magic_251
+  - first:
+      213: 8388692903868216319
+    second: hit_spark_magic_252
+  - first:
+      213: -4043427644099162051
+    second: hit_spark_magic_253
+  - first:
+      213: 6749508753759975596
+    second: hit_spark_magic_254
+  - first:
+      213: 6473256182506226949
+    second: hit_spark_magic_255
+  - first:
+      213: -3436199502341693111
+    second: hit_spark_magic_256
+  - first:
+      213: 7689501352841472792
+    second: hit_spark_magic_257
+  - first:
+      213: 3514795421129221477
+    second: hit_spark_magic_258
+  - first:
+      213: -3074369654245185386
+    second: hit_spark_magic_259
+  - first:
+      213: -6160898945996190006
+    second: hit_spark_magic_260
+  - first:
+      213: 702028981354771174
+    second: hit_spark_magic_261
+  - first:
+      213: 1145966538196995907
+    second: hit_spark_magic_262
+  - first:
+      213: -2598731781984193628
+    second: hit_spark_magic_263
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 1
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: hit_spark_magic_0
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 1380
+        width: 56
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed97d44e530fc5d60800000000000000
+      internalID: 7880437562245741022
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_1
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 1373
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44d45c89ad38a75b0800000000000000
+      internalID: -5369834630796718780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_2
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 1362
+        width: 114
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5d2a4b6b26c57810800000000000000
+      internalID: 1762532718971333982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_3
+      rect:
+        serializedVersion: 2
+        x: 824
+        y: 1349
+        width: 149
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63abc9b5da37e86b0800000000000000
+      internalID: -5292165323710219722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_4
+      rect:
+        serializedVersion: 2
+        x: 1069
+        y: 1340
+        width: 172
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69551ae729097d1d0800000000000000
+      internalID: -3326030840925694570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_5
+      rect:
+        serializedVersion: 2
+        x: 1319
+        y: 1335
+        width: 184
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28c08b97c24c5d5d0800000000000000
+      internalID: -3038306678291821438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_6
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 1077
+        width: 189
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91ae18c66cb0fd7a0800000000000000
+      internalID: -6350344002717226471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_7
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 1074
+        width: 189
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 736a0ac02b31fccf0800000000000000
+      internalID: -229943400535644617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_8
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 1069
+        width: 189
+        height: 166
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1c067496a554f100800000000000000
+      internalID: 140831662299024415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_9
+      rect:
+        serializedVersion: 2
+        x: 805
+        y: 1065
+        width: 189
+        height: 174
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eac67054b147e72f0800000000000000
+      internalID: -973212808994394962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_10
+      rect:
+        serializedVersion: 2
+        x: 1061
+        y: 1061
+        width: 189
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2673ca0e8e6179f0800000000000000
+      internalID: -472474929552198102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_11
+      rect:
+        serializedVersion: 2
+        x: 1313
+        y: 1057
+        width: 193
+        height: 190
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce872fefe61ebdb50800000000000000
+      internalID: 6619131944191031532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_12
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 798
+        width: 196
+        height: 196
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2db3c647fd917c870800000000000000
+      internalID: 8702953252438424530
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_13
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 796
+        width: 200
+        height: 200
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 839c426c53c8eac70800000000000000
+      internalID: 8984272469236173112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_14
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 794
+        width: 204
+        height: 204
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df11e1a8595427c50800000000000000
+      internalID: 6661463307404055037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_15
+      rect:
+        serializedVersion: 2
+        x: 793
+        y: 793
+        width: 206
+        height: 206
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 790f4dcd1c8640570800000000000000
+      internalID: 8431979584187330711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_16
+      rect:
+        serializedVersion: 2
+        x: 1048
+        y: 792
+        width: 208
+        height: 208
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4323e0f0a5fb9ca40800000000000000
+      internalID: 5389048822646059572
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_17
+      rect:
+        serializedVersion: 2
+        x: 1303
+        y: 791
+        width: 210
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c93b73448c4d84b0800000000000000
+      internalID: -5436605044214777400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_18
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 677
+        width: 39
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57f7ca9f091db5030800000000000000
+      internalID: 3484609157295538037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_19
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 679
+        width: 17
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed7704f1e40698440800000000000000
+      internalID: 4938584355036493790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_20
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 670
+        width: 30
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85673933b8f349ad0800000000000000
+      internalID: -2696460409789778344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_21
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 680
+        width: 27
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83032a25ac86517f0800000000000000
+      internalID: -642492153651384264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_22
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 682
+        width: 15
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae5185347e87c31c0800000000000000
+      internalID: -4522606991124195862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_23
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 671
+        width: 28
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50e836326a3851820800000000000000
+      internalID: 2888359485609577989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_24
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 684
+        width: 25
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6f531c738780c1a0800000000000000
+      internalID: -6791279239282598035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_25
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 686
+        width: 15
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2966f1a64acbaaae0800000000000000
+      internalID: -1537208908452501870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_26
+      rect:
+        serializedVersion: 2
+        x: 666
+        y: 672
+        width: 27
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84e62255e421a0300800000000000000
+      internalID: 219007659525959240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_27
+      rect:
+        serializedVersion: 2
+        x: 845
+        y: 687
+        width: 24
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 038f72b40a1506390800000000000000
+      internalID: -7827166403472394192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_28
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 690
+        width: 13
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fefbb4a240bdd5c90800000000000000
+      internalID: -7179341420022743057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_29
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 672
+        width: 26
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8d227bfd537ee9b0800000000000000
+      internalID: -5048971284748030581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_30
+      rect:
+        serializedVersion: 2
+        x: 1101
+        y: 691
+        width: 23
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23110326338c0ce90800000000000000
+      internalID: -7007380897172287182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_31
+      rect:
+        serializedVersion: 2
+        x: 1144
+        y: 693
+        width: 13
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aad91c6538a9697d0800000000000000
+      internalID: -2911970220161524310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_32
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 673
+        width: 25
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7bcf5348c2933bc0800000000000000
+      internalID: -3804535871376471174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_33
+      rect:
+        serializedVersion: 2
+        x: 1357
+        y: 693
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98c19beae123b4f90800000000000000
+      internalID: -6968420891063935863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_34
+      rect:
+        serializedVersion: 2
+        x: 1401
+        y: 697
+        width: 11
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af7d596744ef2f570800000000000000
+      internalID: 8499135016802310138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_35
+      rect:
+        serializedVersion: 2
+        x: 1443
+        y: 685
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43ecd8066083936f0800000000000000
+      internalID: -704470266665906636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_36
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 677
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3503da753c7cc7350800000000000000
+      internalID: 6015902844063658067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_37
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 681
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f73b536fe0acd3b70800000000000000
+      internalID: 8880476205853553535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_38
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 678
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e40e0693b8801b100800000000000000
+      internalID: 121888058971840590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_39
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 682
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c76b28216e48e1950800000000000000
+      internalID: 6421716242364806780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_40
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 678
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 541d9bb71c11b3a30800000000000000
+      internalID: 4195967000527884613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_41
+      rect:
+        serializedVersion: 2
+        x: 870
+        y: 682
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f42850cd57fcf97c0800000000000000
+      internalID: -4062300233755426225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_42
+      rect:
+        serializedVersion: 2
+        x: 911
+        y: 679
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 409d7db1328c81a00800000000000000
+      internalID: 727551392936876292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_43
+      rect:
+        serializedVersion: 2
+        x: 1126
+        y: 683
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc59ae878518dbd50800000000000000
+      internalID: 6754697233111356876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_44
+      rect:
+        serializedVersion: 2
+        x: 1168
+        y: 679
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bed48a973b0f3b40800000000000000
+      internalID: 5422064809820872369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_45
+      rect:
+        serializedVersion: 2
+        x: 1381
+        y: 683
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d82b7e97fd8030260800000000000000
+      internalID: 7062498396563026573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_46
+      rect:
+        serializedVersion: 2
+        x: 1424
+        y: 679
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7ce873ba00273d10800000000000000
+      internalID: 2105186581151804542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_47
+      rect:
+        serializedVersion: 2
+        x: 1437
+        y: 673
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a83547d1c1129170800000000000000
+      internalID: 8183622997123610789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_48
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 667
+        width: 20
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6b0c82c071a8f080800000000000000
+      internalID: -9153388736958166165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_49
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 669
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a12662eb7ff6a9d10800000000000000
+      internalID: 2133140483351142938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_50
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 668
+        width: 21
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec4dae8aab9f08150800000000000000
+      internalID: 5872968494184322254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_51
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 670
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65f010f1675d21cc0800000000000000
+      internalID: -3741693637088440490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_52
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 668
+        width: 21
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09f720d5fb68b8770800000000000000
+      internalID: 8614126868733525904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_53
+      rect:
+        serializedVersion: 2
+        x: 693
+        y: 670
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a869c770d27c50f0800000000000000
+      internalID: -1126899567061014359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_54
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 669
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d78335ffeebbb1280800000000000000
+      internalID: -9071450389247477635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_55
+      rect:
+        serializedVersion: 2
+        x: 878
+        y: 670
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b3f0bb77ab4aab30800000000000000
+      internalID: 4299331976985375667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_56
+      rect:
+        serializedVersion: 2
+        x: 951
+        y: 671
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7d8e8d411d171e20800000000000000
+      internalID: 3321155210361867645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_57
+      rect:
+        serializedVersion: 2
+        x: 1123
+        y: 669
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 237ebfca3c32e92c0800000000000000
+      internalID: -4423058460703463630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_58
+      rect:
+        serializedVersion: 2
+        x: 1133
+        y: 671
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb2ab49154b73cb40800000000000000
+      internalID: 5459342710010520254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_59
+      rect:
+        serializedVersion: 2
+        x: 1209
+        y: 671
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 624739653a00ec620800000000000000
+      internalID: 2796173120175830054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_60
+      rect:
+        serializedVersion: 2
+        x: 1379
+        y: 669
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03746fa9f86ff0770800000000000000
+      internalID: 8579346911804671792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_61
+      rect:
+        serializedVersion: 2
+        x: 1389
+        y: 671
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 269722040b0232950800000000000000
+      internalID: 6423013434922793314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_62
+      rect:
+        serializedVersion: 2
+        x: 1466
+        y: 670
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 351694c453cb80770800000000000000
+      internalID: 8577312427426275667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_63
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 648
+        width: 48
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7423b13ba2079a730800000000000000
+      internalID: 4010860271845978695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_64
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 650
+        width: 44
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f16e995c4da7cbdf0800000000000000
+      internalID: -163120432225327585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_65
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 651
+        width: 40
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ac23c540e2e173f0800000000000000
+      internalID: -904692597253788503
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_66
+      rect:
+        serializedVersion: 2
+        x: 805
+        y: 653
+        width: 36
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b6a573ad17733e10800000000000000
+      internalID: 2176214014130235058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_67
+      rect:
+        serializedVersion: 2
+        x: 1061
+        y: 654
+        width: 32
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91a3082bb818b1930800000000000000
+      internalID: 4115025121528265241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_68
+      rect:
+        serializedVersion: 2
+        x: 1317
+        y: 656
+        width: 28
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: baee18f7232264630800000000000000
+      internalID: 3910850926700785323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_69
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 629
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53d44c465815ab6b0800000000000000
+      internalID: -5279817979775398603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_70
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 621
+        width: 52
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4a5eb7d4b715d070800000000000000
+      internalID: 8130430767768427084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_71
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 629
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81364d2aefcbb1f30800000000000000
+      internalID: 4547436050600190744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_72
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 619
+        width: 48
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1efe9eeb27b1f23c0800000000000000
+      internalID: -4382253732764979231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_73
+      rect:
+        serializedVersion: 2
+        x: 572
+        y: 628
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f456329337b87e10800000000000000
+      internalID: 2195706250467366133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_74
+      rect:
+        serializedVersion: 2
+        x: 694
+        y: 618
+        width: 44
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa0f15146d3f41540800000000000000
+      internalID: 4977871589695680687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_75
+      rect:
+        serializedVersion: 2
+        x: 827
+        y: 627
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 302e3fd91a8934080800000000000000
+      internalID: -9204345393507999229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_76
+      rect:
+        serializedVersion: 2
+        x: 955
+        y: 617
+        width: 39
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8e66a3a455e33c40800000000000000
+      internalID: 5490984522380373642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_77
+      rect:
+        serializedVersion: 2
+        x: 1081
+        y: 626
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7e4c1f6b66541450800000000000000
+      internalID: 6058562418145775228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_78
+      rect:
+        serializedVersion: 2
+        x: 1215
+        y: 624
+        width: 35
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cbb4dee332744d70800000000000000
+      internalID: 9026465120533134274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_79
+      rect:
+        serializedVersion: 2
+        x: 1336
+        y: 625
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88fca168de2f63380800000000000000
+      internalID: -8991732504027541624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_80
+      rect:
+        serializedVersion: 2
+        x: 1476
+        y: 624
+        width: 30
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 176bbde0f24bac690800000000000000
+      internalID: -7581048908519065999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_81
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 589
+        width: 46
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ec38abd0c75c1600800000000000000
+      internalID: 440323349406039270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_82
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 589
+        width: 42
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8eaa39afc27e00640800000000000000
+      internalID: 5044285763023514344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_83
+      rect:
+        serializedVersion: 2
+        x: 1226
+        y: 616
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b77e023499d3e560800000000000000
+      internalID: 7341951048062236595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_84
+      rect:
+        serializedVersion: 2
+        x: 1484
+        y: 615
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bb35f85ee5212210800000000000000
+      internalID: 1306367072539065273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_85
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 565
+        width: 22
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e07d3a25a8517720800000000000000
+      internalID: 2842150306249011429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_86
+      rect:
+        serializedVersion: 2
+        x: 126
+        y: 565
+        width: 18
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e620863cc169f9620800000000000000
+      internalID: 2783108145019880046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_87
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 574
+        width: 33
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d83647d99714ca90800000000000000
+      internalID: -7294679546924222248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_88
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 565
+        width: 20
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ef8903cd756a7ab0800000000000000
+      internalID: -5009580044678754328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_89
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 565
+        width: 17
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4484cfd6e17d25410800000000000000
+      internalID: 1464469354543073348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_90
+      rect:
+        serializedVersion: 2
+        x: 413
+        y: 574
+        width: 31
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c232389a48e93b7a0800000000000000
+      internalID: -6362567555927563476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_91
+      rect:
+        serializedVersion: 2
+        x: 556
+        y: 589
+        width: 40
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68e9a74474aeee550800000000000000
+      internalID: 6192144129493474950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_92
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 574
+        width: 28
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82598fd6ff243a6f0800000000000000
+      internalID: -674621854346341080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_93
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 589
+        width: 39
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5d8888cf685447e0800000000000000
+      internalID: -1782202315402867363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_94
+      rect:
+        serializedVersion: 2
+        x: 931
+        y: 574
+        width: 25
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4124be04b8c4d6f0800000000000000
+      internalID: -660682569650265778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_95
+      rect:
+        serializedVersion: 2
+        x: 1068
+        y: 589
+        width: 37
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1cc28f727be97ce0800000000000000
+      internalID: -1406834531578491878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_96
+      rect:
+        serializedVersion: 2
+        x: 1324
+        y: 589
+        width: 26
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bb7fd7e256a68b70800000000000000
+      internalID: 8900984588552076212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_97
+      rect:
+        serializedVersion: 2
+        x: 1350
+        y: 599
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c670e9ec670fafb90800000000000000
+      internalID: -7207183860589787284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_98
+      rect:
+        serializedVersion: 2
+        x: 605
+        y: 565
+        width: 19
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe05e3fcbbf7f68f0800000000000000
+      internalID: -545076585275961105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_99
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 565
+        width: 17
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8482a5b325c965ac0800000000000000
+      internalID: -3866731353053976504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_100
+      rect:
+        serializedVersion: 2
+        x: 861
+        y: 565
+        width: 17
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be738e765700da7e0800000000000000
+      internalID: -1752744175722809365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_101
+      rect:
+        serializedVersion: 2
+        x: 895
+        y: 565
+        width: 17
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7eb810bf7e20972c0800000000000000
+      internalID: -4433509162797659161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_102
+      rect:
+        serializedVersion: 2
+        x: 1117
+        y: 565
+        width: 15
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52ad4d088cfcddda0800000000000000
+      internalID: -5918345875233121755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_103
+      rect:
+        serializedVersion: 2
+        x: 1151
+        y: 562
+        width: 17
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88b2706fff12971e0800000000000000
+      internalID: -2199689559765734520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_104
+      rect:
+        serializedVersion: 2
+        x: 1190
+        y: 574
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c91c1d8dca7a448c0800000000000000
+      internalID: -4015900606893801060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_105
+      rect:
+        serializedVersion: 2
+        x: 1373
+        y: 565
+        width: 13
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 288738b0a81c492e0800000000000000
+      internalID: -2119856725941847934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_106
+      rect:
+        serializedVersion: 2
+        x: 1413
+        y: 565
+        width: 11
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd6adc133d0ce7a70800000000000000
+      internalID: 8826704332998944475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_107
+      rect:
+        serializedVersion: 2
+        x: 1448
+        y: 574
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b75dd33fd48b85c0800000000000000
+      internalID: -4212126932292249674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_108
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 559
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccde70b93e6bdc2d0800000000000000
+      internalID: -3256745866844181044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_109
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 555
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f305f78db4d006330800000000000000
+      internalID: 3701973513104478271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_110
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 552
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e2e0f9ea519590e0800000000000000
+      internalID: -2263743418025843998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_111
+      rect:
+        serializedVersion: 2
+        x: 1408
+        y: 560
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4696847d0c4a091a0800000000000000
+      internalID: -6804757888804296348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_112
+      rect:
+        serializedVersion: 2
+        x: 881
+        y: 549
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6aa7443a871b96e30800000000000000
+      internalID: 4497320834599516838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_113
+      rect:
+        serializedVersion: 2
+        x: 1137
+        y: 546
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fc5690eb00ae8770800000000000000
+      internalID: 8614999110079372537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_114
+      rect:
+        serializedVersion: 2
+        x: 1393
+        y: 543
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bfbb49d98666b630800000000000000
+      internalID: 3942451266051620789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_115
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 437
+        width: 21
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b425c573c0b480520800000000000000
+      internalID: 2668465295057506891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_116
+      rect:
+        serializedVersion: 2
+        x: 121
+        y: 445
+        width: 10
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57d42817a89590da0800000000000000
+      internalID: -5978148579212898955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_117
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 432
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d9b111314272de40800000000000000
+      internalID: 5679727704389302745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_118
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 447
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b351611478cac4000800000000000000
+      internalID: 21581795142538555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_119
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 449
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 856fcd7be1f3482e0800000000000000
+      internalID: -2124503723045751208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_120
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 436
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51b38d54c1b5e9410800000000000000
+      internalID: 1485725104067853077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_121
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 427
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 093e761c9da013450800000000000000
+      internalID: 6066642103413760912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_122
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 438
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eeeddaf8dfb709d90800000000000000
+      internalID: -7093033084141052178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_123
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 427
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bae3d270f19119b0800000000000000
+      internalID: -5111143640184132938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_124
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 437
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf2d79be418c03010800000000000000
+      internalID: 1166652295666455292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_125
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 437
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b090264ca76f7ebd0800000000000000
+      internalID: -2600839252641969909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_126
+      rect:
+        serializedVersion: 2
+        x: 1111
+        y: 436
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a4d6d6ec0b84be90800000000000000
+      internalID: -7010825832380312407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_127
+      rect:
+        serializedVersion: 2
+        x: 1367
+        y: 436
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4baf8779845938d0800000000000000
+      internalID: -2866166738451453108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_128
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 423
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c88b98173ac78600800000000000000
+      internalID: 470567024068364487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_129
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 417
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f8169df25ba169c0800000000000000
+      internalID: -3935676226414962445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_130
+      rect:
+        serializedVersion: 2
+        x: 401
+        y: 423
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2db13b796b719200800000000000000
+      internalID: 185064752667540778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_131
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 416
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93839e2f692292d20800000000000000
+      internalID: 3254170237467703353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_132
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 427
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f15ae730e4e316cc0800000000000000
+      internalID: -3719623312444316385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_133
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 423
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13a4dae8dfa312c80800000000000000
+      internalID: -8349327373473330639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_134
+      rect:
+        serializedVersion: 2
+        x: 672
+        y: 416
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2ced29fc7b9f6810800000000000000
+      internalID: 1760796940383939631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_135
+      rect:
+        serializedVersion: 2
+        x: 869
+        y: 426
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d7f7c7c5ea854330800000000000000
+      internalID: 3694511788831274960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_136
+      rect:
+        serializedVersion: 2
+        x: 914
+        y: 422
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c97fb6255892196a0800000000000000
+      internalID: -6444323939200272484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_137
+      rect:
+        serializedVersion: 2
+        x: 1125
+        y: 426
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebf472e5180e83c70800000000000000
+      internalID: 8951151105633898430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_138
+      rect:
+        serializedVersion: 2
+        x: 1171
+        y: 421
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbd5cb87779a733f0800000000000000
+      internalID: -921081268182164036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_139
+      rect:
+        serializedVersion: 2
+        x: 1381
+        y: 425
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f68d5b184272c7220800000000000000
+      internalID: 2484904132150155375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_140
+      rect:
+        serializedVersion: 2
+        x: 1427
+        y: 421
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b05e14e3067abf3f0800000000000000
+      internalID: -865914471535483637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_141
+      rect:
+        serializedVersion: 2
+        x: 99
+        y: 413
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6837ff36c03d0e400800000000000000
+      internalID: 351512821105652614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_142
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 414
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b68e82cd7ec39edf0800000000000000
+      internalID: -150522146011420565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_143
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 414
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d651d02786a9e470800000000000000
+      internalID: 8424447677274609363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_144
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 412
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc51da80839a87c60800000000000000
+      internalID: 7816183211430319563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_145
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 414
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 957706656ed804dc0800000000000000
+      internalID: -3656766876993685671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_146
+      rect:
+        serializedVersion: 2
+        x: 445
+        y: 414
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58243ed9188e7eb50800000000000000
+      internalID: 6622517420468945541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_147
+      rect:
+        serializedVersion: 2
+        x: 610
+        y: 412
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6d3ca20e0d7150a0800000000000000
+      internalID: -6894592055399662230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_148
+      rect:
+        serializedVersion: 2
+        x: 621
+        y: 414
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f44ff09c74e0d490800000000000000
+      internalID: -7723422137280674569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_149
+      rect:
+        serializedVersion: 2
+        x: 702
+        y: 414
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c02e559e2fb79fe00800000000000000
+      internalID: 1079029868958966284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_150
+      rect:
+        serializedVersion: 2
+        x: 866
+        y: 411
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8e0eeccbc0b13bc0800000000000000
+      internalID: -3805065820788355444
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_151
+      rect:
+        serializedVersion: 2
+        x: 877
+        y: 413
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6e38a3145296c390800000000000000
+      internalID: -7798384814940733846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_152
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 415
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a69f28bbed525b6e0800000000000000
+      internalID: -1822508835642607254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_153
+      rect:
+        serializedVersion: 2
+        x: 959
+        y: 413
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88fae8fbfcd8037a0800000000000000
+      internalID: -6399459147081928824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_154
+      rect:
+        serializedVersion: 2
+        x: 1122
+        y: 410
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca0e78da1612fca40800000000000000
+      internalID: 5390563982392680620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_155
+      rect:
+        serializedVersion: 2
+        x: 1133
+        y: 412
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 130c2e884657201f0800000000000000
+      internalID: -1080171885961756623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_156
+      rect:
+        serializedVersion: 2
+        x: 1185
+        y: 415
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 678afc7c4bf7a8f10800000000000000
+      internalID: 2272769376384952438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_157
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 412
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74e993623d7295550800000000000000
+      internalID: 6149990553984015943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_158
+      rect:
+        serializedVersion: 2
+        x: 1378
+        y: 409
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a875a0fe7b73147e0800000000000000
+      internalID: -1783082714333030518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_159
+      rect:
+        serializedVersion: 2
+        x: 1389
+        y: 411
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 853d0d6088336ff20800000000000000
+      internalID: 3456006423376352088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_160
+      rect:
+        serializedVersion: 2
+        x: 1441
+        y: 414
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1928b630fc2a4bc60800000000000000
+      internalID: 7833064661903442577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_161
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 411
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ddb29bc6421f4ac0800000000000000
+      internalID: -3868853459615564334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_162
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 402
+        width: 23
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b27f90161698a1b30800000000000000
+      internalID: 4258867448965101355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_163
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 403
+        width: 19
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2c04dc46731b36f0800000000000000
+      internalID: -703947517937316818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_164
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 368
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b656eb21db2e00d90800000000000000
+      internalID: -7133452508063701653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_165
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 368
+        width: 26
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d1feb02dc12781f0800000000000000
+      internalID: -1042827623811583535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_166
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 367
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b7a5652051a173f0800000000000000
+      internalID: -904764684527884367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_167
+      rect:
+        serializedVersion: 2
+        x: 461
+        y: 368
+        width: 21
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25108bb32f0dc2950800000000000000
+      internalID: 6425740507153432914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_168
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 365
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb28cc0e5361a7790800000000000000
+      internalID: -7531683006163156290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_169
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 364
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86b6c74e798525570800000000000000
+      internalID: 8453916859924507496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_170
+      rect:
+        serializedVersion: 2
+        x: 1075
+        y: 363
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86ad56d09a3c36270800000000000000
+      internalID: 8242646873859807848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_171
+      rect:
+        serializedVersion: 2
+        x: 1331
+        y: 361
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d94e299d7894efae0800000000000000
+      internalID: -1513691576930212707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_172
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 357
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74a39e814bb2c9750800000000000000
+      internalID: 6312968830178638407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_173
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 356
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 179479d0f563c3240800000000000000
+      internalID: 4772749486983694705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_174
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 355
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b9d6210922906c90800000000000000
+      internalID: -7178577101217932875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_175
+      rect:
+        serializedVersion: 2
+        x: 978
+        y: 353
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7df79046d271ee80800000000000000
+      internalID: -8151107586031616646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_176
+      rect:
+        serializedVersion: 2
+        x: 1235
+        y: 352
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ff5559825eeb3d80800000000000000
+      internalID: -8269754252476981255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_177
+      rect:
+        serializedVersion: 2
+        x: 1492
+        y: 350
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6883c855f26b718a0800000000000000
+      internalID: -6334394036458342266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_178
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 333
+        width: 22
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e81a69d8daa31f0a0800000000000000
+      internalID: -6849629041174601330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_179
+      rect:
+        serializedVersion: 2
+        x: 69
+        y: 342
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78c2e4b3b98d7a680800000000000000
+      internalID: -8743781990290019193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_180
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 333
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23c5f1f094de43620800000000000000
+      internalID: 2753086170272324658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_181
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 340
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d61e466c25084c60800000000000000
+      internalID: 7802492042672477905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_182
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 339
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 823029656dac3b3f0800000000000000
+      internalID: -886141679737634008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_183
+      rect:
+        serializedVersion: 2
+        x: 835
+        y: 337
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b68b49fa7e6b7e120800000000000000
+      internalID: 2443122429071243371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_184
+      rect:
+        serializedVersion: 2
+        x: 1090
+        y: 335
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94d1a0ce09d5f4e70800000000000000
+      internalID: 9101596248955821385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_185
+      rect:
+        serializedVersion: 2
+        x: 1346
+        y: 334
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9cfe20e0efe522f0800000000000000
+      internalID: -998127993279808354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_186
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 309
+        width: 12
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61f916fb350ee2760800000000000000
+      internalID: 7435126685133020950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_187
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 309
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8bec1748bc568da0800000000000000
+      internalID: -5942960711731975284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_188
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 318
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7eab2c9a6677e7c0800000000000000
+      internalID: -4042131940283011458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_189
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 309
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffa43eb4534b635c0800000000000000
+      internalID: -4236000258495919361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_190
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 309
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59162ac5927175f50800000000000000
+      internalID: 6869985222992224661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_191
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 318
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3d60d765a2d939c0800000000000000
+      internalID: -3946891990560379585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_192
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 301
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16da1d145e1d1e110800000000000000
+      internalID: 1288541750986648929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_193
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 299
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2fb2b9ae4845b760800000000000000
+      internalID: 7472958659382918959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_194
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 297
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91db45726ce506a20800000000000000
+      internalID: 3053544752513596697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_195
+      rect:
+        serializedVersion: 2
+        x: 897
+        y: 295
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c479a71d9179204f0800000000000000
+      internalID: -863962041357265076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_196
+      rect:
+        serializedVersion: 2
+        x: 1153
+        y: 293
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6790e6a4bb5280170800000000000000
+      internalID: 8144801412437379446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_197
+      rect:
+        serializedVersion: 2
+        x: 1409
+        y: 291
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a94e50577a9a47110800000000000000
+      internalID: 1257816732631164058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_198
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 285
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 935bc98760260b450800000000000000
+      internalID: 6102485275019883833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_199
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 282
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45bb5eaa4ec496d30800000000000000
+      internalID: 4425152653871659860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_200
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 279
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d38c7efb5c5407770800000000000000
+      internalID: 8606455603535530045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_201
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 277
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdd847e0cf871afe0800000000000000
+      internalID: -1179528603424748065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_202
+      rect:
+        serializedVersion: 2
+        x: 1136
+        y: 275
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed1a90295e0ad87b0800000000000000
+      internalID: -5220339485194477090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_203
+      rect:
+        serializedVersion: 2
+        x: 1392
+        y: 273
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b8834848e7a48970800000000000000
+      internalID: 8756308191601723568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_204
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 179
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d24b5d1b20441ce0800000000000000
+      internalID: -1435451827304054059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_205
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 178
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f63f93a50510ff20800000000000000
+      internalID: 3454284028157310711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_206
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 176
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b23e74e8a0eb76a20800000000000000
+      internalID: 3055619824740197163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_207
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 175
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06f94fb6eaf158530800000000000000
+      internalID: 3856523489908662112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_208
+      rect:
+        serializedVersion: 2
+        x: 1111
+        y: 174
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b40fb227cf343f00800000000000000
+      internalID: 1095570733871858864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_209
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 168
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0c54d30d28252b00800000000000000
+      internalID: 803092282358389772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_210
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 164
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b813c739941ec7d60800000000000000
+      internalID: 7889428353369518475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_211
+      rect:
+        serializedVersion: 2
+        x: 357
+        y: 167
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47607c1ebdeb457d0800000000000000
+      internalID: -2930507605916318092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_212
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 162
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88a3b6c51c0b1ab50800000000000000
+      internalID: 6602752873227565704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_213
+      rect:
+        serializedVersion: 2
+        x: 613
+        y: 166
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6373c75293fccc550800000000000000
+      internalID: 6182544232821831478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_214
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 161
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6a3f4f7df6f61620800000000000000
+      internalID: 2744652591551953519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_215
+      rect:
+        serializedVersion: 2
+        x: 869
+        y: 165
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e19a5907efc08df00800000000000000
+      internalID: 1141676792488503582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_216
+      rect:
+        serializedVersion: 2
+        x: 1126
+        y: 163
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f11dd764b9cae9100800000000000000
+      internalID: 116720423260770591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_217
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 152
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e5579fe5349545a0800000000000000
+      internalID: -6537656324684556823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_218
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 154
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd24a7ce9a9775dd0800000000000000
+      internalID: -2497393697629781284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_219
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 157
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0b81ff8031aa6970800000000000000
+      internalID: 8748982456066083598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_220
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 154
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f98314b926cedb00800000000000000
+      internalID: 855338861664111094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_221
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 153
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14a0a3e0859330540800000000000000
+      internalID: 4972881463905749569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_222
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 156
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e624d413ade0493e0800000000000000
+      internalID: -2047995600253926802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_223
+      rect:
+        serializedVersion: 2
+        x: 449
+        y: 153
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5de29c91f16137f10800000000000000
+      internalID: 2266179360329903829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_224
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 155
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e92bac69aabc42e40800000000000000
+      internalID: 5630849367654707870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_225
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 160
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb28f6e50fdc1d770800000000000000
+      internalID: 8633908392906162878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_226
+      rect:
+        serializedVersion: 2
+        x: 931
+        y: 153
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e57b68753871445d0800000000000000
+      internalID: -3079310392337975458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_227
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 158
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 492f103622d3e8f50800000000000000
+      internalID: 6885508098195321492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_228
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 151
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ebafe3065b706290800000000000000
+      internalID: -7899178137044407324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_229
+      rect:
+        serializedVersion: 2
+        x: 610
+        y: 150
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72fe755d42551db90800000000000000
+      internalID: -7218895111011700953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_230
+      rect:
+        serializedVersion: 2
+        x: 621
+        y: 152
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2388489b4d37bc10800000000000000
+      internalID: 2069189948686762795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_231
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 151
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf2008478963c4a90800000000000000
+      internalID: -7328422465221164292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_232
+      rect:
+        serializedVersion: 2
+        x: 866
+        y: 148
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6af657c66602ce3e0800000000000000
+      internalID: -2023206508317806682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_233
+      rect:
+        serializedVersion: 2
+        x: 878
+        y: 150
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7efbdd856c022f070800000000000000
+      internalID: 8138603512878448615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_234
+      rect:
+        serializedVersion: 2
+        x: 962
+        y: 150
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c358f2c74f0b29d0800000000000000
+      internalID: -2798125942592482359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_235
+      rect:
+        serializedVersion: 2
+        x: 1123
+        y: 147
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ec4c349bc4e96690800000000000000
+      internalID: -7608298532449268510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_236
+      rect:
+        serializedVersion: 2
+        x: 1134
+        y: 149
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d54eaf613aadd0a80800000000000000
+      internalID: -8498896527778192291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_237
+      rect:
+        serializedVersion: 2
+        x: 1188
+        y: 152
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d380482b8273e2de0800000000000000
+      internalID: -1356085789858723779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_238
+      rect:
+        serializedVersion: 2
+        x: 1218
+        y: 148
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e537be51ecb6904e0800000000000000
+      internalID: -2014960825396399266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_239
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 104
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0c81d97329463120800000000000000
+      internalID: 2393180668710456334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_240
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 103
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3e224ea478efd490800000000000000
+      internalID: -7719195648452317636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_241
+      rect:
+        serializedVersion: 2
+        x: 562
+        y: 101
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09d720795c9c7b6c0800000000000000
+      internalID: -4127608682982507120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_242
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 99
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1587d62ca9b5714b0800000000000000
+      internalID: -5469802502173132719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_243
+      rect:
+        serializedVersion: 2
+        x: 1075
+        y: 98
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df42bafe740fa92d0800000000000000
+      internalID: -3271037987576929027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_244
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 93
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b031d25dcd7e8ff00800000000000000
+      internalID: 1150924640448484107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_245
+      rect:
+        serializedVersion: 2
+        x: 469
+        y: 91
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 805ca3f902aaaf900800000000000000
+      internalID: 719074147606119688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_246
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 90
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d02547042f71d9800800000000000000
+      internalID: 620678652877885965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_247
+      rect:
+        serializedVersion: 2
+        x: 982
+        y: 88
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a67641bb665cb0830800000000000000
+      internalID: 4038538535883794282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_248
+      rect:
+        serializedVersion: 2
+        x: 1238
+        y: 86
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b5c136a73696f970800000000000000
+      internalID: 8788376888615749046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_249
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 76
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4619f7d4afec30380800000000000000
+      internalID: -9006127255373508252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_250
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 75
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c562223dc6468470800000000000000
+      internalID: 8396476402402223556
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_251
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 73
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b690f536144cb8f30800000000000000
+      internalID: 4578969231271332203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_252
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 71
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff3b7e830cf9a6470800000000000000
+      internalID: 8388692903868216319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_253
+      rect:
+        serializedVersion: 2
+        x: 1090
+        y: 70
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d30997e0bfbd2e7c0800000000000000
+      internalID: -4043427644099162051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_254
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 33
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca8b04c73721bad50800000000000000
+      internalID: 6749508753759975596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_255
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 32
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50582628330a5d950800000000000000
+      internalID: 6473256182506226949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_256
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 30
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 941ac8522ca2050d0800000000000000
+      internalID: -3436199502341693111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_257
+      rect:
+        serializedVersion: 2
+        x: 899
+        y: 28
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81b600c5db896ba60800000000000000
+      internalID: 7689501352841472792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_258
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 27
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 565a39630df07c030800000000000000
+      internalID: 3514795421129221477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_259
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 15
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 698a9729615a555d0800000000000000
+      internalID: -3074369654245185386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_260
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 13
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ace81daec07108aa0800000000000000
+      internalID: -6160898945996190006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_261
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 11
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e23ea793ab1eb900800000000000000
+      internalID: 702028981354771174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_262
+      rect:
+        serializedVersion: 2
+        x: 881
+        y: 9
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34f47b1be7a47ef00800000000000000
+      internalID: 1145966538196995907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hit_spark_magic_263
+      rect:
+        serializedVersion: 2
+        x: 1137
+        y: 7
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a3705486337febd0800000000000000
+      internalID: -2598731781984193628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      hit_spark_magic_0: 7880437562245741022
+      hit_spark_magic_1: -5369834630796718780
+      hit_spark_magic_10: -472474929552198102
+      hit_spark_magic_100: -1752744175722809365
+      hit_spark_magic_101: -4433509162797659161
+      hit_spark_magic_102: -5918345875233121755
+      hit_spark_magic_103: -2199689559765734520
+      hit_spark_magic_104: -4015900606893801060
+      hit_spark_magic_105: -2119856725941847934
+      hit_spark_magic_106: 8826704332998944475
+      hit_spark_magic_107: -4212126932292249674
+      hit_spark_magic_108: -3256745866844181044
+      hit_spark_magic_109: 3701973513104478271
+      hit_spark_magic_11: 6619131944191031532
+      hit_spark_magic_110: -2263743418025843998
+      hit_spark_magic_111: -6804757888804296348
+      hit_spark_magic_112: 4497320834599516838
+      hit_spark_magic_113: 8614999110079372537
+      hit_spark_magic_114: 3942451266051620789
+      hit_spark_magic_115: 2668465295057506891
+      hit_spark_magic_116: -5978148579212898955
+      hit_spark_magic_117: 5679727704389302745
+      hit_spark_magic_118: 21581795142538555
+      hit_spark_magic_119: -2124503723045751208
+      hit_spark_magic_12: 8702953252438424530
+      hit_spark_magic_120: 1485725104067853077
+      hit_spark_magic_121: 6066642103413760912
+      hit_spark_magic_122: -7093033084141052178
+      hit_spark_magic_123: -5111143640184132938
+      hit_spark_magic_124: 1166652295666455292
+      hit_spark_magic_125: -2600839252641969909
+      hit_spark_magic_126: -7010825832380312407
+      hit_spark_magic_127: -2866166738451453108
+      hit_spark_magic_128: 470567024068364487
+      hit_spark_magic_129: -3935676226414962445
+      hit_spark_magic_13: 8984272469236173112
+      hit_spark_magic_130: 185064752667540778
+      hit_spark_magic_131: 3254170237467703353
+      hit_spark_magic_132: -3719623312444316385
+      hit_spark_magic_133: -8349327373473330639
+      hit_spark_magic_134: 1760796940383939631
+      hit_spark_magic_135: 3694511788831274960
+      hit_spark_magic_136: -6444323939200272484
+      hit_spark_magic_137: 8951151105633898430
+      hit_spark_magic_138: -921081268182164036
+      hit_spark_magic_139: 2484904132150155375
+      hit_spark_magic_14: 6661463307404055037
+      hit_spark_magic_140: -865914471535483637
+      hit_spark_magic_141: 351512821105652614
+      hit_spark_magic_142: -150522146011420565
+      hit_spark_magic_143: 8424447677274609363
+      hit_spark_magic_144: 7816183211430319563
+      hit_spark_magic_145: -3656766876993685671
+      hit_spark_magic_146: 6622517420468945541
+      hit_spark_magic_147: -6894592055399662230
+      hit_spark_magic_148: -7723422137280674569
+      hit_spark_magic_149: 1079029868958966284
+      hit_spark_magic_15: 8431979584187330711
+      hit_spark_magic_150: -3805065820788355444
+      hit_spark_magic_151: -7798384814940733846
+      hit_spark_magic_152: -1822508835642607254
+      hit_spark_magic_153: -6399459147081928824
+      hit_spark_magic_154: 5390563982392680620
+      hit_spark_magic_155: -1080171885961756623
+      hit_spark_magic_156: 2272769376384952438
+      hit_spark_magic_157: 6149990553984015943
+      hit_spark_magic_158: -1783082714333030518
+      hit_spark_magic_159: 3456006423376352088
+      hit_spark_magic_16: 5389048822646059572
+      hit_spark_magic_160: 7833064661903442577
+      hit_spark_magic_161: -3868853459615564334
+      hit_spark_magic_162: 4258867448965101355
+      hit_spark_magic_163: -703947517937316818
+      hit_spark_magic_164: -7133452508063701653
+      hit_spark_magic_165: -1042827623811583535
+      hit_spark_magic_166: -904764684527884367
+      hit_spark_magic_167: 6425740507153432914
+      hit_spark_magic_168: -7531683006163156290
+      hit_spark_magic_169: 8453916859924507496
+      hit_spark_magic_17: -5436605044214777400
+      hit_spark_magic_170: 8242646873859807848
+      hit_spark_magic_171: -1513691576930212707
+      hit_spark_magic_172: 6312968830178638407
+      hit_spark_magic_173: 4772749486983694705
+      hit_spark_magic_174: -7178577101217932875
+      hit_spark_magic_175: -8151107586031616646
+      hit_spark_magic_176: -8269754252476981255
+      hit_spark_magic_177: -6334394036458342266
+      hit_spark_magic_178: -6849629041174601330
+      hit_spark_magic_179: -8743781990290019193
+      hit_spark_magic_18: 3484609157295538037
+      hit_spark_magic_180: 2753086170272324658
+      hit_spark_magic_181: 7802492042672477905
+      hit_spark_magic_182: -886141679737634008
+      hit_spark_magic_183: 2443122429071243371
+      hit_spark_magic_184: 9101596248955821385
+      hit_spark_magic_185: -998127993279808354
+      hit_spark_magic_186: 7435126685133020950
+      hit_spark_magic_187: -5942960711731975284
+      hit_spark_magic_188: -4042131940283011458
+      hit_spark_magic_189: -4236000258495919361
+      hit_spark_magic_19: 4938584355036493790
+      hit_spark_magic_190: 6869985222992224661
+      hit_spark_magic_191: -3946891990560379585
+      hit_spark_magic_192: 1288541750986648929
+      hit_spark_magic_193: 7472958659382918959
+      hit_spark_magic_194: 3053544752513596697
+      hit_spark_magic_195: -863962041357265076
+      hit_spark_magic_196: 8144801412437379446
+      hit_spark_magic_197: 1257816732631164058
+      hit_spark_magic_198: 6102485275019883833
+      hit_spark_magic_199: 4425152653871659860
+      hit_spark_magic_2: 1762532718971333982
+      hit_spark_magic_20: -2696460409789778344
+      hit_spark_magic_200: 8606455603535530045
+      hit_spark_magic_201: -1179528603424748065
+      hit_spark_magic_202: -5220339485194477090
+      hit_spark_magic_203: 8756308191601723568
+      hit_spark_magic_204: -1435451827304054059
+      hit_spark_magic_205: 3454284028157310711
+      hit_spark_magic_206: 3055619824740197163
+      hit_spark_magic_207: 3856523489908662112
+      hit_spark_magic_208: 1095570733871858864
+      hit_spark_magic_209: 803092282358389772
+      hit_spark_magic_21: -642492153651384264
+      hit_spark_magic_210: 7889428353369518475
+      hit_spark_magic_211: -2930507605916318092
+      hit_spark_magic_212: 6602752873227565704
+      hit_spark_magic_213: 6182544232821831478
+      hit_spark_magic_214: 2744652591551953519
+      hit_spark_magic_215: 1141676792488503582
+      hit_spark_magic_216: 116720423260770591
+      hit_spark_magic_217: -6537656324684556823
+      hit_spark_magic_218: -2497393697629781284
+      hit_spark_magic_219: 8748982456066083598
+      hit_spark_magic_22: -4522606991124195862
+      hit_spark_magic_220: 855338861664111094
+      hit_spark_magic_221: 4972881463905749569
+      hit_spark_magic_222: -2047995600253926802
+      hit_spark_magic_223: 2266179360329903829
+      hit_spark_magic_224: 5630849367654707870
+      hit_spark_magic_225: 8633908392906162878
+      hit_spark_magic_226: -3079310392337975458
+      hit_spark_magic_227: 6885508098195321492
+      hit_spark_magic_228: -7899178137044407324
+      hit_spark_magic_229: -7218895111011700953
+      hit_spark_magic_23: 2888359485609577989
+      hit_spark_magic_230: 2069189948686762795
+      hit_spark_magic_231: -7328422465221164292
+      hit_spark_magic_232: -2023206508317806682
+      hit_spark_magic_233: 8138603512878448615
+      hit_spark_magic_234: -2798125942592482359
+      hit_spark_magic_235: -7608298532449268510
+      hit_spark_magic_236: -8498896527778192291
+      hit_spark_magic_237: -1356085789858723779
+      hit_spark_magic_238: -2014960825396399266
+      hit_spark_magic_239: 2393180668710456334
+      hit_spark_magic_24: -6791279239282598035
+      hit_spark_magic_240: -7719195648452317636
+      hit_spark_magic_241: -4127608682982507120
+      hit_spark_magic_242: -5469802502173132719
+      hit_spark_magic_243: -3271037987576929027
+      hit_spark_magic_244: 1150924640448484107
+      hit_spark_magic_245: 719074147606119688
+      hit_spark_magic_246: 620678652877885965
+      hit_spark_magic_247: 4038538535883794282
+      hit_spark_magic_248: 8788376888615749046
+      hit_spark_magic_249: -9006127255373508252
+      hit_spark_magic_25: -1537208908452501870
+      hit_spark_magic_250: 8396476402402223556
+      hit_spark_magic_251: 4578969231271332203
+      hit_spark_magic_252: 8388692903868216319
+      hit_spark_magic_253: -4043427644099162051
+      hit_spark_magic_254: 6749508753759975596
+      hit_spark_magic_255: 6473256182506226949
+      hit_spark_magic_256: -3436199502341693111
+      hit_spark_magic_257: 7689501352841472792
+      hit_spark_magic_258: 3514795421129221477
+      hit_spark_magic_259: -3074369654245185386
+      hit_spark_magic_26: 219007659525959240
+      hit_spark_magic_260: -6160898945996190006
+      hit_spark_magic_261: 702028981354771174
+      hit_spark_magic_262: 1145966538196995907
+      hit_spark_magic_263: -2598731781984193628
+      hit_spark_magic_27: -7827166403472394192
+      hit_spark_magic_28: -7179341420022743057
+      hit_spark_magic_29: -5048971284748030581
+      hit_spark_magic_3: -5292165323710219722
+      hit_spark_magic_30: -7007380897172287182
+      hit_spark_magic_31: -2911970220161524310
+      hit_spark_magic_32: -3804535871376471174
+      hit_spark_magic_33: -6968420891063935863
+      hit_spark_magic_34: 8499135016802310138
+      hit_spark_magic_35: -704470266665906636
+      hit_spark_magic_36: 6015902844063658067
+      hit_spark_magic_37: 8880476205853553535
+      hit_spark_magic_38: 121888058971840590
+      hit_spark_magic_39: 6421716242364806780
+      hit_spark_magic_4: -3326030840925694570
+      hit_spark_magic_40: 4195967000527884613
+      hit_spark_magic_41: -4062300233755426225
+      hit_spark_magic_42: 727551392936876292
+      hit_spark_magic_43: 6754697233111356876
+      hit_spark_magic_44: 5422064809820872369
+      hit_spark_magic_45: 7062498396563026573
+      hit_spark_magic_46: 2105186581151804542
+      hit_spark_magic_47: 8183622997123610789
+      hit_spark_magic_48: -9153388736958166165
+      hit_spark_magic_49: 2133140483351142938
+      hit_spark_magic_5: -3038306678291821438
+      hit_spark_magic_50: 5872968494184322254
+      hit_spark_magic_51: -3741693637088440490
+      hit_spark_magic_52: 8614126868733525904
+      hit_spark_magic_53: -1126899567061014359
+      hit_spark_magic_54: -9071450389247477635
+      hit_spark_magic_55: 4299331976985375667
+      hit_spark_magic_56: 3321155210361867645
+      hit_spark_magic_57: -4423058460703463630
+      hit_spark_magic_58: 5459342710010520254
+      hit_spark_magic_59: 2796173120175830054
+      hit_spark_magic_6: -6350344002717226471
+      hit_spark_magic_60: 8579346911804671792
+      hit_spark_magic_61: 6423013434922793314
+      hit_spark_magic_62: 8577312427426275667
+      hit_spark_magic_63: 4010860271845978695
+      hit_spark_magic_64: -163120432225327585
+      hit_spark_magic_65: -904692597253788503
+      hit_spark_magic_66: 2176214014130235058
+      hit_spark_magic_67: 4115025121528265241
+      hit_spark_magic_68: 3910850926700785323
+      hit_spark_magic_69: -5279817979775398603
+      hit_spark_magic_7: -229943400535644617
+      hit_spark_magic_70: 8130430767768427084
+      hit_spark_magic_71: 4547436050600190744
+      hit_spark_magic_72: -4382253732764979231
+      hit_spark_magic_73: 2195706250467366133
+      hit_spark_magic_74: 4977871589695680687
+      hit_spark_magic_75: -9204345393507999229
+      hit_spark_magic_76: 5490984522380373642
+      hit_spark_magic_77: 6058562418145775228
+      hit_spark_magic_78: 9026465120533134274
+      hit_spark_magic_79: -8991732504027541624
+      hit_spark_magic_8: 140831662299024415
+      hit_spark_magic_80: -7581048908519065999
+      hit_spark_magic_81: 440323349406039270
+      hit_spark_magic_82: 5044285763023514344
+      hit_spark_magic_83: 7341951048062236595
+      hit_spark_magic_84: 1306367072539065273
+      hit_spark_magic_85: 2842150306249011429
+      hit_spark_magic_86: 2783108145019880046
+      hit_spark_magic_87: -7294679546924222248
+      hit_spark_magic_88: -5009580044678754328
+      hit_spark_magic_89: 1464469354543073348
+      hit_spark_magic_9: -973212808994394962
+      hit_spark_magic_90: -6362567555927563476
+      hit_spark_magic_91: 6192144129493474950
+      hit_spark_magic_92: -674621854346341080
+      hit_spark_magic_93: -1782202315402867363
+      hit_spark_magic_94: -660682569650265778
+      hit_spark_magic_95: -1406834531578491878
+      hit_spark_magic_96: 8900984588552076212
+      hit_spark_magic_97: -7207183860589787284
+      hit_spark_magic_98: -545076585275961105
+      hit_spark_magic_99: -3866731353053976504
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

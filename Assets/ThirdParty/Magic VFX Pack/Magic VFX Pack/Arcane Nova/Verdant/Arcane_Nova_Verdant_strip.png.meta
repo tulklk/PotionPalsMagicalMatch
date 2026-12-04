@@ -1,0 +1,1079 @@
+fileFormatVersion: 2
+guid: 9de069a4ee3566645b124d636ebfa24f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6807979189760177802
+    second: Arcane_Nova_Verdant_strip_0
+  - first:
+      213: -2616574743138459237
+    second: Arcane_Nova_Verdant_strip_1
+  - first:
+      213: -3099182790529745759
+    second: Arcane_Nova_Verdant_strip_2
+  - first:
+      213: -9099919361105998816
+    second: Arcane_Nova_Verdant_strip_3
+  - first:
+      213: 3838090935173359275
+    second: Arcane_Nova_Verdant_strip_4
+  - first:
+      213: -3247581635858666254
+    second: Arcane_Nova_Verdant_strip_5
+  - first:
+      213: -2423601302145022326
+    second: Arcane_Nova_Verdant_strip_6
+  - first:
+      213: 7420633235075388792
+    second: Arcane_Nova_Verdant_strip_7
+  - first:
+      213: 7805916981055427369
+    second: Arcane_Nova_Verdant_strip_8
+  - first:
+      213: -194224656224615636
+    second: Arcane_Nova_Verdant_strip_9
+  - first:
+      213: -6732132946037038036
+    second: Arcane_Nova_Verdant_strip_10
+  - first:
+      213: 8198863283256059447
+    second: Arcane_Nova_Verdant_strip_11
+  - first:
+      213: -6514194060829111819
+    second: Arcane_Nova_Verdant_strip_12
+  - first:
+      213: -1523808621983668344
+    second: Arcane_Nova_Verdant_strip_13
+  - first:
+      213: -1199721786169166995
+    second: Arcane_Nova_Verdant_strip_14
+  - first:
+      213: 2681341810229332671
+    second: Arcane_Nova_Verdant_strip_15
+  - first:
+      213: 7424924489493316230
+    second: Arcane_Nova_Verdant_strip_16
+  - first:
+      213: -8767229471496904389
+    second: Arcane_Nova_Verdant_strip_17
+  - first:
+      213: 731912011877014353
+    second: Arcane_Nova_Verdant_strip_18
+  - first:
+      213: 6954387772958821547
+    second: Arcane_Nova_Verdant_strip_19
+  - first:
+      213: 6181234699281776936
+    second: Arcane_Nova_Verdant_strip_20
+  - first:
+      213: 5801070872822900177
+    second: Arcane_Nova_Verdant_strip_21
+  - first:
+      213: -4065239786676960339
+    second: Arcane_Nova_Verdant_strip_22
+  - first:
+      213: 3674765992812851756
+    second: Arcane_Nova_Verdant_strip_23
+  - first:
+      213: -1382621493102578300
+    second: Arcane_Nova_Verdant_strip_24
+  - first:
+      213: 731027498022982101
+    second: Arcane_Nova_Verdant_strip_25
+  - first:
+      213: 5636121714191892027
+    second: Arcane_Nova_Verdant_strip_26
+  - first:
+      213: -6825070868259137207
+    second: Arcane_Nova_Verdant_strip_27
+  - first:
+      213: 1297842417318327920
+    second: Arcane_Nova_Verdant_strip_28
+  - first:
+      213: 7234643664577488705
+    second: Arcane_Nova_Verdant_strip_29
+  - first:
+      213: -2423166899391821533
+    second: Arcane_Nova_Verdant_strip_30
+  - first:
+      213: 4090294509409391547
+    second: Arcane_Nova_Verdant_strip_31
+  - first:
+      213: -1156592348323227879
+    second: Arcane_Nova_Verdant_strip_32
+  - first:
+      213: -4789777897249819925
+    second: Arcane_Nova_Verdant_strip_33
+  - first:
+      213: 6941035828180173924
+    second: Arcane_Nova_Verdant_strip_34
+  - first:
+      213: -6753734825695044101
+    second: Arcane_Nova_Verdant_strip_35
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Arcane_Nova_Verdant_strip_0
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 46
+        width: 43
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 679c7144ff23581a0800000000000000
+      internalID: -6807979189760177802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Verdant_strip_1
+      rect:
+        serializedVersion: 2
+        x: 681
+        y: 44
+        width: 48
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9129f2622f00bbd0800000000000000
+      internalID: -2616574743138459237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Verdant_strip_2
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 42
+        width: 54
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ac78741cad7df4d0800000000000000
+      internalID: -3099182790529745759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Verdant_strip_3
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 39
+        width: 57
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02cc394fd8796b180800000000000000
+      internalID: -9099919361105998816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Verdant_strip_4
+      rect:
+        serializedVersion: 2
+        x: 1058
+        y: 38
+        width: 63
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba6a7a6de53a34530800000000000000
+      internalID: 3838090935173359275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Verdant_strip_5
+      rect:
+        serializedVersion: 2
+        x: 1184
+        y: 37
+        width: 67
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fcef8765b54ee2d0800000000000000
+      internalID: -3247581635858666254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Verdant_strip_6
+      rect:
+        serializedVersion: 2
+        x: 1309
+        y: 36
+        width: 72
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a86c87cd473ad5ed0800000000000000
+      internalID: -2423601302145022326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Verdant_strip_7
+      rect:
+        serializedVersion: 2
+        x: 1435
+        y: 34
+        width: 74
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87550217c926bf660800000000000000
+      internalID: 7420633235075388792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Verdant_strip_8
+      rect:
+        serializedVersion: 2
+        x: 1561
+        y: 33
+        width: 78
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9239ff10320345c60800000000000000
+      internalID: 7805916981055427369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Verdant_strip_9
+      rect:
+        serializedVersion: 2
+        x: 1687
+        y: 32
+        width: 81
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c230c1744b9fd4df0800000000000000
+      internalID: -194224656224615636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Verdant_strip_10
+      rect:
+        serializedVersion: 2
+        x: 1814
+        y: 31
+        width: 83
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2422c201c8a292a0800000000000000
+      internalID: -6732132946037038036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Verdant_strip_11
+      rect:
+        serializedVersion: 2
+        x: 1940
+        y: 30
+        width: 87
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 736687877b638c170800000000000000
+      internalID: 8198863283256059447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Verdant_strip_12
+      rect:
+        serializedVersion: 2
+        x: 2067
+        y: 29
+        width: 88
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f9425ee30fe895a0800000000000000
+      internalID: -6514194060829111819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Verdant_strip_13
+      rect:
+        serializedVersion: 2
+        x: 2199
+        y: 73
+        width: 28
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8876cfcb1285adae0800000000000000
+      internalID: -1523808621983668344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Verdant_strip_14
+      rect:
+        serializedVersion: 2
+        x: 2226
+        y: 81
+        width: 38
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d63f612546bb95fe0800000000000000
+      internalID: -1199721786169166995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Verdant_strip_15
+      rect:
+        serializedVersion: 2
+        x: 2259
+        y: 40
+        width: 23
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fba4f188b2a063520800000000000000
+      internalID: 2681341810229332671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Verdant_strip_16
+      rect:
+        serializedVersion: 2
+        x: 2326
+        y: 70
+        width: 27
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6820958fb71aa0760800000000000000
+      internalID: 7424924489493316230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Verdant_strip_17
+      rect:
+        serializedVersion: 2
+        x: 2352
+        y: 81
+        width: 40
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3167171f3b845680800000000000000
+      internalID: -8767229471496904389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Verdant_strip_18
+      rect:
+        serializedVersion: 2
+        x: 2391
+        y: 44
+        width: 20
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15b55c2d816482a00800000000000000
+      internalID: 731912011877014353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Verdant_strip_19
+      rect:
+        serializedVersion: 2
+        x: 2459
+        y: 75
+        width: 30
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bacc78565d2f28060800000000000000
+      internalID: 6954387772958821547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Verdant_strip_20
+      rect:
+        serializedVersion: 2
+        x: 2510
+        y: 81
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 821420c953828c550800000000000000
+      internalID: 6181234699281776936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Verdant_strip_21
+      rect:
+        serializedVersion: 2
+        x: 2517
+        y: 44
+        width: 23
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d56973393b818050800000000000000
+      internalID: 5801070872822900177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Verdant_strip_22
+      rect:
+        serializedVersion: 2
+        x: 2586
+        y: 78
+        width: 22
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da3c55cd3fd5597c0800000000000000
+      internalID: -4065239786676960339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Verdant_strip_23
+      rect:
+        serializedVersion: 2
+        x: 2608
+        y: 81
+        width: 43
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c22bb4263346ff230800000000000000
+      internalID: 3674765992812851756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Verdant_strip_24
+      rect:
+        serializedVersion: 2
+        x: 2652
+        y: 44
+        width: 15
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 485fcc4d311ffcce0800000000000000
+      internalID: -1382621493102578300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Verdant_strip_25
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 55
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d1d3b4e2a1252a00800000000000000
+      internalID: 731027498022982101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Verdant_strip_26
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 53
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3ef54d66d6873e40800000000000000
+      internalID: 5636121714191892027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Verdant_strip_27
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 50
+        width: 37
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9491c82c43a7841a0800000000000000
+      internalID: -6825070868259137207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Verdant_strip_28
+      rect:
+        serializedVersion: 2
+        x: 2198
+        y: 49
+        width: 13
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07671b26dccd20210800000000000000
+      internalID: 1297842417318327920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Verdant_strip_29
+      rect:
+        serializedVersion: 2
+        x: 2326
+        y: 49
+        width: 12
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 147eba7051e966460800000000000000
+      internalID: 7234643664577488705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Verdant_strip_30
+      rect:
+        serializedVersion: 2
+        x: 2451
+        y: 49
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32904422b8e2f5ed0800000000000000
+      internalID: -2423166899391821533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Verdant_strip_31
+      rect:
+        serializedVersion: 2
+        x: 2581
+        y: 42
+        width: 23
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb3d31c5f25a3c830800000000000000
+      internalID: 4090294509409391547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Verdant_strip_32
+      rect:
+        serializedVersion: 2
+        x: 2202
+        y: 33
+        width: 56
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91752481365f2ffe0800000000000000
+      internalID: -1156592348323227879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Verdant_strip_33
+      rect:
+        serializedVersion: 2
+        x: 2336
+        y: 33
+        width: 50
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be23869316a478db0800000000000000
+      internalID: -4789777897249819925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Verdant_strip_34
+      rect:
+        serializedVersion: 2
+        x: 2464
+        y: 33
+        width: 43
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46440ff7f43835060800000000000000
+      internalID: 6941035828180173924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Verdant_strip_35
+      rect:
+        serializedVersion: 2
+        x: 2617
+        y: 32
+        width: 25
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfd134775f9e542a0800000000000000
+      internalID: -6753734825695044101
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Arcane_Nova_Verdant_strip_0: -6807979189760177802
+      Arcane_Nova_Verdant_strip_1: -2616574743138459237
+      Arcane_Nova_Verdant_strip_10: -6732132946037038036
+      Arcane_Nova_Verdant_strip_11: 8198863283256059447
+      Arcane_Nova_Verdant_strip_12: -6514194060829111819
+      Arcane_Nova_Verdant_strip_13: -1523808621983668344
+      Arcane_Nova_Verdant_strip_14: -1199721786169166995
+      Arcane_Nova_Verdant_strip_15: 2681341810229332671
+      Arcane_Nova_Verdant_strip_16: 7424924489493316230
+      Arcane_Nova_Verdant_strip_17: -8767229471496904389
+      Arcane_Nova_Verdant_strip_18: 731912011877014353
+      Arcane_Nova_Verdant_strip_19: 6954387772958821547
+      Arcane_Nova_Verdant_strip_2: -3099182790529745759
+      Arcane_Nova_Verdant_strip_20: 6181234699281776936
+      Arcane_Nova_Verdant_strip_21: 5801070872822900177
+      Arcane_Nova_Verdant_strip_22: -4065239786676960339
+      Arcane_Nova_Verdant_strip_23: 3674765992812851756
+      Arcane_Nova_Verdant_strip_24: -1382621493102578300
+      Arcane_Nova_Verdant_strip_25: 731027498022982101
+      Arcane_Nova_Verdant_strip_26: 5636121714191892027
+      Arcane_Nova_Verdant_strip_27: -6825070868259137207
+      Arcane_Nova_Verdant_strip_28: 1297842417318327920
+      Arcane_Nova_Verdant_strip_29: 7234643664577488705
+      Arcane_Nova_Verdant_strip_3: -9099919361105998816
+      Arcane_Nova_Verdant_strip_30: -2423166899391821533
+      Arcane_Nova_Verdant_strip_31: 4090294509409391547
+      Arcane_Nova_Verdant_strip_32: -1156592348323227879
+      Arcane_Nova_Verdant_strip_33: -4789777897249819925
+      Arcane_Nova_Verdant_strip_34: 6941035828180173924
+      Arcane_Nova_Verdant_strip_35: -6753734825695044101
+      Arcane_Nova_Verdant_strip_4: 3838090935173359275
+      Arcane_Nova_Verdant_strip_5: -3247581635858666254
+      Arcane_Nova_Verdant_strip_6: -2423601302145022326
+      Arcane_Nova_Verdant_strip_7: 7420633235075388792
+      Arcane_Nova_Verdant_strip_8: 7805916981055427369
+      Arcane_Nova_Verdant_strip_9: -194224656224615636
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

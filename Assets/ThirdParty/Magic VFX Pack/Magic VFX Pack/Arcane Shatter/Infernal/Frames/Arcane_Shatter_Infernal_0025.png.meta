@@ -1,0 +1,741 @@
+fileFormatVersion: 2
+guid: a0e88dbca224b2649b0fe0146a2cc415
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2291618206345219381
+    second: Arcane_Shatter_Infernal_0025_0
+  - first:
+      213: -4151920124607593963
+    second: Arcane_Shatter_Infernal_0025_1
+  - first:
+      213: -6609511376572168837
+    second: Arcane_Shatter_Infernal_0025_2
+  - first:
+      213: -1535688570751197073
+    second: Arcane_Shatter_Infernal_0025_3
+  - first:
+      213: -2509515461481700366
+    second: Arcane_Shatter_Infernal_0025_4
+  - first:
+      213: -6888497892051268169
+    second: Arcane_Shatter_Infernal_0025_5
+  - first:
+      213: -6016348520596593865
+    second: Arcane_Shatter_Infernal_0025_6
+  - first:
+      213: -6232700508583889957
+    second: Arcane_Shatter_Infernal_0025_7
+  - first:
+      213: 2278364851392483521
+    second: Arcane_Shatter_Infernal_0025_8
+  - first:
+      213: -3416766205943402595
+    second: Arcane_Shatter_Infernal_0025_9
+  - first:
+      213: 2444388584375279972
+    second: Arcane_Shatter_Infernal_0025_10
+  - first:
+      213: 4432730841452353590
+    second: Arcane_Shatter_Infernal_0025_11
+  - first:
+      213: -1051634931816774809
+    second: Arcane_Shatter_Infernal_0025_12
+  - first:
+      213: 2067403781594278804
+    second: Arcane_Shatter_Infernal_0025_13
+  - first:
+      213: -873031379282699674
+    second: Arcane_Shatter_Infernal_0025_14
+  - first:
+      213: -1919485138488399722
+    second: Arcane_Shatter_Infernal_0025_15
+  - first:
+      213: 7458919313133590824
+    second: Arcane_Shatter_Infernal_0025_16
+  - first:
+      213: -4693105933850129004
+    second: Arcane_Shatter_Infernal_0025_17
+  - first:
+      213: -2598016502738967467
+    second: Arcane_Shatter_Infernal_0025_18
+  - first:
+      213: 6877911658710267215
+    second: Arcane_Shatter_Infernal_0025_19
+  - first:
+      213: 7477488412090396104
+    second: Arcane_Shatter_Infernal_0025_20
+  - first:
+      213: -6032469939318758284
+    second: Arcane_Shatter_Infernal_0025_21
+  - first:
+      213: -2309006020565967982
+    second: Arcane_Shatter_Infernal_0025_22
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Arcane_Shatter_Infernal_0025_0
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 91
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53d460efd967dcf10800000000000000
+      internalID: 2291618206345219381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Infernal_0025_1
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 98
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51208fcf4aa6166c0800000000000000
+      internalID: -4151920124607593963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Infernal_0025_2
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 88
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b754384fb6c4644a0800000000000000
+      internalID: -6609511376572168837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Infernal_0025_3
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 88
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f606fbe916320bae0800000000000000
+      internalID: -1535688570751197073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Infernal_0025_4
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 75
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f36808dbf86c2dd0800000000000000
+      internalID: -2509515461481700366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Infernal_0025_5
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 86
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bdc14cf9a32760a0800000000000000
+      internalID: -6888497892051268169
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Infernal_0025_6
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 77
+        width: 18
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 733a4e085e2a18ca0800000000000000
+      internalID: -6016348520596593865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Infernal_0025_7
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 78
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd3f572e8eff089a0800000000000000
+      internalID: -6232700508583889957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Infernal_0025_8
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 59
+        width: 24
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c01cf3d2c06e9f10800000000000000
+      internalID: 2278364851392483521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Infernal_0025_9
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 60
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9f2f2e0d353590d0800000000000000
+      internalID: -3416766205943402595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Infernal_0025_10
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 53
+        width: 26
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46165b077763ce120800000000000000
+      internalID: 2444388584375279972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Infernal_0025_11
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 64
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6389fa5f639348d30800000000000000
+      internalID: 4432730841452353590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Infernal_0025_12
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 61
+        width: 24
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7634bafe997d761f0800000000000000
+      internalID: -1051634931816774809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Infernal_0025_13
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 48
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49be93929c4e0bc10800000000000000
+      internalID: 2067403781594278804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Infernal_0025_14
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 40
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66ad518069e52e3f0800000000000000
+      internalID: -873031379282699674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Infernal_0025_15
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 44
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 698e1c8bf6e9c55e0800000000000000
+      internalID: -1919485138488399722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Infernal_0025_16
+      rect:
+        serializedVersion: 2
+        x: 68
+        y: 44
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 829d0a3a897638760800000000000000
+      internalID: 7458919313133590824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Infernal_0025_17
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 32
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49dc59fa40dbedeb0800000000000000
+      internalID: -4693105933850129004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Infernal_0025_18
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 46
+        width: 22
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55424a171cdf1fbd0800000000000000
+      internalID: -2598016502738967467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Infernal_0025_19
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 35
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4571fd7630437f50800000000000000
+      internalID: 6877911658710267215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Infernal_0025_20
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 23
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cd6fb6e71065c760800000000000000
+      internalID: 7477488412090396104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Infernal_0025_21
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 21
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 474eea43d8c584ca0800000000000000
+      internalID: -6032469939318758284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Infernal_0025_22
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 12
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29b5de70243c4ffd0800000000000000
+      internalID: -2309006020565967982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Arcane_Shatter_Infernal_0025_0: 2291618206345219381
+      Arcane_Shatter_Infernal_0025_1: -4151920124607593963
+      Arcane_Shatter_Infernal_0025_10: 2444388584375279972
+      Arcane_Shatter_Infernal_0025_11: 4432730841452353590
+      Arcane_Shatter_Infernal_0025_12: -1051634931816774809
+      Arcane_Shatter_Infernal_0025_13: 2067403781594278804
+      Arcane_Shatter_Infernal_0025_14: -873031379282699674
+      Arcane_Shatter_Infernal_0025_15: -1919485138488399722
+      Arcane_Shatter_Infernal_0025_16: 7458919313133590824
+      Arcane_Shatter_Infernal_0025_17: -4693105933850129004
+      Arcane_Shatter_Infernal_0025_18: -2598016502738967467
+      Arcane_Shatter_Infernal_0025_19: 6877911658710267215
+      Arcane_Shatter_Infernal_0025_2: -6609511376572168837
+      Arcane_Shatter_Infernal_0025_20: 7477488412090396104
+      Arcane_Shatter_Infernal_0025_21: -6032469939318758284
+      Arcane_Shatter_Infernal_0025_22: -2309006020565967982
+      Arcane_Shatter_Infernal_0025_3: -1535688570751197073
+      Arcane_Shatter_Infernal_0025_4: -2509515461481700366
+      Arcane_Shatter_Infernal_0025_5: -6888497892051268169
+      Arcane_Shatter_Infernal_0025_6: -6016348520596593865
+      Arcane_Shatter_Infernal_0025_7: -6232700508583889957
+      Arcane_Shatter_Infernal_0025_8: 2278364851392483521
+      Arcane_Shatter_Infernal_0025_9: -3416766205943402595
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,3081 @@
+fileFormatVersion: 2
+guid: ebc6a598fbc01da47a29fba597e8579e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -541590955993092985
+    second: Arcane_Charge_Verdant_strip_0
+  - first:
+      213: 8111224525603085474
+    second: Arcane_Charge_Verdant_strip_1
+  - first:
+      213: -979048095704381550
+    second: Arcane_Charge_Verdant_strip_2
+  - first:
+      213: -5386642447959886127
+    second: Arcane_Charge_Verdant_strip_3
+  - first:
+      213: 8208389789900764077
+    second: Arcane_Charge_Verdant_strip_4
+  - first:
+      213: 507812518134585784
+    second: Arcane_Charge_Verdant_strip_5
+  - first:
+      213: 2426136369088474691
+    second: Arcane_Charge_Verdant_strip_6
+  - first:
+      213: 7851899188594620509
+    second: Arcane_Charge_Verdant_strip_7
+  - first:
+      213: -6213116999370314309
+    second: Arcane_Charge_Verdant_strip_8
+  - first:
+      213: 6296659850384602260
+    second: Arcane_Charge_Verdant_strip_9
+  - first:
+      213: -4690605216972793255
+    second: Arcane_Charge_Verdant_strip_10
+  - first:
+      213: 2952674537814550835
+    second: Arcane_Charge_Verdant_strip_11
+  - first:
+      213: 9067724300197824671
+    second: Arcane_Charge_Verdant_strip_12
+  - first:
+      213: 4282569209846395867
+    second: Arcane_Charge_Verdant_strip_13
+  - first:
+      213: -6381474787442687606
+    second: Arcane_Charge_Verdant_strip_14
+  - first:
+      213: -3699303029374509152
+    second: Arcane_Charge_Verdant_strip_15
+  - first:
+      213: 6569650582403631642
+    second: Arcane_Charge_Verdant_strip_16
+  - first:
+      213: 4102654791296523138
+    second: Arcane_Charge_Verdant_strip_17
+  - first:
+      213: 5317587154833354095
+    second: Arcane_Charge_Verdant_strip_18
+  - first:
+      213: 7663853517940142327
+    second: Arcane_Charge_Verdant_strip_19
+  - first:
+      213: -5505239398508646408
+    second: Arcane_Charge_Verdant_strip_20
+  - first:
+      213: 8285051987962501921
+    second: Arcane_Charge_Verdant_strip_21
+  - first:
+      213: -2652426740409673490
+    second: Arcane_Charge_Verdant_strip_22
+  - first:
+      213: -6890936507456467308
+    second: Arcane_Charge_Verdant_strip_23
+  - first:
+      213: 1740339340451716828
+    second: Arcane_Charge_Verdant_strip_24
+  - first:
+      213: 4877114268560753726
+    second: Arcane_Charge_Verdant_strip_25
+  - first:
+      213: 2646904981102347110
+    second: Arcane_Charge_Verdant_strip_26
+  - first:
+      213: 4686994226269683831
+    second: Arcane_Charge_Verdant_strip_27
+  - first:
+      213: 7279078618142961622
+    second: Arcane_Charge_Verdant_strip_28
+  - first:
+      213: -6230296281961771938
+    second: Arcane_Charge_Verdant_strip_29
+  - first:
+      213: -5497400377241151664
+    second: Arcane_Charge_Verdant_strip_30
+  - first:
+      213: -1006968306752072604
+    second: Arcane_Charge_Verdant_strip_31
+  - first:
+      213: 5688686286764409336
+    second: Arcane_Charge_Verdant_strip_32
+  - first:
+      213: 8550952697100800600
+    second: Arcane_Charge_Verdant_strip_33
+  - first:
+      213: 6281258120658277553
+    second: Arcane_Charge_Verdant_strip_34
+  - first:
+      213: 2546826533744455303
+    second: Arcane_Charge_Verdant_strip_35
+  - first:
+      213: -3647931642607397719
+    second: Arcane_Charge_Verdant_strip_36
+  - first:
+      213: -8502981115531338111
+    second: Arcane_Charge_Verdant_strip_37
+  - first:
+      213: -2515042602513960015
+    second: Arcane_Charge_Verdant_strip_38
+  - first:
+      213: 6174607952360241205
+    second: Arcane_Charge_Verdant_strip_39
+  - first:
+      213: -997806425087307918
+    second: Arcane_Charge_Verdant_strip_40
+  - first:
+      213: 215362137131638637
+    second: Arcane_Charge_Verdant_strip_41
+  - first:
+      213: 4496358996852911769
+    second: Arcane_Charge_Verdant_strip_42
+  - first:
+      213: 1110040172586092632
+    second: Arcane_Charge_Verdant_strip_43
+  - first:
+      213: 2250458261013820206
+    second: Arcane_Charge_Verdant_strip_44
+  - first:
+      213: -952851672357177218
+    second: Arcane_Charge_Verdant_strip_45
+  - first:
+      213: 6051858320443694971
+    second: Arcane_Charge_Verdant_strip_46
+  - first:
+      213: -2902252907792389388
+    second: Arcane_Charge_Verdant_strip_47
+  - first:
+      213: -4531892935051931242
+    second: Arcane_Charge_Verdant_strip_48
+  - first:
+      213: -1995397172760370453
+    second: Arcane_Charge_Verdant_strip_49
+  - first:
+      213: 4087348294016433239
+    second: Arcane_Charge_Verdant_strip_50
+  - first:
+      213: -1278465234960561536
+    second: Arcane_Charge_Verdant_strip_51
+  - first:
+      213: 2186886554002952592
+    second: Arcane_Charge_Verdant_strip_52
+  - first:
+      213: -4965090483884404314
+    second: Arcane_Charge_Verdant_strip_53
+  - first:
+      213: -5507313667170148998
+    second: Arcane_Charge_Verdant_strip_54
+  - first:
+      213: 7405944723010744251
+    second: Arcane_Charge_Verdant_strip_55
+  - first:
+      213: -3118090499133923786
+    second: Arcane_Charge_Verdant_strip_56
+  - first:
+      213: 606998905505614241
+    second: Arcane_Charge_Verdant_strip_57
+  - first:
+      213: -6988095429232099074
+    second: Arcane_Charge_Verdant_strip_58
+  - first:
+      213: -4794853474667413251
+    second: Arcane_Charge_Verdant_strip_59
+  - first:
+      213: -6448255392483748874
+    second: Arcane_Charge_Verdant_strip_60
+  - first:
+      213: 4730183245814824732
+    second: Arcane_Charge_Verdant_strip_61
+  - first:
+      213: 1125044691331019301
+    second: Arcane_Charge_Verdant_strip_62
+  - first:
+      213: -2728469178710714273
+    second: Arcane_Charge_Verdant_strip_63
+  - first:
+      213: -4774388839197568727
+    second: Arcane_Charge_Verdant_strip_64
+  - first:
+      213: 5317911481805973452
+    second: Arcane_Charge_Verdant_strip_65
+  - first:
+      213: -6947904102250526734
+    second: Arcane_Charge_Verdant_strip_66
+  - first:
+      213: 6170867177266061727
+    second: Arcane_Charge_Verdant_strip_67
+  - first:
+      213: 14755569896249281
+    second: Arcane_Charge_Verdant_strip_68
+  - first:
+      213: -5684581089722015217
+    second: Arcane_Charge_Verdant_strip_69
+  - first:
+      213: 4042870937959195241
+    second: Arcane_Charge_Verdant_strip_70
+  - first:
+      213: 485530143467181126
+    second: Arcane_Charge_Verdant_strip_71
+  - first:
+      213: 5430480000156175963
+    second: Arcane_Charge_Verdant_strip_72
+  - first:
+      213: -2358845843714233272
+    second: Arcane_Charge_Verdant_strip_73
+  - first:
+      213: 4800628351381894107
+    second: Arcane_Charge_Verdant_strip_74
+  - first:
+      213: -6436295315238498162
+    second: Arcane_Charge_Verdant_strip_75
+  - first:
+      213: -8660282303355336148
+    second: Arcane_Charge_Verdant_strip_76
+  - first:
+      213: -2252875158821148772
+    second: Arcane_Charge_Verdant_strip_77
+  - first:
+      213: 5409623015369415123
+    second: Arcane_Charge_Verdant_strip_78
+  - first:
+      213: -6140809803686837561
+    second: Arcane_Charge_Verdant_strip_79
+  - first:
+      213: -7278357133685019410
+    second: Arcane_Charge_Verdant_strip_80
+  - first:
+      213: 6103191180095584561
+    second: Arcane_Charge_Verdant_strip_81
+  - first:
+      213: 7631030914109248511
+    second: Arcane_Charge_Verdant_strip_82
+  - first:
+      213: 6302330313230712562
+    second: Arcane_Charge_Verdant_strip_83
+  - first:
+      213: 3768792830855029203
+    second: Arcane_Charge_Verdant_strip_84
+  - first:
+      213: 2113064975810660373
+    second: Arcane_Charge_Verdant_strip_85
+  - first:
+      213: 7448898267496072198
+    second: Arcane_Charge_Verdant_strip_86
+  - first:
+      213: -6372151186868703384
+    second: Arcane_Charge_Verdant_strip_87
+  - first:
+      213: -8055655965358147316
+    second: Arcane_Charge_Verdant_strip_88
+  - first:
+      213: -1201130995596350930
+    second: Arcane_Charge_Verdant_strip_89
+  - first:
+      213: 1256367009150015257
+    second: Arcane_Charge_Verdant_strip_90
+  - first:
+      213: -8591754932465971323
+    second: Arcane_Charge_Verdant_strip_91
+  - first:
+      213: 7233706917662856892
+    second: Arcane_Charge_Verdant_strip_92
+  - first:
+      213: 6947845890019634298
+    second: Arcane_Charge_Verdant_strip_93
+  - first:
+      213: 2442802371857161333
+    second: Arcane_Charge_Verdant_strip_94
+  - first:
+      213: 3331785744802793529
+    second: Arcane_Charge_Verdant_strip_95
+  - first:
+      213: 1706626532074242545
+    second: Arcane_Charge_Verdant_strip_96
+  - first:
+      213: -3730936284871037874
+    second: Arcane_Charge_Verdant_strip_97
+  - first:
+      213: 2211320004655277379
+    second: Arcane_Charge_Verdant_strip_98
+  - first:
+      213: 3087814604028943189
+    second: Arcane_Charge_Verdant_strip_99
+  - first:
+      213: 7599523166073640650
+    second: Arcane_Charge_Verdant_strip_100
+  - first:
+      213: 1331959450413913152
+    second: Arcane_Charge_Verdant_strip_101
+  - first:
+      213: -1803121953867281768
+    second: Arcane_Charge_Verdant_strip_102
+  - first:
+      213: -1819413624174110463
+    second: Arcane_Charge_Verdant_strip_103
+  - first:
+      213: -6499023560230797715
+    second: Arcane_Charge_Verdant_strip_104
+  - first:
+      213: -1049341227437535136
+    second: Arcane_Charge_Verdant_strip_105
+  - first:
+      213: 1112364575797641692
+    second: Arcane_Charge_Verdant_strip_106
+  - first:
+      213: 167398324353506032
+    second: Arcane_Charge_Verdant_strip_107
+  - first:
+      213: -6910457304476862787
+    second: Arcane_Charge_Verdant_strip_108
+  - first:
+      213: -1667922538499076234
+    second: Arcane_Charge_Verdant_strip_109
+  - first:
+      213: -7269140477880995601
+    second: Arcane_Charge_Verdant_strip_110
+  - first:
+      213: -5578963728046521892
+    second: Arcane_Charge_Verdant_strip_111
+  - first:
+      213: 2256128491015261312
+    second: Arcane_Charge_Verdant_strip_112
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_0
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 96
+        width: 28
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78ca77e15e1eb78f0800000000000000
+      internalID: -541590955993092985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_1
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 96
+        width: 38
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ac120e1bbbd09070800000000000000
+      internalID: 8111224525603085474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_2
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 115
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2978485b1f8b962f0800000000000000
+      internalID: -979048095704381550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_3
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 95
+        width: 28
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d67f45bb3dce35b0800000000000000
+      internalID: -5386642447959886127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_4
+      rect:
+        serializedVersion: 2
+        x: 320
+        y: 97
+        width: 39
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da37af4260f0ae170800000000000000
+      internalID: 8208389789900764077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_5
+      rect:
+        serializedVersion: 2
+        x: 337
+        y: 114
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b998e37bcc1c0700800000000000000
+      internalID: 507812518134585784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_6
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 87
+        width: 32
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34eac286c2e5ba120800000000000000
+      internalID: 2426136369088474691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_7
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 96
+        width: 39
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d583c5cf5bc87fc60800000000000000
+      internalID: 7851899188594620509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_8
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 114
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbd6790f10396c9a0800000000000000
+      internalID: -6213116999370314309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_9
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 96
+        width: 45
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49473a5d5ca326750800000000000000
+      internalID: 6296659850384602260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_10
+      rect:
+        serializedVersion: 2
+        x: 589
+        y: 114
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95a1eb4386f97eeb0800000000000000
+      internalID: -4690605216972793255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_11
+      rect:
+        serializedVersion: 2
+        x: 695
+        y: 97
+        width: 41
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 339e6c329d10af820800000000000000
+      internalID: 2952674537814550835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_12
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 12
+        width: 110
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f98087a453707dd70800000000000000
+      internalID: 9067724300197824671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_13
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 13
+        width: 105
+        height: 107
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd37bee910ebe6b30800000000000000
+      internalID: 4282569209846395867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_14
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 16
+        width: 101
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a810e57cd727077a0800000000000000
+      internalID: -6381474787442687606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_15
+      rect:
+        serializedVersion: 2
+        x: 1168
+        y: 25
+        width: 98
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0af1b999e7f69acc0800000000000000
+      internalID: -3699303029374509152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_16
+      rect:
+        serializedVersion: 2
+        x: 1296
+        y: 19
+        width: 87
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1a4b9ea5661c2b50800000000000000
+      internalID: 6569650582403631642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_17
+      rect:
+        serializedVersion: 2
+        x: 149
+        y: 104
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28b984fbbce8fe830800000000000000
+      internalID: 4102654791296523138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_18
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 102
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6da502f75ddbc940800000000000000
+      internalID: 5317587154833354095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_19
+      rect:
+        serializedVersion: 2
+        x: 404
+        y: 100
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f033737b2a7b5a60800000000000000
+      internalID: 7663853517940142327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_20
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 12
+        width: 101
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ff28606fe57993b0800000000000000
+      internalID: -5505239398508646408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_21
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 97
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12b162013ea6af270800000000000000
+      internalID: 8285051987962501921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_22
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 91
+        width: 28
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee85229ceefa03bd0800000000000000
+      internalID: -2652426740409673490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_23
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 13
+        width: 104
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49e494791c97e50a0800000000000000
+      internalID: -6890936507456467308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_24
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 87
+        width: 26
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cde1340d86de62810800000000000000
+      internalID: 1740339340451716828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_25
+      rect:
+        serializedVersion: 2
+        x: 1425
+        y: 21
+        width: 87
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e348d82569dfea340800000000000000
+      internalID: 4877114268560753726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_26
+      rect:
+        serializedVersion: 2
+        x: 1566
+        y: 22
+        width: 69
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66341d07e02bbb420800000000000000
+      internalID: 2646904981102347110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_27
+      rect:
+        serializedVersion: 2
+        x: 1585
+        y: 102
+        width: 15
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7708c118a6c8b0140800000000000000
+      internalID: 4686994226269683831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_28
+      rect:
+        serializedVersion: 2
+        x: 1696
+        y: 31
+        width: 72
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6df6d8edf6b740560800000000000000
+      internalID: 7279078618142961622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_29
+      rect:
+        serializedVersion: 2
+        x: 1710
+        y: 100
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5c4b348a8a8989a0800000000000000
+      internalID: -6230296281961771938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_30
+      rect:
+        serializedVersion: 2
+        x: 1830
+        y: 85
+        width: 31
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 057517ebb7f45b3b0800000000000000
+      internalID: -5497400377241151664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_31
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 51
+        width: 10
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46457fff8a78602f0800000000000000
+      internalID: -1006968306752072604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_32
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 81
+        width: 26
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f18a31b90642fe40800000000000000
+      internalID: 5688686286764409336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_33
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 62
+        width: 38
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8529cd15c261ba670800000000000000
+      internalID: 8550952697100800600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_34
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 55
+        width: 10
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b4df503bf28b2750800000000000000
+      internalID: 6281258120658277553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_35
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 50
+        width: 12
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78ea0602d35285320800000000000000
+      internalID: 2546826533744455303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_36
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 82
+        width: 27
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a49a75af71ff5dc0800000000000000
+      internalID: -3647931642607397719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_37
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 76
+        width: 30
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18e56e4e9b75ff980800000000000000
+      internalID: -8502981115531338111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_38
+      rect:
+        serializedVersion: 2
+        x: 361
+        y: 56
+        width: 14
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b37e2a0416c81dd0800000000000000
+      internalID: -2515042602513960015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_39
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 46
+        width: 13
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 538fbbbd73d90b550800000000000000
+      internalID: 6174607952360241205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_40
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 82
+        width: 28
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27f811ec7541722f0800000000000000
+      internalID: -997806425087307918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_41
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 75
+        width: 30
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6fdcc109be1df200800000000000000
+      internalID: 215362137131638637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_42
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 57
+        width: 15
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99eac065fa6466e30800000000000000
+      internalID: 4496358996852911769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_43
+      rect:
+        serializedVersion: 2
+        x: 1364
+        y: 74
+        width: 27
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 858486dd7a7a76f00800000000000000
+      internalID: 1110040172586092632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_44
+      rect:
+        serializedVersion: 2
+        x: 1489
+        y: 78
+        width: 27
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e23729d6ddb3b3f10800000000000000
+      internalID: 2250458261013820206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_45
+      rect:
+        serializedVersion: 2
+        x: 1554
+        y: 64
+        width: 19
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e787381d37ac6c2f0800000000000000
+      internalID: -952851672357177218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_46
+      rect:
+        serializedVersion: 2
+        x: 1613
+        y: 80
+        width: 28
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7fd90d04158cf350800000000000000
+      internalID: 6051858320443694971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_47
+      rect:
+        serializedVersion: 2
+        x: 1689
+        y: 61
+        width: 13
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4faa0be6b5029b7d0800000000000000
+      internalID: -2902252907792389388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_48
+      rect:
+        serializedVersion: 2
+        x: 1813
+        y: 60
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6919026f26b7b11c0800000000000000
+      internalID: -4531892935051931242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_49
+      rect:
+        serializedVersion: 2
+        x: 1826
+        y: 24
+        width: 68
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be2accbe7dcee44e0800000000000000
+      internalID: -1995397172760370453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_50
+      rect:
+        serializedVersion: 2
+        x: 1863
+        y: 81
+        width: 25
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75cf5222e9d29b830800000000000000
+      internalID: 4087348294016433239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_51
+      rect:
+        serializedVersion: 2
+        x: 1951
+        y: 28
+        width: 69
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08a4d7474aaf14ee0800000000000000
+      internalID: -1278465234960561536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_52
+      rect:
+        serializedVersion: 2
+        x: 2080
+        y: 30
+        width: 67
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0919c67fbb1695e10800000000000000
+      internalID: 2186886554002952592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_53
+      rect:
+        serializedVersion: 2
+        x: 2206
+        y: 30
+        width: 67
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a1d566d284781bb0800000000000000
+      internalID: -4965090483884404314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_54
+      rect:
+        serializedVersion: 2
+        x: 2338
+        y: 36
+        width: 59
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7d5ba116671293b0800000000000000
+      internalID: -5507313667170148998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_55
+      rect:
+        serializedVersion: 2
+        x: 2471
+        y: 38
+        width: 50
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbfeb39bc7337c660800000000000000
+      internalID: 7405944723010744251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_56
+      rect:
+        serializedVersion: 2
+        x: 2606
+        y: 44
+        width: 36
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63e1a9d16315ab4d0800000000000000
+      internalID: -3118090499133923786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_57
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 37
+        width: 15
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a986bdd94e7c6800800000000000000
+      internalID: 606998905505614241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_58
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 35
+        width: 16
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef0071c4b3c450f90800000000000000
+      internalID: -6988095429232099074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_59
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 55
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df0c6644b22457db0800000000000000
+      internalID: -4794853474667413251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_60
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 38
+        width: 17
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f3520682e13386a0800000000000000
+      internalID: -6448255392483748874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_61
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 59
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1ffb49b99cf4a140800000000000000
+      internalID: 4730183245814824732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_62
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 35
+        width: 18
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 522793f9f26fc9f00800000000000000
+      internalID: 1125044691331019301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_63
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 56
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f58985eecb7822ad0800000000000000
+      internalID: -2728469178710714273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_64
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 38
+        width: 17
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9211a0485a6fdbdb0800000000000000
+      internalID: -4774388839197568727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_65
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 56
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc7240431540dc940800000000000000
+      internalID: 5317911481805973452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_66
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 33
+        width: 21
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f7c0e3d706149f90800000000000000
+      internalID: -6947904102250526734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_67
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 58
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f91af09c00353a550800000000000000
+      internalID: 6170867177266061727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_68
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 46
+        width: 11
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c7df16dc1c643000800000000000000
+      internalID: 14755569896249281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_69
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 60
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f02673afd9f4c11b0800000000000000
+      internalID: -5684581089722015217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_70
+      rect:
+        serializedVersion: 2
+        x: 753
+        y: 61
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 962eec1b2b92b1830800000000000000
+      internalID: 4042870937959195241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_71
+      rect:
+        serializedVersion: 2
+        x: 1381
+        y: 52
+        width: 8
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6441b11d713fcb600800000000000000
+      internalID: 485530143467181126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_72
+      rect:
+        serializedVersion: 2
+        x: 1507
+        y: 57
+        width: 9
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5e0c29c9c0fc5b40800000000000000
+      internalID: 5430480000156175963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_73
+      rect:
+        serializedVersion: 2
+        x: 1633
+        y: 58
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84ca18de332b34fd0800000000000000
+      internalID: -2358845843714233272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_74
+      rect:
+        serializedVersion: 2
+        x: 1683
+        y: 63
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd379cefc024f9240800000000000000
+      internalID: 4800628351381894107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_75
+      rect:
+        serializedVersion: 2
+        x: 1943
+        y: 58
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e80d2b1038fada6a0800000000000000
+      internalID: -6436295315238498162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_76
+      rect:
+        serializedVersion: 2
+        x: 2074
+        y: 58
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2a47e5112f70d780800000000000000
+      internalID: -8660282303355336148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_77
+      rect:
+        serializedVersion: 2
+        x: 2740
+        y: 52
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c97e923bafd2cb0e0800000000000000
+      internalID: -2252875158821148772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_78
+      rect:
+        serializedVersion: 2
+        x: 2873
+        y: 57
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d91fd79877d21b40800000000000000
+      internalID: 5409623015369415123
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_79
+      rect:
+        serializedVersion: 2
+        x: 135
+        y: 38
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c2820ad40677caa0800000000000000
+      internalID: -6140809803686837561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_80
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 13
+        width: 34
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eec2642dfb41efa90800000000000000
+      internalID: -7278357133685019410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_81
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 29
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 139f4edca04e2b450800000000000000
+      internalID: 6103191180095584561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_82
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 37
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff391897f2ed6e960800000000000000
+      internalID: 7631030914109248511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_83
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 12
+        width: 35
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fefa495700667750800000000000000
+      internalID: 6302330313230712562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_84
+      rect:
+        serializedVersion: 2
+        x: 356
+        y: 30
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d1272b9c117d4430800000000000000
+      internalID: 3768792830855029203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_85
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 35
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5188386666d135d10800000000000000
+      internalID: 2113064975810660373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_86
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 12
+        width: 36
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6044022228dcf5760800000000000000
+      internalID: 7448898267496072198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_87
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 32
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86f6b93b1429197a0800000000000000
+      internalID: -6372151186868703384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_88
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 32
+        width: 6
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c093218849f843090800000000000000
+      internalID: -8055655965358147316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_89
+      rect:
+        serializedVersion: 2
+        x: 1228
+        y: 20
+        width: 27
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2aa4ce29b9b45fe0800000000000000
+      internalID: -1201130995596350930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_90
+      rect:
+        serializedVersion: 2
+        x: 1358
+        y: 23
+        width: 25
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91718e763238f6110800000000000000
+      internalID: 1256367009150015257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_91
+      rect:
+        serializedVersion: 2
+        x: 1561
+        y: 32
+        width: 18
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58fc725f864f3c880800000000000000
+      internalID: -8591754932465971323
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_92
+      rect:
+        serializedVersion: 2
+        x: 1618
+        y: 30
+        width: 21
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb69494ad1a436460800000000000000
+      internalID: 7233706917662856892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_93
+      rect:
+        serializedVersion: 2
+        x: 1691
+        y: 32
+        width: 20
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7c27c49605bb6060800000000000000
+      internalID: 6947845890019634298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_94
+      rect:
+        serializedVersion: 2
+        x: 1822
+        y: 32
+        width: 20
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57c170f80d396e120800000000000000
+      internalID: 2442802371857161333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_95
+      rect:
+        serializedVersion: 2
+        x: 1953
+        y: 33
+        width: 20
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9384eaa7b71ec3e20800000000000000
+      internalID: 3331785744802793529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_96
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 24
+        width: 29
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f1ca80f9c72fa710800000000000000
+      internalID: 1706626532074242545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_97
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 23
+        width: 29
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4c65ac573d093cc0800000000000000
+      internalID: -3730936284871037874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_98
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 24
+        width: 29
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 345613204df20be10800000000000000
+      internalID: 2211320004655277379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_99
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 11
+        width: 36
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55b986db50f1ada20800000000000000
+      internalID: 3087814604028943189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_100
+      rect:
+        serializedVersion: 2
+        x: 1177
+        y: 24
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac6db283e0ee67960800000000000000
+      internalID: 7599523166073640650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_101
+      rect:
+        serializedVersion: 2
+        x: 1187
+        y: 18
+        width: 35
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 044552920121c7210800000000000000
+      internalID: 1331959450413913152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_102
+      rect:
+        serializedVersion: 2
+        x: 1705
+        y: 23
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89a4805e2260af6e0800000000000000
+      internalID: -1803121953867281768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_103
+      rect:
+        serializedVersion: 2
+        x: 1713
+        y: 24
+        width: 33
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 109989fc2f420c6e0800000000000000
+      internalID: -1819413624174110463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_104
+      rect:
+        serializedVersion: 2
+        x: 1968
+        y: 25
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6e7c895184dec5a0800000000000000
+      internalID: -6499023560230797715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_105
+      rect:
+        serializedVersion: 2
+        x: 2099
+        y: 27
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 060d96a96bdff61f0800000000000000
+      internalID: -1049341227437535136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_106
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 10
+        width: 34
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd1852920b9ef6f00800000000000000
+      internalID: 1112364575797641692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_107
+      rect:
+        serializedVersion: 2
+        x: 200
+        y: 4
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fa161b93e7b25200800000000000000
+      internalID: 167398324353506032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_108
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 10
+        width: 33
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db6372bd1bf1910a0800000000000000
+      internalID: -6910457304476862787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_109
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 5
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67f05ebc9495ad8e0800000000000000
+      internalID: -1667922538499076234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_110
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 6
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe07d79bf33de1b90800000000000000
+      internalID: -7269140477880995601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_111
+      rect:
+        serializedVersion: 2
+        x: 588
+        y: 6
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd18ff64c0a8392b0800000000000000
+      internalID: -5578963728046521892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Verdant_strip_112
+      rect:
+        serializedVersion: 2
+        x: 709
+        y: 8
+        width: 20
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08c4a9ab8e06f4f10800000000000000
+      internalID: 2256128491015261312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Arcane_Charge_Verdant_strip_0: -541590955993092985
+      Arcane_Charge_Verdant_strip_1: 8111224525603085474
+      Arcane_Charge_Verdant_strip_10: -4690605216972793255
+      Arcane_Charge_Verdant_strip_100: 7599523166073640650
+      Arcane_Charge_Verdant_strip_101: 1331959450413913152
+      Arcane_Charge_Verdant_strip_102: -1803121953867281768
+      Arcane_Charge_Verdant_strip_103: -1819413624174110463
+      Arcane_Charge_Verdant_strip_104: -6499023560230797715
+      Arcane_Charge_Verdant_strip_105: -1049341227437535136
+      Arcane_Charge_Verdant_strip_106: 1112364575797641692
+      Arcane_Charge_Verdant_strip_107: 167398324353506032
+      Arcane_Charge_Verdant_strip_108: -6910457304476862787
+      Arcane_Charge_Verdant_strip_109: -1667922538499076234
+      Arcane_Charge_Verdant_strip_11: 2952674537814550835
+      Arcane_Charge_Verdant_strip_110: -7269140477880995601
+      Arcane_Charge_Verdant_strip_111: -5578963728046521892
+      Arcane_Charge_Verdant_strip_112: 2256128491015261312
+      Arcane_Charge_Verdant_strip_12: 9067724300197824671
+      Arcane_Charge_Verdant_strip_13: 4282569209846395867
+      Arcane_Charge_Verdant_strip_14: -6381474787442687606
+      Arcane_Charge_Verdant_strip_15: -3699303029374509152
+      Arcane_Charge_Verdant_strip_16: 6569650582403631642
+      Arcane_Charge_Verdant_strip_17: 4102654791296523138
+      Arcane_Charge_Verdant_strip_18: 5317587154833354095
+      Arcane_Charge_Verdant_strip_19: 7663853517940142327
+      Arcane_Charge_Verdant_strip_2: -979048095704381550
+      Arcane_Charge_Verdant_strip_20: -5505239398508646408
+      Arcane_Charge_Verdant_strip_21: 8285051987962501921
+      Arcane_Charge_Verdant_strip_22: -2652426740409673490
+      Arcane_Charge_Verdant_strip_23: -6890936507456467308
+      Arcane_Charge_Verdant_strip_24: 1740339340451716828
+      Arcane_Charge_Verdant_strip_25: 4877114268560753726
+      Arcane_Charge_Verdant_strip_26: 2646904981102347110
+      Arcane_Charge_Verdant_strip_27: 4686994226269683831
+      Arcane_Charge_Verdant_strip_28: 7279078618142961622
+      Arcane_Charge_Verdant_strip_29: -6230296281961771938
+      Arcane_Charge_Verdant_strip_3: -5386642447959886127
+      Arcane_Charge_Verdant_strip_30: -5497400377241151664
+      Arcane_Charge_Verdant_strip_31: -1006968306752072604
+      Arcane_Charge_Verdant_strip_32: 5688686286764409336
+      Arcane_Charge_Verdant_strip_33: 8550952697100800600
+      Arcane_Charge_Verdant_strip_34: 6281258120658277553
+      Arcane_Charge_Verdant_strip_35: 2546826533744455303
+      Arcane_Charge_Verdant_strip_36: -3647931642607397719
+      Arcane_Charge_Verdant_strip_37: -8502981115531338111
+      Arcane_Charge_Verdant_strip_38: -2515042602513960015
+      Arcane_Charge_Verdant_strip_39: 6174607952360241205
+      Arcane_Charge_Verdant_strip_4: 8208389789900764077
+      Arcane_Charge_Verdant_strip_40: -997806425087307918
+      Arcane_Charge_Verdant_strip_41: 215362137131638637
+      Arcane_Charge_Verdant_strip_42: 4496358996852911769
+      Arcane_Charge_Verdant_strip_43: 1110040172586092632
+      Arcane_Charge_Verdant_strip_44: 2250458261013820206
+      Arcane_Charge_Verdant_strip_45: -952851672357177218
+      Arcane_Charge_Verdant_strip_46: 6051858320443694971
+      Arcane_Charge_Verdant_strip_47: -2902252907792389388
+      Arcane_Charge_Verdant_strip_48: -4531892935051931242
+      Arcane_Charge_Verdant_strip_49: -1995397172760370453
+      Arcane_Charge_Verdant_strip_5: 507812518134585784
+      Arcane_Charge_Verdant_strip_50: 4087348294016433239
+      Arcane_Charge_Verdant_strip_51: -1278465234960561536
+      Arcane_Charge_Verdant_strip_52: 2186886554002952592
+      Arcane_Charge_Verdant_strip_53: -4965090483884404314
+      Arcane_Charge_Verdant_strip_54: -5507313667170148998
+      Arcane_Charge_Verdant_strip_55: 7405944723010744251
+      Arcane_Charge_Verdant_strip_56: -3118090499133923786
+      Arcane_Charge_Verdant_strip_57: 606998905505614241
+      Arcane_Charge_Verdant_strip_58: -6988095429232099074
+      Arcane_Charge_Verdant_strip_59: -4794853474667413251
+      Arcane_Charge_Verdant_strip_6: 2426136369088474691
+      Arcane_Charge_Verdant_strip_60: -6448255392483748874
+      Arcane_Charge_Verdant_strip_61: 4730183245814824732
+      Arcane_Charge_Verdant_strip_62: 1125044691331019301
+      Arcane_Charge_Verdant_strip_63: -2728469178710714273
+      Arcane_Charge_Verdant_strip_64: -4774388839197568727
+      Arcane_Charge_Verdant_strip_65: 5317911481805973452
+      Arcane_Charge_Verdant_strip_66: -6947904102250526734
+      Arcane_Charge_Verdant_strip_67: 6170867177266061727
+      Arcane_Charge_Verdant_strip_68: 14755569896249281
+      Arcane_Charge_Verdant_strip_69: -5684581089722015217
+      Arcane_Charge_Verdant_strip_7: 7851899188594620509
+      Arcane_Charge_Verdant_strip_70: 4042870937959195241
+      Arcane_Charge_Verdant_strip_71: 485530143467181126
+      Arcane_Charge_Verdant_strip_72: 5430480000156175963
+      Arcane_Charge_Verdant_strip_73: -2358845843714233272
+      Arcane_Charge_Verdant_strip_74: 4800628351381894107
+      Arcane_Charge_Verdant_strip_75: -6436295315238498162
+      Arcane_Charge_Verdant_strip_76: -8660282303355336148
+      Arcane_Charge_Verdant_strip_77: -2252875158821148772
+      Arcane_Charge_Verdant_strip_78: 5409623015369415123
+      Arcane_Charge_Verdant_strip_79: -6140809803686837561
+      Arcane_Charge_Verdant_strip_8: -6213116999370314309
+      Arcane_Charge_Verdant_strip_80: -7278357133685019410
+      Arcane_Charge_Verdant_strip_81: 6103191180095584561
+      Arcane_Charge_Verdant_strip_82: 7631030914109248511
+      Arcane_Charge_Verdant_strip_83: 6302330313230712562
+      Arcane_Charge_Verdant_strip_84: 3768792830855029203
+      Arcane_Charge_Verdant_strip_85: 2113064975810660373
+      Arcane_Charge_Verdant_strip_86: 7448898267496072198
+      Arcane_Charge_Verdant_strip_87: -6372151186868703384
+      Arcane_Charge_Verdant_strip_88: -8055655965358147316
+      Arcane_Charge_Verdant_strip_89: -1201130995596350930
+      Arcane_Charge_Verdant_strip_9: 6296659850384602260
+      Arcane_Charge_Verdant_strip_90: 1256367009150015257
+      Arcane_Charge_Verdant_strip_91: -8591754932465971323
+      Arcane_Charge_Verdant_strip_92: 7233706917662856892
+      Arcane_Charge_Verdant_strip_93: 6947845890019634298
+      Arcane_Charge_Verdant_strip_94: 2442802371857161333
+      Arcane_Charge_Verdant_strip_95: 3331785744802793529
+      Arcane_Charge_Verdant_strip_96: 1706626532074242545
+      Arcane_Charge_Verdant_strip_97: -3730936284871037874
+      Arcane_Charge_Verdant_strip_98: 2211320004655277379
+      Arcane_Charge_Verdant_strip_99: 3087814604028943189
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

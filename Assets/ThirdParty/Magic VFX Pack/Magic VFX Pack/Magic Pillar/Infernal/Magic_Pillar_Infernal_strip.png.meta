@@ -1,0 +1,845 @@
+fileFormatVersion: 2
+guid: 31ac38232b58bf64785a1dc942ea39d7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4947371646813954740
+    second: Magic_Pillar_Infernal_strip_0
+  - first:
+      213: -4961404152127659303
+    second: Magic_Pillar_Infernal_strip_1
+  - first:
+      213: -4625398179685624294
+    second: Magic_Pillar_Infernal_strip_2
+  - first:
+      213: -2483445139981699153
+    second: Magic_Pillar_Infernal_strip_3
+  - first:
+      213: -3117990494051051019
+    second: Magic_Pillar_Infernal_strip_4
+  - first:
+      213: 8917525416463427875
+    second: Magic_Pillar_Infernal_strip_5
+  - first:
+      213: 8805888397974066311
+    second: Magic_Pillar_Infernal_strip_6
+  - first:
+      213: -7551643118025604326
+    second: Magic_Pillar_Infernal_strip_7
+  - first:
+      213: 3552188687335243737
+    second: Magic_Pillar_Infernal_strip_8
+  - first:
+      213: 7499510965340193073
+    second: Magic_Pillar_Infernal_strip_9
+  - first:
+      213: 5271187154336094673
+    second: Magic_Pillar_Infernal_strip_10
+  - first:
+      213: -3819448923670138595
+    second: Magic_Pillar_Infernal_strip_11
+  - first:
+      213: -3845405746179959073
+    second: Magic_Pillar_Infernal_strip_12
+  - first:
+      213: 1205867956030281889
+    second: Magic_Pillar_Infernal_strip_13
+  - first:
+      213: -6422507225843800612
+    second: Magic_Pillar_Infernal_strip_14
+  - first:
+      213: 3615422605479135334
+    second: Magic_Pillar_Infernal_strip_15
+  - first:
+      213: -4609476537543169247
+    second: Magic_Pillar_Infernal_strip_16
+  - first:
+      213: 7221930641456253455
+    second: Magic_Pillar_Infernal_strip_17
+  - first:
+      213: -259357982756470705
+    second: Magic_Pillar_Infernal_strip_18
+  - first:
+      213: 5021386515835397054
+    second: Magic_Pillar_Infernal_strip_19
+  - first:
+      213: 1418652149005084456
+    second: Magic_Pillar_Infernal_strip_20
+  - first:
+      213: -3558937950234968364
+    second: Magic_Pillar_Infernal_strip_21
+  - first:
+      213: -2318762966402471267
+    second: Magic_Pillar_Infernal_strip_22
+  - first:
+      213: 1479720299011901324
+    second: Magic_Pillar_Infernal_strip_23
+  - first:
+      213: 421263476118581564
+    second: Magic_Pillar_Infernal_strip_24
+  - first:
+      213: -902812465234768168
+    second: Magic_Pillar_Infernal_strip_25
+  - first:
+      213: 8592990176506973420
+    second: Magic_Pillar_Infernal_strip_26
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Magic_Pillar_Infernal_strip_0
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 20
+        width: 39
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b26f2cec4898a440800000000000000
+      internalID: 4947371646813954740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Pillar_Infernal_strip_1
+      rect:
+        serializedVersion: 2
+        x: 1068
+        y: 20
+        width: 39
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d26845d53d852bb0800000000000000
+      internalID: -4961404152127659303
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Pillar_Infernal_strip_2
+      rect:
+        serializedVersion: 2
+        x: 1077
+        y: 49
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a16991bacd84fcfb0800000000000000
+      internalID: -4625398179685624294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Pillar_Infernal_strip_3
+      rect:
+        serializedVersion: 2
+        x: 1196
+        y: 20
+        width: 39
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa778349dc7098dd0800000000000000
+      internalID: -2483445139981699153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Pillar_Infernal_strip_4
+      rect:
+        serializedVersion: 2
+        x: 1324
+        y: 20
+        width: 40
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f9da0d5a2caab4d0800000000000000
+      internalID: -3117990494051051019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Pillar_Infernal_strip_5
+      rect:
+        serializedVersion: 2
+        x: 1451
+        y: 20
+        width: 41
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 329e1d38e1a61cb70800000000000000
+      internalID: 8917525416463427875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Pillar_Infernal_strip_6
+      rect:
+        serializedVersion: 2
+        x: 1579
+        y: 20
+        width: 42
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7845af4a7dcc43a70800000000000000
+      internalID: 8805888397974066311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Pillar_Infernal_strip_7
+      rect:
+        serializedVersion: 2
+        x: 1707
+        y: 20
+        width: 41
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a138f8f289c233790800000000000000
+      internalID: -7551643118025604326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Pillar_Infernal_strip_8
+      rect:
+        serializedVersion: 2
+        x: 1836
+        y: 20
+        width: 41
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9df37c37ac8eb4130800000000000000
+      internalID: 3552188687335243737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Pillar_Infernal_strip_9
+      rect:
+        serializedVersion: 2
+        x: 1964
+        y: 20
+        width: 40
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 131cf362d7d931860800000000000000
+      internalID: 7499510965340193073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Pillar_Infernal_strip_10
+      rect:
+        serializedVersion: 2
+        x: 2092
+        y: 20
+        width: 40
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d91ec6f9c4072940800000000000000
+      internalID: 5271187154336094673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Pillar_Infernal_strip_11
+      rect:
+        serializedVersion: 2
+        x: 2220
+        y: 20
+        width: 40
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d11b4e2b0779efac0800000000000000
+      internalID: -3819448923670138595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Pillar_Infernal_strip_12
+      rect:
+        serializedVersion: 2
+        x: 2348
+        y: 20
+        width: 40
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd692b109df52aac0800000000000000
+      internalID: -3845405746179959073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Pillar_Infernal_strip_13
+      rect:
+        serializedVersion: 2
+        x: 2476
+        y: 20
+        width: 40
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a8163d548a1cb010800000000000000
+      internalID: 1205867956030281889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Pillar_Infernal_strip_14
+      rect:
+        serializedVersion: 2
+        x: 2603
+        y: 20
+        width: 42
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd5633cb4bbaed6a0800000000000000
+      internalID: -6422507225843800612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Pillar_Infernal_strip_15
+      rect:
+        serializedVersion: 2
+        x: 2730
+        y: 20
+        width: 43
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 668408054bf8c2230800000000000000
+      internalID: 3615422605479135334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Pillar_Infernal_strip_16
+      rect:
+        serializedVersion: 2
+        x: 2859
+        y: 20
+        width: 42
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12bed3bd289d700c0800000000000000
+      internalID: -4609476537543169247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Pillar_Infernal_strip_17
+      rect:
+        serializedVersion: 2
+        x: 2987
+        y: 20
+        width: 42
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f0a428ca7a3793460800000000000000
+      internalID: 7221930641456253455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Pillar_Infernal_strip_18
+      rect:
+        serializedVersion: 2
+        x: 3116
+        y: 20
+        width: 40
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f408320f943966cf0800000000000000
+      internalID: -259357982756470705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Pillar_Infernal_strip_19
+      rect:
+        serializedVersion: 2
+        x: 3244
+        y: 20
+        width: 40
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb32e448e6c8fa540800000000000000
+      internalID: 5021386515835397054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Pillar_Infernal_strip_20
+      rect:
+        serializedVersion: 2
+        x: 3372
+        y: 20
+        width: 40
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 827ea49fc9010b310800000000000000
+      internalID: 1418652149005084456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Pillar_Infernal_strip_21
+      rect:
+        serializedVersion: 2
+        x: 3500
+        y: 20
+        width: 39
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4de76925acc1c9ec0800000000000000
+      internalID: -3558937950234968364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Pillar_Infernal_strip_22
+      rect:
+        serializedVersion: 2
+        x: 3629
+        y: 20
+        width: 38
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9aef3d0e5912dfd0800000000000000
+      internalID: -2318762966402471267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Pillar_Infernal_strip_23
+      rect:
+        serializedVersion: 2
+        x: 3757
+        y: 22
+        width: 38
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c870a85a5c5098410800000000000000
+      internalID: 1479720299011901324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Pillar_Infernal_strip_24
+      rect:
+        serializedVersion: 2
+        x: 445
+        y: 23
+        width: 138
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c31f4ea46e0a8d500800000000000000
+      internalID: 421263476118581564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Pillar_Infernal_strip_25
+      rect:
+        serializedVersion: 2
+        x: 686
+        y: 22
+        width: 35
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8de03ee98d09873f0800000000000000
+      internalID: -902812465234768168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Pillar_Infernal_strip_26
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 20
+        width: 37
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cec8e15b90f604770800000000000000
+      internalID: 8592990176506973420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Magic_Pillar_Infernal_strip_0: 4947371646813954740
+      Magic_Pillar_Infernal_strip_1: -4961404152127659303
+      Magic_Pillar_Infernal_strip_10: 5271187154336094673
+      Magic_Pillar_Infernal_strip_11: -3819448923670138595
+      Magic_Pillar_Infernal_strip_12: -3845405746179959073
+      Magic_Pillar_Infernal_strip_13: 1205867956030281889
+      Magic_Pillar_Infernal_strip_14: -6422507225843800612
+      Magic_Pillar_Infernal_strip_15: 3615422605479135334
+      Magic_Pillar_Infernal_strip_16: -4609476537543169247
+      Magic_Pillar_Infernal_strip_17: 7221930641456253455
+      Magic_Pillar_Infernal_strip_18: -259357982756470705
+      Magic_Pillar_Infernal_strip_19: 5021386515835397054
+      Magic_Pillar_Infernal_strip_2: -4625398179685624294
+      Magic_Pillar_Infernal_strip_20: 1418652149005084456
+      Magic_Pillar_Infernal_strip_21: -3558937950234968364
+      Magic_Pillar_Infernal_strip_22: -2318762966402471267
+      Magic_Pillar_Infernal_strip_23: 1479720299011901324
+      Magic_Pillar_Infernal_strip_24: 421263476118581564
+      Magic_Pillar_Infernal_strip_25: -902812465234768168
+      Magic_Pillar_Infernal_strip_26: 8592990176506973420
+      Magic_Pillar_Infernal_strip_3: -2483445139981699153
+      Magic_Pillar_Infernal_strip_4: -3117990494051051019
+      Magic_Pillar_Infernal_strip_5: 8917525416463427875
+      Magic_Pillar_Infernal_strip_6: 8805888397974066311
+      Magic_Pillar_Infernal_strip_7: -7551643118025604326
+      Magic_Pillar_Infernal_strip_8: 3552188687335243737
+      Magic_Pillar_Infernal_strip_9: 7499510965340193073
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

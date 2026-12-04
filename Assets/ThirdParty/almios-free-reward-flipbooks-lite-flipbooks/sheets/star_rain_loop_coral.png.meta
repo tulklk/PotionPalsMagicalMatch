@@ -1,0 +1,1833 @@
+fileFormatVersion: 2
+guid: 25a24a9fc21b8fd49becc5419257bafd
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2429568483740545700
+    second: star_rain_loop_coral_0
+  - first:
+      213: -5524178876381681663
+    second: star_rain_loop_coral_1
+  - first:
+      213: 8833070097550357844
+    second: star_rain_loop_coral_2
+  - first:
+      213: 519837871830943511
+    second: star_rain_loop_coral_3
+  - first:
+      213: 8666424520976349124
+    second: star_rain_loop_coral_4
+  - first:
+      213: 5989270764090751838
+    second: star_rain_loop_coral_5
+  - first:
+      213: 1384423870019959760
+    second: star_rain_loop_coral_6
+  - first:
+      213: -944095629321196826
+    second: star_rain_loop_coral_7
+  - first:
+      213: 5307591909706622162
+    second: star_rain_loop_coral_8
+  - first:
+      213: -8255109745533868586
+    second: star_rain_loop_coral_9
+  - first:
+      213: -5965259759504631440
+    second: star_rain_loop_coral_10
+  - first:
+      213: 8920917594536869184
+    second: star_rain_loop_coral_11
+  - first:
+      213: -6832825025953701286
+    second: star_rain_loop_coral_12
+  - first:
+      213: 5808732442103793839
+    second: star_rain_loop_coral_13
+  - first:
+      213: 5498366931401706962
+    second: star_rain_loop_coral_14
+  - first:
+      213: -1614369522607311480
+    second: star_rain_loop_coral_15
+  - first:
+      213: -8623957667548025418
+    second: star_rain_loop_coral_16
+  - first:
+      213: 2871872185941077662
+    second: star_rain_loop_coral_17
+  - first:
+      213: 6189286183279489834
+    second: star_rain_loop_coral_18
+  - first:
+      213: 2262334081909963016
+    second: star_rain_loop_coral_19
+  - first:
+      213: 8630427701308890439
+    second: star_rain_loop_coral_20
+  - first:
+      213: -6065759478925685497
+    second: star_rain_loop_coral_21
+  - first:
+      213: 2453001887327805465
+    second: star_rain_loop_coral_22
+  - first:
+      213: -5095913169386469671
+    second: star_rain_loop_coral_23
+  - first:
+      213: -4833348871658894359
+    second: star_rain_loop_coral_24
+  - first:
+      213: -567674726241105120
+    second: star_rain_loop_coral_25
+  - first:
+      213: -3486275707859401594
+    second: star_rain_loop_coral_26
+  - first:
+      213: -3281284529113086577
+    second: star_rain_loop_coral_27
+  - first:
+      213: -9081626905395310177
+    second: star_rain_loop_coral_28
+  - first:
+      213: -288920714550454189
+    second: star_rain_loop_coral_29
+  - first:
+      213: -2011322708474480102
+    second: star_rain_loop_coral_30
+  - first:
+      213: 6601665414694884565
+    second: star_rain_loop_coral_31
+  - first:
+      213: 6560652224611263031
+    second: star_rain_loop_coral_32
+  - first:
+      213: -571423253124185741
+    second: star_rain_loop_coral_33
+  - first:
+      213: -6399962875259474050
+    second: star_rain_loop_coral_34
+  - first:
+      213: -8055866524678964195
+    second: star_rain_loop_coral_35
+  - first:
+      213: -3758243317142341116
+    second: star_rain_loop_coral_36
+  - first:
+      213: -3058811116956967196
+    second: star_rain_loop_coral_37
+  - first:
+      213: 5133187227593250566
+    second: star_rain_loop_coral_38
+  - first:
+      213: 7396094428157374711
+    second: star_rain_loop_coral_39
+  - first:
+      213: 8744391387438299344
+    second: star_rain_loop_coral_40
+  - first:
+      213: -8021740944860093155
+    second: star_rain_loop_coral_41
+  - first:
+      213: 6666289653654990477
+    second: star_rain_loop_coral_42
+  - first:
+      213: -6124735147039312062
+    second: star_rain_loop_coral_43
+  - first:
+      213: -5261519745725198884
+    second: star_rain_loop_coral_44
+  - first:
+      213: -5714898961152355995
+    second: star_rain_loop_coral_45
+  - first:
+      213: 7691351763066491125
+    second: star_rain_loop_coral_46
+  - first:
+      213: -5997499373858885829
+    second: star_rain_loop_coral_47
+  - first:
+      213: -8453978930932077745
+    second: star_rain_loop_coral_48
+  - first:
+      213: 9084145958401967196
+    second: star_rain_loop_coral_49
+  - first:
+      213: -4073453446755899861
+    second: star_rain_loop_coral_50
+  - first:
+      213: -5197670460936164409
+    second: star_rain_loop_coral_51
+  - first:
+      213: 910626499227801668
+    second: star_rain_loop_coral_52
+  - first:
+      213: -1318794005142344291
+    second: star_rain_loop_coral_53
+  - first:
+      213: 7731945282340441808
+    second: star_rain_loop_coral_54
+  - first:
+      213: -925642528577111458
+    second: star_rain_loop_coral_55
+  - first:
+      213: 5341304425810162295
+    second: star_rain_loop_coral_56
+  - first:
+      213: 5634652960948888564
+    second: star_rain_loop_coral_57
+  - first:
+      213: -4876815957330485885
+    second: star_rain_loop_coral_58
+  - first:
+      213: 237652445734585583
+    second: star_rain_loop_coral_59
+  - first:
+      213: -1862351200351645912
+    second: star_rain_loop_coral_60
+  - first:
+      213: -9201004554928086349
+    second: star_rain_loop_coral_61
+  - first:
+      213: -4812632989816204383
+    second: star_rain_loop_coral_62
+  - first:
+      213: -6623291757950716705
+    second: star_rain_loop_coral_63
+  - first:
+      213: -30787130585174467
+    second: star_rain_loop_coral_64
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: star_rain_loop_coral_0
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 1313
+        width: 219
+        height: 195
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a2f6ded9af87b120800000000000000
+      internalID: 2429568483740545700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_coral_1
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 1317
+        width: 59
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 108ad8d849c2653b0800000000000000
+      internalID: -5524178876381681663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_coral_2
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 1309
+        width: 218
+        height: 196
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4553d90447e559a70800000000000000
+      internalID: 8833070097550357844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_coral_3
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 1312
+        width: 56
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 717474b4ac5d63700800000000000000
+      internalID: 519837871830943511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_coral_4
+      rect:
+        serializedVersion: 2
+        x: 517
+        y: 1305
+        width: 219
+        height: 209
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c7b7856f23554870800000000000000
+      internalID: 8666424520976349124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_coral_5
+      rect:
+        serializedVersion: 2
+        x: 693
+        y: 1309
+        width: 52
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5bf245070a2e1350800000000000000
+      internalID: 5989270764090751838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_coral_6
+      rect:
+        serializedVersion: 2
+        x: 773
+        y: 1302
+        width: 221
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0db7c1fbc26763310800000000000000
+      internalID: 1384423870019959760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_coral_7
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 1306
+        width: 47
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6eaaf44f606e5e2f0800000000000000
+      internalID: -944095629321196826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_coral_8
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 1301
+        width: 223
+        height: 211
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d4ecc698ba58a940800000000000000
+      internalID: 5307591909706622162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_coral_9
+      rect:
+        serializedVersion: 2
+        x: 1284
+        y: 1334
+        width: 227
+        height: 177
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d5a6938c65ff6d80800000000000000
+      internalID: -8255109745533868586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_coral_10
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 1074
+        width: 228
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0795bc1aad3273da0800000000000000
+      internalID: -5965259759504631440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_coral_11
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 1070
+        width: 230
+        height: 189
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04df6e489477dcb70800000000000000
+      internalID: 8920917594536869184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_coral_12
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 1065
+        width: 232
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5261ab37ddec21a0800000000000000
+      internalID: -6832825025953701286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_coral_13
+      rect:
+        serializedVersion: 2
+        x: 771
+        y: 1061
+        width: 233
+        height: 195
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa842ee4163cc9050800000000000000
+      internalID: 5808732442103793839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_coral_14
+      rect:
+        serializedVersion: 2
+        x: 957
+        y: 1202
+        width: 50
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dd04fea79f1e4c40800000000000000
+      internalID: 5498366931401706962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_coral_15
+      rect:
+        serializedVersion: 2
+        x: 1027
+        y: 1057
+        width: 232
+        height: 198
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88536c4f87b9899e0800000000000000
+      internalID: -1614369522607311480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_coral_16
+      rect:
+        serializedVersion: 2
+        x: 1212
+        y: 1195
+        width: 53
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bd2bcb613c815880800000000000000
+      internalID: -8623957667548025418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_coral_17
+      rect:
+        serializedVersion: 2
+        x: 1283
+        y: 1053
+        width: 229
+        height: 201
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9ea75b8980fad720800000000000000
+      internalID: 2871872185941077662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_coral_18
+      rect:
+        serializedVersion: 2
+        x: 1466
+        y: 1189
+        width: 57
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a237b9fcdf2c4e550800000000000000
+      internalID: 6189286183279489834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_coral_19
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 820
+        width: 202
+        height: 176
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 809b0837cdc656f10800000000000000
+      internalID: 2262334081909963016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_coral_20
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 927
+        width: 61
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74d1534b44075c770800000000000000
+      internalID: 8630427701308890439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_coral_21
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 816
+        width: 200
+        height: 180
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70d0da544e712dba0800000000000000
+      internalID: -6065759478925685497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_coral_22
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 921
+        width: 63
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 910698f4830da0220800000000000000
+      internalID: 2453001887327805465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_coral_23
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 811
+        width: 200
+        height: 183
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d60c74c8fda749b0800000000000000
+      internalID: -5095913169386469671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_coral_24
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 915
+        width: 65
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9eb8c353fce7cecb0800000000000000
+      internalID: -4833348871658894359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_coral_25
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 807
+        width: 227
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02b8e6a18d63f18f0800000000000000
+      internalID: -567674726241105120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_coral_26
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 803
+        width: 227
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68487fbf6b24e9fc0800000000000000
+      internalID: -3486275707859401594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_coral_27
+      rect:
+        serializedVersion: 2
+        x: 1291
+        y: 799
+        width: 228
+        height: 206
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f85ca331b198672d0800000000000000
+      internalID: -3281284529113086577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_coral_28
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 793
+        width: 89
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f915841327497f180800000000000000
+      internalID: -9081626905395310177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_coral_29
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 790
+        width: 87
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 358d7f0142c8dfbf0800000000000000
+      internalID: -288920714550454189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_coral_30
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 788
+        width: 81
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1ab3b037a85614e0800000000000000
+      internalID: -2011322708474480102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_coral_31
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 540
+        width: 228
+        height: 207
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d4ded0b7b3dd9b50800000000000000
+      internalID: 6601665414694884565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_coral_32
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 536
+        width: 229
+        height: 209
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 732a4de307e1c0b50800000000000000
+      internalID: 6560652224611263031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_coral_33
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 533
+        width: 229
+        height: 211
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 371822d2495e118f0800000000000000
+      internalID: -571423253124185741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_coral_34
+      rect:
+        serializedVersion: 2
+        x: 777
+        y: 532
+        width: 231
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7fa8746ca3ce27a0800000000000000
+      internalID: -6399962875259474050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_coral_35
+      rect:
+        serializedVersion: 2
+        x: 1031
+        y: 539
+        width: 234
+        height: 204
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1cbc8ed310d33090800000000000000
+      internalID: -8055866524678964195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_coral_36
+      rect:
+        serializedVersion: 2
+        x: 1286
+        y: 536
+        width: 238
+        height: 206
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40abe367d9908dbc0800000000000000
+      internalID: -3758243317142341116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_coral_37
+      rect:
+        serializedVersion: 2
+        x: 1457
+        y: 701
+        width: 43
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ee93c2de7bec85d0800000000000000
+      internalID: -3058811116956967196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_coral_38
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 282
+        width: 243
+        height: 204
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6079442369ebc3740800000000000000
+      internalID: 5133187227593250566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_coral_39
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 444
+        width: 52
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f0f09b32b434a660800000000000000
+      internalID: 7396094428157374711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_coral_40
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 293
+        width: 246
+        height: 200
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d8be3913a15a5970800000000000000
+      internalID: 8744391387438299344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_coral_41
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 289
+        width: 248
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1568659c1d0da090800000000000000
+      internalID: -8021740944860093155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_coral_42
+      rect:
+        serializedVersion: 2
+        x: 769
+        y: 285
+        width: 248
+        height: 205
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8ea7f7de1b638c50800000000000000
+      internalID: 6666289653654990477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_coral_43
+      rect:
+        serializedVersion: 2
+        x: 1025
+        y: 282
+        width: 247
+        height: 207
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2473f5185d1900ba0800000000000000
+      internalID: -6124735147039312062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_coral_44
+      rect:
+        serializedVersion: 2
+        x: 1281
+        y: 280
+        width: 225
+        height: 208
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdd88510ba35bf6b0800000000000000
+      internalID: -5261519745725198884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_coral_45
+      rect:
+        serializedVersion: 2
+        x: 1461
+        y: 325
+        width: 65
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 561d3457ca990b0b0800000000000000
+      internalID: -5714898961152355995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_coral_46
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 280
+        width: 35
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f017209dab2dba60800000000000000
+      internalID: 7691351763066491125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_coral_47
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 59
+        width: 224
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3f6388781a94cca0800000000000000
+      internalID: -5997499373858885829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_coral_48
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 36
+        width: 91
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4b282314fe6daa80800000000000000
+      internalID: -8453978930932077745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_coral_49
+      rect:
+        serializedVersion: 2
+        x: 181
+        y: 64
+        width: 64
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c54895a8e9e511e70800000000000000
+      internalID: 9084145958401967196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_coral_50
+      rect:
+        serializedVersion: 2
+        x: 257
+        y: 54
+        width: 222
+        height: 177
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2626091caf2877c0800000000000000
+      internalID: -4073453446755899861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_coral_51
+      rect:
+        serializedVersion: 2
+        x: 347
+        y: 32
+        width: 86
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cbeb54114a2ed7b0800000000000000
+      internalID: -5197670460936164409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_coral_52
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 59
+        width: 63
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 448d781f9f133ac00800000000000000
+      internalID: 910626499227801668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_coral_53
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 50
+        width: 222
+        height: 180
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9d639fe6d3b2bde0800000000000000
+      internalID: -1318794005142344291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_coral_54
+      rect:
+        serializedVersion: 2
+        x: 605
+        y: 28
+        width: 81
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dec8a8c4436d4b60800000000000000
+      internalID: 7731945282340441808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_coral_55
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 54
+        width: 62
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5aba2746057723f0800000000000000
+      internalID: -925642528577111458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_coral_56
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 46
+        width: 221
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 772f2a96310202a40800000000000000
+      internalID: 5341304425810162295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_coral_57
+      rect:
+        serializedVersion: 2
+        x: 865
+        y: 25
+        width: 74
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f326f9a30f423e40800000000000000
+      internalID: 5634652960948888564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_coral_58
+      rect:
+        serializedVersion: 2
+        x: 947
+        y: 50
+        width: 61
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38d1c5ca9b1125cb0800000000000000
+      internalID: -4876815957330485885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_coral_59
+      rect:
+        serializedVersion: 2
+        x: 1026
+        y: 41
+        width: 222
+        height: 191
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe44308e3af4c4300800000000000000
+      internalID: 237652445734585583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_coral_60
+      rect:
+        serializedVersion: 2
+        x: 1145
+        y: 22
+        width: 49
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82f840053799726e0800000000000000
+      internalID: -1862351200351645912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_coral_61
+      rect:
+        serializedVersion: 2
+        x: 1202
+        y: 45
+        width: 60
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b2a2c63b177f4080800000000000000
+      internalID: -9201004554928086349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_coral_62
+      rect:
+        serializedVersion: 2
+        x: 1283
+        y: 37
+        width: 221
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a3ddaf4bc7163db0800000000000000
+      internalID: -4812632989816204383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_coral_63
+      rect:
+        serializedVersion: 2
+        x: 1458
+        y: 41
+        width: 59
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd43393ec375514a0800000000000000
+      internalID: -6623291757950716705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_rain_loop_coral_64
+      rect:
+        serializedVersion: 2
+        x: 1407
+        y: 22
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3e21d1944f929ff0800000000000000
+      internalID: -30787130585174467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      star_rain_loop_coral_0: 2429568483740545700
+      star_rain_loop_coral_1: -5524178876381681663
+      star_rain_loop_coral_10: -5965259759504631440
+      star_rain_loop_coral_11: 8920917594536869184
+      star_rain_loop_coral_12: -6832825025953701286
+      star_rain_loop_coral_13: 5808732442103793839
+      star_rain_loop_coral_14: 5498366931401706962
+      star_rain_loop_coral_15: -1614369522607311480
+      star_rain_loop_coral_16: -8623957667548025418
+      star_rain_loop_coral_17: 2871872185941077662
+      star_rain_loop_coral_18: 6189286183279489834
+      star_rain_loop_coral_19: 2262334081909963016
+      star_rain_loop_coral_2: 8833070097550357844
+      star_rain_loop_coral_20: 8630427701308890439
+      star_rain_loop_coral_21: -6065759478925685497
+      star_rain_loop_coral_22: 2453001887327805465
+      star_rain_loop_coral_23: -5095913169386469671
+      star_rain_loop_coral_24: -4833348871658894359
+      star_rain_loop_coral_25: -567674726241105120
+      star_rain_loop_coral_26: -3486275707859401594
+      star_rain_loop_coral_27: -3281284529113086577
+      star_rain_loop_coral_28: -9081626905395310177
+      star_rain_loop_coral_29: -288920714550454189
+      star_rain_loop_coral_3: 519837871830943511
+      star_rain_loop_coral_30: -2011322708474480102
+      star_rain_loop_coral_31: 6601665414694884565
+      star_rain_loop_coral_32: 6560652224611263031
+      star_rain_loop_coral_33: -571423253124185741
+      star_rain_loop_coral_34: -6399962875259474050
+      star_rain_loop_coral_35: -8055866524678964195
+      star_rain_loop_coral_36: -3758243317142341116
+      star_rain_loop_coral_37: -3058811116956967196
+      star_rain_loop_coral_38: 5133187227593250566
+      star_rain_loop_coral_39: 7396094428157374711
+      star_rain_loop_coral_4: 8666424520976349124
+      star_rain_loop_coral_40: 8744391387438299344
+      star_rain_loop_coral_41: -8021740944860093155
+      star_rain_loop_coral_42: 6666289653654990477
+      star_rain_loop_coral_43: -6124735147039312062
+      star_rain_loop_coral_44: -5261519745725198884
+      star_rain_loop_coral_45: -5714898961152355995
+      star_rain_loop_coral_46: 7691351763066491125
+      star_rain_loop_coral_47: -5997499373858885829
+      star_rain_loop_coral_48: -8453978930932077745
+      star_rain_loop_coral_49: 9084145958401967196
+      star_rain_loop_coral_5: 5989270764090751838
+      star_rain_loop_coral_50: -4073453446755899861
+      star_rain_loop_coral_51: -5197670460936164409
+      star_rain_loop_coral_52: 910626499227801668
+      star_rain_loop_coral_53: -1318794005142344291
+      star_rain_loop_coral_54: 7731945282340441808
+      star_rain_loop_coral_55: -925642528577111458
+      star_rain_loop_coral_56: 5341304425810162295
+      star_rain_loop_coral_57: 5634652960948888564
+      star_rain_loop_coral_58: -4876815957330485885
+      star_rain_loop_coral_59: 237652445734585583
+      star_rain_loop_coral_6: 1384423870019959760
+      star_rain_loop_coral_60: -1862351200351645912
+      star_rain_loop_coral_61: -9201004554928086349
+      star_rain_loop_coral_62: -4812632989816204383
+      star_rain_loop_coral_63: -6623291757950716705
+      star_rain_loop_coral_64: -30787130585174467
+      star_rain_loop_coral_7: -944095629321196826
+      star_rain_loop_coral_8: 5307591909706622162
+      star_rain_loop_coral_9: -8255109745533868586
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

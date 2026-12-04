@@ -1,0 +1,1755 @@
+fileFormatVersion: 2
+guid: 2dcbc8c2ea2b8e340b817ec2eb6012d9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7553623422677775567
+    second: smoke_puff_smoke_0
+  - first:
+      213: -894093392903666747
+    second: smoke_puff_smoke_1
+  - first:
+      213: -7212908359024902365
+    second: smoke_puff_smoke_2
+  - first:
+      213: -8732640496653118325
+    second: smoke_puff_smoke_3
+  - first:
+      213: 8117159914258714791
+    second: smoke_puff_smoke_4
+  - first:
+      213: -3884259278944063699
+    second: smoke_puff_smoke_5
+  - first:
+      213: -8846363766556486076
+    second: smoke_puff_smoke_6
+  - first:
+      213: -5898266514444049987
+    second: smoke_puff_smoke_7
+  - first:
+      213: 4392080410852094877
+    second: smoke_puff_smoke_8
+  - first:
+      213: 5902508898356876054
+    second: smoke_puff_smoke_9
+  - first:
+      213: 5485212446947899266
+    second: smoke_puff_smoke_10
+  - first:
+      213: 4751737016665013507
+    second: smoke_puff_smoke_11
+  - first:
+      213: 1375905114658767913
+    second: smoke_puff_smoke_12
+  - first:
+      213: 5251102253802185661
+    second: smoke_puff_smoke_13
+  - first:
+      213: -4707294412692438053
+    second: smoke_puff_smoke_14
+  - first:
+      213: 3851945412334626797
+    second: smoke_puff_smoke_15
+  - first:
+      213: 2233082333789736594
+    second: smoke_puff_smoke_16
+  - first:
+      213: -2718992999634259425
+    second: smoke_puff_smoke_17
+  - first:
+      213: 6175671374061457912
+    second: smoke_puff_smoke_18
+  - first:
+      213: -580159221310832491
+    second: smoke_puff_smoke_19
+  - first:
+      213: -3864850942815927315
+    second: smoke_puff_smoke_20
+  - first:
+      213: 2439959343742883985
+    second: smoke_puff_smoke_21
+  - first:
+      213: -5927449043230289975
+    second: smoke_puff_smoke_22
+  - first:
+      213: 3527704837305637517
+    second: smoke_puff_smoke_23
+  - first:
+      213: 8836477575625057989
+    second: smoke_puff_smoke_24
+  - first:
+      213: -1580800826385882504
+    second: smoke_puff_smoke_25
+  - first:
+      213: 4973603427229536038
+    second: smoke_puff_smoke_26
+  - first:
+      213: -8308321625739341290
+    second: smoke_puff_smoke_27
+  - first:
+      213: 8265035782452834129
+    second: smoke_puff_smoke_28
+  - first:
+      213: 6536485673377744630
+    second: smoke_puff_smoke_29
+  - first:
+      213: -1739417586558590725
+    second: smoke_puff_smoke_30
+  - first:
+      213: 4469283203097356495
+    second: smoke_puff_smoke_31
+  - first:
+      213: 4275498738763510623
+    second: smoke_puff_smoke_32
+  - first:
+      213: 1474368361138245482
+    second: smoke_puff_smoke_33
+  - first:
+      213: 1723269072431957324
+    second: smoke_puff_smoke_34
+  - first:
+      213: 435359254655094389
+    second: smoke_puff_smoke_35
+  - first:
+      213: -537048197269741599
+    second: smoke_puff_smoke_36
+  - first:
+      213: -341880318080251313
+    second: smoke_puff_smoke_37
+  - first:
+      213: 8276856898170776040
+    second: smoke_puff_smoke_38
+  - first:
+      213: 1170860459717677639
+    second: smoke_puff_smoke_39
+  - first:
+      213: 3159033989448736591
+    second: smoke_puff_smoke_40
+  - first:
+      213: 5720847437711720481
+    second: smoke_puff_smoke_41
+  - first:
+      213: -2091790079665202819
+    second: smoke_puff_smoke_42
+  - first:
+      213: 411929180184971002
+    second: smoke_puff_smoke_43
+  - first:
+      213: 6073657005239777115
+    second: smoke_puff_smoke_44
+  - first:
+      213: -4608222984498269748
+    second: smoke_puff_smoke_45
+  - first:
+      213: 8318417048112862132
+    second: smoke_puff_smoke_46
+  - first:
+      213: -4541401105194521592
+    second: smoke_puff_smoke_47
+  - first:
+      213: 5200161471721567228
+    second: smoke_puff_smoke_48
+  - first:
+      213: 3391252349877119562
+    second: smoke_puff_smoke_49
+  - first:
+      213: -7872297142756964731
+    second: smoke_puff_smoke_50
+  - first:
+      213: -7628965787824168236
+    second: smoke_puff_smoke_51
+  - first:
+      213: 2056900656185654906
+    second: smoke_puff_smoke_52
+  - first:
+      213: 2804777690560656356
+    second: smoke_puff_smoke_53
+  - first:
+      213: 9202009288463613260
+    second: smoke_puff_smoke_54
+  - first:
+      213: 7081893893406659714
+    second: smoke_puff_smoke_55
+  - first:
+      213: -4166509775134532755
+    second: smoke_puff_smoke_56
+  - first:
+      213: 7049283626373868466
+    second: smoke_puff_smoke_57
+  - first:
+      213: -654357683141541514
+    second: smoke_puff_smoke_58
+  - first:
+      213: -5481938483199828872
+    second: smoke_puff_smoke_59
+  - first:
+      213: 6461119178783404329
+    second: smoke_puff_smoke_60
+  - first:
+      213: 5407723022971919833
+    second: smoke_puff_smoke_61
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 1
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: smoke_puff_smoke_0
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 1378
+        width: 84
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13b883494832c2790800000000000000
+      internalID: -7553623422677775567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_puff_smoke_1
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 1371
+        width: 100
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c304f7dbca8793f0800000000000000
+      internalID: -894093392903666747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_puff_smoke_2
+      rect:
+        serializedVersion: 2
+        x: 581
+        y: 1365
+        width: 114
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32fffd6201a96eb90800000000000000
+      internalID: -7212908359024902365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_puff_smoke_3
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 1360
+        width: 128
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b84dccd5cbd6fc680800000000000000
+      internalID: -8732640496653118325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_puff_smoke_4
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 1355
+        width: 140
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a05e6a7fe1f5a070800000000000000
+      internalID: 8117159914258714791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_puff_smoke_5
+      rect:
+        serializedVersion: 2
+        x: 1331
+        y: 1352
+        width: 149
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2f2607f3c6581ac0800000000000000
+      internalID: -3884259278944063699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_puff_smoke_6
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 1095
+        width: 155
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 446938c36076b3580800000000000000
+      internalID: -8846363766556486076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_puff_smoke_7
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 1095
+        width: 160
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db12bfffad5252ea0800000000000000
+      internalID: -5898266514444049987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_puff_smoke_8
+      rect:
+        serializedVersion: 2
+        x: 556
+        y: 1096
+        width: 163
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d937ac90dddc3fc30800000000000000
+      internalID: 4392080410852094877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_puff_smoke_9
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 1097
+        width: 165
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 613d42af19ce9e150800000000000000
+      internalID: 5902508898356876054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_puff_smoke_10
+      rect:
+        serializedVersion: 2
+        x: 1066
+        y: 1099
+        width: 167
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28771e998a36f1c40800000000000000
+      internalID: 5485212446947899266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_puff_smoke_11
+      rect:
+        serializedVersion: 2
+        x: 1322
+        y: 1102
+        width: 167
+        height: 135
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30d746014af81f140800000000000000
+      internalID: 4751737016665013507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_puff_smoke_12
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 847
+        width: 169
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92401e37962381310800000000000000
+      internalID: 1375905114658767913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_puff_smoke_13
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 848
+        width: 172
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db3e125ada9afd840800000000000000
+      internalID: 5251102253802185661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_puff_smoke_14
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 848
+        width: 175
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd349460ca45caeb0800000000000000
+      internalID: -4707294412692438053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_puff_smoke_15
+      rect:
+        serializedVersion: 2
+        x: 804
+        y: 849
+        width: 177
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de7a66ca1fbd47530800000000000000
+      internalID: 3851945412334626797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_puff_smoke_16
+      rect:
+        serializedVersion: 2
+        x: 1059
+        y: 849
+        width: 178
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29eccbb1d808dfe10800000000000000
+      internalID: 2233082333789736594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_puff_smoke_17
+      rect:
+        serializedVersion: 2
+        x: 1314
+        y: 850
+        width: 179
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f12b60ec542344ad0800000000000000
+      internalID: -2718992999634259425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_puff_smoke_18
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 594
+        width: 179
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f15b74056464b550800000000000000
+      internalID: 6175671374061457912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_puff_smoke_19
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 595
+        width: 178
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 590c994134cd2f7f0800000000000000
+      internalID: -580159221310832491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_puff_smoke_20
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 596
+        width: 178
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de38f9b5b8a4d5ac0800000000000000
+      internalID: -3864850942815927315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_puff_smoke_21
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 648
+        width: 49
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 198903e781a7cd120800000000000000
+      internalID: 2439959343742883985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_puff_smoke_22
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 597
+        width: 139
+        height: 150
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cf870a00887dbda0800000000000000
+      internalID: -5927449043230289975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_puff_smoke_23
+      rect:
+        serializedVersion: 2
+        x: 1060
+        y: 651
+        width: 44
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8a9704ebdce4f030800000000000000
+      internalID: 3527704837305637517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_puff_smoke_24
+      rect:
+        serializedVersion: 2
+        x: 1097
+        y: 599
+        width: 137
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c626d0998971aa70800000000000000
+      internalID: 8836477575625057989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_puff_smoke_25
+      rect:
+        serializedVersion: 2
+        x: 1317
+        y: 654
+        width: 39
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87220aa160edf0ae0800000000000000
+      internalID: -1580800826385882504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_puff_smoke_26
+      rect:
+        serializedVersion: 2
+        x: 1354
+        y: 601
+        width: 112
+        height: 148
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62f8ead37f9c50540800000000000000
+      internalID: 4973603427229536038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_puff_smoke_27
+      rect:
+        serializedVersion: 2
+        x: 1465
+        y: 646
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6125c123089e2bc80800000000000000
+      internalID: -8308321625739341290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_puff_smoke_28
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 348
+        width: 109
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15f6efc014e43b270800000000000000
+      internalID: 8265035782452834129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_puff_smoke_29
+      rect:
+        serializedVersion: 2
+        x: 333
+        y: 351
+        width: 107
+        height: 143
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f64c11961346ba50800000000000000
+      internalID: 6536485673377744630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_puff_smoke_30
+      rect:
+        serializedVersion: 2
+        x: 591
+        y: 354
+        width: 103
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf0ab1dbbe85cd7e0800000000000000
+      internalID: -1739417586558590725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_puff_smoke_31
+      rect:
+        serializedVersion: 2
+        x: 849
+        y: 357
+        width: 72
+        height: 137
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc8ec39d465160e30800000000000000
+      internalID: 4469283203097356495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_puff_smoke_32
+      rect:
+        serializedVersion: 2
+        x: 1106
+        y: 360
+        width: 68
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5331a9437f955b30800000000000000
+      internalID: 4275498738763510623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_puff_smoke_33
+      rect:
+        serializedVersion: 2
+        x: 1384
+        y: 453
+        width: 40
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6f48b18632067410800000000000000
+      internalID: 1474368361138245482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_puff_smoke_34
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 402
+        width: 35
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4549b257184ae710800000000000000
+      internalID: 1723269072431957324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_puff_smoke_35
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 405
+        width: 30
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57e456b7fe4ba0600800000000000000
+      internalID: 435359254655094389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_puff_smoke_36
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 409
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ef197e82850c88f0800000000000000
+      internalID: -537048197269741599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_puff_smoke_37
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 413
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4a012d79a5614bf0800000000000000
+      internalID: -341880318080251313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_puff_smoke_38
+      rect:
+        serializedVersion: 2
+        x: 1068
+        y: 417
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e9e5380f7d4dd270800000000000000
+      internalID: 8276856898170776040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_puff_smoke_39
+      rect:
+        serializedVersion: 2
+        x: 1326
+        y: 421
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 742d507726bbf3010800000000000000
+      internalID: 1170860459717677639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_puff_smoke_40
+      rect:
+        serializedVersion: 2
+        x: 1365
+        y: 364
+        width: 63
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4f1a761da427db20800000000000000
+      internalID: 3159033989448736591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_puff_smoke_41
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 394
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 120c20b2f68846f40800000000000000
+      internalID: 5720847437711720481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_puff_smoke_42
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 397
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d799edc510878f2e0800000000000000
+      internalID: -2091790079665202819
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_puff_smoke_43
+      rect:
+        serializedVersion: 2
+        x: 707
+        y: 401
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af60b89286777b500800000000000000
+      internalID: 411929180184971002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_puff_smoke_44
+      rect:
+        serializedVersion: 2
+        x: 925
+        y: 371
+        width: 23
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5731ecddd6f94450800000000000000
+      internalID: 6073657005239777115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_puff_smoke_45
+      rect:
+        serializedVersion: 2
+        x: 1185
+        y: 374
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc1b03b6c9d4c00c0800000000000000
+      internalID: -4608222984498269748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_puff_smoke_46
+      rect:
+        serializedVersion: 2
+        x: 1444
+        y: 377
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b3125e7b34f07370800000000000000
+      internalID: 8318417048112862132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_puff_smoke_47
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 202
+        width: 35
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80c605691c3b9f0c0800000000000000
+      internalID: -4541401105194521592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_puff_smoke_48
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 206
+        width: 30
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf3f2a09e4faa2840800000000000000
+      internalID: 5200161471721567228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_puff_smoke_49
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 210
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4a622a6b06201f20800000000000000
+      internalID: 3391252349877119562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_puff_smoke_50
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 215
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58606a7357bffb290800000000000000
+      internalID: -7872297142756964731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_puff_smoke_51
+      rect:
+        serializedVersion: 2
+        x: 1140
+        y: 219
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d2e1253908702690800000000000000
+      internalID: -7628965787824168236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_puff_smoke_52
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 112
+        width: 58
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7eb636bf349b8c10800000000000000
+      internalID: 2056900656185654906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_puff_smoke_53
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 159
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e3fecff2729ce620800000000000000
+      internalID: 2804777690560656356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_puff_smoke_54
+      rect:
+        serializedVersion: 2
+        x: 628
+        y: 164
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4df7ba81ba14bf70800000000000000
+      internalID: 9202009288463613260
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_puff_smoke_55
+      rect:
+        serializedVersion: 2
+        x: 887
+        y: 168
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 284138d79f0f74260800000000000000
+      internalID: 7081893893406659714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_puff_smoke_56
+      rect:
+        serializedVersion: 2
+        x: 1146
+        y: 172
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6bd9e34f659d26c0800000000000000
+      internalID: -4166509775134532755
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_puff_smoke_57
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 116
+        width: 49
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bbedf60c1614d160800000000000000
+      internalID: 7049283626373868466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_puff_smoke_58
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 119
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6710d4477214be6f0800000000000000
+      internalID: -654357683141541514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_puff_smoke_59
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 120
+        width: 29
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87c945c7efd3ce3b0800000000000000
+      internalID: -5481938483199828872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_puff_smoke_60
+      rect:
+        serializedVersion: 2
+        x: 878
+        y: 124
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92139de19a18aa950800000000000000
+      internalID: 6461119178783404329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: smoke_puff_smoke_61
+      rect:
+        serializedVersion: 2
+        x: 1138
+        y: 128
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9dd51f320771c0b40800000000000000
+      internalID: 5407723022971919833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      smoke_puff_smoke_0: -7553623422677775567
+      smoke_puff_smoke_1: -894093392903666747
+      smoke_puff_smoke_10: 5485212446947899266
+      smoke_puff_smoke_11: 4751737016665013507
+      smoke_puff_smoke_12: 1375905114658767913
+      smoke_puff_smoke_13: 5251102253802185661
+      smoke_puff_smoke_14: -4707294412692438053
+      smoke_puff_smoke_15: 3851945412334626797
+      smoke_puff_smoke_16: 2233082333789736594
+      smoke_puff_smoke_17: -2718992999634259425
+      smoke_puff_smoke_18: 6175671374061457912
+      smoke_puff_smoke_19: -580159221310832491
+      smoke_puff_smoke_2: -7212908359024902365
+      smoke_puff_smoke_20: -3864850942815927315
+      smoke_puff_smoke_21: 2439959343742883985
+      smoke_puff_smoke_22: -5927449043230289975
+      smoke_puff_smoke_23: 3527704837305637517
+      smoke_puff_smoke_24: 8836477575625057989
+      smoke_puff_smoke_25: -1580800826385882504
+      smoke_puff_smoke_26: 4973603427229536038
+      smoke_puff_smoke_27: -8308321625739341290
+      smoke_puff_smoke_28: 8265035782452834129
+      smoke_puff_smoke_29: 6536485673377744630
+      smoke_puff_smoke_3: -8732640496653118325
+      smoke_puff_smoke_30: -1739417586558590725
+      smoke_puff_smoke_31: 4469283203097356495
+      smoke_puff_smoke_32: 4275498738763510623
+      smoke_puff_smoke_33: 1474368361138245482
+      smoke_puff_smoke_34: 1723269072431957324
+      smoke_puff_smoke_35: 435359254655094389
+      smoke_puff_smoke_36: -537048197269741599
+      smoke_puff_smoke_37: -341880318080251313
+      smoke_puff_smoke_38: 8276856898170776040
+      smoke_puff_smoke_39: 1170860459717677639
+      smoke_puff_smoke_4: 8117159914258714791
+      smoke_puff_smoke_40: 3159033989448736591
+      smoke_puff_smoke_41: 5720847437711720481
+      smoke_puff_smoke_42: -2091790079665202819
+      smoke_puff_smoke_43: 411929180184971002
+      smoke_puff_smoke_44: 6073657005239777115
+      smoke_puff_smoke_45: -4608222984498269748
+      smoke_puff_smoke_46: 8318417048112862132
+      smoke_puff_smoke_47: -4541401105194521592
+      smoke_puff_smoke_48: 5200161471721567228
+      smoke_puff_smoke_49: 3391252349877119562
+      smoke_puff_smoke_5: -3884259278944063699
+      smoke_puff_smoke_50: -7872297142756964731
+      smoke_puff_smoke_51: -7628965787824168236
+      smoke_puff_smoke_52: 2056900656185654906
+      smoke_puff_smoke_53: 2804777690560656356
+      smoke_puff_smoke_54: 9202009288463613260
+      smoke_puff_smoke_55: 7081893893406659714
+      smoke_puff_smoke_56: -4166509775134532755
+      smoke_puff_smoke_57: 7049283626373868466
+      smoke_puff_smoke_58: -654357683141541514
+      smoke_puff_smoke_59: -5481938483199828872
+      smoke_puff_smoke_6: -8846363766556486076
+      smoke_puff_smoke_60: 6461119178783404329
+      smoke_puff_smoke_61: 5407723022971919833
+      smoke_puff_smoke_7: -5898266514444049987
+      smoke_puff_smoke_8: 4392080410852094877
+      smoke_puff_smoke_9: 5902508898356876054
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,1105 @@
+fileFormatVersion: 2
+guid: 517e55cd100a06f4db9ae46ae3f03eb2
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 616171592330645608
+    second: Arcane_Implosion_Infernal_strip_0
+  - first:
+      213: 2320251770678927404
+    second: Arcane_Implosion_Infernal_strip_1
+  - first:
+      213: -1955468466207646892
+    second: Arcane_Implosion_Infernal_strip_2
+  - first:
+      213: 3829176945263127342
+    second: Arcane_Implosion_Infernal_strip_3
+  - first:
+      213: 7266578656065682067
+    second: Arcane_Implosion_Infernal_strip_4
+  - first:
+      213: -1139565582963598868
+    second: Arcane_Implosion_Infernal_strip_5
+  - first:
+      213: -259474523915168660
+    second: Arcane_Implosion_Infernal_strip_6
+  - first:
+      213: -4865547462228379305
+    second: Arcane_Implosion_Infernal_strip_7
+  - first:
+      213: 7933280598285763824
+    second: Arcane_Implosion_Infernal_strip_8
+  - first:
+      213: 2265098244304097559
+    second: Arcane_Implosion_Infernal_strip_9
+  - first:
+      213: -2274167582986998359
+    second: Arcane_Implosion_Infernal_strip_10
+  - first:
+      213: -3178723185807761344
+    second: Arcane_Implosion_Infernal_strip_11
+  - first:
+      213: 4259428906600831866
+    second: Arcane_Implosion_Infernal_strip_12
+  - first:
+      213: 937320636187610627
+    second: Arcane_Implosion_Infernal_strip_13
+  - first:
+      213: 2268162584650246866
+    second: Arcane_Implosion_Infernal_strip_14
+  - first:
+      213: 4556994976643598934
+    second: Arcane_Implosion_Infernal_strip_15
+  - first:
+      213: -8718757620485831076
+    second: Arcane_Implosion_Infernal_strip_16
+  - first:
+      213: 1030926619934688957
+    second: Arcane_Implosion_Infernal_strip_17
+  - first:
+      213: -6351379802509292971
+    second: Arcane_Implosion_Infernal_strip_18
+  - first:
+      213: -7437176694852024698
+    second: Arcane_Implosion_Infernal_strip_19
+  - first:
+      213: 7473022559927165498
+    second: Arcane_Implosion_Infernal_strip_20
+  - first:
+      213: -4171510108746317275
+    second: Arcane_Implosion_Infernal_strip_21
+  - first:
+      213: 983469843436640205
+    second: Arcane_Implosion_Infernal_strip_22
+  - first:
+      213: 1186584742257373867
+    second: Arcane_Implosion_Infernal_strip_23
+  - first:
+      213: 3006888954934110909
+    second: Arcane_Implosion_Infernal_strip_24
+  - first:
+      213: 5797903630668249104
+    second: Arcane_Implosion_Infernal_strip_25
+  - first:
+      213: -4603502266431375308
+    second: Arcane_Implosion_Infernal_strip_26
+  - first:
+      213: 5023691476240862166
+    second: Arcane_Implosion_Infernal_strip_27
+  - first:
+      213: -2035630844594994115
+    second: Arcane_Implosion_Infernal_strip_28
+  - first:
+      213: -4501847730530754377
+    second: Arcane_Implosion_Infernal_strip_29
+  - first:
+      213: -2505930791738472492
+    second: Arcane_Implosion_Infernal_strip_30
+  - first:
+      213: -4640323254678120915
+    second: Arcane_Implosion_Infernal_strip_31
+  - first:
+      213: 7491381193846041998
+    second: Arcane_Implosion_Infernal_strip_32
+  - first:
+      213: 7821843659897348002
+    second: Arcane_Implosion_Infernal_strip_33
+  - first:
+      213: -3243467662650708519
+    second: Arcane_Implosion_Infernal_strip_34
+  - first:
+      213: 3723337973692836174
+    second: Arcane_Implosion_Infernal_strip_35
+  - first:
+      213: -6418657821411044068
+    second: Arcane_Implosion_Infernal_strip_36
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Arcane_Implosion_Infernal_strip_0
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 33
+        width: 93
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8601e817cc41d8800800000000000000
+      internalID: 616171592330645608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Implosion_Infernal_strip_1
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 100
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c20e9c431b0333020800000000000000
+      internalID: 2320251770678927404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Implosion_Infernal_strip_2
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 25
+        width: 86
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45b173e5ac7ccd4e0800000000000000
+      internalID: -1955468466207646892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Implosion_Infernal_strip_3
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 19
+        width: 94
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2b2684d428f32530800000000000000
+      internalID: 3829176945263127342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Implosion_Infernal_strip_4
+      rect:
+        serializedVersion: 2
+        x: 909
+        y: 19
+        width: 99
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39afa37a9c218d460800000000000000
+      internalID: 7266578656065682067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Implosion_Infernal_strip_5
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 19
+        width: 94
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce99135d3237f20f0800000000000000
+      internalID: -1139565582963598868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Implosion_Infernal_strip_6
+      rect:
+        serializedVersion: 2
+        x: 1167
+        y: 18
+        width: 93
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c64d5c59b49266cf0800000000000000
+      internalID: -259474523915168660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Implosion_Infernal_strip_7
+      rect:
+        serializedVersion: 2
+        x: 1296
+        y: 18
+        width: 91
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 759f214ac5a1a7cb0800000000000000
+      internalID: -4865547462228379305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Implosion_Infernal_strip_8
+      rect:
+        serializedVersion: 2
+        x: 1425
+        y: 19
+        width: 89
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f4425cfbaca81e60800000000000000
+      internalID: 7933280598285763824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Implosion_Infernal_strip_9
+      rect:
+        serializedVersion: 2
+        x: 1557
+        y: 21
+        width: 83
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7115b192ade3f6f10800000000000000
+      internalID: 2265098244304097559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Implosion_Infernal_strip_10
+      rect:
+        serializedVersion: 2
+        x: 1689
+        y: 27
+        width: 77
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ade950e1a88070e0800000000000000
+      internalID: -2274167582986998359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Implosion_Infernal_strip_11
+      rect:
+        serializedVersion: 2
+        x: 1821
+        y: 29
+        width: 71
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04061a6aa18e2e3d0800000000000000
+      internalID: -3178723185807761344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Implosion_Infernal_strip_12
+      rect:
+        serializedVersion: 2
+        x: 1950
+        y: 31
+        width: 68
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7b19fbe5088c1b30800000000000000
+      internalID: 4259428906600831866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Implosion_Infernal_strip_13
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 57
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30e0b980728020d00800000000000000
+      internalID: 937320636187610627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Implosion_Infernal_strip_14
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 47
+        width: 36
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dae8ee7ad12a7f10800000000000000
+      internalID: 2268162584650246866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Implosion_Infernal_strip_15
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 38
+        width: 59
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65ac41a89c2bd3f30800000000000000
+      internalID: 4556994976643598934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Implosion_Infernal_strip_16
+      rect:
+        serializedVersion: 2
+        x: 746
+        y: 67
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c56463c5320c00780800000000000000
+      internalID: -8718757620485831076
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Implosion_Infernal_strip_17
+      rect:
+        serializedVersion: 2
+        x: 2079
+        y: 32
+        width: 65
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db683ba7c469e4e00800000000000000
+      internalID: 1030926619934688957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Implosion_Infernal_strip_18
+      rect:
+        serializedVersion: 2
+        x: 2208
+        y: 33
+        width: 62
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55ac7dd78bd5bd7a0800000000000000
+      internalID: -6351379802509292971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Implosion_Infernal_strip_19
+      rect:
+        serializedVersion: 2
+        x: 2338
+        y: 36
+        width: 57
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 686088b2337d9c890800000000000000
+      internalID: -7437176694852024698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Implosion_Infernal_strip_20
+      rect:
+        serializedVersion: 2
+        x: 2469
+        y: 39
+        width: 51
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3260faac6285b760800000000000000
+      internalID: 7473022559927165498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Implosion_Infernal_strip_21
+      rect:
+        serializedVersion: 2
+        x: 2602
+        y: 43
+        width: 43
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 522893f58a1db16c0800000000000000
+      internalID: -4171510108746317275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Implosion_Infernal_strip_22
+      rect:
+        serializedVersion: 2
+        x: 2736
+        y: 49
+        width: 32
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc79959ac9cf5ad00800000000000000
+      internalID: 983469843436640205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Implosion_Infernal_strip_23
+      rect:
+        serializedVersion: 2
+        x: 2866
+        y: 52
+        width: 26
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba2362a4988977010800000000000000
+      internalID: 1186584742257373867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Implosion_Infernal_strip_24
+      rect:
+        serializedVersion: 2
+        x: 2999
+        y: 55
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbaa4e5c29d9ab920800000000000000
+      internalID: 3006888954934110909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Implosion_Infernal_strip_25
+      rect:
+        serializedVersion: 2
+        x: 3115
+        y: 43
+        width: 42
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 018bdeb22aa467050800000000000000
+      internalID: 5797903630668249104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Implosion_Infernal_strip_26
+      rect:
+        serializedVersion: 2
+        x: 3239
+        y: 40
+        width: 50
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 438f6ae34131d10c0800000000000000
+      internalID: -4603502266431375308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Implosion_Infernal_strip_27
+      rect:
+        serializedVersion: 2
+        x: 3367
+        y: 39
+        width: 50
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6db8e7ee7ccb7b540800000000000000
+      internalID: 5023691476240862166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Implosion_Infernal_strip_28
+      rect:
+        serializedVersion: 2
+        x: 3498
+        y: 43
+        width: 44
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d344616388cffb3e0800000000000000
+      internalID: -2035630844594994115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Implosion_Infernal_strip_29
+      rect:
+        serializedVersion: 2
+        x: 3634
+        y: 50
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b0e0d447593681c0800000000000000
+      internalID: -4501847730530754377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Implosion_Infernal_strip_30
+      rect:
+        serializedVersion: 2
+        x: 3771
+        y: 59
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d707bec835293dd0800000000000000
+      internalID: -2505930791738472492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Implosion_Infernal_strip_31
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 54
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d261de9d5924a9fb0800000000000000
+      internalID: -4640323254678120915
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Implosion_Infernal_strip_32
+      rect:
+        serializedVersion: 2
+        x: 1168
+        y: 48
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8d2c38318bb6f760800000000000000
+      internalID: 7491381193846041998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Implosion_Infernal_strip_33
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 23
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2af92d4ed55cc8c60800000000000000
+      internalID: 7821843659897348002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Implosion_Infernal_strip_34
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 17
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ddec3f6853ecf2d0800000000000000
+      internalID: -3243467662650708519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Implosion_Infernal_strip_35
+      rect:
+        serializedVersion: 2
+        x: 1076
+        y: 17
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e492fa4f824fba330800000000000000
+      internalID: 3723337973692836174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Implosion_Infernal_strip_36
+      rect:
+        serializedVersion: 2
+        x: 1736
+        y: 24
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c15130c08b85ce6a0800000000000000
+      internalID: -6418657821411044068
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Arcane_Implosion_Infernal_strip_0: 616171592330645608
+      Arcane_Implosion_Infernal_strip_1: 2320251770678927404
+      Arcane_Implosion_Infernal_strip_10: -2274167582986998359
+      Arcane_Implosion_Infernal_strip_11: -3178723185807761344
+      Arcane_Implosion_Infernal_strip_12: 4259428906600831866
+      Arcane_Implosion_Infernal_strip_13: 937320636187610627
+      Arcane_Implosion_Infernal_strip_14: 2268162584650246866
+      Arcane_Implosion_Infernal_strip_15: 4556994976643598934
+      Arcane_Implosion_Infernal_strip_16: -8718757620485831076
+      Arcane_Implosion_Infernal_strip_17: 1030926619934688957
+      Arcane_Implosion_Infernal_strip_18: -6351379802509292971
+      Arcane_Implosion_Infernal_strip_19: -7437176694852024698
+      Arcane_Implosion_Infernal_strip_2: -1955468466207646892
+      Arcane_Implosion_Infernal_strip_20: 7473022559927165498
+      Arcane_Implosion_Infernal_strip_21: -4171510108746317275
+      Arcane_Implosion_Infernal_strip_22: 983469843436640205
+      Arcane_Implosion_Infernal_strip_23: 1186584742257373867
+      Arcane_Implosion_Infernal_strip_24: 3006888954934110909
+      Arcane_Implosion_Infernal_strip_25: 5797903630668249104
+      Arcane_Implosion_Infernal_strip_26: -4603502266431375308
+      Arcane_Implosion_Infernal_strip_27: 5023691476240862166
+      Arcane_Implosion_Infernal_strip_28: -2035630844594994115
+      Arcane_Implosion_Infernal_strip_29: -4501847730530754377
+      Arcane_Implosion_Infernal_strip_3: 3829176945263127342
+      Arcane_Implosion_Infernal_strip_30: -2505930791738472492
+      Arcane_Implosion_Infernal_strip_31: -4640323254678120915
+      Arcane_Implosion_Infernal_strip_32: 7491381193846041998
+      Arcane_Implosion_Infernal_strip_33: 7821843659897348002
+      Arcane_Implosion_Infernal_strip_34: -3243467662650708519
+      Arcane_Implosion_Infernal_strip_35: 3723337973692836174
+      Arcane_Implosion_Infernal_strip_36: -6418657821411044068
+      Arcane_Implosion_Infernal_strip_4: 7266578656065682067
+      Arcane_Implosion_Infernal_strip_5: -1139565582963598868
+      Arcane_Implosion_Infernal_strip_6: -259474523915168660
+      Arcane_Implosion_Infernal_strip_7: -4865547462228379305
+      Arcane_Implosion_Infernal_strip_8: 7933280598285763824
+      Arcane_Implosion_Infernal_strip_9: 2265098244304097559
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

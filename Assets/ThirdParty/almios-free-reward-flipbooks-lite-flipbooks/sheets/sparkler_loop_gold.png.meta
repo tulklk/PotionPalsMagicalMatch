@@ -1,0 +1,1079 @@
+fileFormatVersion: 2
+guid: 88d5f697d51f12a4ab9767c03fee6e8d
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4731402187116890855
+    second: sparkler_loop_gold_0
+  - first:
+      213: 4607761142872900016
+    second: sparkler_loop_gold_1
+  - first:
+      213: -5139702054740733831
+    second: sparkler_loop_gold_2
+  - first:
+      213: 4407094015715897119
+    second: sparkler_loop_gold_3
+  - first:
+      213: 1069141507370522612
+    second: sparkler_loop_gold_4
+  - first:
+      213: 7728301208142966036
+    second: sparkler_loop_gold_5
+  - first:
+      213: -1454332403942684937
+    second: sparkler_loop_gold_6
+  - first:
+      213: -8941491223410596839
+    second: sparkler_loop_gold_7
+  - first:
+      213: 2458531759368816013
+    second: sparkler_loop_gold_8
+  - first:
+      213: 1444262512492929242
+    second: sparkler_loop_gold_9
+  - first:
+      213: -6082572856736757231
+    second: sparkler_loop_gold_10
+  - first:
+      213: -819487811787869933
+    second: sparkler_loop_gold_11
+  - first:
+      213: 6549585261183632050
+    second: sparkler_loop_gold_12
+  - first:
+      213: 3234359995467610584
+    second: sparkler_loop_gold_13
+  - first:
+      213: -999477440867942287
+    second: sparkler_loop_gold_14
+  - first:
+      213: 5204941948859072771
+    second: sparkler_loop_gold_15
+  - first:
+      213: -519174150026057707
+    second: sparkler_loop_gold_16
+  - first:
+      213: 4774370679082191087
+    second: sparkler_loop_gold_17
+  - first:
+      213: -629749758055535375
+    second: sparkler_loop_gold_18
+  - first:
+      213: 3876486422390842168
+    second: sparkler_loop_gold_19
+  - first:
+      213: 713176341071431474
+    second: sparkler_loop_gold_20
+  - first:
+      213: 643640169532521635
+    second: sparkler_loop_gold_21
+  - first:
+      213: -6167684821792253678
+    second: sparkler_loop_gold_22
+  - first:
+      213: 1009641640252564701
+    second: sparkler_loop_gold_23
+  - first:
+      213: 2702536536497291127
+    second: sparkler_loop_gold_24
+  - first:
+      213: -2043952589218936563
+    second: sparkler_loop_gold_25
+  - first:
+      213: 5976300198240948541
+    second: sparkler_loop_gold_26
+  - first:
+      213: 1904285779588319614
+    second: sparkler_loop_gold_27
+  - first:
+      213: -5568384593792589460
+    second: sparkler_loop_gold_28
+  - first:
+      213: 5000508858121455141
+    second: sparkler_loop_gold_29
+  - first:
+      213: -5605701373606298263
+    second: sparkler_loop_gold_30
+  - first:
+      213: 8287698254166490960
+    second: sparkler_loop_gold_31
+  - first:
+      213: -8761815076093954310
+    second: sparkler_loop_gold_32
+  - first:
+      213: 3968250560679479232
+    second: sparkler_loop_gold_33
+  - first:
+      213: -8971667982308298277
+    second: sparkler_loop_gold_34
+  - first:
+      213: 1298833037874183049
+    second: sparkler_loop_gold_35
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: sparkler_loop_gold_0
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 1283
+        width: 136
+        height: 197
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 915346367cea65eb0800000000000000
+      internalID: -4731402187116890855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkler_loop_gold_1
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 1283
+        width: 159
+        height: 201
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b189c2b85e02ff30800000000000000
+      internalID: 4607761142872900016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkler_loop_gold_2
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 1283
+        width: 136
+        height: 196
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97055d7663c1ca8b0800000000000000
+      internalID: -5139702054740733831
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkler_loop_gold_3
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 1283
+        width: 148
+        height: 205
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1fee7258a4292d30800000000000000
+      internalID: 4407094015715897119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkler_loop_gold_4
+      rect:
+        serializedVersion: 2
+        x: 1084
+        y: 1283
+        width: 141
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f71271598a56de00800000000000000
+      internalID: 1069141507370522612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkler_loop_gold_5
+      rect:
+        serializedVersion: 2
+        x: 1321
+        y: 1283
+        width: 163
+        height: 198
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41d6594a001704b60800000000000000
+      internalID: 7728301208142966036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkler_loop_gold_6
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 1027
+        width: 135
+        height: 185
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f608ad426c21dbe0800000000000000
+      internalID: -1454332403942684937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkler_loop_gold_7
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 1027
+        width: 136
+        height: 200
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 914a65a3b1179e380800000000000000
+      internalID: -8941491223410596839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkler_loop_gold_8
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 1027
+        width: 137
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d85c13afb957e1220800000000000000
+      internalID: 2458531759368816013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkler_loop_gold_9
+      rect:
+        serializedVersion: 2
+        x: 827
+        y: 1027
+        width: 146
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad0ed836a1d0b0410800000000000000
+      internalID: 1444262512492929242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkler_loop_gold_10
+      rect:
+        serializedVersion: 2
+        x: 1091
+        y: 1027
+        width: 139
+        height: 184
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11ac5c1b63c569ba0800000000000000
+      internalID: -6082572856736757231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkler_loop_gold_11
+      rect:
+        serializedVersion: 2
+        x: 1334
+        y: 1027
+        width: 154
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3113f905d2890a4f0800000000000000
+      internalID: -819487811787869933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkler_loop_gold_12
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 771
+        width: 147
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b20cf6081dc4ea50800000000000000
+      internalID: 6549585261183632050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkler_loop_gold_13
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 771
+        width: 169
+        height: 189
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d9b49d8741c2ec20800000000000000
+      internalID: 3234359995467610584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkler_loop_gold_14
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 771
+        width: 147
+        height: 191
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 170cc0020942122f0800000000000000
+      internalID: -999477440867942287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkler_loop_gold_15
+      rect:
+        serializedVersion: 2
+        x: 815
+        y: 771
+        width: 158
+        height: 199
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3014642202bab3840800000000000000
+      internalID: 5204941948859072771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkler_loop_gold_16
+      rect:
+        serializedVersion: 2
+        x: 1079
+        y: 771
+        width: 147
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 518a12b7cd58bc8f0800000000000000
+      internalID: -519174150026057707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkler_loop_gold_17
+      rect:
+        serializedVersion: 2
+        x: 1333
+        y: 771
+        width: 159
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe80cb046d8f14240800000000000000
+      internalID: 4774370679082191087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkler_loop_gold_18
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 515
+        width: 139
+        height: 195
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fc26bd7eeda247f0800000000000000
+      internalID: -629749758055535375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkler_loop_gold_19
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 515
+        width: 153
+        height: 205
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8332b37dcdb0cc530800000000000000
+      internalID: 3876486422390842168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkler_loop_gold_20
+      rect:
+        serializedVersion: 2
+        x: 562
+        y: 515
+        width: 139
+        height: 198
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23786c78a16b5e900800000000000000
+      internalID: 713176341071431474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkler_loop_gold_21
+      rect:
+        serializedVersion: 2
+        x: 817
+        y: 515
+        width: 155
+        height: 201
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ac7824f25baee800800000000000000
+      internalID: 643640169532521635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkler_loop_gold_22
+      rect:
+        serializedVersion: 2
+        x: 1072
+        y: 515
+        width: 135
+        height: 203
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2191186155bf76aa0800000000000000
+      internalID: -6167684821792253678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkler_loop_gold_23
+      rect:
+        serializedVersion: 2
+        x: 1324
+        y: 515
+        width: 154
+        height: 212
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd462b5f8b7f20e00800000000000000
+      internalID: 1009641640252564701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkler_loop_gold_24
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 259
+        width: 151
+        height: 206
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77f7f6a49a6518520800000000000000
+      internalID: 2702536536497291127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkler_loop_gold_25
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 259
+        width: 180
+        height: 208
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d098ddd03fb62a3e0800000000000000
+      internalID: -2043952589218936563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkler_loop_gold_26
+      rect:
+        serializedVersion: 2
+        x: 558
+        y: 259
+        width: 148
+        height: 208
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d319f33dd5510f250800000000000000
+      internalID: 5976300198240948541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkler_loop_gold_27
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 259
+        width: 167
+        height: 209
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e798033c3d16d6a10800000000000000
+      internalID: 1904285779588319614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkler_loop_gold_28
+      rect:
+        serializedVersion: 2
+        x: 1070
+        y: 259
+        width: 147
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c612c3ae6bf19b2b0800000000000000
+      internalID: -5568384593792589460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkler_loop_gold_29
+      rect:
+        serializedVersion: 2
+        x: 1321
+        y: 259
+        width: 154
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52606880050656540800000000000000
+      internalID: 5000508858121455141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkler_loop_gold_30
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 3
+        width: 148
+        height: 209
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96df64d0d4c8432b0800000000000000
+      internalID: -5605701373606298263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkler_loop_gold_31
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 3
+        width: 144
+        height: 209
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05ff73de6a1d30370800000000000000
+      internalID: 8287698254166490960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkler_loop_gold_32
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 3
+        width: 145
+        height: 207
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af6f1c14c97c76680800000000000000
+      internalID: -8761815076093954310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkler_loop_gold_33
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 3
+        width: 177
+        height: 205
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c78b093cde021730800000000000000
+      internalID: 3968250560679479232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkler_loop_gold_34
+      rect:
+        serializedVersion: 2
+        x: 1084
+        y: 3
+        width: 142
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd1b4c7018b3e7380800000000000000
+      internalID: -8971667982308298277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkler_loop_gold_35
+      rect:
+        serializedVersion: 2
+        x: 1321
+        y: 3
+        width: 161
+        height: 209
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98b380534c1660210800000000000000
+      internalID: 1298833037874183049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      sparkler_loop_gold_0: -4731402187116890855
+      sparkler_loop_gold_1: 4607761142872900016
+      sparkler_loop_gold_10: -6082572856736757231
+      sparkler_loop_gold_11: -819487811787869933
+      sparkler_loop_gold_12: 6549585261183632050
+      sparkler_loop_gold_13: 3234359995467610584
+      sparkler_loop_gold_14: -999477440867942287
+      sparkler_loop_gold_15: 5204941948859072771
+      sparkler_loop_gold_16: -519174150026057707
+      sparkler_loop_gold_17: 4774370679082191087
+      sparkler_loop_gold_18: -629749758055535375
+      sparkler_loop_gold_19: 3876486422390842168
+      sparkler_loop_gold_2: -5139702054740733831
+      sparkler_loop_gold_20: 713176341071431474
+      sparkler_loop_gold_21: 643640169532521635
+      sparkler_loop_gold_22: -6167684821792253678
+      sparkler_loop_gold_23: 1009641640252564701
+      sparkler_loop_gold_24: 2702536536497291127
+      sparkler_loop_gold_25: -2043952589218936563
+      sparkler_loop_gold_26: 5976300198240948541
+      sparkler_loop_gold_27: 1904285779588319614
+      sparkler_loop_gold_28: -5568384593792589460
+      sparkler_loop_gold_29: 5000508858121455141
+      sparkler_loop_gold_3: 4407094015715897119
+      sparkler_loop_gold_30: -5605701373606298263
+      sparkler_loop_gold_31: 8287698254166490960
+      sparkler_loop_gold_32: -8761815076093954310
+      sparkler_loop_gold_33: 3968250560679479232
+      sparkler_loop_gold_34: -8971667982308298277
+      sparkler_loop_gold_35: 1298833037874183049
+      sparkler_loop_gold_4: 1069141507370522612
+      sparkler_loop_gold_5: 7728301208142966036
+      sparkler_loop_gold_6: -1454332403942684937
+      sparkler_loop_gold_7: -8941491223410596839
+      sparkler_loop_gold_8: 2458531759368816013
+      sparkler_loop_gold_9: 1444262512492929242
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

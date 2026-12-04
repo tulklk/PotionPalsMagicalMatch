@@ -1,0 +1,4381 @@
+fileFormatVersion: 2
+guid: f96cb60830a8a7947b7bcccea12b5ce5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8286626441499264830
+    second: Arcane_Shatter_Verdant_strip_0
+  - first:
+      213: -7589591851388214293
+    second: Arcane_Shatter_Verdant_strip_1
+  - first:
+      213: -5115824711209856287
+    second: Arcane_Shatter_Verdant_strip_2
+  - first:
+      213: -3274519454230329422
+    second: Arcane_Shatter_Verdant_strip_3
+  - first:
+      213: -1858155054208830112
+    second: Arcane_Shatter_Verdant_strip_4
+  - first:
+      213: 4390419270251520940
+    second: Arcane_Shatter_Verdant_strip_5
+  - first:
+      213: 2368255152043706827
+    second: Arcane_Shatter_Verdant_strip_6
+  - first:
+      213: -7919916785452782993
+    second: Arcane_Shatter_Verdant_strip_7
+  - first:
+      213: -6176849582592530006
+    second: Arcane_Shatter_Verdant_strip_8
+  - first:
+      213: -3308170025779677941
+    second: Arcane_Shatter_Verdant_strip_9
+  - first:
+      213: 2248021224383760907
+    second: Arcane_Shatter_Verdant_strip_10
+  - first:
+      213: 2199865582694651782
+    second: Arcane_Shatter_Verdant_strip_11
+  - first:
+      213: 4707009955083992292
+    second: Arcane_Shatter_Verdant_strip_12
+  - first:
+      213: -7996524093783716611
+    second: Arcane_Shatter_Verdant_strip_13
+  - first:
+      213: 8210537662949212293
+    second: Arcane_Shatter_Verdant_strip_14
+  - first:
+      213: -8896600060357178432
+    second: Arcane_Shatter_Verdant_strip_15
+  - first:
+      213: -3652317775562080717
+    second: Arcane_Shatter_Verdant_strip_16
+  - first:
+      213: -5746487265802246143
+    second: Arcane_Shatter_Verdant_strip_17
+  - first:
+      213: -8267578867227125565
+    second: Arcane_Shatter_Verdant_strip_18
+  - first:
+      213: 3930123577514145458
+    second: Arcane_Shatter_Verdant_strip_19
+  - first:
+      213: 6812752372541372762
+    second: Arcane_Shatter_Verdant_strip_20
+  - first:
+      213: 2452803331895821107
+    second: Arcane_Shatter_Verdant_strip_21
+  - first:
+      213: -9122171832271925628
+    second: Arcane_Shatter_Verdant_strip_22
+  - first:
+      213: 7277027550529995453
+    second: Arcane_Shatter_Verdant_strip_23
+  - first:
+      213: -997622807893964420
+    second: Arcane_Shatter_Verdant_strip_24
+  - first:
+      213: 808516680261572417
+    second: Arcane_Shatter_Verdant_strip_25
+  - first:
+      213: -5434096597899547350
+    second: Arcane_Shatter_Verdant_strip_26
+  - first:
+      213: 218115863652530222
+    second: Arcane_Shatter_Verdant_strip_27
+  - first:
+      213: 5890143187920729286
+    second: Arcane_Shatter_Verdant_strip_28
+  - first:
+      213: 5582431160966669005
+    second: Arcane_Shatter_Verdant_strip_29
+  - first:
+      213: -1866256017395563267
+    second: Arcane_Shatter_Verdant_strip_30
+  - first:
+      213: -2407016984909071858
+    second: Arcane_Shatter_Verdant_strip_31
+  - first:
+      213: -3753098848086901432
+    second: Arcane_Shatter_Verdant_strip_32
+  - first:
+      213: 6622975490168510176
+    second: Arcane_Shatter_Verdant_strip_33
+  - first:
+      213: -8604107873770288116
+    second: Arcane_Shatter_Verdant_strip_34
+  - first:
+      213: 5466996691602201978
+    second: Arcane_Shatter_Verdant_strip_35
+  - first:
+      213: 8037745506198989440
+    second: Arcane_Shatter_Verdant_strip_36
+  - first:
+      213: -1668380355277253299
+    second: Arcane_Shatter_Verdant_strip_37
+  - first:
+      213: 2053666613781305703
+    second: Arcane_Shatter_Verdant_strip_38
+  - first:
+      213: -2369095029503581331
+    second: Arcane_Shatter_Verdant_strip_39
+  - first:
+      213: -1746527305138727809
+    second: Arcane_Shatter_Verdant_strip_40
+  - first:
+      213: 4416079401860254423
+    second: Arcane_Shatter_Verdant_strip_41
+  - first:
+      213: -8393835621780194761
+    second: Arcane_Shatter_Verdant_strip_42
+  - first:
+      213: -2869508758336778471
+    second: Arcane_Shatter_Verdant_strip_43
+  - first:
+      213: -6107165305244385967
+    second: Arcane_Shatter_Verdant_strip_44
+  - first:
+      213: -1207186404969709193
+    second: Arcane_Shatter_Verdant_strip_45
+  - first:
+      213: -8209722189489723975
+    second: Arcane_Shatter_Verdant_strip_46
+  - first:
+      213: -1950577499297568489
+    second: Arcane_Shatter_Verdant_strip_47
+  - first:
+      213: -4985590421684056082
+    second: Arcane_Shatter_Verdant_strip_48
+  - first:
+      213: -6266561531575749853
+    second: Arcane_Shatter_Verdant_strip_49
+  - first:
+      213: 9164960446085295958
+    second: Arcane_Shatter_Verdant_strip_50
+  - first:
+      213: 6054631661741873129
+    second: Arcane_Shatter_Verdant_strip_51
+  - first:
+      213: -5586138184309875393
+    second: Arcane_Shatter_Verdant_strip_52
+  - first:
+      213: 6759846056066500221
+    second: Arcane_Shatter_Verdant_strip_53
+  - first:
+      213: -8651445978479120168
+    second: Arcane_Shatter_Verdant_strip_54
+  - first:
+      213: 1562660730416877003
+    second: Arcane_Shatter_Verdant_strip_55
+  - first:
+      213: -4311272894957061700
+    second: Arcane_Shatter_Verdant_strip_56
+  - first:
+      213: -4045204354995882360
+    second: Arcane_Shatter_Verdant_strip_57
+  - first:
+      213: 8545613436244070963
+    second: Arcane_Shatter_Verdant_strip_58
+  - first:
+      213: -5077438150136359048
+    second: Arcane_Shatter_Verdant_strip_59
+  - first:
+      213: -5340057337601934603
+    second: Arcane_Shatter_Verdant_strip_60
+  - first:
+      213: 7616105787426350652
+    second: Arcane_Shatter_Verdant_strip_61
+  - first:
+      213: -4753027346810721551
+    second: Arcane_Shatter_Verdant_strip_62
+  - first:
+      213: 2649048766954485347
+    second: Arcane_Shatter_Verdant_strip_63
+  - first:
+      213: 5201437956554958202
+    second: Arcane_Shatter_Verdant_strip_64
+  - first:
+      213: -6817740723724425728
+    second: Arcane_Shatter_Verdant_strip_65
+  - first:
+      213: -4400168550109363803
+    second: Arcane_Shatter_Verdant_strip_66
+  - first:
+      213: 508311094474053221
+    second: Arcane_Shatter_Verdant_strip_67
+  - first:
+      213: -2703833025496761751
+    second: Arcane_Shatter_Verdant_strip_68
+  - first:
+      213: 4574242575738712242
+    second: Arcane_Shatter_Verdant_strip_69
+  - first:
+      213: -125855421958450704
+    second: Arcane_Shatter_Verdant_strip_70
+  - first:
+      213: -2705772463926598833
+    second: Arcane_Shatter_Verdant_strip_71
+  - first:
+      213: 5981351321287748491
+    second: Arcane_Shatter_Verdant_strip_72
+  - first:
+      213: 6867850249246685606
+    second: Arcane_Shatter_Verdant_strip_73
+  - first:
+      213: -4419633872068086174
+    second: Arcane_Shatter_Verdant_strip_74
+  - first:
+      213: -5559354911508723840
+    second: Arcane_Shatter_Verdant_strip_75
+  - first:
+      213: -2735189151075951464
+    second: Arcane_Shatter_Verdant_strip_76
+  - first:
+      213: -3080215789087734686
+    second: Arcane_Shatter_Verdant_strip_77
+  - first:
+      213: 3347662846664652509
+    second: Arcane_Shatter_Verdant_strip_78
+  - first:
+      213: -5141858863595612618
+    second: Arcane_Shatter_Verdant_strip_79
+  - first:
+      213: -1415671081348611773
+    second: Arcane_Shatter_Verdant_strip_80
+  - first:
+      213: -4556597169779006541
+    second: Arcane_Shatter_Verdant_strip_81
+  - first:
+      213: -1243497188632534668
+    second: Arcane_Shatter_Verdant_strip_82
+  - first:
+      213: 9090396562960968138
+    second: Arcane_Shatter_Verdant_strip_83
+  - first:
+      213: 5764565772625060494
+    second: Arcane_Shatter_Verdant_strip_84
+  - first:
+      213: -5927243258265446288
+    second: Arcane_Shatter_Verdant_strip_85
+  - first:
+      213: -9128744765725818828
+    second: Arcane_Shatter_Verdant_strip_86
+  - first:
+      213: -3303846356895429565
+    second: Arcane_Shatter_Verdant_strip_87
+  - first:
+      213: 7666788550038940972
+    second: Arcane_Shatter_Verdant_strip_88
+  - first:
+      213: 7562102603999809112
+    second: Arcane_Shatter_Verdant_strip_89
+  - first:
+      213: -1578010440046749559
+    second: Arcane_Shatter_Verdant_strip_90
+  - first:
+      213: 2031560410021357619
+    second: Arcane_Shatter_Verdant_strip_91
+  - first:
+      213: 6697533302718864023
+    second: Arcane_Shatter_Verdant_strip_92
+  - first:
+      213: -8776490489895112760
+    second: Arcane_Shatter_Verdant_strip_93
+  - first:
+      213: 9008804708711740290
+    second: Arcane_Shatter_Verdant_strip_94
+  - first:
+      213: -1410824943416191651
+    second: Arcane_Shatter_Verdant_strip_95
+  - first:
+      213: 7929976991682118869
+    second: Arcane_Shatter_Verdant_strip_96
+  - first:
+      213: 6301830876156841636
+    second: Arcane_Shatter_Verdant_strip_97
+  - first:
+      213: 8959348463277992309
+    second: Arcane_Shatter_Verdant_strip_98
+  - first:
+      213: -3858663264631050156
+    second: Arcane_Shatter_Verdant_strip_99
+  - first:
+      213: 213488629315004539
+    second: Arcane_Shatter_Verdant_strip_100
+  - first:
+      213: -5765882861053415979
+    second: Arcane_Shatter_Verdant_strip_101
+  - first:
+      213: 2617157595123545961
+    second: Arcane_Shatter_Verdant_strip_102
+  - first:
+      213: 8956550257236971919
+    second: Arcane_Shatter_Verdant_strip_103
+  - first:
+      213: -7983412518541600167
+    second: Arcane_Shatter_Verdant_strip_104
+  - first:
+      213: 9189959147466192504
+    second: Arcane_Shatter_Verdant_strip_105
+  - first:
+      213: 4052263137526071389
+    second: Arcane_Shatter_Verdant_strip_106
+  - first:
+      213: 4247580996469851920
+    second: Arcane_Shatter_Verdant_strip_107
+  - first:
+      213: 3570180367160219870
+    second: Arcane_Shatter_Verdant_strip_108
+  - first:
+      213: 4243482518514063949
+    second: Arcane_Shatter_Verdant_strip_109
+  - first:
+      213: 3890887959147797240
+    second: Arcane_Shatter_Verdant_strip_110
+  - first:
+      213: -8425539668229578512
+    second: Arcane_Shatter_Verdant_strip_111
+  - first:
+      213: 1070692025979872377
+    second: Arcane_Shatter_Verdant_strip_112
+  - first:
+      213: -3471969688083590838
+    second: Arcane_Shatter_Verdant_strip_113
+  - first:
+      213: -8610921098971314453
+    second: Arcane_Shatter_Verdant_strip_114
+  - first:
+      213: 3473569475569098423
+    second: Arcane_Shatter_Verdant_strip_115
+  - first:
+      213: 5475932585463738776
+    second: Arcane_Shatter_Verdant_strip_116
+  - first:
+      213: 1259713341380841106
+    second: Arcane_Shatter_Verdant_strip_117
+  - first:
+      213: -1469502433124664672
+    second: Arcane_Shatter_Verdant_strip_118
+  - first:
+      213: -5065327754452581824
+    second: Arcane_Shatter_Verdant_strip_119
+  - first:
+      213: 508198574788161332
+    second: Arcane_Shatter_Verdant_strip_120
+  - first:
+      213: -7505482674445676925
+    second: Arcane_Shatter_Verdant_strip_121
+  - first:
+      213: -4887048640799815434
+    second: Arcane_Shatter_Verdant_strip_122
+  - first:
+      213: 1206216533303762790
+    second: Arcane_Shatter_Verdant_strip_123
+  - first:
+      213: -2953636267115340417
+    second: Arcane_Shatter_Verdant_strip_124
+  - first:
+      213: 2303627380584370329
+    second: Arcane_Shatter_Verdant_strip_125
+  - first:
+      213: 3840933809468015696
+    second: Arcane_Shatter_Verdant_strip_126
+  - first:
+      213: 4514711363036095957
+    second: Arcane_Shatter_Verdant_strip_127
+  - first:
+      213: -4799115046877638549
+    second: Arcane_Shatter_Verdant_strip_128
+  - first:
+      213: 6796564164209617899
+    second: Arcane_Shatter_Verdant_strip_129
+  - first:
+      213: -3992241967360241032
+    second: Arcane_Shatter_Verdant_strip_130
+  - first:
+      213: 1015083490520239890
+    second: Arcane_Shatter_Verdant_strip_131
+  - first:
+      213: -1409307701266674541
+    second: Arcane_Shatter_Verdant_strip_132
+  - first:
+      213: 3341470761385339238
+    second: Arcane_Shatter_Verdant_strip_133
+  - first:
+      213: -1031536912677839219
+    second: Arcane_Shatter_Verdant_strip_134
+  - first:
+      213: 721307094389436132
+    second: Arcane_Shatter_Verdant_strip_135
+  - first:
+      213: 5694083954958339542
+    second: Arcane_Shatter_Verdant_strip_136
+  - first:
+      213: 6967895462901927944
+    second: Arcane_Shatter_Verdant_strip_137
+  - first:
+      213: -4775832374163025197
+    second: Arcane_Shatter_Verdant_strip_138
+  - first:
+      213: 4923290612005738931
+    second: Arcane_Shatter_Verdant_strip_139
+  - first:
+      213: 5344583010112587934
+    second: Arcane_Shatter_Verdant_strip_140
+  - first:
+      213: 7062259158994028770
+    second: Arcane_Shatter_Verdant_strip_141
+  - first:
+      213: -4045109696777215182
+    second: Arcane_Shatter_Verdant_strip_142
+  - first:
+      213: -3752512629748657717
+    second: Arcane_Shatter_Verdant_strip_143
+  - first:
+      213: -6496307070389512048
+    second: Arcane_Shatter_Verdant_strip_144
+  - first:
+      213: 5786466640916824696
+    second: Arcane_Shatter_Verdant_strip_145
+  - first:
+      213: -434868576118219034
+    second: Arcane_Shatter_Verdant_strip_146
+  - first:
+      213: 8214338024256376001
+    second: Arcane_Shatter_Verdant_strip_147
+  - first:
+      213: 6004142336517053799
+    second: Arcane_Shatter_Verdant_strip_148
+  - first:
+      213: -6694786987596171932
+    second: Arcane_Shatter_Verdant_strip_149
+  - first:
+      213: 5415832098498229988
+    second: Arcane_Shatter_Verdant_strip_150
+  - first:
+      213: -3579937590702480493
+    second: Arcane_Shatter_Verdant_strip_151
+  - first:
+      213: 6349820864939834435
+    second: Arcane_Shatter_Verdant_strip_152
+  - first:
+      213: -8173484795627086934
+    second: Arcane_Shatter_Verdant_strip_153
+  - first:
+      213: 8264698753857439369
+    second: Arcane_Shatter_Verdant_strip_154
+  - first:
+      213: -244454582431593976
+    second: Arcane_Shatter_Verdant_strip_155
+  - first:
+      213: 6499167221057711906
+    second: Arcane_Shatter_Verdant_strip_156
+  - first:
+      213: 7387637567434469640
+    second: Arcane_Shatter_Verdant_strip_157
+  - first:
+      213: -6031824278319463613
+    second: Arcane_Shatter_Verdant_strip_158
+  - first:
+      213: 4523346201473229304
+    second: Arcane_Shatter_Verdant_strip_159
+  - first:
+      213: -7050102757288954337
+    second: Arcane_Shatter_Verdant_strip_160
+  - first:
+      213: 2285144953685756633
+    second: Arcane_Shatter_Verdant_strip_161
+  - first:
+      213: -2101791245731890053
+    second: Arcane_Shatter_Verdant_strip_162
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_0
+      rect:
+        serializedVersion: 2
+        x: 2206
+        y: 27
+        width: 69
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c8b318e72dfffc80800000000000000
+      internalID: -8286626441499264830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_1
+      rect:
+        serializedVersion: 2
+        x: 2333
+        y: 26
+        width: 74
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be36ecb2c6a5ca690800000000000000
+      internalID: -7589591851388214293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_2
+      rect:
+        serializedVersion: 2
+        x: 2460
+        y: 24
+        width: 79
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e2db2ba780f009b0800000000000000
+      internalID: -5115824711209856287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_3
+      rect:
+        serializedVersion: 2
+        x: 2587
+        y: 40
+        width: 59
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b7ce70d7e19e82d0800000000000000
+      internalID: -3274519454230329422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_4
+      rect:
+        serializedVersion: 2
+        x: 2722
+        y: 84
+        width: 41
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0653948b2d18636e0800000000000000
+      internalID: -1858155054208830112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_5
+      rect:
+        serializedVersion: 2
+        x: 2752
+        y: 79
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca32f5a9017edec30800000000000000
+      internalID: 4390419270251520940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_6
+      rect:
+        serializedVersion: 2
+        x: 2848
+        y: 85
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc9cd03638bbdd020800000000000000
+      internalID: 2368255152043706827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_7
+      rect:
+        serializedVersion: 2
+        x: 2859
+        y: 84
+        width: 41
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6aee6825adc61290800000000000000
+      internalID: -7919916785452782993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_8
+      rect:
+        serializedVersion: 2
+        x: 2975
+        y: 85
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa96d8ee70c674aa0800000000000000
+      internalID: -6176849582592530006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_9
+      rect:
+        serializedVersion: 2
+        x: 2987
+        y: 98
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b05bec493e40712d0800000000000000
+      internalID: -3308170025779677941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_10
+      rect:
+        serializedVersion: 2
+        x: 2990
+        y: 86
+        width: 39
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0aceee9463923f10800000000000000
+      internalID: 2248021224383760907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_11
+      rect:
+        serializedVersion: 2
+        x: 3108
+        y: 91
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6875f12971e778e10800000000000000
+      internalID: 2199865582694651782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_12
+      rect:
+        serializedVersion: 2
+        x: 3115
+        y: 98
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ec32078d98a25140800000000000000
+      internalID: 4707009955083992292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_13
+      rect:
+        serializedVersion: 2
+        x: 3129
+        y: 88
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfc4b2044b3a60190800000000000000
+      internalID: -7996524093783716611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_14
+      rect:
+        serializedVersion: 2
+        x: 3147
+        y: 88
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 580cd0fc080b1f170800000000000000
+      internalID: 8210537662949212293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_15
+      rect:
+        serializedVersion: 2
+        x: 3235
+        y: 92
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0cb01bd916de88480800000000000000
+      internalID: -8896600060357178432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_16
+      rect:
+        serializedVersion: 2
+        x: 3243
+        y: 99
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33ef6cc755c505dc0800000000000000
+      internalID: -3652317775562080717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_17
+      rect:
+        serializedVersion: 2
+        x: 3256
+        y: 93
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1082d8727406040b0800000000000000
+      internalID: -5746487265802246143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_18
+      rect:
+        serializedVersion: 2
+        x: 3266
+        y: 89
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c89662e2d8a34d80800000000000000
+      internalID: -8267578867227125565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_19
+      rect:
+        serializedVersion: 2
+        x: 3276
+        y: 90
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b63e11329a9a8630800000000000000
+      internalID: 3930123577514145458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_20
+      rect:
+        serializedVersion: 2
+        x: 3353
+        y: 76
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a593704ff22cb8e50800000000000000
+      internalID: 6812752372541372762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_21
+      rect:
+        serializedVersion: 2
+        x: 3363
+        y: 93
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3338b8582ab1a0220800000000000000
+      internalID: 2452803331895821107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_22
+      rect:
+        serializedVersion: 2
+        x: 3371
+        y: 100
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48e8b55cc09876180800000000000000
+      internalID: -9122171832271925628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_23
+      rect:
+        serializedVersion: 2
+        x: 3384
+        y: 95
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db2421a70023df460800000000000000
+      internalID: 7277027550529995453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_24
+      rect:
+        serializedVersion: 2
+        x: 3394
+        y: 90
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7907a3875bb722f0800000000000000
+      internalID: -997622807893964420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_25
+      rect:
+        serializedVersion: 2
+        x: 3406
+        y: 91
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14718f113ad683b00800000000000000
+      internalID: 808516680261572417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_26
+      rect:
+        serializedVersion: 2
+        x: 3483
+        y: 90
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2de90f6fe53694b0800000000000000
+      internalID: -5434096597899547350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_27
+      rect:
+        serializedVersion: 2
+        x: 3490
+        y: 94
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e28f2ece837e60300800000000000000
+      internalID: 218115863652530222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_28
+      rect:
+        serializedVersion: 2
+        x: 3498
+        y: 102
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c4b338a50efdb150800000000000000
+      internalID: 5890143187920729286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_29
+      rect:
+        serializedVersion: 2
+        x: 3512
+        y: 97
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc26d7c5097c87d40800000000000000
+      internalID: 5582431160966669005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_30
+      rect:
+        serializedVersion: 2
+        x: 3523
+        y: 95
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df4c33f3a0ab916e0800000000000000
+      internalID: -1866256017395563267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_31
+      rect:
+        serializedVersion: 2
+        x: 3535
+        y: 93
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0ab92e1ece889ed0800000000000000
+      internalID: -2407016984909071858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_32
+      rect:
+        serializedVersion: 2
+        x: 3544
+        y: 91
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84d3ad08b705aebc0800000000000000
+      internalID: -3753098848086901432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_33
+      rect:
+        serializedVersion: 2
+        x: 3610
+        y: 90
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e6dc974e1989eb50800000000000000
+      internalID: 6622975490168510176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_34
+      rect:
+        serializedVersion: 2
+        x: 3618
+        y: 95
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0cc7cea971189880800000000000000
+      internalID: -8604107873770288116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_35
+      rect:
+        serializedVersion: 2
+        x: 3626
+        y: 98
+        width: 23
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7d5f2f868caedb40800000000000000
+      internalID: 5466996691602201978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_36
+      rect:
+        serializedVersion: 2
+        x: 3651
+        y: 97
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08aabfbb3fecb8f60800000000000000
+      internalID: 8037745506198989440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_37
+      rect:
+        serializedVersion: 2
+        x: 3664
+        y: 92
+        width: 19
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d45957508e8b8d8e0800000000000000
+      internalID: -1668380355277253299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_38
+      rect:
+        serializedVersion: 2
+        x: 3731
+        y: 50
+        width: 47
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 769938987e6108c10800000000000000
+      internalID: 2053666613781305703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_39
+      rect:
+        serializedVersion: 2
+        x: 3756
+        y: 98
+        width: 31
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d63ab476f984f1fd0800000000000000
+      internalID: -2369095029503581331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_40
+      rect:
+        serializedVersion: 2
+        x: 3792
+        y: 18
+        width: 159
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f749fa26ba613c7e0800000000000000
+      internalID: -1746527305138727809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_41
+      rect:
+        serializedVersion: 2
+        x: 3793
+        y: 95
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dacccf81d0194d30800000000000000
+      internalID: 4416079401860254423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_42
+      rect:
+        serializedVersion: 2
+        x: 3802
+        y: 92
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73a75c479fa138b80800000000000000
+      internalID: -8393835621780194761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_43
+      rect:
+        serializedVersion: 2
+        x: 1830
+        y: 34
+        width: 54
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91fc673dcf47d28d0800000000000000
+      internalID: -2869508758336778471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_44
+      rect:
+        serializedVersion: 2
+        x: 1954
+        y: 31
+        width: 61
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15d7154138dfe3ba0800000000000000
+      internalID: -6107165305244385967
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_45
+      rect:
+        serializedVersion: 2
+        x: 2080
+        y: 29
+        width: 65
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77189125c563f3fe0800000000000000
+      internalID: -1207186404969709193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_46
+      rect:
+        serializedVersion: 2
+        x: 2639
+        y: 52
+        width: 31
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b5a2d66a25311e80800000000000000
+      internalID: -8209722189489723975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_47
+      rect:
+        serializedVersion: 2
+        x: 2770
+        y: 49
+        width: 31
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 719af7759182ee4e0800000000000000
+      internalID: -1950577499297568489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_48
+      rect:
+        serializedVersion: 2
+        x: 2898
+        y: 60
+        width: 31
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eef8eef1def9fcab0800000000000000
+      internalID: -4985590421684056082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_49
+      rect:
+        serializedVersion: 2
+        x: 3027
+        y: 61
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 323bc4b1d73b809a0800000000000000
+      internalID: -6266561531575749853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_50
+      rect:
+        serializedVersion: 2
+        x: 3099
+        y: 75
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65f6b69b7fa703f70800000000000000
+      internalID: 9164960446085295958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_51
+      rect:
+        serializedVersion: 2
+        x: 3102
+        y: 86
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e715f3ea6f560450800000000000000
+      internalID: 6054631661741873129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_52
+      rect:
+        serializedVersion: 2
+        x: 3158
+        y: 78
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3dd6f10bec0a72b0800000000000000
+      internalID: -5586138184309875393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_53
+      rect:
+        serializedVersion: 2
+        x: 3226
+        y: 75
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d764b2c3c2ccfcd50800000000000000
+      internalID: 6759846056066500221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_54
+      rect:
+        serializedVersion: 2
+        x: 3279
+        y: 75
+        width: 23
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d0354b48b3efe780800000000000000
+      internalID: -8651445978479120168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_55
+      rect:
+        serializedVersion: 2
+        x: 3287
+        y: 88
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcd43fca7afafa510800000000000000
+      internalID: 1562660730416877003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_56
+      rect:
+        serializedVersion: 2
+        x: 3408
+        y: 76
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb97056e4284b24c0800000000000000
+      internalID: -4311272894957061700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_57
+      rect:
+        serializedVersion: 2
+        x: 3420
+        y: 79
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8867b90521c8cd7c0800000000000000
+      internalID: -4045204354995882360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_58
+      rect:
+        serializedVersion: 2
+        x: 3481
+        y: 81
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3321227c42e189670800000000000000
+      internalID: 8545613436244070963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_59
+      rect:
+        serializedVersion: 2
+        x: 3537
+        y: 77
+        width: 22
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8771b1467e05989b0800000000000000
+      internalID: -5077438150136359048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_60
+      rect:
+        serializedVersion: 2
+        x: 3608
+        y: 82
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fab400f42e44e5b0800000000000000
+      internalID: -5340057337601934603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_61
+      rect:
+        serializedVersion: 2
+        x: 3666
+        y: 78
+        width: 22
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c36285f9cd7d1b960800000000000000
+      internalID: 7616105787426350652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_62
+      rect:
+        serializedVersion: 2
+        x: 1075
+        y: 51
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1fa21a98fcad90eb0800000000000000
+      internalID: -4753027346810721551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_63
+      rect:
+        serializedVersion: 2
+        x: 1202
+        y: 50
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 366320b71df43c420800000000000000
+      internalID: 2649048766954485347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_64
+      rect:
+        serializedVersion: 2
+        x: 1330
+        y: 50
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7521b953483f2840800000000000000
+      internalID: 5201437956554958202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_65
+      rect:
+        serializedVersion: 2
+        x: 1457
+        y: 47
+        width: 31
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 006e0b70fe48261a0800000000000000
+      internalID: -6817740723724425728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_66
+      rect:
+        serializedVersion: 2
+        x: 1583
+        y: 43
+        width: 37
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a1c2ea44067fe2c0800000000000000
+      internalID: -4400168550109363803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_67
+      rect:
+        serializedVersion: 2
+        x: 1706
+        y: 38
+        width: 46
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 566148d4f32ed0700800000000000000
+      internalID: 508311094474053221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_68
+      rect:
+        serializedVersion: 2
+        x: 2715
+        y: 59
+        width: 21
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96abb47503e0a7ad0800000000000000
+      internalID: -2703833025496761751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_69
+      rect:
+        serializedVersion: 2
+        x: 2734
+        y: 48
+        width: 33
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b0bf532369fa7f30800000000000000
+      internalID: 4574242575738712242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_70
+      rect:
+        serializedVersion: 2
+        x: 2765
+        y: 71
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f11c19192fd04ef0800000000000000
+      internalID: -125855421958450704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_71
+      rect:
+        serializedVersion: 2
+        x: 2840
+        y: 59
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f432f94a74a237ad0800000000000000
+      internalID: -2705772463926598833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_72
+      rect:
+        serializedVersion: 2
+        x: 2866
+        y: 49
+        width: 33
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8b6b2e0657020350800000000000000
+      internalID: 5981351321287748491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_73
+      rect:
+        serializedVersion: 2
+        x: 2967
+        y: 59
+        width: 23
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a93dec0a618f4f50800000000000000
+      internalID: 6867850249246685606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_74
+      rect:
+        serializedVersion: 2
+        x: 2995
+        y: 51
+        width: 34
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 266f81ad86e4aa2c0800000000000000
+      internalID: -4419633872068086174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_75
+      rect:
+        serializedVersion: 2
+        x: 3090
+        y: 59
+        width: 24
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0870337a92439d2b0800000000000000
+      internalID: -5559354911508723840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_76
+      rect:
+        serializedVersion: 2
+        x: 3125
+        y: 77
+        width: 18
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89c9d9075f7aa0ad0800000000000000
+      internalID: -2735189151075951464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_77
+      rect:
+        serializedVersion: 2
+        x: 3148
+        y: 64
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26440eb3f00e045d0800000000000000
+      internalID: -3080215789087734686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_78
+      rect:
+        serializedVersion: 2
+        x: 3164
+        y: 61
+        width: 24
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd638335f99457e20800000000000000
+      internalID: 3347662846664652509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_79
+      rect:
+        serializedVersion: 2
+        x: 3224
+        y: 69
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63690363b9274a8b0800000000000000
+      internalID: -5141858863595612618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_80
+      rect:
+        serializedVersion: 2
+        x: 3293
+        y: 61
+        width: 23
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3414c6de6a68a5ce0800000000000000
+      internalID: -1415671081348611773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_81
+      rect:
+        serializedVersion: 2
+        x: 3344
+        y: 59
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b3a5c61407b3c0c0800000000000000
+      internalID: -4556597169779006541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_82
+      rect:
+        serializedVersion: 2
+        x: 3422
+        y: 70
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4716c5035e53ebee0800000000000000
+      internalID: -1243497188632534668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_83
+      rect:
+        serializedVersion: 2
+        x: 3471
+        y: 61
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac968b2d283972e70800000000000000
+      internalID: 9090396562960968138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_84
+      rect:
+        serializedVersion: 2
+        x: 3552
+        y: 70
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8221b9370adfff40800000000000000
+      internalID: 5764565772625060494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_85
+      rect:
+        serializedVersion: 2
+        x: 3599
+        y: 61
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07852c519a33ebda0800000000000000
+      internalID: -5927243258265446288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_86
+      rect:
+        serializedVersion: 2
+        x: 3681
+        y: 62
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 430c4b1700f205180800000000000000
+      internalID: -9128744765725818828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_87
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 59
+        width: 137
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34c87c03e316622d0800000000000000
+      internalID: -3303846356895429565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_88
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 56
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2d6a1dd097e56a60800000000000000
+      internalID: 7666788550038940972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_89
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 55
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85e077aa04cf1f860800000000000000
+      internalID: 7562102603999809112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_90
+      rect:
+        serializedVersion: 2
+        x: 693
+        y: 53
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 988d72d8dd7c91ae0800000000000000
+      internalID: -1578010440046749559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_91
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 52
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 338e113ed6d813c10800000000000000
+      internalID: 2031560410021357619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_92
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 52
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79a18e3cd0b62fc50800000000000000
+      internalID: 6697533302718864023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_93
+      rect:
+        serializedVersion: 2
+        x: 2724
+        y: 42
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cf25373664a33680800000000000000
+      internalID: -8776490489895112760
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_94
+      rect:
+        serializedVersion: 2
+        x: 3116
+        y: 60
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28331a1e624b50d70800000000000000
+      internalID: 9008804708711740290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_95
+      rect:
+        serializedVersion: 2
+        x: 3123
+        y: 53
+        width: 26
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d55da67503ebb6ce0800000000000000
+      internalID: -1410824943416191651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_96
+      rect:
+        serializedVersion: 2
+        x: 3218
+        y: 61
+        width: 20
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d4cb322f00fc0e60800000000000000
+      internalID: 7929976991682118869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_97
+      rect:
+        serializedVersion: 2
+        x: 3224
+        y: 48
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4aecae71bc9947750800000000000000
+      internalID: 6301830876156841636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_98
+      rect:
+        serializedVersion: 2
+        x: 3249
+        y: 43
+        width: 24
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57960ac65fff55c70800000000000000
+      internalID: 8959348463277992309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_99
+      rect:
+        serializedVersion: 2
+        x: 3294
+        y: 64
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45031d37436437ac0800000000000000
+      internalID: -3858663264631050156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_100
+      rect:
+        serializedVersion: 2
+        x: 3385
+        y: 57
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b78e7e9f6c676f200800000000000000
+      internalID: 213488629315004539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_101
+      rect:
+        serializedVersion: 2
+        x: 3423
+        y: 62
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dde56a36187bffa0800000000000000
+      internalID: -5765882861053415979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_102
+      rect:
+        serializedVersion: 2
+        x: 3515
+        y: 59
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 967fd8a67f2025420800000000000000
+      internalID: 2617157595123545961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_103
+      rect:
+        serializedVersion: 2
+        x: 3553
+        y: 62
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f811b8f410f0c4c70800000000000000
+      internalID: 8956550257236971919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_104
+      rect:
+        serializedVersion: 2
+        x: 3644
+        y: 60
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95adbe0cc98353190800000000000000
+      internalID: -7983412518541600167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_105
+      rect:
+        serializedVersion: 2
+        x: 2631
+        y: 29
+        width: 27
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 876f215772b498f70800000000000000
+      internalID: 9189959147466192504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_106
+      rect:
+        serializedVersion: 2
+        x: 2762
+        y: 26
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d50c6a09ad78c3830800000000000000
+      internalID: 4052263137526071389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_107
+      rect:
+        serializedVersion: 2
+        x: 2848
+        y: 14
+        width: 33
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0170941696072fa30800000000000000
+      internalID: 4247580996469851920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_108
+      rect:
+        serializedVersion: 2
+        x: 2891
+        y: 25
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed898a8d024db8130800000000000000
+      internalID: 3570180367160219870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_109
+      rect:
+        serializedVersion: 2
+        x: 2901
+        y: 48
+        width: 22
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4a5c9e1ed0e3ea30800000000000000
+      internalID: 4243482518514063949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_110
+      rect:
+        serializedVersion: 2
+        x: 2973
+        y: 22
+        width: 33
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fa59d9ebf53ff530800000000000000
+      internalID: 3890887959147797240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_111
+      rect:
+        serializedVersion: 2
+        x: 3017
+        y: 23
+        width: 25
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f0a63aef48721b80800000000000000
+      internalID: -8425539668229578512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_112
+      rect:
+        serializedVersion: 2
+        x: 3031
+        y: 47
+        width: 21
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 974af5099bcdbde00800000000000000
+      internalID: 1070692025979872377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_113
+      rect:
+        serializedVersion: 2
+        x: 3098
+        y: 48
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a419ad6c6f511dfc0800000000000000
+      internalID: -3471969688083590838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_114
+      rect:
+        serializedVersion: 2
+        x: 3103
+        y: 40
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be606e212ecdf7880800000000000000
+      internalID: -8610921098971314453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_115
+      rect:
+        serializedVersion: 2
+        x: 3120
+        y: 44
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7be9fe5c809943030800000000000000
+      internalID: 3473569475569098423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_116
+      rect:
+        serializedVersion: 2
+        x: 3140
+        y: 44
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8917d8a7cab6efb40800000000000000
+      internalID: 5475932585463738776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_117
+      rect:
+        serializedVersion: 2
+        x: 3153
+        y: 32
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29e43d71c966b7110800000000000000
+      internalID: 1259713341380841106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_118
+      rect:
+        serializedVersion: 2
+        x: 3160
+        y: 46
+        width: 22
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0aa3805a2574b9be0800000000000000
+      internalID: -1469502433124664672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_119
+      rect:
+        serializedVersion: 2
+        x: 3230
+        y: 40
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0424dec9e3754b9b0800000000000000
+      internalID: -5065327754452581824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_120
+      rect:
+        serializedVersion: 2
+        x: 3289
+        y: 48
+        width: 24
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43fab9549eb7d0700800000000000000
+      internalID: 508198574788161332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_121
+      rect:
+        serializedVersion: 2
+        x: 3290
+        y: 37
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38e01d9f54b27d790800000000000000
+      internalID: -7505482674445676925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_122
+      rect:
+        serializedVersion: 2
+        x: 3351
+        y: 49
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f842156727bd2cb0800000000000000
+      internalID: -4887048640799815434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_123
+      rect:
+        serializedVersion: 2
+        x: 3357
+        y: 39
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66f16c5db875db010800000000000000
+      internalID: 1206216533303762790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_124
+      rect:
+        serializedVersion: 2
+        x: 3363
+        y: 31
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7d11eec6739207d0800000000000000
+      internalID: -2953636267115340417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_125
+      rect:
+        serializedVersion: 2
+        x: 3420
+        y: 36
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9905892c5e028ff10800000000000000
+      internalID: 2303627380584370329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_126
+      rect:
+        serializedVersion: 2
+        x: 3424
+        y: 47
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 054012713fcbd4530800000000000000
+      internalID: 3840933809468015696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_127
+      rect:
+        serializedVersion: 2
+        x: 3477
+        y: 49
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d5af21901a77ae30800000000000000
+      internalID: 4514711363036095957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_128
+      rect:
+        serializedVersion: 2
+        x: 3484
+        y: 38
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b6050aaaa4e166db0800000000000000
+      internalID: -4799115046877638549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_129
+      rect:
+        serializedVersion: 2
+        x: 3550
+        y: 36
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: beb2ddcf81f325e50800000000000000
+      internalID: 6796564164209617899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_130
+      rect:
+        serializedVersion: 2
+        x: 3554
+        y: 47
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 872161e1515b898c0800000000000000
+      internalID: -3992241967360241032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_131
+      rect:
+        serializedVersion: 2
+        x: 3604
+        y: 50
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21f82d57e0d461e00800000000000000
+      internalID: 1015083490520239890
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_132
+      rect:
+        serializedVersion: 2
+        x: 3612
+        y: 38
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39c07cecc12217ce0800000000000000
+      internalID: -1409307701266674541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_133
+      rect:
+        serializedVersion: 2
+        x: 3683
+        y: 48
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6692abf14f94f5e20800000000000000
+      internalID: 3341470761385339238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_134
+      rect:
+        serializedVersion: 2
+        x: 3740
+        y: 16
+        width: 37
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8e522ba4ae3fa1f0800000000000000
+      internalID: -1031536912677839219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_135
+      rect:
+        serializedVersion: 2
+        x: 2470
+        y: 27
+        width: 24
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ee2d0f0bf8920a00800000000000000
+      internalID: 721307094389436132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_136
+      rect:
+        serializedVersion: 2
+        x: 2598
+        y: 22
+        width: 29
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dd0b804033750f40800000000000000
+      internalID: 5694083954958339542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_137
+      rect:
+        serializedVersion: 2
+        x: 2724
+        y: 17
+        width: 31
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 800535a8100f2b060800000000000000
+      internalID: 6967895462901927944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_138
+      rect:
+        serializedVersion: 2
+        x: 3108
+        y: 35
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d2d33752c5d8bdb0800000000000000
+      internalID: -4775832374163025197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_139
+      rect:
+        serializedVersion: 2
+        x: 3109
+        y: 23
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b91e961aba035440800000000000000
+      internalID: 4923290612005738931
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_140
+      rect:
+        serializedVersion: 2
+        x: 3148
+        y: 21
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e98495e4ee5cb2a40800000000000000
+      internalID: 5344583010112587934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_141
+      rect:
+        serializedVersion: 2
+        x: 3235
+        y: 32
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e88693a94f220260800000000000000
+      internalID: 7062259158994028770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_142
+      rect:
+        serializedVersion: 2
+        x: 3282
+        y: 31
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2332b16a922ecd7c0800000000000000
+      internalID: -4045109696777215182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_143
+      rect:
+        serializedVersion: 2
+        x: 3412
+        y: 30
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc11aa815a56cebc0800000000000000
+      internalID: -3752512629748657717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_144
+      rect:
+        serializedVersion: 2
+        x: 3491
+        y: 21
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 098139d632b78d5a0800000000000000
+      internalID: -6496307070389512048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_145
+      rect:
+        serializedVersion: 2
+        x: 3541
+        y: 30
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 872ce7c70c8ad4050800000000000000
+      internalID: 5786466640916824696
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_146
+      rect:
+        serializedVersion: 2
+        x: 3619
+        y: 30
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ee5e74855907f9f0800000000000000
+      internalID: -434868576118219034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_147
+      rect:
+        serializedVersion: 2
+        x: 3670
+        y: 29
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cc09c069e03ff170800000000000000
+      internalID: 8214338024256376001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_148
+      rect:
+        serializedVersion: 2
+        x: 3679
+        y: 36
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76d9bfcc4aff25350800000000000000
+      internalID: 6004142336517053799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_149
+      rect:
+        serializedVersion: 2
+        x: 3001
+        y: 12
+        width: 8
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4653c6d84b65713a0800000000000000
+      internalID: -6694786987596171932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_150
+      rect:
+        serializedVersion: 2
+        x: 3120
+        y: 12
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e6352a6996e82b40800000000000000
+      internalID: 5415832098498229988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_151
+      rect:
+        serializedVersion: 2
+        x: 3236
+        y: 22
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3936c148ab1815ec0800000000000000
+      internalID: -3579937590702480493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_152
+      rect:
+        serializedVersion: 2
+        x: 3248
+        y: 11
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34c3a121f681f1850800000000000000
+      internalID: 6349820864939834435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_153
+      rect:
+        serializedVersion: 2
+        x: 3276
+        y: 19
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aab579322e2f19e80800000000000000
+      internalID: -8173484795627086934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_154
+      rect:
+        serializedVersion: 2
+        x: 3363
+        y: 22
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98649477abb12b270800000000000000
+      internalID: 8264698753857439369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_155
+      rect:
+        serializedVersion: 2
+        x: 3376
+        y: 11
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80ac27a3ad58b9cf0800000000000000
+      internalID: -244454582431593976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_156
+      rect:
+        serializedVersion: 2
+        x: 3405
+        y: 18
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22fe10b472ea13a50800000000000000
+      internalID: 6499167221057711906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_157
+      rect:
+        serializedVersion: 2
+        x: 3503
+        y: 19
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8013348e939268660800000000000000
+      internalID: 7387637567434469640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_158
+      rect:
+        serializedVersion: 2
+        x: 3512
+        y: 17
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 343013fd6c7aa4ca0800000000000000
+      internalID: -6031824278319463613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_159
+      rect:
+        serializedVersion: 2
+        x: 3533
+        y: 21
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f1acee876726ce30800000000000000
+      internalID: 4523346201473229304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_160
+      rect:
+        serializedVersion: 2
+        x: 3618
+        y: 21
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f163ac135e0092e90800000000000000
+      internalID: -7050102757288954337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_161
+      rect:
+        serializedVersion: 2
+        x: 3631
+        y: 16
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9da47b86a3776bf10800000000000000
+      internalID: 2285144953685756633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_strip_162
+      rect:
+        serializedVersion: 2
+        x: 3662
+        y: 20
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7cff1e6fffe4d2e0800000000000000
+      internalID: -2101791245731890053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Arcane_Shatter_Verdant_strip_0: -8286626441499264830
+      Arcane_Shatter_Verdant_strip_1: -7589591851388214293
+      Arcane_Shatter_Verdant_strip_10: 2248021224383760907
+      Arcane_Shatter_Verdant_strip_100: 213488629315004539
+      Arcane_Shatter_Verdant_strip_101: -5765882861053415979
+      Arcane_Shatter_Verdant_strip_102: 2617157595123545961
+      Arcane_Shatter_Verdant_strip_103: 8956550257236971919
+      Arcane_Shatter_Verdant_strip_104: -7983412518541600167
+      Arcane_Shatter_Verdant_strip_105: 9189959147466192504
+      Arcane_Shatter_Verdant_strip_106: 4052263137526071389
+      Arcane_Shatter_Verdant_strip_107: 4247580996469851920
+      Arcane_Shatter_Verdant_strip_108: 3570180367160219870
+      Arcane_Shatter_Verdant_strip_109: 4243482518514063949
+      Arcane_Shatter_Verdant_strip_11: 2199865582694651782
+      Arcane_Shatter_Verdant_strip_110: 3890887959147797240
+      Arcane_Shatter_Verdant_strip_111: -8425539668229578512
+      Arcane_Shatter_Verdant_strip_112: 1070692025979872377
+      Arcane_Shatter_Verdant_strip_113: -3471969688083590838
+      Arcane_Shatter_Verdant_strip_114: -8610921098971314453
+      Arcane_Shatter_Verdant_strip_115: 3473569475569098423
+      Arcane_Shatter_Verdant_strip_116: 5475932585463738776
+      Arcane_Shatter_Verdant_strip_117: 1259713341380841106
+      Arcane_Shatter_Verdant_strip_118: -1469502433124664672
+      Arcane_Shatter_Verdant_strip_119: -5065327754452581824
+      Arcane_Shatter_Verdant_strip_12: 4707009955083992292
+      Arcane_Shatter_Verdant_strip_120: 508198574788161332
+      Arcane_Shatter_Verdant_strip_121: -7505482674445676925
+      Arcane_Shatter_Verdant_strip_122: -4887048640799815434
+      Arcane_Shatter_Verdant_strip_123: 1206216533303762790
+      Arcane_Shatter_Verdant_strip_124: -2953636267115340417
+      Arcane_Shatter_Verdant_strip_125: 2303627380584370329
+      Arcane_Shatter_Verdant_strip_126: 3840933809468015696
+      Arcane_Shatter_Verdant_strip_127: 4514711363036095957
+      Arcane_Shatter_Verdant_strip_128: -4799115046877638549
+      Arcane_Shatter_Verdant_strip_129: 6796564164209617899
+      Arcane_Shatter_Verdant_strip_13: -7996524093783716611
+      Arcane_Shatter_Verdant_strip_130: -3992241967360241032
+      Arcane_Shatter_Verdant_strip_131: 1015083490520239890
+      Arcane_Shatter_Verdant_strip_132: -1409307701266674541
+      Arcane_Shatter_Verdant_strip_133: 3341470761385339238
+      Arcane_Shatter_Verdant_strip_134: -1031536912677839219
+      Arcane_Shatter_Verdant_strip_135: 721307094389436132
+      Arcane_Shatter_Verdant_strip_136: 5694083954958339542
+      Arcane_Shatter_Verdant_strip_137: 6967895462901927944
+      Arcane_Shatter_Verdant_strip_138: -4775832374163025197
+      Arcane_Shatter_Verdant_strip_139: 4923290612005738931
+      Arcane_Shatter_Verdant_strip_14: 8210537662949212293
+      Arcane_Shatter_Verdant_strip_140: 5344583010112587934
+      Arcane_Shatter_Verdant_strip_141: 7062259158994028770
+      Arcane_Shatter_Verdant_strip_142: -4045109696777215182
+      Arcane_Shatter_Verdant_strip_143: -3752512629748657717
+      Arcane_Shatter_Verdant_strip_144: -6496307070389512048
+      Arcane_Shatter_Verdant_strip_145: 5786466640916824696
+      Arcane_Shatter_Verdant_strip_146: -434868576118219034
+      Arcane_Shatter_Verdant_strip_147: 8214338024256376001
+      Arcane_Shatter_Verdant_strip_148: 6004142336517053799
+      Arcane_Shatter_Verdant_strip_149: -6694786987596171932
+      Arcane_Shatter_Verdant_strip_15: -8896600060357178432
+      Arcane_Shatter_Verdant_strip_150: 5415832098498229988
+      Arcane_Shatter_Verdant_strip_151: -3579937590702480493
+      Arcane_Shatter_Verdant_strip_152: 6349820864939834435
+      Arcane_Shatter_Verdant_strip_153: -8173484795627086934
+      Arcane_Shatter_Verdant_strip_154: 8264698753857439369
+      Arcane_Shatter_Verdant_strip_155: -244454582431593976
+      Arcane_Shatter_Verdant_strip_156: 6499167221057711906
+      Arcane_Shatter_Verdant_strip_157: 7387637567434469640
+      Arcane_Shatter_Verdant_strip_158: -6031824278319463613
+      Arcane_Shatter_Verdant_strip_159: 4523346201473229304
+      Arcane_Shatter_Verdant_strip_16: -3652317775562080717
+      Arcane_Shatter_Verdant_strip_160: -7050102757288954337
+      Arcane_Shatter_Verdant_strip_161: 2285144953685756633
+      Arcane_Shatter_Verdant_strip_162: -2101791245731890053
+      Arcane_Shatter_Verdant_strip_17: -5746487265802246143
+      Arcane_Shatter_Verdant_strip_18: -8267578867227125565
+      Arcane_Shatter_Verdant_strip_19: 3930123577514145458
+      Arcane_Shatter_Verdant_strip_2: -5115824711209856287
+      Arcane_Shatter_Verdant_strip_20: 6812752372541372762
+      Arcane_Shatter_Verdant_strip_21: 2452803331895821107
+      Arcane_Shatter_Verdant_strip_22: -9122171832271925628
+      Arcane_Shatter_Verdant_strip_23: 7277027550529995453
+      Arcane_Shatter_Verdant_strip_24: -997622807893964420
+      Arcane_Shatter_Verdant_strip_25: 808516680261572417
+      Arcane_Shatter_Verdant_strip_26: -5434096597899547350
+      Arcane_Shatter_Verdant_strip_27: 218115863652530222
+      Arcane_Shatter_Verdant_strip_28: 5890143187920729286
+      Arcane_Shatter_Verdant_strip_29: 5582431160966669005
+      Arcane_Shatter_Verdant_strip_3: -3274519454230329422
+      Arcane_Shatter_Verdant_strip_30: -1866256017395563267
+      Arcane_Shatter_Verdant_strip_31: -2407016984909071858
+      Arcane_Shatter_Verdant_strip_32: -3753098848086901432
+      Arcane_Shatter_Verdant_strip_33: 6622975490168510176
+      Arcane_Shatter_Verdant_strip_34: -8604107873770288116
+      Arcane_Shatter_Verdant_strip_35: 5466996691602201978
+      Arcane_Shatter_Verdant_strip_36: 8037745506198989440
+      Arcane_Shatter_Verdant_strip_37: -1668380355277253299
+      Arcane_Shatter_Verdant_strip_38: 2053666613781305703
+      Arcane_Shatter_Verdant_strip_39: -2369095029503581331
+      Arcane_Shatter_Verdant_strip_4: -1858155054208830112
+      Arcane_Shatter_Verdant_strip_40: -1746527305138727809
+      Arcane_Shatter_Verdant_strip_41: 4416079401860254423
+      Arcane_Shatter_Verdant_strip_42: -8393835621780194761
+      Arcane_Shatter_Verdant_strip_43: -2869508758336778471
+      Arcane_Shatter_Verdant_strip_44: -6107165305244385967
+      Arcane_Shatter_Verdant_strip_45: -1207186404969709193
+      Arcane_Shatter_Verdant_strip_46: -8209722189489723975
+      Arcane_Shatter_Verdant_strip_47: -1950577499297568489
+      Arcane_Shatter_Verdant_strip_48: -4985590421684056082
+      Arcane_Shatter_Verdant_strip_49: -6266561531575749853
+      Arcane_Shatter_Verdant_strip_5: 4390419270251520940
+      Arcane_Shatter_Verdant_strip_50: 9164960446085295958
+      Arcane_Shatter_Verdant_strip_51: 6054631661741873129
+      Arcane_Shatter_Verdant_strip_52: -5586138184309875393
+      Arcane_Shatter_Verdant_strip_53: 6759846056066500221
+      Arcane_Shatter_Verdant_strip_54: -8651445978479120168
+      Arcane_Shatter_Verdant_strip_55: 1562660730416877003
+      Arcane_Shatter_Verdant_strip_56: -4311272894957061700
+      Arcane_Shatter_Verdant_strip_57: -4045204354995882360
+      Arcane_Shatter_Verdant_strip_58: 8545613436244070963
+      Arcane_Shatter_Verdant_strip_59: -5077438150136359048
+      Arcane_Shatter_Verdant_strip_6: 2368255152043706827
+      Arcane_Shatter_Verdant_strip_60: -5340057337601934603
+      Arcane_Shatter_Verdant_strip_61: 7616105787426350652
+      Arcane_Shatter_Verdant_strip_62: -4753027346810721551
+      Arcane_Shatter_Verdant_strip_63: 2649048766954485347
+      Arcane_Shatter_Verdant_strip_64: 5201437956554958202
+      Arcane_Shatter_Verdant_strip_65: -6817740723724425728
+      Arcane_Shatter_Verdant_strip_66: -4400168550109363803
+      Arcane_Shatter_Verdant_strip_67: 508311094474053221
+      Arcane_Shatter_Verdant_strip_68: -2703833025496761751
+      Arcane_Shatter_Verdant_strip_69: 4574242575738712242
+      Arcane_Shatter_Verdant_strip_7: -7919916785452782993
+      Arcane_Shatter_Verdant_strip_70: -125855421958450704
+      Arcane_Shatter_Verdant_strip_71: -2705772463926598833
+      Arcane_Shatter_Verdant_strip_72: 5981351321287748491
+      Arcane_Shatter_Verdant_strip_73: 6867850249246685606
+      Arcane_Shatter_Verdant_strip_74: -4419633872068086174
+      Arcane_Shatter_Verdant_strip_75: -5559354911508723840
+      Arcane_Shatter_Verdant_strip_76: -2735189151075951464
+      Arcane_Shatter_Verdant_strip_77: -3080215789087734686
+      Arcane_Shatter_Verdant_strip_78: 3347662846664652509
+      Arcane_Shatter_Verdant_strip_79: -5141858863595612618
+      Arcane_Shatter_Verdant_strip_8: -6176849582592530006
+      Arcane_Shatter_Verdant_strip_80: -1415671081348611773
+      Arcane_Shatter_Verdant_strip_81: -4556597169779006541
+      Arcane_Shatter_Verdant_strip_82: -1243497188632534668
+      Arcane_Shatter_Verdant_strip_83: 9090396562960968138
+      Arcane_Shatter_Verdant_strip_84: 5764565772625060494
+      Arcane_Shatter_Verdant_strip_85: -5927243258265446288
+      Arcane_Shatter_Verdant_strip_86: -9128744765725818828
+      Arcane_Shatter_Verdant_strip_87: -3303846356895429565
+      Arcane_Shatter_Verdant_strip_88: 7666788550038940972
+      Arcane_Shatter_Verdant_strip_89: 7562102603999809112
+      Arcane_Shatter_Verdant_strip_9: -3308170025779677941
+      Arcane_Shatter_Verdant_strip_90: -1578010440046749559
+      Arcane_Shatter_Verdant_strip_91: 2031560410021357619
+      Arcane_Shatter_Verdant_strip_92: 6697533302718864023
+      Arcane_Shatter_Verdant_strip_93: -8776490489895112760
+      Arcane_Shatter_Verdant_strip_94: 9008804708711740290
+      Arcane_Shatter_Verdant_strip_95: -1410824943416191651
+      Arcane_Shatter_Verdant_strip_96: 7929976991682118869
+      Arcane_Shatter_Verdant_strip_97: 6301830876156841636
+      Arcane_Shatter_Verdant_strip_98: 8959348463277992309
+      Arcane_Shatter_Verdant_strip_99: -3858663264631050156
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

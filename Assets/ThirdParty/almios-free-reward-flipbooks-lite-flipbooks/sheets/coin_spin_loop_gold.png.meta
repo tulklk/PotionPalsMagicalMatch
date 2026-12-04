@@ -1,0 +1,1079 @@
+fileFormatVersion: 2
+guid: 06b1c5f082215ab4395e26e1d935a03b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3175330209809424327
+    second: coin_spin_loop_gold_0
+  - first:
+      213: -4053476869296873035
+    second: coin_spin_loop_gold_1
+  - first:
+      213: -6145695550420836187
+    second: coin_spin_loop_gold_2
+  - first:
+      213: 441216472415814757
+    second: coin_spin_loop_gold_3
+  - first:
+      213: 5424036424362529989
+    second: coin_spin_loop_gold_4
+  - first:
+      213: -638408411445534565
+    second: coin_spin_loop_gold_5
+  - first:
+      213: -5061674483584386893
+    second: coin_spin_loop_gold_6
+  - first:
+      213: 8330917567174712274
+    second: coin_spin_loop_gold_7
+  - first:
+      213: -4356428669069862005
+    second: coin_spin_loop_gold_8
+  - first:
+      213: 3725059538830224472
+    second: coin_spin_loop_gold_9
+  - first:
+      213: -3960418538509460550
+    second: coin_spin_loop_gold_10
+  - first:
+      213: -5162416582600893651
+    second: coin_spin_loop_gold_11
+  - first:
+      213: 5629876971737399174
+    second: coin_spin_loop_gold_12
+  - first:
+      213: 3153889421263170171
+    second: coin_spin_loop_gold_13
+  - first:
+      213: -7544468785807374190
+    second: coin_spin_loop_gold_14
+  - first:
+      213: -103113795291145665
+    second: coin_spin_loop_gold_15
+  - first:
+      213: -8717137380260664142
+    second: coin_spin_loop_gold_16
+  - first:
+      213: 6064444528163867331
+    second: coin_spin_loop_gold_17
+  - first:
+      213: 1219662958979811710
+    second: coin_spin_loop_gold_18
+  - first:
+      213: -3842846714954013677
+    second: coin_spin_loop_gold_19
+  - first:
+      213: -179170915429440457
+    second: coin_spin_loop_gold_20
+  - first:
+      213: 2538940664361366924
+    second: coin_spin_loop_gold_21
+  - first:
+      213: 6018236917700748909
+    second: coin_spin_loop_gold_22
+  - first:
+      213: 4162756598866193613
+    second: coin_spin_loop_gold_23
+  - first:
+      213: -6504968443411657016
+    second: coin_spin_loop_gold_24
+  - first:
+      213: 3478409347982849836
+    second: coin_spin_loop_gold_25
+  - first:
+      213: -4066577594887855490
+    second: coin_spin_loop_gold_26
+  - first:
+      213: -7001604510552377664
+    second: coin_spin_loop_gold_27
+  - first:
+      213: -1244975045135206913
+    second: coin_spin_loop_gold_28
+  - first:
+      213: 5244225424235275561
+    second: coin_spin_loop_gold_29
+  - first:
+      213: -2657828093722138270
+    second: coin_spin_loop_gold_30
+  - first:
+      213: -4412626916463419154
+    second: coin_spin_loop_gold_31
+  - first:
+      213: -4518427437734887063
+    second: coin_spin_loop_gold_32
+  - first:
+      213: -3846531380484859032
+    second: coin_spin_loop_gold_33
+  - first:
+      213: 8922146391514240651
+    second: coin_spin_loop_gold_34
+  - first:
+      213: 1743569250444031988
+    second: coin_spin_loop_gold_35
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: coin_spin_loop_gold_0
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 1305
+        width: 188
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9302ebf6ff5fee3d0800000000000000
+      internalID: -3175330209809424327
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coin_spin_loop_gold_1
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 1305
+        width: 189
+        height: 191
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b12c4c73482fb7c0800000000000000
+      internalID: -4053476869296873035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coin_spin_loop_gold_2
+      rect:
+        serializedVersion: 2
+        x: 548
+        y: 1305
+        width: 185
+        height: 190
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a0a77b457a16baa0800000000000000
+      internalID: -6145695550420836187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coin_spin_loop_gold_3
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 1305
+        width: 177
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56445634b048f1600800000000000000
+      internalID: 441216472415814757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coin_spin_loop_gold_4
+      rect:
+        serializedVersion: 2
+        x: 1062
+        y: 1304
+        width: 174
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c498e2e36c064b40800000000000000
+      internalID: 5424036424362529989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coin_spin_loop_gold_5
+      rect:
+        serializedVersion: 2
+        x: 1317
+        y: 1303
+        width: 167
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b90ea26aeeae327f0800000000000000
+      internalID: -638408411445534565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coin_spin_loop_gold_6
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 1046
+        width: 160
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b83b4500e151c9b0800000000000000
+      internalID: -5061674483584386893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coin_spin_loop_gold_7
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 1046
+        width: 150
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2db9284636d5d9370800000000000000
+      internalID: 8330917567174712274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coin_spin_loop_gold_8
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 1047
+        width: 145
+        height: 185
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8b53c2f43bda83c0800000000000000
+      internalID: -4356428669069862005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coin_spin_loop_gold_9
+      rect:
+        serializedVersion: 2
+        x: 807
+        y: 1048
+        width: 143
+        height: 183
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85ce7231ae112b330800000000000000
+      internalID: 3725059538830224472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coin_spin_loop_gold_10
+      rect:
+        serializedVersion: 2
+        x: 1065
+        y: 1047
+        width: 141
+        height: 185
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abb954a8254c909c0800000000000000
+      internalID: -3960418538509460550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coin_spin_loop_gold_11
+      rect:
+        serializedVersion: 2
+        x: 1323
+        y: 1046
+        width: 143
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2bdc7348796b58b0800000000000000
+      internalID: -5162416582600893651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coin_spin_loop_gold_12
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 790
+        width: 150
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68f3f850747512e40800000000000000
+      internalID: 5629876971737399174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coin_spin_loop_gold_13
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 791
+        width: 153
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7ae047f7bdd4cb20800000000000000
+      internalID: 3153889421263170171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coin_spin_loop_gold_14
+      rect:
+        serializedVersion: 2
+        x: 557
+        y: 792
+        width: 167
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 298cde29c99ac4790800000000000000
+      internalID: -7544468785807374190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coin_spin_loop_gold_15
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 793
+        width: 177
+        height: 188
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3a9a3cac8aa19ef0800000000000000
+      internalID: -103113795291145665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coin_spin_loop_gold_16
+      rect:
+        serializedVersion: 2
+        x: 1060
+        y: 793
+        width: 185
+        height: 190
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bca84fecb1860780800000000000000
+      internalID: -8717137380260664142
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coin_spin_loop_gold_17
+      rect:
+        serializedVersion: 2
+        x: 1314
+        y: 793
+        width: 189
+        height: 191
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3cac445ea2c392450800000000000000
+      internalID: 6064444528163867331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coin_spin_loop_gold_18
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 537
+        width: 188
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7981b7cffc1de010800000000000000
+      internalID: 1219662958979811710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coin_spin_loop_gold_19
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 537
+        width: 189
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 314a3e4e5477baac0800000000000000
+      internalID: -3842846714954013677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coin_spin_loop_gold_20
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 537
+        width: 185
+        height: 195
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7342fbf6005738df0800000000000000
+      internalID: -179170915429440457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coin_spin_loop_gold_21
+      rect:
+        serializedVersion: 2
+        x: 807
+        y: 537
+        width: 182
+        height: 196
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c85bd0515112c3320800000000000000
+      internalID: 2538940664361366924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coin_spin_loop_gold_22
+      rect:
+        serializedVersion: 2
+        x: 1068
+        y: 537
+        width: 179
+        height: 197
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d66e1b53792158350800000000000000
+      internalID: 6018236917700748909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coin_spin_loop_gold_23
+      rect:
+        serializedVersion: 2
+        x: 1332
+        y: 537
+        width: 172
+        height: 198
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcc25d9421515c930800000000000000
+      internalID: 4162756598866193613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coin_spin_loop_gold_24
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 281
+        width: 165
+        height: 198
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ce825f5aa5b9b5a0800000000000000
+      internalID: -6504968443411657016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coin_spin_loop_gold_25
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 281
+        width: 155
+        height: 198
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c277ae16fdac54030800000000000000
+      internalID: 3478409347982849836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coin_spin_loop_gold_26
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 281
+        width: 150
+        height: 198
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e72a52d193d9097c0800000000000000
+      internalID: -4066577594887855490
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coin_spin_loop_gold_27
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 281
+        width: 148
+        height: 197
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c6b0c23bcd45de90800000000000000
+      internalID: -7001604510552377664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coin_spin_loop_gold_28
+      rect:
+        serializedVersion: 2
+        x: 1098
+        y: 281
+        width: 146
+        height: 198
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff57d78eac5f8bee0800000000000000
+      internalID: -1244975045135206913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coin_spin_loop_gold_29
+      rect:
+        serializedVersion: 2
+        x: 1350
+        y: 281
+        width: 148
+        height: 198
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 925ad9dfc3b37c840800000000000000
+      internalID: 5244225424235275561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coin_spin_loop_gold_30
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 25
+        width: 155
+        height: 198
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26963a73e6f7d1bd0800000000000000
+      internalID: -2657828093722138270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coin_spin_loop_gold_31
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 25
+        width: 158
+        height: 198
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee0eed5d23333c2c0800000000000000
+      internalID: -4412626916463419154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coin_spin_loop_gold_32
+      rect:
+        serializedVersion: 2
+        x: 556
+        y: 25
+        width: 167
+        height: 197
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9610f6e5f225b41c0800000000000000
+      internalID: -4518427437734887063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coin_spin_loop_gold_33
+      rect:
+        serializedVersion: 2
+        x: 807
+        y: 25
+        width: 177
+        height: 196
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86b9ec8d6106e9ac0800000000000000
+      internalID: -3846531380484859032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coin_spin_loop_gold_34
+      rect:
+        serializedVersion: 2
+        x: 1059
+        y: 25
+        width: 185
+        height: 195
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b865d3c1fd4d1db70800000000000000
+      internalID: 8922146391514240651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: coin_spin_loop_gold_35
+      rect:
+        serializedVersion: 2
+        x: 1313
+        y: 25
+        width: 189
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f7b206def6623810800000000000000
+      internalID: 1743569250444031988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      coin_spin_loop_gold_0: -3175330209809424327
+      coin_spin_loop_gold_1: -4053476869296873035
+      coin_spin_loop_gold_10: -3960418538509460550
+      coin_spin_loop_gold_11: -5162416582600893651
+      coin_spin_loop_gold_12: 5629876971737399174
+      coin_spin_loop_gold_13: 3153889421263170171
+      coin_spin_loop_gold_14: -7544468785807374190
+      coin_spin_loop_gold_15: -103113795291145665
+      coin_spin_loop_gold_16: -8717137380260664142
+      coin_spin_loop_gold_17: 6064444528163867331
+      coin_spin_loop_gold_18: 1219662958979811710
+      coin_spin_loop_gold_19: -3842846714954013677
+      coin_spin_loop_gold_2: -6145695550420836187
+      coin_spin_loop_gold_20: -179170915429440457
+      coin_spin_loop_gold_21: 2538940664361366924
+      coin_spin_loop_gold_22: 6018236917700748909
+      coin_spin_loop_gold_23: 4162756598866193613
+      coin_spin_loop_gold_24: -6504968443411657016
+      coin_spin_loop_gold_25: 3478409347982849836
+      coin_spin_loop_gold_26: -4066577594887855490
+      coin_spin_loop_gold_27: -7001604510552377664
+      coin_spin_loop_gold_28: -1244975045135206913
+      coin_spin_loop_gold_29: 5244225424235275561
+      coin_spin_loop_gold_3: 441216472415814757
+      coin_spin_loop_gold_30: -2657828093722138270
+      coin_spin_loop_gold_31: -4412626916463419154
+      coin_spin_loop_gold_32: -4518427437734887063
+      coin_spin_loop_gold_33: -3846531380484859032
+      coin_spin_loop_gold_34: 8922146391514240651
+      coin_spin_loop_gold_35: 1743569250444031988
+      coin_spin_loop_gold_4: 5424036424362529989
+      coin_spin_loop_gold_5: -638408411445534565
+      coin_spin_loop_gold_6: -5061674483584386893
+      coin_spin_loop_gold_7: 8330917567174712274
+      coin_spin_loop_gold_8: -4356428669069862005
+      coin_spin_loop_gold_9: 3725059538830224472
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

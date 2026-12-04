@@ -1,0 +1,715 @@
+fileFormatVersion: 2
+guid: ed0e9cf1691ea094f989db3fce5b2b2b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6829243696496321351
+    second: Arcane_Shatter_Verdant_0028_0
+  - first:
+      213: -5951465109040149384
+    second: Arcane_Shatter_Verdant_0028_1
+  - first:
+      213: 3988092033944581697
+    second: Arcane_Shatter_Verdant_0028_2
+  - first:
+      213: 8500047536707511886
+    second: Arcane_Shatter_Verdant_0028_3
+  - first:
+      213: 4840396915800134289
+    second: Arcane_Shatter_Verdant_0028_4
+  - first:
+      213: 1443311886564193238
+    second: Arcane_Shatter_Verdant_0028_5
+  - first:
+      213: 4525628166220502004
+    second: Arcane_Shatter_Verdant_0028_6
+  - first:
+      213: -4617489416622909643
+    second: Arcane_Shatter_Verdant_0028_7
+  - first:
+      213: 8663128630838595976
+    second: Arcane_Shatter_Verdant_0028_8
+  - first:
+      213: -692964557556529314
+    second: Arcane_Shatter_Verdant_0028_9
+  - first:
+      213: 715080083122316461
+    second: Arcane_Shatter_Verdant_0028_10
+  - first:
+      213: 3145131632119833407
+    second: Arcane_Shatter_Verdant_0028_11
+  - first:
+      213: -317689945863639088
+    second: Arcane_Shatter_Verdant_0028_12
+  - first:
+      213: -3626885808095517097
+    second: Arcane_Shatter_Verdant_0028_13
+  - first:
+      213: 3612584127036764562
+    second: Arcane_Shatter_Verdant_0028_14
+  - first:
+      213: -4390965213416306241
+    second: Arcane_Shatter_Verdant_0028_15
+  - first:
+      213: 5961234897666759312
+    second: Arcane_Shatter_Verdant_0028_16
+  - first:
+      213: 7834104902102936859
+    second: Arcane_Shatter_Verdant_0028_17
+  - first:
+      213: 3431188221704014099
+    second: Arcane_Shatter_Verdant_0028_18
+  - first:
+      213: 4157721053924386810
+    second: Arcane_Shatter_Verdant_0028_19
+  - first:
+      213: -5279872034612582017
+    second: Arcane_Shatter_Verdant_0028_20
+  - first:
+      213: -5386526728596592875
+    second: Arcane_Shatter_Verdant_0028_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_0028_0
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 94
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bcd2c97a07a931a0800000000000000
+      internalID: -6829243696496321351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_0028_1
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 102
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87cc78af306286da0800000000000000
+      internalID: -5951465109040149384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_0028_2
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 97
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 146f4d6339c885730800000000000000
+      internalID: 3988092033944581697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_0028_3
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 95
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e46a26f033c36f570800000000000000
+      internalID: 8500047536707511886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_0028_4
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 93
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 192d922795b8c2340800000000000000
+      internalID: 4840396915800134289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_0028_5
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 81
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d3f1ca838ca70410800000000000000
+      internalID: 1443311886564193238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_0028_6
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 90
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f35311e6d24ece30800000000000000
+      internalID: 4525628166220502004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_0028_7
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 77
+        width: 22
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 537d01017d16befb0800000000000000
+      internalID: -4617489416622909643
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_0028_8
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 91
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88196ac279d993870800000000000000
+      internalID: 8663128630838595976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_0028_9
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 61
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5748e808681266f0800000000000000
+      internalID: -692964557556529314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_0028_10
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 70
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da466740c897ce900800000000000000
+      internalID: 715080083122316461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_0028_11
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 62
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f33e8584e80c5ab20800000000000000
+      internalID: 3145131632119833407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_0028_12
+      rect:
+        serializedVersion: 2
+        x: 21
+        y: 49
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dfa51c6da6579bf0800000000000000
+      internalID: -317689945863639088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_0028_13
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 59
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 756af87d296baadc0800000000000000
+      internalID: -3626885808095517097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_0028_14
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 38
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 291bd3d8f1a722230800000000000000
+      internalID: 3612584127036764562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_0028_15
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 36
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb9493917682013c0800000000000000
+      internalID: -4390965213416306241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_0028_16
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 47
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09ad6123e8f8ab250800000000000000
+      internalID: 5961234897666759312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_0028_17
+      rect:
+        serializedVersion: 2
+        x: 35
+        y: 21
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1dedfec6e458bc60800000000000000
+      internalID: 7834104902102936859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_0028_18
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 19
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3190c2822870e9f20800000000000000
+      internalID: 3431188221704014099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_0028_19
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 21
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af7635e154133b930800000000000000
+      internalID: 4157721053924386810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_0028_20
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 30
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f79e565cb502ab6b0800000000000000
+      internalID: -5279872034612582017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Verdant_0028_21
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 17
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5176ad8ba763f35b0800000000000000
+      internalID: -5386526728596592875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Arcane_Shatter_Verdant_0028_0: -6829243696496321351
+      Arcane_Shatter_Verdant_0028_1: -5951465109040149384
+      Arcane_Shatter_Verdant_0028_10: 715080083122316461
+      Arcane_Shatter_Verdant_0028_11: 3145131632119833407
+      Arcane_Shatter_Verdant_0028_12: -317689945863639088
+      Arcane_Shatter_Verdant_0028_13: -3626885808095517097
+      Arcane_Shatter_Verdant_0028_14: 3612584127036764562
+      Arcane_Shatter_Verdant_0028_15: -4390965213416306241
+      Arcane_Shatter_Verdant_0028_16: 5961234897666759312
+      Arcane_Shatter_Verdant_0028_17: 7834104902102936859
+      Arcane_Shatter_Verdant_0028_18: 3431188221704014099
+      Arcane_Shatter_Verdant_0028_19: 4157721053924386810
+      Arcane_Shatter_Verdant_0028_2: 3988092033944581697
+      Arcane_Shatter_Verdant_0028_20: -5279872034612582017
+      Arcane_Shatter_Verdant_0028_21: -5386526728596592875
+      Arcane_Shatter_Verdant_0028_3: 8500047536707511886
+      Arcane_Shatter_Verdant_0028_4: 4840396915800134289
+      Arcane_Shatter_Verdant_0028_5: 1443311886564193238
+      Arcane_Shatter_Verdant_0028_6: 4525628166220502004
+      Arcane_Shatter_Verdant_0028_7: -4617489416622909643
+      Arcane_Shatter_Verdant_0028_8: 8663128630838595976
+      Arcane_Shatter_Verdant_0028_9: -692964557556529314
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

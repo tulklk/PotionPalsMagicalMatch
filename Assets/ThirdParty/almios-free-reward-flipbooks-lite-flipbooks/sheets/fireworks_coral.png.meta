@@ -1,0 +1,1313 @@
+fileFormatVersion: 2
+guid: 7c4299517f73ead4889bae84e8700606
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6978728378764998100
+    second: fireworks_coral_0
+  - first:
+      213: 2339190193045013107
+    second: fireworks_coral_1
+  - first:
+      213: -3152625657511142158
+    second: fireworks_coral_2
+  - first:
+      213: 2865357045440910936
+    second: fireworks_coral_3
+  - first:
+      213: -4194681161291755707
+    second: fireworks_coral_4
+  - first:
+      213: 9017085487787566790
+    second: fireworks_coral_5
+  - first:
+      213: -4879218622901534161
+    second: fireworks_coral_6
+  - first:
+      213: 4801326857505329368
+    second: fireworks_coral_7
+  - first:
+      213: 2506143827596166875
+    second: fireworks_coral_8
+  - first:
+      213: 8003193688759445227
+    second: fireworks_coral_9
+  - first:
+      213: -286992457085050652
+    second: fireworks_coral_10
+  - first:
+      213: 3537499596793188896
+    second: fireworks_coral_11
+  - first:
+      213: 1857873711816896885
+    second: fireworks_coral_12
+  - first:
+      213: -7758079941661974783
+    second: fireworks_coral_13
+  - first:
+      213: 5253017256360128677
+    second: fireworks_coral_14
+  - first:
+      213: 4306013027886947167
+    second: fireworks_coral_15
+  - first:
+      213: 7681777434842961952
+    second: fireworks_coral_16
+  - first:
+      213: -3957173107264055067
+    second: fireworks_coral_17
+  - first:
+      213: -2293648833843932604
+    second: fireworks_coral_18
+  - first:
+      213: -4290525871884620918
+    second: fireworks_coral_19
+  - first:
+      213: -206564360558285649
+    second: fireworks_coral_20
+  - first:
+      213: 705629584163342666
+    second: fireworks_coral_21
+  - first:
+      213: -8088057377612904913
+    second: fireworks_coral_22
+  - first:
+      213: -3253202957684212415
+    second: fireworks_coral_23
+  - first:
+      213: 3339523556390297360
+    second: fireworks_coral_24
+  - first:
+      213: -3635270084387948775
+    second: fireworks_coral_25
+  - first:
+      213: 5035518697579416565
+    second: fireworks_coral_26
+  - first:
+      213: 7240594716740956451
+    second: fireworks_coral_27
+  - first:
+      213: 5119671849411517845
+    second: fireworks_coral_28
+  - first:
+      213: 2639838209269799134
+    second: fireworks_coral_29
+  - first:
+      213: 5527523308653113337
+    second: fireworks_coral_30
+  - first:
+      213: 6966641055022806410
+    second: fireworks_coral_31
+  - first:
+      213: 344641895464975048
+    second: fireworks_coral_32
+  - first:
+      213: 1194763161733575252
+    second: fireworks_coral_33
+  - first:
+      213: -1245131215365191052
+    second: fireworks_coral_34
+  - first:
+      213: -7189654650509599727
+    second: fireworks_coral_35
+  - first:
+      213: 3302455482071452855
+    second: fireworks_coral_36
+  - first:
+      213: -8722182193698150935
+    second: fireworks_coral_37
+  - first:
+      213: -2465306633917724709
+    second: fireworks_coral_38
+  - first:
+      213: 8927298307798872746
+    second: fireworks_coral_39
+  - first:
+      213: 801497748172542902
+    second: fireworks_coral_40
+  - first:
+      213: 8396405837968090105
+    second: fireworks_coral_41
+  - first:
+      213: -5498126393873407985
+    second: fireworks_coral_42
+  - first:
+      213: 2664783717978247604
+    second: fireworks_coral_43
+  - first:
+      213: -7185214179173606410
+    second: fireworks_coral_44
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: fireworks_coral_0
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 1283
+        width: 62
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d5b9305c7c69d060800000000000000
+      internalID: 6978728378764998100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_coral_1
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 1300
+        width: 61
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37286864619767020800000000000000
+      internalID: 2339190193045013107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_coral_2
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 1300
+        width: 61
+        height: 97
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fc1446faaf9f34d0800000000000000
+      internalID: -3152625657511142158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_coral_3
+      rect:
+        serializedVersion: 2
+        x: 866
+        y: 1300
+        width: 61
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8561b203d0bc3c720800000000000000
+      internalID: 2865357045440910936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_coral_4
+      rect:
+        serializedVersion: 2
+        x: 1121
+        y: 1302
+        width: 61
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54f8e2b45bf79c5c0800000000000000
+      internalID: -4194681161291755707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_coral_5
+      rect:
+        serializedVersion: 2
+        x: 1379
+        y: 1306
+        width: 60
+        height: 129
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c668e00a7f132d70800000000000000
+      internalID: 9017085487787566790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_coral_6
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 1075
+        width: 60
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f22cb708388894cb0800000000000000
+      internalID: -4879218622901534161
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_coral_7
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 1082
+        width: 100
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d0d520a65db1a240800000000000000
+      internalID: 4801326857505329368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_coral_8
+      rect:
+        serializedVersion: 2
+        x: 580
+        y: 1096
+        width: 120
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd648e7788c97c220800000000000000
+      internalID: 2506143827596166875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_coral_9
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 1105
+        width: 108
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be6a727d14e011f60800000000000000
+      internalID: 8003193688759445227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_coral_10
+      rect:
+        serializedVersion: 2
+        x: 1098
+        y: 1103
+        width: 110
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e0aa3e71e5640cf0800000000000000
+      internalID: -286992457085050652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_coral_11
+      rect:
+        serializedVersion: 2
+        x: 1345
+        y: 1094
+        width: 128
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02212fb0429b71130800000000000000
+      internalID: 3537499596793188896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_coral_12
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 1064
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 571f1662c4e78c910800000000000000
+      internalID: 1857873711816896885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_coral_13
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 829
+        width: 145
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10f972aa563c55490800000000000000
+      internalID: -7758079941661974783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_coral_14
+      rect:
+        serializedVersion: 2
+        x: 306
+        y: 821
+        width: 160
+        height: 159
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a0b75cec5776e840800000000000000
+      internalID: 5253017256360128677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_coral_15
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 814
+        width: 174
+        height: 171
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5bd76dd80802cb30800000000000000
+      internalID: 4306013027886947167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_coral_16
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 808
+        width: 185
+        height: 183
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0281d6f80e72b9a60800000000000000
+      internalID: 7681777434842961952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_coral_17
+      rect:
+        serializedVersion: 2
+        x: 1057
+        y: 802
+        width: 196
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e81cc2660c4519c0800000000000000
+      internalID: -3957173107264055067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_coral_18
+      rect:
+        serializedVersion: 2
+        x: 1308
+        y: 797
+        width: 205
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4425e33b9825b20e0800000000000000
+      internalID: -2293648833843932604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_coral_19
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 536
+        width: 212
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8ba1b2a37df474c0800000000000000
+      internalID: -4290525871884620918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_coral_20
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 532
+        width: 218
+        height: 216
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faceaa9fec2222df0800000000000000
+      internalID: -206564360558285649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_coral_21
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 529
+        width: 224
+        height: 220
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4900134e56eac900800000000000000
+      internalID: 705629584163342666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_coral_22
+      rect:
+        serializedVersion: 2
+        x: 785
+        y: 525
+        width: 231
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f26c76cdaa271cf80800000000000000
+      internalID: -8088057377612904913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_coral_23
+      rect:
+        serializedVersion: 2
+        x: 1035
+        y: 517
+        width: 241
+        height: 233
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14d7bfc652d4ad2d0800000000000000
+      internalID: -3253202957684212415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_coral_24
+      rect:
+        serializedVersion: 2
+        x: 1288
+        y: 514
+        width: 245
+        height: 238
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01f51b12bfe585e20800000000000000
+      internalID: 3339523556390297360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_coral_25
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 257
+        width: 248
+        height: 239
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 917b3756e1dec8dc0800000000000000
+      internalID: -3635270084387948775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_coral_26
+      rect:
+        serializedVersion: 2
+        x: 262
+        y: 257
+        width: 248
+        height: 239
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fb0f0d7391c1e540800000000000000
+      internalID: 5035518697579416565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_coral_27
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 257
+        width: 247
+        height: 238
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3213ae55882cb7460800000000000000
+      internalID: 7240594716740956451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_coral_28
+      rect:
+        serializedVersion: 2
+        x: 775
+        y: 256
+        width: 244
+        height: 236
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59d9dbefb6abc0740800000000000000
+      internalID: 5119671849411517845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_coral_29
+      rect:
+        serializedVersion: 2
+        x: 1034
+        y: 256
+        width: 226
+        height: 232
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed897086dd692a420800000000000000
+      internalID: 2639838209269799134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_coral_30
+      rect:
+        serializedVersion: 2
+        x: 1204
+        y: 358
+        width: 66
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ffe5f3c925b5bc40800000000000000
+      internalID: 5527523308653113337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_coral_31
+      rect:
+        serializedVersion: 2
+        x: 1293
+        y: 257
+        width: 225
+        height: 221
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a857942f02b7ea060800000000000000
+      internalID: 6966641055022806410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_coral_32
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 2
+        width: 169
+        height: 198
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ca38e95af968c400800000000000000
+      internalID: 344641895464975048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_coral_33
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 20
+        width: 103
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4523ad5f3c6a49010800000000000000
+      internalID: 1194763161733575252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_coral_34
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 25
+        width: 96
+        height: 170
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47a4861b1c768bee0800000000000000
+      internalID: -1245131215365191052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_coral_35
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 136
+        width: 55
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11cd3a21037393c90800000000000000
+      internalID: -7189654650509599727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_coral_36
+      rect:
+        serializedVersion: 2
+        x: 1052
+        y: 144
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bc096783cda4dd20800000000000000
+      internalID: 3302455482071452855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_coral_37
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 28
+        width: 85
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e56266c18594f680800000000000000
+      internalID: -8722182193698150935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_coral_38
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 45
+        width: 28
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd78bee9da879cdd0800000000000000
+      internalID: -2465306633917724709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_coral_39
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 27
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa23c48138224eb70800000000000000
+      internalID: 8927298307798872746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_coral_40
+      rect:
+        serializedVersion: 2
+        x: 686
+        y: 28
+        width: 62
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b3991894fd7f1b00800000000000000
+      internalID: 801497748172542902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_coral_41
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 60
+        width: 55
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f3aa12af96068470800000000000000
+      internalID: 8396405837968090105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_coral_42
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 30
+        width: 55
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f00e9f2dc2bb2b3b0800000000000000
+      internalID: -5498126393873407985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_coral_43
+      rect:
+        serializedVersion: 2
+        x: 1086
+        y: 70
+        width: 35
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b196514ca63bf420800000000000000
+      internalID: 2664783717978247604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fireworks_coral_44
+      rect:
+        serializedVersion: 2
+        x: 1212
+        y: 40
+        width: 34
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fbd14fd5cdf84c90800000000000000
+      internalID: -7185214179173606410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      fireworks_coral_0: 6978728378764998100
+      fireworks_coral_1: 2339190193045013107
+      fireworks_coral_10: -286992457085050652
+      fireworks_coral_11: 3537499596793188896
+      fireworks_coral_12: 1857873711816896885
+      fireworks_coral_13: -7758079941661974783
+      fireworks_coral_14: 5253017256360128677
+      fireworks_coral_15: 4306013027886947167
+      fireworks_coral_16: 7681777434842961952
+      fireworks_coral_17: -3957173107264055067
+      fireworks_coral_18: -2293648833843932604
+      fireworks_coral_19: -4290525871884620918
+      fireworks_coral_2: -3152625657511142158
+      fireworks_coral_20: -206564360558285649
+      fireworks_coral_21: 705629584163342666
+      fireworks_coral_22: -8088057377612904913
+      fireworks_coral_23: -3253202957684212415
+      fireworks_coral_24: 3339523556390297360
+      fireworks_coral_25: -3635270084387948775
+      fireworks_coral_26: 5035518697579416565
+      fireworks_coral_27: 7240594716740956451
+      fireworks_coral_28: 5119671849411517845
+      fireworks_coral_29: 2639838209269799134
+      fireworks_coral_3: 2865357045440910936
+      fireworks_coral_30: 5527523308653113337
+      fireworks_coral_31: 6966641055022806410
+      fireworks_coral_32: 344641895464975048
+      fireworks_coral_33: 1194763161733575252
+      fireworks_coral_34: -1245131215365191052
+      fireworks_coral_35: -7189654650509599727
+      fireworks_coral_36: 3302455482071452855
+      fireworks_coral_37: -8722182193698150935
+      fireworks_coral_38: -2465306633917724709
+      fireworks_coral_39: 8927298307798872746
+      fireworks_coral_4: -4194681161291755707
+      fireworks_coral_40: 801497748172542902
+      fireworks_coral_41: 8396405837968090105
+      fireworks_coral_42: -5498126393873407985
+      fireworks_coral_43: 2664783717978247604
+      fireworks_coral_44: -7185214179173606410
+      fireworks_coral_5: 9017085487787566790
+      fireworks_coral_6: -4879218622901534161
+      fireworks_coral_7: 4801326857505329368
+      fireworks_coral_8: 2506143827596166875
+      fireworks_coral_9: 8003193688759445227
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,2561 @@
+fileFormatVersion: 2
+guid: 15a570bc2e5223348b88d93a83a8ac43
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 718273219826710623
+    second: fire_loop_ice_0
+  - first:
+      213: -5609278366332226473
+    second: fire_loop_ice_1
+  - first:
+      213: 4052871773383633994
+    second: fire_loop_ice_2
+  - first:
+      213: -4731418992401190507
+    second: fire_loop_ice_3
+  - first:
+      213: -8227934538090181961
+    second: fire_loop_ice_4
+  - first:
+      213: 2241317364312516737
+    second: fire_loop_ice_5
+  - first:
+      213: -8074345131690212109
+    second: fire_loop_ice_6
+  - first:
+      213: -297148962164539099
+    second: fire_loop_ice_7
+  - first:
+      213: 4353461162786064599
+    second: fire_loop_ice_8
+  - first:
+      213: 7866545935078369345
+    second: fire_loop_ice_9
+  - first:
+      213: -6793914142010930018
+    second: fire_loop_ice_10
+  - first:
+      213: -5285191545936940183
+    second: fire_loop_ice_11
+  - first:
+      213: 4571837172245575582
+    second: fire_loop_ice_12
+  - first:
+      213: -4241986811397748765
+    second: fire_loop_ice_13
+  - first:
+      213: 2546110647433660070
+    second: fire_loop_ice_14
+  - first:
+      213: -4360148499066682390
+    second: fire_loop_ice_15
+  - first:
+      213: -1986064346752976013
+    second: fire_loop_ice_16
+  - first:
+      213: -4068084118046014921
+    second: fire_loop_ice_17
+  - first:
+      213: 373816929938524448
+    second: fire_loop_ice_18
+  - first:
+      213: -8070666706415482300
+    second: fire_loop_ice_19
+  - first:
+      213: -2162176927708172237
+    second: fire_loop_ice_20
+  - first:
+      213: 6152417893230399559
+    second: fire_loop_ice_21
+  - first:
+      213: 5649429061050063316
+    second: fire_loop_ice_22
+  - first:
+      213: -2646488049140336578
+    second: fire_loop_ice_23
+  - first:
+      213: 7497773965947396227
+    second: fire_loop_ice_24
+  - first:
+      213: 5003310206567568470
+    second: fire_loop_ice_25
+  - first:
+      213: -8012482145468289211
+    second: fire_loop_ice_26
+  - first:
+      213: 7921114516895012442
+    second: fire_loop_ice_27
+  - first:
+      213: 4582625528869193740
+    second: fire_loop_ice_28
+  - first:
+      213: -8091086576509200156
+    second: fire_loop_ice_29
+  - first:
+      213: 5186236991362325077
+    second: fire_loop_ice_30
+  - first:
+      213: -900301971607664408
+    second: fire_loop_ice_31
+  - first:
+      213: -3153295037744426917
+    second: fire_loop_ice_32
+  - first:
+      213: 7899328999752791331
+    second: fire_loop_ice_33
+  - first:
+      213: 2189569831651785062
+    second: fire_loop_ice_34
+  - first:
+      213: -7113713069939368823
+    second: fire_loop_ice_35
+  - first:
+      213: -2272963537526271654
+    second: fire_loop_ice_36
+  - first:
+      213: 6315249322563167661
+    second: fire_loop_ice_37
+  - first:
+      213: -1446876380038048478
+    second: fire_loop_ice_38
+  - first:
+      213: 5652907049083826749
+    second: fire_loop_ice_39
+  - first:
+      213: 3775649856961734925
+    second: fire_loop_ice_40
+  - first:
+      213: -4984587812069851881
+    second: fire_loop_ice_41
+  - first:
+      213: -2370521603284637836
+    second: fire_loop_ice_42
+  - first:
+      213: 8548677671950591406
+    second: fire_loop_ice_43
+  - first:
+      213: -6657459122208409152
+    second: fire_loop_ice_44
+  - first:
+      213: -1920177351188414455
+    second: fire_loop_ice_45
+  - first:
+      213: 1540906884267630784
+    second: fire_loop_ice_46
+  - first:
+      213: 1577031047288689405
+    second: fire_loop_ice_47
+  - first:
+      213: 6851045262318440845
+    second: fire_loop_ice_48
+  - first:
+      213: 3852157718657456745
+    second: fire_loop_ice_49
+  - first:
+      213: -839857297327041742
+    second: fire_loop_ice_50
+  - first:
+      213: -1546986605676783434
+    second: fire_loop_ice_51
+  - first:
+      213: -773618710893205382
+    second: fire_loop_ice_52
+  - first:
+      213: -3538562566508928795
+    second: fire_loop_ice_53
+  - first:
+      213: 5740237620371150529
+    second: fire_loop_ice_54
+  - first:
+      213: -1072544874247705640
+    second: fire_loop_ice_55
+  - first:
+      213: 3221424235310891793
+    second: fire_loop_ice_56
+  - first:
+      213: -3268876479093701049
+    second: fire_loop_ice_57
+  - first:
+      213: 2339442049318016093
+    second: fire_loop_ice_58
+  - first:
+      213: -1001202129809300968
+    second: fire_loop_ice_59
+  - first:
+      213: -101466657240051122
+    second: fire_loop_ice_60
+  - first:
+      213: -355870948836204165
+    second: fire_loop_ice_61
+  - first:
+      213: -6058781760676146228
+    second: fire_loop_ice_62
+  - first:
+      213: -7673691103663799787
+    second: fire_loop_ice_63
+  - first:
+      213: -1998610227504926035
+    second: fire_loop_ice_64
+  - first:
+      213: 6754351394647543168
+    second: fire_loop_ice_65
+  - first:
+      213: 1655971261676004526
+    second: fire_loop_ice_66
+  - first:
+      213: 6596064469638363595
+    second: fire_loop_ice_67
+  - first:
+      213: -5683426999967555535
+    second: fire_loop_ice_68
+  - first:
+      213: -5465634010802225252
+    second: fire_loop_ice_69
+  - first:
+      213: -6858325052869690570
+    second: fire_loop_ice_70
+  - first:
+      213: -2033997587431103254
+    second: fire_loop_ice_71
+  - first:
+      213: 7357039062212678828
+    second: fire_loop_ice_72
+  - first:
+      213: -766072481221209075
+    second: fire_loop_ice_73
+  - first:
+      213: 2654708421320238108
+    second: fire_loop_ice_74
+  - first:
+      213: -1121369580591340445
+    second: fire_loop_ice_75
+  - first:
+      213: -2702702018587260564
+    second: fire_loop_ice_76
+  - first:
+      213: -4350549454768097372
+    second: fire_loop_ice_77
+  - first:
+      213: -2208238356206575081
+    second: fire_loop_ice_78
+  - first:
+      213: 2278170559055034536
+    second: fire_loop_ice_79
+  - first:
+      213: -3560046416768053529
+    second: fire_loop_ice_80
+  - first:
+      213: 9023398357763069464
+    second: fire_loop_ice_81
+  - first:
+      213: -6199591815241799924
+    second: fire_loop_ice_82
+  - first:
+      213: -4730334380769077028
+    second: fire_loop_ice_83
+  - first:
+      213: 7112571530496779240
+    second: fire_loop_ice_84
+  - first:
+      213: 2746945544241346216
+    second: fire_loop_ice_85
+  - first:
+      213: -5937733281064738097
+    second: fire_loop_ice_86
+  - first:
+      213: 3108428951950898216
+    second: fire_loop_ice_87
+  - first:
+      213: 1153090946475851838
+    second: fire_loop_ice_88
+  - first:
+      213: 5579473500042585471
+    second: fire_loop_ice_89
+  - first:
+      213: 4598151989128215765
+    second: fire_loop_ice_90
+  - first:
+      213: -8090608158017360156
+    second: fire_loop_ice_91
+  - first:
+      213: 4084337162803689373
+    second: fire_loop_ice_92
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: fire_loop_ice_0
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 1485
+        width: 18
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f58727710b1d7f900800000000000000
+      internalID: 718273219826710623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_ice_1
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 1500
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 754fb788b07d722b0800000000000000
+      internalID: -5609278366332226473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_ice_2
+      rect:
+        serializedVersion: 2
+        x: 367
+        y: 1486
+        width: 17
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4c2db4a761be3830800000000000000
+      internalID: 4052871773383633994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_ice_3
+      rect:
+        serializedVersion: 2
+        x: 400
+        y: 1501
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 591f36a9e7f965eb0800000000000000
+      internalID: -4731418992401190507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_ice_4
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 1285
+        width: 131
+        height: 218
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ba87fd812180dd80800000000000000
+      internalID: -8227934538090181961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_ice_5
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 1487
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18823c09442ca1f10800000000000000
+      internalID: 2241317364312516737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_ice_6
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 1502
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f443b7e1e922ff80800000000000000
+      internalID: -8074345131690212109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_ice_7
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 1285
+        width: 131
+        height: 223
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5218ec0e79050ebf0800000000000000
+      internalID: -297148962164539099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_ice_8
+      rect:
+        serializedVersion: 2
+        x: 881
+        y: 1488
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d88257acd99a6c30800000000000000
+      internalID: 4353461162786064599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_ice_9
+      rect:
+        serializedVersion: 2
+        x: 913
+        y: 1503
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 148a3a569d59b2d60800000000000000
+      internalID: 7866545935078369345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_ice_10
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 1285
+        width: 131
+        height: 225
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9c8fe2651b27b1a0800000000000000
+      internalID: -6793914142010930018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_ice_11
+      rect:
+        serializedVersion: 2
+        x: 1137
+        y: 1489
+        width: 16
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 963f7868a4a37a6b0800000000000000
+      internalID: -5285191545936940183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_ice_12
+      rect:
+        serializedVersion: 2
+        x: 1345
+        y: 1285
+        width: 130
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e97bf9e7fad627f30800000000000000
+      internalID: 4571837172245575582
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_ice_13
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 1285
+        width: 130
+        height: 198
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e7ceb4587f6125c0800000000000000
+      internalID: -4241986811397748765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_ice_14
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 1285
+        width: 130
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a68f1bd42a955320800000000000000
+      internalID: 2546110647433660070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_ice_15
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 1029
+        width: 129
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae38d298a04ad73c0800000000000000
+      internalID: -4360148499066682390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_ice_16
+      rect:
+        serializedVersion: 2
+        x: 365
+        y: 1237
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37b78becff41074e0800000000000000
+      internalID: -1986064346752976013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_ice_17
+      rect:
+        serializedVersion: 2
+        x: 381
+        y: 1220
+        width: 24
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 732857b5c034b87c0800000000000000
+      internalID: -4068084118046014921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_ice_18
+      rect:
+        serializedVersion: 2
+        x: 620
+        y: 1238
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02943086480103500800000000000000
+      internalID: 373816929938524448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_ice_19
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 1222
+        width: 24
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44a8887046b3fff80800000000000000
+      internalID: -8070666706415482300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_ice_20
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 1239
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 330b86a3a876ef1e0800000000000000
+      internalID: -2162176927708172237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_ice_21
+      rect:
+        serializedVersion: 2
+        x: 889
+        y: 1223
+        width: 23
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74051cb1a77c16550800000000000000
+      internalID: 6152417893230399559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_ice_22
+      rect:
+        serializedVersion: 2
+        x: 1128
+        y: 1241
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d958af8ccdc66e40800000000000000
+      internalID: 5649429061050063316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_ice_23
+      rect:
+        serializedVersion: 2
+        x: 1144
+        y: 1224
+        width: 22
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e387ca81429c54bd0800000000000000
+      internalID: -2646488049140336578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_ice_24
+      rect:
+        serializedVersion: 2
+        x: 1383
+        y: 1242
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 380677672b17d0860800000000000000
+      internalID: 7497773965947396227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_ice_25
+      rect:
+        serializedVersion: 2
+        x: 1398
+        y: 1225
+        width: 21
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 654db8bcf145f6540800000000000000
+      internalID: 5003310206567568470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_ice_26
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 1029
+        width: 130
+        height: 200
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54fe33ec0f1fdc090800000000000000
+      internalID: -8012482145468289211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_ice_27
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 1029
+        width: 130
+        height: 191
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5697bc6fa37ded60800000000000000
+      internalID: 7921114516895012442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_ice_28
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 1029
+        width: 130
+        height: 184
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0882e283a1c89f30800000000000000
+      internalID: 4582625528869193740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_ice_29
+      rect:
+        serializedVersion: 2
+        x: 1089
+        y: 1029
+        width: 130
+        height: 180
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e8dc3880afa6bf80800000000000000
+      internalID: -8091086576509200156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_ice_30
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 1029
+        width: 131
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55a5427d01739f740800000000000000
+      internalID: 5186236991362325077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_ice_31
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 987
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e8cdb7702c7183f0800000000000000
+      internalID: -900301971607664408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_ice_32
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 961
+        width: 26
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b50dd3bbede3d34d0800000000000000
+      internalID: -3153295037744426917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_ice_33
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 988
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 325f4327fdd00ad60800000000000000
+      internalID: 7899328999752791331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_ice_34
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 962
+        width: 29
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 669348a392ae26e10800000000000000
+      internalID: 2189569831651785062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_ice_35
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 989
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98cd53827a3074d90800000000000000
+      internalID: -7113713069939368823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_ice_36
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 962
+        width: 31
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a51d45e84bfc470e0800000000000000
+      internalID: -2272963537526271654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_ice_37
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 991
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da5676b9cc544a750800000000000000
+      internalID: 6315249322563167661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_ice_38
+      rect:
+        serializedVersion: 2
+        x: 886
+        y: 962
+        width: 33
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 225dde52999abebe0800000000000000
+      internalID: -1446876380038048478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_ice_39
+      rect:
+        serializedVersion: 2
+        x: 1133
+        y: 992
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3271f0c209237e40800000000000000
+      internalID: 5652907049083826749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_ice_40
+      rect:
+        serializedVersion: 2
+        x: 1144
+        y: 964
+        width: 33
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0965786a8dc56430800000000000000
+      internalID: 3775649856961734925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_ice_41
+      rect:
+        serializedVersion: 2
+        x: 1402
+        y: 965
+        width: 33
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71db5dd5bcf23dab0800000000000000
+      internalID: -4984587812069851881
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_ice_42
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 773
+        width: 131
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47764df49273a1fd0800000000000000
+      internalID: -2370521603284637836
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_ice_43
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 773
+        width: 131
+        height: 180
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea5adefbc0103a670800000000000000
+      internalID: 8548677671950591406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_ice_44
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 773
+        width: 131
+        height: 181
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c9751a7334fb93a0800000000000000
+      internalID: -6657459122208409152
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_ice_45
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 773
+        width: 130
+        height: 183
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9000aa46fd82a55e0800000000000000
+      internalID: -1920177351188414455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_ice_46
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 773
+        width: 129
+        height: 184
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c0e9bca5a6626510800000000000000
+      internalID: 1540906884267630784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_ice_47
+      rect:
+        serializedVersion: 2
+        x: 1345
+        y: 773
+        width: 127
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df2976dc16db2e510800000000000000
+      internalID: 1577031047288689405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_ice_48
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 722
+        width: 16
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d811d902e5dc31f50800000000000000
+      internalID: 6851045262318440845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_ice_49
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 710
+        width: 18
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96a5b57190d957530800000000000000
+      internalID: 3852157718657456745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_ice_50
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 723
+        width: 16
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2335dc2ec3a3854f0800000000000000
+      internalID: -839857297327041742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_ice_51
+      rect:
+        serializedVersion: 2
+        x: 395
+        y: 711
+        width: 19
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b81950e0eff78ae0800000000000000
+      internalID: -1546986605676783434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_ice_52
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 712
+        width: 29
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a786d9991ed8345f0800000000000000
+      internalID: -773618710893205382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_ice_53
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 517
+        width: 128
+        height: 230
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e0adb7081084eec0800000000000000
+      internalID: -3538562566508928795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_ice_54
+      rect:
+        serializedVersion: 2
+        x: 1089
+        y: 517
+        width: 129
+        height: 230
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c65e80e3bb69af40800000000000000
+      internalID: 5740237620371150529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_ice_55
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 517
+        width: 131
+        height: 230
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8dbacc49e1e8d11f0800000000000000
+      internalID: -1072544874247705640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_ice_56
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 517
+        width: 127
+        height: 189
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1134a80364cc4bc20800000000000000
+      internalID: 3221424235310891793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_ice_57
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 517
+        width: 127
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7468df8592e92a2d0800000000000000
+      internalID: -3268876479093701049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_ice_58
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 517
+        width: 127
+        height: 198
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d545632262e577020800000000000000
+      internalID: 2339442049318016093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_ice_59
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 461
+        width: 22
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8122a50b7f30b12f0800000000000000
+      internalID: -1001202129809300968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_ice_60
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 462
+        width: 20
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4219a2ec94879ef0800000000000000
+      internalID: -101466657240051122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_ice_61
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 464
+        width: 20
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b71acbce141bf0bf0800000000000000
+      internalID: -355870948836204165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_ice_62
+      rect:
+        serializedVersion: 2
+        x: 831
+        y: 261
+        width: 133
+        height: 220
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc35847e612eaeba0800000000000000
+      internalID: -6058781760676146228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_ice_63
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 465
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5124b022992918590800000000000000
+      internalID: -7673691103663799787
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_ice_64
+      rect:
+        serializedVersion: 2
+        x: 1123
+        y: 451
+        width: 22
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da23b1156928344e0800000000000000
+      internalID: -1998610227504926035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_ice_65
+      rect:
+        serializedVersion: 2
+        x: 1150
+        y: 466
+        width: 19
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08d812eaec64cbd50800000000000000
+      internalID: 6754351394647543168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_ice_66
+      rect:
+        serializedVersion: 2
+        x: 1379
+        y: 452
+        width: 21
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea4247ab6113bf610800000000000000
+      internalID: 1655971261676004526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_ice_67
+      rect:
+        serializedVersion: 2
+        x: 1404
+        y: 480
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc9be5c00bde98b50800000000000000
+      internalID: 6596064469638363595
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_ice_68
+      rect:
+        serializedVersion: 2
+        x: 1410
+        y: 467
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 130e11071496021b0800000000000000
+      internalID: -5683426999967555535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_ice_69
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 261
+        width: 133
+        height: 218
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9ff6d943da2624b0800000000000000
+      internalID: -5465634010802225252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_ice_70
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 261
+        width: 133
+        height: 217
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63b3a8d83b552d0a0800000000000000
+      internalID: -6858325052869690570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_ice_71
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 261
+        width: 133
+        height: 216
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae4ea2788f9c5c3e0800000000000000
+      internalID: -2033997587431103254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_ice_72
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 261
+        width: 132
+        height: 191
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca41cdd3c04791660800000000000000
+      internalID: 7357039062212678828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_ice_73
+      rect:
+        serializedVersion: 2
+        x: 1345
+        y: 261
+        width: 130
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d049b9c132d5e55f0800000000000000
+      internalID: -766072481221209075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_ice_74
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 197
+        width: 21
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c14e7037e3b67d420800000000000000
+      internalID: 2654708421320238108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_ice_75
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 225
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 364ace6ce481070f0800000000000000
+      internalID: -1121369580591340445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_ice_76
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 212
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c69006865d21e7ad0800000000000000
+      internalID: -2702702018587260564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_ice_77
+      rect:
+        serializedVersion: 2
+        x: 355
+        y: 198
+        width: 20
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a737c2325ebf93c0800000000000000
+      internalID: -4350549454768097372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_ice_78
+      rect:
+        serializedVersion: 2
+        x: 387
+        y: 214
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7122aee2ae2ca51e0800000000000000
+      internalID: -2208238356206575081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_ice_79
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 200
+        width: 20
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a87a3e9d00bd9f10800000000000000
+      internalID: 2278170559055034536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_ice_80
+      rect:
+        serializedVersion: 2
+        x: 645
+        y: 215
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ee43a855ac289ec0800000000000000
+      internalID: -3560046416768053529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_ice_81
+      rect:
+        serializedVersion: 2
+        x: 870
+        y: 201
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8169f459ffc893d70800000000000000
+      internalID: 9023398357763069464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_ice_82
+      rect:
+        serializedVersion: 2
+        x: 903
+        y: 216
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c07e7144710a6f9a0800000000000000
+      internalID: -6199591815241799924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_ice_83
+      rect:
+        serializedVersion: 2
+        x: 1128
+        y: 202
+        width: 19
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd8117d61f97a5eb0800000000000000
+      internalID: -4730334380769077028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_ice_84
+      rect:
+        serializedVersion: 2
+        x: 1161
+        y: 217
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e321da7f1ee4b260800000000000000
+      internalID: 7112571530496779240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_ice_85
+      rect:
+        serializedVersion: 2
+        x: 1387
+        y: 203
+        width: 18
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a6f8d52b6c1f1620800000000000000
+      internalID: 2746945544241346216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_ice_86
+      rect:
+        serializedVersion: 2
+        x: 1420
+        y: 218
+        width: 11
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc22f135a0fe89da0800000000000000
+      internalID: -5937733281064738097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_ice_87
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 5
+        width: 128
+        height: 169
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 824b292a9ab532b20800000000000000
+      internalID: 3108428951950898216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_ice_88
+      rect:
+        serializedVersion: 2
+        x: 322
+        y: 5
+        width: 127
+        height: 162
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3089624b1a900010800000000000000
+      internalID: 1153090946475851838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_ice_89
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 5
+        width: 127
+        height: 167
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f756eb346954e6d40800000000000000
+      internalID: 5579473500042585471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_ice_90
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 5
+        width: 127
+        height: 170
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dc3e3f3fdaefcf30800000000000000
+      internalID: 4598151989128215765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_ice_91
+      rect:
+        serializedVersion: 2
+        x: 1089
+        y: 5
+        width: 128
+        height: 173
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ee6f740fb268bf80800000000000000
+      internalID: -8090608158017360156
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: fire_loop_ice_92
+      rect:
+        serializedVersion: 2
+        x: 1344
+        y: 5
+        width: 129
+        height: 185
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9737d3820b7ea830800000000000000
+      internalID: 4084337162803689373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      fire_loop_ice_0: 718273219826710623
+      fire_loop_ice_1: -5609278366332226473
+      fire_loop_ice_10: -6793914142010930018
+      fire_loop_ice_11: -5285191545936940183
+      fire_loop_ice_12: 4571837172245575582
+      fire_loop_ice_13: -4241986811397748765
+      fire_loop_ice_14: 2546110647433660070
+      fire_loop_ice_15: -4360148499066682390
+      fire_loop_ice_16: -1986064346752976013
+      fire_loop_ice_17: -4068084118046014921
+      fire_loop_ice_18: 373816929938524448
+      fire_loop_ice_19: -8070666706415482300
+      fire_loop_ice_2: 4052871773383633994
+      fire_loop_ice_20: -2162176927708172237
+      fire_loop_ice_21: 6152417893230399559
+      fire_loop_ice_22: 5649429061050063316
+      fire_loop_ice_23: -2646488049140336578
+      fire_loop_ice_24: 7497773965947396227
+      fire_loop_ice_25: 5003310206567568470
+      fire_loop_ice_26: -8012482145468289211
+      fire_loop_ice_27: 7921114516895012442
+      fire_loop_ice_28: 4582625528869193740
+      fire_loop_ice_29: -8091086576509200156
+      fire_loop_ice_3: -4731418992401190507
+      fire_loop_ice_30: 5186236991362325077
+      fire_loop_ice_31: -900301971607664408
+      fire_loop_ice_32: -3153295037744426917
+      fire_loop_ice_33: 7899328999752791331
+      fire_loop_ice_34: 2189569831651785062
+      fire_loop_ice_35: -7113713069939368823
+      fire_loop_ice_36: -2272963537526271654
+      fire_loop_ice_37: 6315249322563167661
+      fire_loop_ice_38: -1446876380038048478
+      fire_loop_ice_39: 5652907049083826749
+      fire_loop_ice_4: -8227934538090181961
+      fire_loop_ice_40: 3775649856961734925
+      fire_loop_ice_41: -4984587812069851881
+      fire_loop_ice_42: -2370521603284637836
+      fire_loop_ice_43: 8548677671950591406
+      fire_loop_ice_44: -6657459122208409152
+      fire_loop_ice_45: -1920177351188414455
+      fire_loop_ice_46: 1540906884267630784
+      fire_loop_ice_47: 1577031047288689405
+      fire_loop_ice_48: 6851045262318440845
+      fire_loop_ice_49: 3852157718657456745
+      fire_loop_ice_5: 2241317364312516737
+      fire_loop_ice_50: -839857297327041742
+      fire_loop_ice_51: -1546986605676783434
+      fire_loop_ice_52: -773618710893205382
+      fire_loop_ice_53: -3538562566508928795
+      fire_loop_ice_54: 5740237620371150529
+      fire_loop_ice_55: -1072544874247705640
+      fire_loop_ice_56: 3221424235310891793
+      fire_loop_ice_57: -3268876479093701049
+      fire_loop_ice_58: 2339442049318016093
+      fire_loop_ice_59: -1001202129809300968
+      fire_loop_ice_6: -8074345131690212109
+      fire_loop_ice_60: -101466657240051122
+      fire_loop_ice_61: -355870948836204165
+      fire_loop_ice_62: -6058781760676146228
+      fire_loop_ice_63: -7673691103663799787
+      fire_loop_ice_64: -1998610227504926035
+      fire_loop_ice_65: 6754351394647543168
+      fire_loop_ice_66: 1655971261676004526
+      fire_loop_ice_67: 6596064469638363595
+      fire_loop_ice_68: -5683426999967555535
+      fire_loop_ice_69: -5465634010802225252
+      fire_loop_ice_7: -297148962164539099
+      fire_loop_ice_70: -6858325052869690570
+      fire_loop_ice_71: -2033997587431103254
+      fire_loop_ice_72: 7357039062212678828
+      fire_loop_ice_73: -766072481221209075
+      fire_loop_ice_74: 2654708421320238108
+      fire_loop_ice_75: -1121369580591340445
+      fire_loop_ice_76: -2702702018587260564
+      fire_loop_ice_77: -4350549454768097372
+      fire_loop_ice_78: -2208238356206575081
+      fire_loop_ice_79: 2278170559055034536
+      fire_loop_ice_8: 4353461162786064599
+      fire_loop_ice_80: -3560046416768053529
+      fire_loop_ice_81: 9023398357763069464
+      fire_loop_ice_82: -6199591815241799924
+      fire_loop_ice_83: -4730334380769077028
+      fire_loop_ice_84: 7112571530496779240
+      fire_loop_ice_85: 2746945544241346216
+      fire_loop_ice_86: -5937733281064738097
+      fire_loop_ice_87: 3108428951950898216
+      fire_loop_ice_88: 1153090946475851838
+      fire_loop_ice_89: 5579473500042585471
+      fire_loop_ice_9: 7866545935078369345
+      fire_loop_ice_90: 4598151989128215765
+      fire_loop_ice_91: -8090608158017360156
+      fire_loop_ice_92: 4084337162803689373
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

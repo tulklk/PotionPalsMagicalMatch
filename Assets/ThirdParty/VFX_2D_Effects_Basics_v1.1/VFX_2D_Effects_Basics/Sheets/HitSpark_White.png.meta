@@ -1,0 +1,1157 @@
+fileFormatVersion: 2
+guid: c348dda8b2e079e418855d2101816c75
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3483191667901739578
+    second: HitSpark_White_0
+  - first:
+      213: -4211951675687128745
+    second: HitSpark_White_1
+  - first:
+      213: 7465162090890197655
+    second: HitSpark_White_2
+  - first:
+      213: -7163575749512715719
+    second: HitSpark_White_3
+  - first:
+      213: -7708033677680967667
+    second: HitSpark_White_4
+  - first:
+      213: 8451886314468810541
+    second: HitSpark_White_5
+  - first:
+      213: -1672279132370975098
+    second: HitSpark_White_6
+  - first:
+      213: -5126307146168878031
+    second: HitSpark_White_7
+  - first:
+      213: 6343647358854462045
+    second: HitSpark_White_8
+  - first:
+      213: 161300064522640994
+    second: HitSpark_White_9
+  - first:
+      213: -3597247625679025471
+    second: HitSpark_White_10
+  - first:
+      213: -5951213959041753726
+    second: HitSpark_White_11
+  - first:
+      213: -3310018553211499964
+    second: HitSpark_White_12
+  - first:
+      213: -4132097279427112476
+    second: HitSpark_White_13
+  - first:
+      213: 3146684190211421913
+    second: HitSpark_White_14
+  - first:
+      213: 5580916088068189390
+    second: HitSpark_White_15
+  - first:
+      213: -5072528091319331202
+    second: HitSpark_White_16
+  - first:
+      213: -944715975031800594
+    second: HitSpark_White_17
+  - first:
+      213: 8757286664035697555
+    second: HitSpark_White_18
+  - first:
+      213: 4515585160356449132
+    second: HitSpark_White_19
+  - first:
+      213: 4708557950819278036
+    second: HitSpark_White_20
+  - first:
+      213: 3506091728778483669
+    second: HitSpark_White_21
+  - first:
+      213: 6162686877176764842
+    second: HitSpark_White_22
+  - first:
+      213: -778745085351672266
+    second: HitSpark_White_23
+  - first:
+      213: -6977897657984620289
+    second: HitSpark_White_24
+  - first:
+      213: -643470146991062624
+    second: HitSpark_White_25
+  - first:
+      213: 7760977970350887446
+    second: HitSpark_White_26
+  - first:
+      213: -3696474890496532230
+    second: HitSpark_White_27
+  - first:
+      213: -1148559180313435757
+    second: HitSpark_White_28
+  - first:
+      213: 4647988259841504483
+    second: HitSpark_White_29
+  - first:
+      213: 4000672406902613970
+    second: HitSpark_White_30
+  - first:
+      213: 5959142306639915287
+    second: HitSpark_White_31
+  - first:
+      213: -6880743468746964792
+    second: HitSpark_White_32
+  - first:
+      213: -6692007676011254371
+    second: HitSpark_White_33
+  - first:
+      213: 7317155517503249846
+    second: HitSpark_White_34
+  - first:
+      213: 249747099064339298
+    second: HitSpark_White_35
+  - first:
+      213: 2009455135813594937
+    second: HitSpark_White_36
+  - first:
+      213: 4560446974061885049
+    second: HitSpark_White_37
+  - first:
+      213: 8361649292269628873
+    second: HitSpark_White_38
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 1
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: HitSpark_White_0
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 93
+        width: 10
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cdcd1ef1a739afc0800000000000000
+      internalID: -3483191667901739578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitSpark_White_1
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 93
+        width: 10
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 751be8f44442c85c0800000000000000
+      internalID: -4211951675687128745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitSpark_White_2
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 100
+        width: 9
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79af83a9e55999760800000000000000
+      internalID: 7465162090890197655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitSpark_White_3
+      rect:
+        serializedVersion: 2
+        x: 452
+        y: 100
+        width: 10
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93221b06fcdd59c90800000000000000
+      internalID: -7163575749512715719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitSpark_White_4
+      rect:
+        serializedVersion: 2
+        x: 563
+        y: 104
+        width: 8
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0004158530970590800000000000000
+      internalID: -7708033677680967667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitSpark_White_5
+      rect:
+        serializedVersion: 2
+        x: 582
+        y: 104
+        width: 8
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2f16efa2d12b4570800000000000000
+      internalID: 8451886314468810541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitSpark_White_6
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 106
+        width: 7
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 686cabd3dfedac8e0800000000000000
+      internalID: -1672279132370975098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitSpark_White_7
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 106
+        width: 8
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13cbe079fc2bbd8b0800000000000000
+      internalID: -5126307146168878031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitSpark_White_8
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 0
+        width: 25
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5a7ddca9a9290850800000000000000
+      internalID: 6343647358854462045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitSpark_White_9
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 40
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26e9e18dd8d0d3200800000000000000
+      internalID: 161300064522640994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitSpark_White_10
+      rect:
+        serializedVersion: 2
+        x: 152
+        y: 24
+        width: 80
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cac84ee752041ec0800000000000000
+      internalID: -3597247625679025471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitSpark_White_11
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 68
+        width: 24
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28d58f46f6a096da0800000000000000
+      internalID: -5951213959041753726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitSpark_White_12
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 46
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44a40efb9a37012d0800000000000000
+      internalID: -3310018553211499964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitSpark_White_13
+      rect:
+        serializedVersion: 2
+        x: 349
+        y: 65
+        width: 25
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e1936aca67d7a6c0800000000000000
+      internalID: -4132097279427112476
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitSpark_White_14
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 70
+        width: 25
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d6b3e169944bab20800000000000000
+      internalID: 3146684190211421913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitSpark_White_15
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 50
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecc2196fc95637d40800000000000000
+      internalID: 5580916088068189390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitSpark_White_16
+      rect:
+        serializedVersion: 2
+        x: 484
+        y: 62
+        width: 51
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7698bb8392ca99b0800000000000000
+      internalID: -5072528091319331202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitSpark_White_17
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 72
+        width: 24
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eecb79673d1b3e2f0800000000000000
+      internalID: -944715975031800594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitSpark_White_18
+      rect:
+        serializedVersion: 2
+        x: 565
+        y: 53
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3930d16a2d1288970800000000000000
+      internalID: 8757286664035697555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitSpark_White_19
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 62
+        width: 45
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6b421c57c49aae30800000000000000
+      internalID: 4515585160356449132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitSpark_White_20
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 73
+        width: 21
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dc9cee5288285140800000000000000
+      internalID: 4708557950819278036
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitSpark_White_21
+      rect:
+        serializedVersion: 2
+        x: 746
+        y: 63
+        width: 44
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d7d6cbe9d328a030800000000000000
+      internalID: 3506091728778483669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitSpark_White_22
+      rect:
+        serializedVersion: 2
+        x: 871
+        y: 33
+        width: 25
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa915104013468550800000000000000
+      internalID: 6162686877176764842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitSpark_White_23
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 61
+        width: 25
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 636480988775135f0800000000000000
+      internalID: -778745085351672266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitSpark_White_24
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 61
+        width: 25
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff8ebc0fc07892f90800000000000000
+      internalID: -6977897657984620289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitSpark_White_25
+      rect:
+        serializedVersion: 2
+        x: 696
+        y: 56
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a187018f4fe117f0800000000000000
+      internalID: -643470146991062624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitSpark_White_26
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 41
+        width: 24
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6129568385884bb60800000000000000
+      internalID: 7760977970350887446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitSpark_White_27
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 36
+        width: 24
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af0adcefbab73bcc0800000000000000
+      internalID: -3696474890496532230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitSpark_White_28
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 39
+        width: 25
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39167e5c28f7f00f0800000000000000
+      internalID: -1148559180313435757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitSpark_White_29
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 34
+        width: 24
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e4f90c32b8f08040800000000000000
+      internalID: 4647988259841504483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitSpark_White_30
+      rect:
+        serializedVersion: 2
+        x: 516
+        y: 38
+        width: 23
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d7232c8b5e358730800000000000000
+      internalID: 4000672406902613970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitSpark_White_31
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 33
+        width: 22
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7192641ea5023b250800000000000000
+      internalID: 5959142306639915287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitSpark_White_32
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 38
+        width: 21
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c08fba5540b280a0800000000000000
+      internalID: -6880743468746964792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitSpark_White_33
+      rect:
+        serializedVersion: 2
+        x: 742
+        y: 33
+        width: 21
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9d692579763123a0800000000000000
+      internalID: -6692007676011254371
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitSpark_White_34
+      rect:
+        serializedVersion: 2
+        x: 772
+        y: 39
+        width: 19
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bd121bdc22cb8560800000000000000
+      internalID: 7317155517503249846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitSpark_White_35
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 10
+        width: 8
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26b0a63d9a7477300800000000000000
+      internalID: 249747099064339298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitSpark_White_36
+      rect:
+        serializedVersion: 2
+        x: 438
+        y: 2
+        width: 8
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93fe04aacc403eb10800000000000000
+      internalID: 2009455135813594937
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitSpark_White_37
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 0
+        width: 7
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 976b6f15c56f94f30800000000000000
+      internalID: 4560446974061885049
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: HitSpark_White_38
+      rect:
+        serializedVersion: 2
+        x: 695
+        y: 0
+        width: 6
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cda02ababb8a0470800000000000000
+      internalID: 8361649292269628873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      HitSpark_White_0: -3483191667901739578
+      HitSpark_White_1: -4211951675687128745
+      HitSpark_White_10: -3597247625679025471
+      HitSpark_White_11: -5951213959041753726
+      HitSpark_White_12: -3310018553211499964
+      HitSpark_White_13: -4132097279427112476
+      HitSpark_White_14: 3146684190211421913
+      HitSpark_White_15: 5580916088068189390
+      HitSpark_White_16: -5072528091319331202
+      HitSpark_White_17: -944715975031800594
+      HitSpark_White_18: 8757286664035697555
+      HitSpark_White_19: 4515585160356449132
+      HitSpark_White_2: 7465162090890197655
+      HitSpark_White_20: 4708557950819278036
+      HitSpark_White_21: 3506091728778483669
+      HitSpark_White_22: 6162686877176764842
+      HitSpark_White_23: -778745085351672266
+      HitSpark_White_24: -6977897657984620289
+      HitSpark_White_25: -643470146991062624
+      HitSpark_White_26: 7760977970350887446
+      HitSpark_White_27: -3696474890496532230
+      HitSpark_White_28: -1148559180313435757
+      HitSpark_White_29: 4647988259841504483
+      HitSpark_White_3: -7163575749512715719
+      HitSpark_White_30: 4000672406902613970
+      HitSpark_White_31: 5959142306639915287
+      HitSpark_White_32: -6880743468746964792
+      HitSpark_White_33: -6692007676011254371
+      HitSpark_White_34: 7317155517503249846
+      HitSpark_White_35: 249747099064339298
+      HitSpark_White_36: 2009455135813594937
+      HitSpark_White_37: 4560446974061885049
+      HitSpark_White_38: 8361649292269628873
+      HitSpark_White_4: -7708033677680967667
+      HitSpark_White_5: 8451886314468810541
+      HitSpark_White_6: -1672279132370975098
+      HitSpark_White_7: -5126307146168878031
+      HitSpark_White_8: 6343647358854462045
+      HitSpark_White_9: 161300064522640994
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

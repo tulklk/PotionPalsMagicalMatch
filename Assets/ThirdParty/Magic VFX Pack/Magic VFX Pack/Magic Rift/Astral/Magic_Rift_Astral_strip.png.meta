@@ -1,0 +1,819 @@
+fileFormatVersion: 2
+guid: d916641197210ed41a9479f47caf0138
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7768464907374884557
+    second: Magic_Rift_Astral_strip_0
+  - first:
+      213: 3444085489448784262
+    second: Magic_Rift_Astral_strip_1
+  - first:
+      213: 3961377982213716302
+    second: Magic_Rift_Astral_strip_2
+  - first:
+      213: 898023826841985511
+    second: Magic_Rift_Astral_strip_3
+  - first:
+      213: 8755556889747329028
+    second: Magic_Rift_Astral_strip_4
+  - first:
+      213: -1813613432189408940
+    second: Magic_Rift_Astral_strip_5
+  - first:
+      213: -6746277151099199409
+    second: Magic_Rift_Astral_strip_6
+  - first:
+      213: -8766689258177472002
+    second: Magic_Rift_Astral_strip_7
+  - first:
+      213: -4923155048012659267
+    second: Magic_Rift_Astral_strip_8
+  - first:
+      213: 6654746559417721918
+    second: Magic_Rift_Astral_strip_9
+  - first:
+      213: -8984239192774362134
+    second: Magic_Rift_Astral_strip_10
+  - first:
+      213: 6588718402994563342
+    second: Magic_Rift_Astral_strip_11
+  - first:
+      213: 9109337715013496143
+    second: Magic_Rift_Astral_strip_12
+  - first:
+      213: 4953903375146651130
+    second: Magic_Rift_Astral_strip_13
+  - first:
+      213: 5136544646730516309
+    second: Magic_Rift_Astral_strip_14
+  - first:
+      213: 1137759335653095229
+    second: Magic_Rift_Astral_strip_15
+  - first:
+      213: 4306411436132670660
+    second: Magic_Rift_Astral_strip_16
+  - first:
+      213: 5100749870705528670
+    second: Magic_Rift_Astral_strip_17
+  - first:
+      213: 4364844639618101700
+    second: Magic_Rift_Astral_strip_18
+  - first:
+      213: 9181180460715156744
+    second: Magic_Rift_Astral_strip_19
+  - first:
+      213: -8699029730757380634
+    second: Magic_Rift_Astral_strip_20
+  - first:
+      213: 5330982559150629025
+    second: Magic_Rift_Astral_strip_21
+  - first:
+      213: -3992308706653959126
+    second: Magic_Rift_Astral_strip_22
+  - first:
+      213: -370016835318233517
+    second: Magic_Rift_Astral_strip_23
+  - first:
+      213: -1850110915366576445
+    second: Magic_Rift_Astral_strip_24
+  - first:
+      213: 6263353978883451452
+    second: Magic_Rift_Astral_strip_25
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Magic_Rift_Astral_strip_0
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 16
+        width: 67
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc6fa269ca12fcb60800000000000000
+      internalID: 7768464907374884557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Astral_strip_1
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 15
+        width: 68
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6811cae4189dbcf20800000000000000
+      internalID: 3444085489448784262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Astral_strip_2
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 15
+        width: 68
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e49f6ea5944a9f630800000000000000
+      internalID: 3961377982213716302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Astral_strip_3
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 15
+        width: 67
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e1e0ce99eb667c00800000000000000
+      internalID: 898023826841985511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Astral_strip_4
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 14
+        width: 69
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4001d103a9cf18970800000000000000
+      internalID: 8755556889747329028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Astral_strip_5
+      rect:
+        serializedVersion: 2
+        x: 797
+        y: 14
+        width: 71
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 459297e3130c4d6e0800000000000000
+      internalID: -1813613432189408940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Astral_strip_6
+      rect:
+        serializedVersion: 2
+        x: 925
+        y: 14
+        width: 72
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f40e564aca86062a0800000000000000
+      internalID: -6746277151099199409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Astral_strip_7
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 14
+        width: 75
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef9591e4196765680800000000000000
+      internalID: -8766689258177472002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Astral_strip_8
+      rect:
+        serializedVersion: 2
+        x: 1179
+        y: 14
+        width: 76
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db5c80d51907dabb0800000000000000
+      internalID: -4923155048012659267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Astral_strip_9
+      rect:
+        serializedVersion: 2
+        x: 1306
+        y: 14
+        width: 77
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e34a858ccb86a5c50800000000000000
+      internalID: 6654746559417721918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Astral_strip_10
+      rect:
+        serializedVersion: 2
+        x: 1434
+        y: 14
+        width: 77
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aebba810e02915380800000000000000
+      internalID: -8984239192774362134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Astral_strip_11
+      rect:
+        serializedVersion: 2
+        x: 1562
+        y: 14
+        width: 78
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e09e19f9a74df6b50800000000000000
+      internalID: 6588718402994563342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Astral_strip_12
+      rect:
+        serializedVersion: 2
+        x: 1690
+        y: 14
+        width: 78
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4da272736eda6e70800000000000000
+      internalID: 9109337715013496143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Astral_strip_13
+      rect:
+        serializedVersion: 2
+        x: 1818
+        y: 14
+        width: 78
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afd893f6fdccfb440800000000000000
+      internalID: 4953903375146651130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Astral_strip_14
+      rect:
+        serializedVersion: 2
+        x: 1946
+        y: 14
+        width: 78
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5578e41442ca84740800000000000000
+      internalID: 5136544646730516309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Astral_strip_15
+      rect:
+        serializedVersion: 2
+        x: 2074
+        y: 14
+        width: 77
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d37bc7176122acf00800000000000000
+      internalID: 1137759335653095229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Astral_strip_16
+      rect:
+        serializedVersion: 2
+        x: 2203
+        y: 14
+        width: 76
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cc1e53826273cb30800000000000000
+      internalID: 4306411436132670660
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Astral_strip_17
+      rect:
+        serializedVersion: 2
+        x: 2332
+        y: 14
+        width: 74
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5fc5838bf089c640800000000000000
+      internalID: 5100749870705528670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Astral_strip_18
+      rect:
+        serializedVersion: 2
+        x: 2461
+        y: 14
+        width: 72
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c17434e21b039c30800000000000000
+      internalID: 4364844639618101700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Astral_strip_19
+      rect:
+        serializedVersion: 2
+        x: 2591
+        y: 14
+        width: 68
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8052fab2cfa1a6f70800000000000000
+      internalID: 9181180460715156744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Astral_strip_20
+      rect:
+        serializedVersion: 2
+        x: 2719
+        y: 15
+        width: 66
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e5f4af9c86d64780800000000000000
+      internalID: -8699029730757380634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Astral_strip_21
+      rect:
+        serializedVersion: 2
+        x: 2847
+        y: 15
+        width: 66
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a0e9fd84647bf940800000000000000
+      internalID: 5330982559150629025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Astral_strip_22
+      rect:
+        serializedVersion: 2
+        x: 2975
+        y: 15
+        width: 66
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2c013a22687898c0800000000000000
+      internalID: -3992308706653959126
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Astral_strip_23
+      rect:
+        serializedVersion: 2
+        x: 3103
+        y: 15
+        width: 66
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35641f116af6ddaf0800000000000000
+      internalID: -370016835318233517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Astral_strip_24
+      rect:
+        serializedVersion: 2
+        x: 3231
+        y: 15
+        width: 66
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ce908ebce51356e0800000000000000
+      internalID: -1850110915366576445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Astral_strip_25
+      rect:
+        serializedVersion: 2
+        x: 3361
+        y: 16
+        width: 63
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3aa0e55247ebe650800000000000000
+      internalID: 6263353978883451452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Magic_Rift_Astral_strip_0: 7768464907374884557
+      Magic_Rift_Astral_strip_1: 3444085489448784262
+      Magic_Rift_Astral_strip_10: -8984239192774362134
+      Magic_Rift_Astral_strip_11: 6588718402994563342
+      Magic_Rift_Astral_strip_12: 9109337715013496143
+      Magic_Rift_Astral_strip_13: 4953903375146651130
+      Magic_Rift_Astral_strip_14: 5136544646730516309
+      Magic_Rift_Astral_strip_15: 1137759335653095229
+      Magic_Rift_Astral_strip_16: 4306411436132670660
+      Magic_Rift_Astral_strip_17: 5100749870705528670
+      Magic_Rift_Astral_strip_18: 4364844639618101700
+      Magic_Rift_Astral_strip_19: 9181180460715156744
+      Magic_Rift_Astral_strip_2: 3961377982213716302
+      Magic_Rift_Astral_strip_20: -8699029730757380634
+      Magic_Rift_Astral_strip_21: 5330982559150629025
+      Magic_Rift_Astral_strip_22: -3992308706653959126
+      Magic_Rift_Astral_strip_23: -370016835318233517
+      Magic_Rift_Astral_strip_24: -1850110915366576445
+      Magic_Rift_Astral_strip_25: 6263353978883451452
+      Magic_Rift_Astral_strip_3: 898023826841985511
+      Magic_Rift_Astral_strip_4: 8755556889747329028
+      Magic_Rift_Astral_strip_5: -1813613432189408940
+      Magic_Rift_Astral_strip_6: -6746277151099199409
+      Magic_Rift_Astral_strip_7: -8766689258177472002
+      Magic_Rift_Astral_strip_8: -4923155048012659267
+      Magic_Rift_Astral_strip_9: 6654746559417721918
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

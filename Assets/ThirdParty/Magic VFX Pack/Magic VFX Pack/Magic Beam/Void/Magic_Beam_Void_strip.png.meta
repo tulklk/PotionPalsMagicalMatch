@@ -1,0 +1,923 @@
+fileFormatVersion: 2
+guid: 7801af1b6706d9244b40661320e36e81
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5645602670073283018
+    second: Magic_Beam_Void_strip_0
+  - first:
+      213: 6619375087283709147
+    second: Magic_Beam_Void_strip_1
+  - first:
+      213: -5790486915283162264
+    second: Magic_Beam_Void_strip_2
+  - first:
+      213: 816330452692252390
+    second: Magic_Beam_Void_strip_3
+  - first:
+      213: 1961102848333841404
+    second: Magic_Beam_Void_strip_4
+  - first:
+      213: 839001714811227313
+    second: Magic_Beam_Void_strip_5
+  - first:
+      213: 8072043708143616821
+    second: Magic_Beam_Void_strip_6
+  - first:
+      213: -5795546541470919231
+    second: Magic_Beam_Void_strip_7
+  - first:
+      213: 3817392007839329830
+    second: Magic_Beam_Void_strip_8
+  - first:
+      213: -4052163004623427790
+    second: Magic_Beam_Void_strip_9
+  - first:
+      213: 3947879021359900204
+    second: Magic_Beam_Void_strip_10
+  - first:
+      213: -4842282689153607213
+    second: Magic_Beam_Void_strip_11
+  - first:
+      213: -256957649986573650
+    second: Magic_Beam_Void_strip_12
+  - first:
+      213: 8305992539749196227
+    second: Magic_Beam_Void_strip_13
+  - first:
+      213: -6166886480319177818
+    second: Magic_Beam_Void_strip_14
+  - first:
+      213: 16887365060790604
+    second: Magic_Beam_Void_strip_15
+  - first:
+      213: 4533498605719466684
+    second: Magic_Beam_Void_strip_16
+  - first:
+      213: 7754227992347189847
+    second: Magic_Beam_Void_strip_17
+  - first:
+      213: -5130089726127758396
+    second: Magic_Beam_Void_strip_18
+  - first:
+      213: -1993482447251346383
+    second: Magic_Beam_Void_strip_19
+  - first:
+      213: -9209143232378890630
+    second: Magic_Beam_Void_strip_20
+  - first:
+      213: 9022546507407348878
+    second: Magic_Beam_Void_strip_21
+  - first:
+      213: 9183269355311801415
+    second: Magic_Beam_Void_strip_22
+  - first:
+      213: 3043802517363228251
+    second: Magic_Beam_Void_strip_23
+  - first:
+      213: -5669174457926256348
+    second: Magic_Beam_Void_strip_24
+  - first:
+      213: 4651616163332326747
+    second: Magic_Beam_Void_strip_25
+  - first:
+      213: -8394095534794257124
+    second: Magic_Beam_Void_strip_26
+  - first:
+      213: 2882284391129496092
+    second: Magic_Beam_Void_strip_27
+  - first:
+      213: 5645376224780604670
+    second: Magic_Beam_Void_strip_28
+  - first:
+      213: -3547675573678940649
+    second: Magic_Beam_Void_strip_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Magic_Beam_Void_strip_0
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 55
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63ef843884ac6a1b0800000000000000
+      internalID: -5645602670073283018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Beam_Void_strip_1
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 54
+        width: 45
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd4ad98229ebcdb50800000000000000
+      internalID: 6619375087283709147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Beam_Void_strip_2
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 54
+        width: 86
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86beff174de04afa0800000000000000
+      internalID: -5790486915283162264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Beam_Void_strip_3
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 54
+        width: 136
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e63e0cb830345b00800000000000000
+      internalID: 816330452692252390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Beam_Void_strip_4
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 53
+        width: 113
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf302f276ac373b10800000000000000
+      internalID: 1961102848333841404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Beam_Void_strip_5
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 52
+        width: 113
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bc44494d9bb4ab00800000000000000
+      internalID: 839001714811227313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Beam_Void_strip_6
+      rect:
+        serializedVersion: 2
+        x: 904
+        y: 52
+        width: 113
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 533c35b2cf8a50070800000000000000
+      internalID: 8072043708143616821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Beam_Void_strip_7
+      rect:
+        serializedVersion: 2
+        x: 1032
+        y: 52
+        width: 113
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c5d16c6025129fa0800000000000000
+      internalID: -5795546541470919231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Beam_Void_strip_8
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 52
+        width: 112
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62eada34ec91af430800000000000000
+      internalID: 3817392007839329830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Beam_Void_strip_9
+      rect:
+        serializedVersion: 2
+        x: 1288
+        y: 53
+        width: 112
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 237e0717733d3c7c0800000000000000
+      internalID: -4052163004623427790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Beam_Void_strip_10
+      rect:
+        serializedVersion: 2
+        x: 1416
+        y: 53
+        width: 112
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c26af5c9d0fa9c630800000000000000
+      internalID: 3947879021359900204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Beam_Void_strip_11
+      rect:
+        serializedVersion: 2
+        x: 1544
+        y: 54
+        width: 112
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d9d9fabc81ccccb0800000000000000
+      internalID: -4842282689153607213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Beam_Void_strip_12
+      rect:
+        serializedVersion: 2
+        x: 1672
+        y: 54
+        width: 112
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaa2b36f06a1f6cf0800000000000000
+      internalID: -256957649986573650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Beam_Void_strip_13
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 54
+        width: 112
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c1abc63530d44370800000000000000
+      internalID: 8305992539749196227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Beam_Void_strip_14
+      rect:
+        serializedVersion: 2
+        x: 1928
+        y: 53
+        width: 113
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ab9a627b61da6aa0800000000000000
+      internalID: -6166886480319177818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Beam_Void_strip_15
+      rect:
+        serializedVersion: 2
+        x: 2056
+        y: 53
+        width: 113
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4904a318fefb3000800000000000000
+      internalID: 16887365060790604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Beam_Void_strip_16
+      rect:
+        serializedVersion: 2
+        x: 2184
+        y: 53
+        width: 113
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb233af56f83aee30800000000000000
+      internalID: 4533498605719466684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Beam_Void_strip_17
+      rect:
+        serializedVersion: 2
+        x: 2312
+        y: 53
+        width: 113
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 752ae3f764d8c9b60800000000000000
+      internalID: 7754227992347189847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Beam_Void_strip_18
+      rect:
+        serializedVersion: 2
+        x: 2440
+        y: 53
+        width: 112
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c3264013924ec8b0800000000000000
+      internalID: -5130089726127758396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Beam_Void_strip_19
+      rect:
+        serializedVersion: 2
+        x: 2568
+        y: 53
+        width: 112
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13c6b91b64ab554e0800000000000000
+      internalID: -1993482447251346383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Beam_Void_strip_20
+      rect:
+        serializedVersion: 2
+        x: 2696
+        y: 53
+        width: 112
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a761d54b50d823080800000000000000
+      internalID: -9209143232378890630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Beam_Void_strip_21
+      rect:
+        serializedVersion: 2
+        x: 2824
+        y: 53
+        width: 112
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e84d477be36863d70800000000000000
+      internalID: 9022546507407348878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Beam_Void_strip_22
+      rect:
+        serializedVersion: 2
+        x: 2952
+        y: 53
+        width: 112
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7442718d2d6817f70800000000000000
+      internalID: 9183269355311801415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Beam_Void_strip_23
+      rect:
+        serializedVersion: 2
+        x: 3080
+        y: 53
+        width: 112
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5effd54342cd3a20800000000000000
+      internalID: 3043802517363228251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Beam_Void_strip_24
+      rect:
+        serializedVersion: 2
+        x: 3209
+        y: 53
+        width: 110
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4297699fddb0351b0800000000000000
+      internalID: -5669174457926256348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Beam_Void_strip_25
+      rect:
+        serializedVersion: 2
+        x: 3337
+        y: 51
+        width: 110
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5583e6514cdd8040800000000000000
+      internalID: 4651616163332326747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Beam_Void_strip_26
+      rect:
+        serializedVersion: 2
+        x: 3466
+        y: 50
+        width: 108
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1d45edb59e228b80800000000000000
+      internalID: -8394095534794257124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Beam_Void_strip_27
+      rect:
+        serializedVersion: 2
+        x: 3596
+        y: 49
+        width: 107
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1a3deaf16eeff720800000000000000
+      internalID: 2882284391129496092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Beam_Void_strip_28
+      rect:
+        serializedVersion: 2
+        x: 3683
+        y: 71
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef4db7514c7685e40800000000000000
+      internalID: 5645376224780604670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Beam_Void_strip_29
+      rect:
+        serializedVersion: 2
+        x: 3741
+        y: 47
+        width: 217
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71e5984bcdf14cec0800000000000000
+      internalID: -3547675573678940649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Magic_Beam_Void_strip_0: -5645602670073283018
+      Magic_Beam_Void_strip_1: 6619375087283709147
+      Magic_Beam_Void_strip_10: 3947879021359900204
+      Magic_Beam_Void_strip_11: -4842282689153607213
+      Magic_Beam_Void_strip_12: -256957649986573650
+      Magic_Beam_Void_strip_13: 8305992539749196227
+      Magic_Beam_Void_strip_14: -6166886480319177818
+      Magic_Beam_Void_strip_15: 16887365060790604
+      Magic_Beam_Void_strip_16: 4533498605719466684
+      Magic_Beam_Void_strip_17: 7754227992347189847
+      Magic_Beam_Void_strip_18: -5130089726127758396
+      Magic_Beam_Void_strip_19: -1993482447251346383
+      Magic_Beam_Void_strip_2: -5790486915283162264
+      Magic_Beam_Void_strip_20: -9209143232378890630
+      Magic_Beam_Void_strip_21: 9022546507407348878
+      Magic_Beam_Void_strip_22: 9183269355311801415
+      Magic_Beam_Void_strip_23: 3043802517363228251
+      Magic_Beam_Void_strip_24: -5669174457926256348
+      Magic_Beam_Void_strip_25: 4651616163332326747
+      Magic_Beam_Void_strip_26: -8394095534794257124
+      Magic_Beam_Void_strip_27: 2882284391129496092
+      Magic_Beam_Void_strip_28: 5645376224780604670
+      Magic_Beam_Void_strip_29: -3547675573678940649
+      Magic_Beam_Void_strip_3: 816330452692252390
+      Magic_Beam_Void_strip_4: 1961102848333841404
+      Magic_Beam_Void_strip_5: 839001714811227313
+      Magic_Beam_Void_strip_6: 8072043708143616821
+      Magic_Beam_Void_strip_7: -5795546541470919231
+      Magic_Beam_Void_strip_8: 3817392007839329830
+      Magic_Beam_Void_strip_9: -4052163004623427790
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

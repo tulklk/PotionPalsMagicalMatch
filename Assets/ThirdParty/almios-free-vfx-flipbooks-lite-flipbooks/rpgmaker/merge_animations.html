@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Add the Almios animations to your RPG Maker project</title>
+<style>
+body { font: 16px/1.5 sans-serif; max-width: 720px; margin: 40px auto; padding: 0 16px; color: #222; background: #f6f4ef; }
+h1 { font-size: 22px; }
+.box { border: 2px dashed #888; border-radius: 8px; padding: 18px; margin: 14px 0; background: #fff; }
+button { font: inherit; padding: 8px 18px; }
+#log { white-space: pre-wrap; font-family: monospace; font-size: 14px; }
+.err { color: #a00; }
+</style>
+</head>
+<body>
+<h1>Add the Almios animations to your RPG Maker MV or MZ project</h1>
+<p>This page adds the 21 ready animations of this folder to the end of your own animation
+list. It runs on your computer only: nothing is sent anywhere, and your file is not changed
+(you get a new file to save).</p>
+<ol>
+<li>Close RPG Maker and make a copy of your project's <b>data/Animations.json</b>.</li>
+<li>Pick the two files below, then press Merge.</li>
+<li>Save the new <b>Animations.json</b> over the one in your project's data folder.</li>
+<li>Copy the PNG sheets of this folder into <b>img/animations</b> of your project.</li>
+</ol>
+<div class="box">Your project's data/Animations.json: <input type="file" id="mine" accept=".json"></div>
+<div class="box">Animations_almios.json (in this folder): <input type="file" id="ours" accept=".json"></div>
+<p><button id="go">Merge</button></p>
+<div id="log"></div>
+<script>
+function readJson(input) {
+	return new Promise(function (ok, fail) {
+		var f = input.files[0];
+		if (!f) { fail(new Error("Pick both files first.")); return; }
+		var r = new FileReader();
+		r.onload = function () {
+			try { ok(JSON.parse(r.result)); } catch (e) { fail(new Error(f.name + " is not a valid JSON file.")); }
+		};
+		r.onerror = function () { fail(new Error("Could not read " + f.name)); };
+		r.readAsText(f);
+	});
+}
+function merge(mine, ours) {
+	if (!Array.isArray(mine) || !Array.isArray(ours)) { throw new Error("Both files must be animation lists."); }
+	var out = mine.slice();
+	if (out.length === 0) { out.push(null); }
+	var have = {}, added = 0, skipped = 0;
+	out.forEach(function (a) { if (a && a.name) { have[a.name] = true; } });
+	ours.forEach(function (a) {
+		if (!a) { return; }
+		if (have[a.name]) { skipped += 1; return; }
+		var copy = JSON.parse(JSON.stringify(a));
+		copy.id = out.length;
+		out.push(copy);
+		added += 1;
+	});
+	return { list: out, added: added, skipped: skipped };
+}
+document.getElementById("go").onclick = function () {
+	var log = document.getElementById("log");
+	log.className = "";
+	Promise.all([readJson(document.getElementById("mine")), readJson(document.getElementById("ours"))]).then(function (v) {
+		var m = merge(v[0], v[1]);
+		var first = m.list.length - m.added;
+		log.textContent = m.added + " animations added" + (m.added ? " (numbers " + first + " to " + (m.list.length - 1) + ")" : "") +
+			(m.skipped ? ", " + m.skipped + " already there and left as they are" : "") + ".\nSave the file as data/Animations.json in your project.";
+		if (!m.added) { return; }
+		var a = document.createElement("a");
+		a.href = URL.createObjectURL(new Blob([JSON.stringify(m.list)], { type: "application/json" }));
+		a.download = "Animations.json";
+		document.body.appendChild(a);
+		a.click();
+		a.remove();
+	}).catch(function (e) {
+		log.className = "err";
+		log.textContent = e.message;
+	});
+};
+</script>
+</body>
+</html>

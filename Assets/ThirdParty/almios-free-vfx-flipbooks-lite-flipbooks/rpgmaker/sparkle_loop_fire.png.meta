@@ -1,0 +1,4251 @@
+fileFormatVersion: 2
+guid: 48ef2720fd524c54db6259b288db720a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7659605061180605987
+    second: sparkle_loop_fire_0
+  - first:
+      213: 7971393007257165392
+    second: sparkle_loop_fire_1
+  - first:
+      213: -2547824400397993528
+    second: sparkle_loop_fire_2
+  - first:
+      213: 5853829004712460468
+    second: sparkle_loop_fire_3
+  - first:
+      213: 7093005156625462148
+    second: sparkle_loop_fire_4
+  - first:
+      213: -519094480392275634
+    second: sparkle_loop_fire_5
+  - first:
+      213: -4473841171665592945
+    second: sparkle_loop_fire_6
+  - first:
+      213: 7827207043580726561
+    second: sparkle_loop_fire_7
+  - first:
+      213: -8231235079423504002
+    second: sparkle_loop_fire_8
+  - first:
+      213: -5399085819103747279
+    second: sparkle_loop_fire_9
+  - first:
+      213: -2600283303137101883
+    second: sparkle_loop_fire_10
+  - first:
+      213: -5535000834522314766
+    second: sparkle_loop_fire_11
+  - first:
+      213: -2531515586376299597
+    second: sparkle_loop_fire_12
+  - first:
+      213: -8853007617530114996
+    second: sparkle_loop_fire_13
+  - first:
+      213: 7691528033910365256
+    second: sparkle_loop_fire_14
+  - first:
+      213: -1388073454998590455
+    second: sparkle_loop_fire_15
+  - first:
+      213: 3184222703318529147
+    second: sparkle_loop_fire_16
+  - first:
+      213: 4728606012283701843
+    second: sparkle_loop_fire_17
+  - first:
+      213: -3968655211290048470
+    second: sparkle_loop_fire_18
+  - first:
+      213: 6431167761305362852
+    second: sparkle_loop_fire_19
+  - first:
+      213: 8478659788471026263
+    second: sparkle_loop_fire_20
+  - first:
+      213: -165252539948385401
+    second: sparkle_loop_fire_21
+  - first:
+      213: 7055983795997584550
+    second: sparkle_loop_fire_22
+  - first:
+      213: -3281612125044543135
+    second: sparkle_loop_fire_23
+  - first:
+      213: 1727808440163989861
+    second: sparkle_loop_fire_24
+  - first:
+      213: 8926460708647044200
+    second: sparkle_loop_fire_25
+  - first:
+      213: -469802514032934562
+    second: sparkle_loop_fire_26
+  - first:
+      213: -3562560107234601033
+    second: sparkle_loop_fire_27
+  - first:
+      213: 3465554326404185928
+    second: sparkle_loop_fire_28
+  - first:
+      213: -8185226643736226338
+    second: sparkle_loop_fire_29
+  - first:
+      213: -2940774802988718120
+    second: sparkle_loop_fire_30
+  - first:
+      213: 7247350415160131216
+    second: sparkle_loop_fire_31
+  - first:
+      213: 4290363111793337398
+    second: sparkle_loop_fire_32
+  - first:
+      213: -4361943422888694740
+    second: sparkle_loop_fire_33
+  - first:
+      213: -7502718516008451486
+    second: sparkle_loop_fire_34
+  - first:
+      213: -8923730270707021157
+    second: sparkle_loop_fire_35
+  - first:
+      213: 7401979867639026598
+    second: sparkle_loop_fire_36
+  - first:
+      213: -3244810417365865100
+    second: sparkle_loop_fire_37
+  - first:
+      213: -6504377133550821557
+    second: sparkle_loop_fire_38
+  - first:
+      213: -1080149395598331626
+    second: sparkle_loop_fire_39
+  - first:
+      213: -6339131673248287198
+    second: sparkle_loop_fire_40
+  - first:
+      213: -8632037294104839832
+    second: sparkle_loop_fire_41
+  - first:
+      213: 2610246416255646554
+    second: sparkle_loop_fire_42
+  - first:
+      213: 5605139265992752332
+    second: sparkle_loop_fire_43
+  - first:
+      213: -3718151798734719540
+    second: sparkle_loop_fire_44
+  - first:
+      213: 8980348314079840093
+    second: sparkle_loop_fire_45
+  - first:
+      213: -4769450689505048046
+    second: sparkle_loop_fire_46
+  - first:
+      213: 6851639542505470649
+    second: sparkle_loop_fire_47
+  - first:
+      213: 3827921927649686166
+    second: sparkle_loop_fire_48
+  - first:
+      213: -1496157725247998215
+    second: sparkle_loop_fire_49
+  - first:
+      213: 2078073788639916716
+    second: sparkle_loop_fire_50
+  - first:
+      213: -2901291390955060447
+    second: sparkle_loop_fire_51
+  - first:
+      213: -7131930295962349875
+    second: sparkle_loop_fire_52
+  - first:
+      213: 4797962267981968128
+    second: sparkle_loop_fire_53
+  - first:
+      213: -4856464109292014913
+    second: sparkle_loop_fire_54
+  - first:
+      213: 6510097786398518100
+    second: sparkle_loop_fire_55
+  - first:
+      213: -5275630173311021212
+    second: sparkle_loop_fire_56
+  - first:
+      213: -4633809665198546322
+    second: sparkle_loop_fire_57
+  - first:
+      213: 7905962567618187909
+    second: sparkle_loop_fire_58
+  - first:
+      213: 9034417958327089934
+    second: sparkle_loop_fire_59
+  - first:
+      213: 2137355520787477333
+    second: sparkle_loop_fire_60
+  - first:
+      213: -8415488759780886469
+    second: sparkle_loop_fire_61
+  - first:
+      213: 3064987926485993563
+    second: sparkle_loop_fire_62
+  - first:
+      213: -3926381449893062157
+    second: sparkle_loop_fire_63
+  - first:
+      213: 6371132800235995714
+    second: sparkle_loop_fire_64
+  - first:
+      213: -4044894206858581202
+    second: sparkle_loop_fire_65
+  - first:
+      213: -7588144846209540292
+    second: sparkle_loop_fire_66
+  - first:
+      213: 7511134165457748594
+    second: sparkle_loop_fire_67
+  - first:
+      213: 8060695128727657094
+    second: sparkle_loop_fire_68
+  - first:
+      213: 5793690688102192223
+    second: sparkle_loop_fire_69
+  - first:
+      213: 5122393835973087678
+    second: sparkle_loop_fire_70
+  - first:
+      213: -8975606423593139204
+    second: sparkle_loop_fire_71
+  - first:
+      213: 7664032402934936807
+    second: sparkle_loop_fire_72
+  - first:
+      213: 295347656792381512
+    second: sparkle_loop_fire_73
+  - first:
+      213: 973663770849746252
+    second: sparkle_loop_fire_74
+  - first:
+      213: -7514107884876655780
+    second: sparkle_loop_fire_75
+  - first:
+      213: 1920637045527841377
+    second: sparkle_loop_fire_76
+  - first:
+      213: 2703717584239043973
+    second: sparkle_loop_fire_77
+  - first:
+      213: -259153243391299618
+    second: sparkle_loop_fire_78
+  - first:
+      213: 8345551398560768712
+    second: sparkle_loop_fire_79
+  - first:
+      213: 4563484032540087378
+    second: sparkle_loop_fire_80
+  - first:
+      213: -7636610532265049797
+    second: sparkle_loop_fire_81
+  - first:
+      213: -6295239062255536466
+    second: sparkle_loop_fire_82
+  - first:
+      213: 9017413141086934191
+    second: sparkle_loop_fire_83
+  - first:
+      213: -8213585581307536725
+    second: sparkle_loop_fire_84
+  - first:
+      213: -5969501059557764654
+    second: sparkle_loop_fire_85
+  - first:
+      213: -1824599475699835279
+    second: sparkle_loop_fire_86
+  - first:
+      213: -3592542547604505742
+    second: sparkle_loop_fire_87
+  - first:
+      213: 7644984786749048366
+    second: sparkle_loop_fire_88
+  - first:
+      213: -7019103198036416244
+    second: sparkle_loop_fire_89
+  - first:
+      213: -6909002736831385600
+    second: sparkle_loop_fire_90
+  - first:
+      213: 1064360052656161385
+    second: sparkle_loop_fire_91
+  - first:
+      213: 171323260518402631
+    second: sparkle_loop_fire_92
+  - first:
+      213: 4340226486791450
+    second: sparkle_loop_fire_93
+  - first:
+      213: -2546700501252823996
+    second: sparkle_loop_fire_94
+  - first:
+      213: -5735909207273755550
+    second: sparkle_loop_fire_95
+  - first:
+      213: 2804584410094005591
+    second: sparkle_loop_fire_96
+  - first:
+      213: 2725749499760965313
+    second: sparkle_loop_fire_97
+  - first:
+      213: 3777905314498646059
+    second: sparkle_loop_fire_98
+  - first:
+      213: -1244648425747782851
+    second: sparkle_loop_fire_99
+  - first:
+      213: 7516111260942878351
+    second: sparkle_loop_fire_100
+  - first:
+      213: 6975226114315343231
+    second: sparkle_loop_fire_101
+  - first:
+      213: -4524638467636547864
+    second: sparkle_loop_fire_102
+  - first:
+      213: 1496348773050355216
+    second: sparkle_loop_fire_103
+  - first:
+      213: -2717955956015032737
+    second: sparkle_loop_fire_104
+  - first:
+      213: -1965742825087722823
+    second: sparkle_loop_fire_105
+  - first:
+      213: 7334086413429245538
+    second: sparkle_loop_fire_106
+  - first:
+      213: 247042589604203159
+    second: sparkle_loop_fire_107
+  - first:
+      213: 5775837865330390393
+    second: sparkle_loop_fire_108
+  - first:
+      213: 374205671144507144
+    second: sparkle_loop_fire_109
+  - first:
+      213: 5655553653043480954
+    second: sparkle_loop_fire_110
+  - first:
+      213: 1582578553229788949
+    second: sparkle_loop_fire_111
+  - first:
+      213: -5539344114874385407
+    second: sparkle_loop_fire_112
+  - first:
+      213: 166090208522852840
+    second: sparkle_loop_fire_113
+  - first:
+      213: -2544905240036578985
+    second: sparkle_loop_fire_114
+  - first:
+      213: -6667022588780351867
+    second: sparkle_loop_fire_115
+  - first:
+      213: 8441894476223143715
+    second: sparkle_loop_fire_116
+  - first:
+      213: 4895812956808084178
+    second: sparkle_loop_fire_117
+  - first:
+      213: -3266480123563588307
+    second: sparkle_loop_fire_118
+  - first:
+      213: 8031117887237635299
+    second: sparkle_loop_fire_119
+  - first:
+      213: 7958574525625325562
+    second: sparkle_loop_fire_120
+  - first:
+      213: -5405817927641212263
+    second: sparkle_loop_fire_121
+  - first:
+      213: -427476965975935491
+    second: sparkle_loop_fire_122
+  - first:
+      213: -3584451567801717013
+    second: sparkle_loop_fire_123
+  - first:
+      213: 1095739327155195687
+    second: sparkle_loop_fire_124
+  - first:
+      213: 3565504747380651857
+    second: sparkle_loop_fire_125
+  - first:
+      213: 5930575018689665738
+    second: sparkle_loop_fire_126
+  - first:
+      213: -6578841176896656116
+    second: sparkle_loop_fire_127
+  - first:
+      213: -1629910715225053707
+    second: sparkle_loop_fire_128
+  - first:
+      213: -8456811939659702863
+    second: sparkle_loop_fire_129
+  - first:
+      213: -3822699112613977769
+    second: sparkle_loop_fire_130
+  - first:
+      213: -8763352666874242421
+    second: sparkle_loop_fire_131
+  - first:
+      213: 8913230572833649209
+    second: sparkle_loop_fire_132
+  - first:
+      213: -6946428469059176904
+    second: sparkle_loop_fire_133
+  - first:
+      213: -616253278093012639
+    second: sparkle_loop_fire_134
+  - first:
+      213: -1352896485261293950
+    second: sparkle_loop_fire_135
+  - first:
+      213: 9126165747934866055
+    second: sparkle_loop_fire_136
+  - first:
+      213: -8707318190214064422
+    second: sparkle_loop_fire_137
+  - first:
+      213: -2092308578012477430
+    second: sparkle_loop_fire_138
+  - first:
+      213: 2759443367584577820
+    second: sparkle_loop_fire_139
+  - first:
+      213: 6152783204987215304
+    second: sparkle_loop_fire_140
+  - first:
+      213: -2631173093784981805
+    second: sparkle_loop_fire_141
+  - first:
+      213: -194493643480575676
+    second: sparkle_loop_fire_142
+  - first:
+      213: 6747917826852277710
+    second: sparkle_loop_fire_143
+  - first:
+      213: -8423942658286668073
+    second: sparkle_loop_fire_144
+  - first:
+      213: 4399235743366811926
+    second: sparkle_loop_fire_145
+  - first:
+      213: 1350770914523058058
+    second: sparkle_loop_fire_146
+  - first:
+      213: -4405097192835926014
+    second: sparkle_loop_fire_147
+  - first:
+      213: 9008054726447081424
+    second: sparkle_loop_fire_148
+  - first:
+      213: -2749895387933055256
+    second: sparkle_loop_fire_149
+  - first:
+      213: -2822359304282217693
+    second: sparkle_loop_fire_150
+  - first:
+      213: -8672803159248788867
+    second: sparkle_loop_fire_151
+  - first:
+      213: -7555887564302115963
+    second: sparkle_loop_fire_152
+  - first:
+      213: -9064514452294538882
+    second: sparkle_loop_fire_153
+  - first:
+      213: -3021886834042438362
+    second: sparkle_loop_fire_154
+  - first:
+      213: 2302049664049678971
+    second: sparkle_loop_fire_155
+  - first:
+      213: 8404933225577269322
+    second: sparkle_loop_fire_156
+  - first:
+      213: 1431890543948763714
+    second: sparkle_loop_fire_157
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: sparkle_loop_fire_0
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 712
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 326447788326c4a60800000000000000
+      internalID: 7659605061180605987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_1
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 715
+        width: 25
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05e9892b4b310ae60800000000000000
+      internalID: 7971393007257165392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_2
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 695
+        width: 24
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c97430f43f44acd0800000000000000
+      internalID: -2547824400397993528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_3
+      rect:
+        serializedVersion: 2
+        x: 227
+        y: 711
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b0c3c1077afc3150800000000000000
+      internalID: 5853829004712460468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_4
+      rect:
+        serializedVersion: 2
+        x: 271
+        y: 717
+        width: 25
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 483bcae0c9a6f6260800000000000000
+      internalID: 7093005156625462148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_5
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 698
+        width: 21
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e493a53025ecbc8f0800000000000000
+      internalID: -519094480392275634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_6
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 710
+        width: 32
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8dda556829b9e1c0800000000000000
+      internalID: -4473841171665592945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_7
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 718
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12d8018f553df9c60800000000000000
+      internalID: 7827207043580726561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_8
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 715
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e715a346e47c4cd80800000000000000
+      internalID: -8231235079423504002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_9
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 710
+        width: 34
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 133e8789d089215b0800000000000000
+      internalID: -5399085819103747279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_10
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 720
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c73229dc10f9ebd0800000000000000
+      internalID: -2600283303137101883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_11
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 710
+        width: 34
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f78ec2111abf23b0800000000000000
+      internalID: -5535000834522314766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_12
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 721
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bb0daa9cff3edcd0800000000000000
+      internalID: -2531515586376299597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_13
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 693
+        width: 23
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4c4a432a7cc32580800000000000000
+      internalID: -8853007617530114996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_14
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 695
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84c9f21defbcdba60800000000000000
+      internalID: 7691528033910365256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_15
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 696
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90ce8a80c829cbce0800000000000000
+      internalID: -1388073454998590455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_16
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 687
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b74f80d8da1a03c20800000000000000
+      internalID: 3184222703318529147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_17
+      rect:
+        serializedVersion: 2
+        x: 524
+        y: 700
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35a42fc6d126f9140800000000000000
+      internalID: 4728606012283701843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_18
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 698
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a28cd07bc118ce8c0800000000000000
+      internalID: -3968655211290048470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_19
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 686
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a1ec8f4109104950800000000000000
+      internalID: 6431167761305362852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_20
+      rect:
+        serializedVersion: 2
+        x: 717
+        y: 703
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 752443fd7204aa570800000000000000
+      internalID: 8478659788471026263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_21
+      rect:
+        serializedVersion: 2
+        x: 844
+        y: 701
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78b3522c0b7e4bdf0800000000000000
+      internalID: -165252539948385401
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_22
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 686
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ac2955d0e3ebe160800000000000000
+      internalID: 7055983795997584550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_23
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 665
+        width: 34
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 161fa14b82f5572d0800000000000000
+      internalID: -3281612125044543135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_24
+      rect:
+        serializedVersion: 2
+        x: 236
+        y: 668
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56975eb3f986af710800000000000000
+      internalID: 1727808440163989861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_25
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 687
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 864836858b821eb70800000000000000
+      internalID: 8926460708647044200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_26
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 670
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e514b744a1dea79f0800000000000000
+      internalID: -469802514032934562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_27
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 672
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b7dd4d257e3f8ec0800000000000000
+      internalID: -3562560107234601033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_28
+      rect:
+        serializedVersion: 2
+        x: 817
+        y: 675
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84fb32f6c4f181030800000000000000
+      internalID: 3465554326404185928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_29
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 644
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed51a061cbb386e80800000000000000
+      internalID: -8185226643736226338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_30
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 640
+        width: 22
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d72077c5e44037d0800000000000000
+      internalID: -2940774802988718120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_31
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 637
+        width: 40
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09e3662fdc2c39460800000000000000
+      internalID: 7247350415160131216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_32
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 646
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 634a1e3d48e6a8b30800000000000000
+      internalID: 4290363111793337398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_33
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 642
+        width: 24
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2c2e5441934773c0800000000000000
+      internalID: -4361943422888694740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_34
+      rect:
+        serializedVersion: 2
+        x: 316
+        y: 636
+        width: 40
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2620293c24df0e790800000000000000
+      internalID: -7502718516008451486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_35
+      rect:
+        serializedVersion: 2
+        x: 466
+        y: 644
+        width: 24
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9a8b17499a882480800000000000000
+      internalID: -8923730270707021157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_36
+      rect:
+        serializedVersion: 2
+        x: 509
+        y: 636
+        width: 40
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a39735e87d19b660800000000000000
+      internalID: 7401979867639026598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_37
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 644
+        width: 25
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47dab6dfd1e18f2d0800000000000000
+      internalID: -3244810417365865100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_38
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 636
+        width: 39
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4f978d657fcbb5a0800000000000000
+      internalID: -6504377133550821557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_39
+      rect:
+        serializedVersion: 2
+        x: 834
+        y: 632
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 611320bf8d98201f0800000000000000
+      internalID: -1080149395598331626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_40
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 643
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 226bb9f4451e608a0800000000000000
+      internalID: -6339131673248287198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_41
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 637
+        width: 38
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 869f4f4c0d7d43880800000000000000
+      internalID: -8632037294104839832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_42
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 589
+        width: 106
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5b77213945793420800000000000000
+      internalID: 2610246416255646554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_43
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 589
+        width: 110
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ccc7712177479cd40800000000000000
+      internalID: 5605139265992752332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_44
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 588
+        width: 112
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc5ff6f73a8766cc0800000000000000
+      internalID: -3718151798734719540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_45
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 588
+        width: 110
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d57c104363b90ac70800000000000000
+      internalID: 8980348314079840093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_46
+      rect:
+        serializedVersion: 2
+        x: 810
+        y: 589
+        width: 108
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21a4f461ed18fcdb0800000000000000
+      internalID: -4769450689505048046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_47
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 519
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9bafe04ccd9e51f50800000000000000
+      internalID: 6851639542505470649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_48
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 527
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 692fc7546b28f1530800000000000000
+      internalID: 3827921927649686166
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_49
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 521
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f6f2a2d9749c3be0800000000000000
+      internalID: -1496157725247998215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_50
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 526
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca2bee4c91dc6dc10800000000000000
+      internalID: 2078073788639916716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_51
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 523
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12389340ada8cb7d0800000000000000
+      internalID: -2901291390955060447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_52
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 525
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dce4152be2b460d90800000000000000
+      internalID: -7131930295962349875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_53
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 494
+        width: 25
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 003fac41349c59240800000000000000
+      internalID: 4797962267981968128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_54
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 525
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb2373d8f9f5a9cb0800000000000000
+      internalID: -4856464109292014913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_55
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 525
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45b275bd173885a50800000000000000
+      internalID: 6510097786398518100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_56
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 493
+        width: 29
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46fc6711f4239c6b0800000000000000
+      internalID: -5275630173311021212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_57
+      rect:
+        serializedVersion: 2
+        x: 805
+        y: 527
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e62a11519a661bfb0800000000000000
+      internalID: -4633809665198546322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_58
+      rect:
+        serializedVersion: 2
+        x: 845
+        y: 525
+        width: 31
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 582da62511f97bd60800000000000000
+      internalID: 7905962567618187909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_59
+      rect:
+        serializedVersion: 2
+        x: 901
+        y: 492
+        width: 33
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0bfe764443b06d70800000000000000
+      internalID: 9034417958327089934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_60
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 513
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 553f14f958969ad10800000000000000
+      internalID: 2137355520787477333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_61
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 494
+        width: 29
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b38b7f56f8d263b80800000000000000
+      internalID: -8415488759780886469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_62
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 510
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b580f07b746098a20800000000000000
+      internalID: 3064987926485993563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_63
+      rect:
+        serializedVersion: 2
+        x: 276
+        y: 494
+        width: 26
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f9d07acfd0b289c0800000000000000
+      internalID: -3926381449893062157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_64
+      rect:
+        serializedVersion: 2
+        x: 331
+        y: 496
+        width: 20
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24208eea68fca6850800000000000000
+      internalID: 6371132800235995714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_65
+      rect:
+        serializedVersion: 2
+        x: 468
+        y: 494
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2ba82e4626add7c0800000000000000
+      internalID: -4044894206858581202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_66
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 496
+        width: 33
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3f1871577e71b690800000000000000
+      internalID: -7588144846209540292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_67
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 496
+        width: 34
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 272c8605ab8ec3860800000000000000
+      internalID: 7511134165457748594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_68
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 486
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68a988e13875ddf60800000000000000
+      internalID: 8060695128727657094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_69
+      rect:
+        serializedVersion: 2
+        x: 141
+        y: 497
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f54d1da0cf2576050800000000000000
+      internalID: 5793690688102192223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_70
+      rect:
+        serializedVersion: 2
+        x: 245
+        y: 489
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb193d0ed06661740800000000000000
+      internalID: 5122393835973087678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_71
+      rect:
+        serializedVersion: 2
+        x: 76
+        y: 450
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf34406338d307380800000000000000
+      internalID: -8975606423593139204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_72
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 446
+        width: 36
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e4350c5ddc1c5a60800000000000000
+      internalID: 7664032402934936807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_73
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 450
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8489a580129491400800000000000000
+      internalID: 295347656792381512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_74
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 448
+        width: 29
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4d9a287a06238d00800000000000000
+      internalID: 973663770849746252
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_75
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 450
+        width: 34
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5317fda0b688b790800000000000000
+      internalID: -7514107884876655780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_76
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 450
+        width: 34
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16a8429873977aa10800000000000000
+      internalID: 1920637045527841377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_77
+      rect:
+        serializedVersion: 2
+        x: 629
+        y: 476
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 585ab8561d8858520800000000000000
+      internalID: 2703717584239043973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_78
+      rect:
+        serializedVersion: 2
+        x: 636
+        y: 438
+        width: 48
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edf65498f7d476cf0800000000000000
+      internalID: -259153243391299618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_79
+      rect:
+        serializedVersion: 2
+        x: 704
+        y: 450
+        width: 34
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c2aaf5c7ca51d370800000000000000
+      internalID: 8345551398560768712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_80
+      rect:
+        serializedVersion: 2
+        x: 819
+        y: 474
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25418b99c80c45f30800000000000000
+      internalID: 4563484032540087378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_81
+      rect:
+        serializedVersion: 2
+        x: 827
+        y: 438
+        width: 49
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b31c5507e2f450690800000000000000
+      internalID: -7636610532265049797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_82
+      rect:
+        serializedVersion: 2
+        x: 894
+        y: 449
+        width: 35
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea6781e2d61d2a8a0800000000000000
+      internalID: -6295239062255536466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_83
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 440
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa41d6bb979442d70800000000000000
+      internalID: 9017413141086934191
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_84
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 439
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: baad4e56e6b730e80800000000000000
+      internalID: -8213585581307536725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_85
+      rect:
+        serializedVersion: 2
+        x: 445
+        y: 438
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d1ddb20a62182da0800000000000000
+      internalID: -5969501059557764654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_86
+      rect:
+        serializedVersion: 2
+        x: 475
+        y: 442
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17e1c89a178bda6e0800000000000000
+      internalID: -1824599475699835279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_87
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 397
+        width: 104
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27b7e894699b42ec0800000000000000
+      internalID: -3592542547604505742
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_88
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 398
+        width: 100
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e26417f9821781a60800000000000000
+      internalID: 7644984786749048366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_89
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 398
+        width: 100
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c092b3784d2279e90800000000000000
+      internalID: -7019103198036416244
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_90
+      rect:
+        serializedVersion: 2
+        x: 621
+        y: 397
+        width: 102
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 000b6f6cd9a4e10a0800000000000000
+      internalID: -6909002736831385600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_91
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 397
+        width: 106
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 962cfa324dd55ce00800000000000000
+      internalID: 1064360052656161385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_92
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 337
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74a06f40999a06200800000000000000
+      internalID: 171323260518402631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_93
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 333
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1d6df9b96b6f0000800000000000000
+      internalID: 4340226486791450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_94
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 300
+        width: 35
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4442489136d48acd0800000000000000
+      internalID: -2546700501252823996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_95
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 340
+        width: 19
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26c2e8457f4f560b0800000000000000
+      internalID: -5735909207273755550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_96
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 331
+        width: 32
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75d604269a2ebe620800000000000000
+      internalID: 2804584410094005591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_97
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 300
+        width: 36
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c673f77abec3d520800000000000000
+      internalID: 2725749499760965313
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_98
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 342
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2090c90ed0dd6430800000000000000
+      internalID: 3777905314498646059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_99
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 331
+        width: 30
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d33ed09e9de1abee0800000000000000
+      internalID: -1244648425747782851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_100
+      rect:
+        serializedVersion: 2
+        x: 515
+        y: 300
+        width: 37
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8640d8ae579e4860800000000000000
+      internalID: 7516111260942878351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_101
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 345
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f755bc3d13bfcc060800000000000000
+      internalID: 6975226114315343231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_102
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 330
+        width: 27
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8eea47749414531c0800000000000000
+      internalID: -4524638467636547864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_103
+      rect:
+        serializedVersion: 2
+        x: 707
+        y: 302
+        width: 36
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01e02c5f74914c410800000000000000
+      internalID: 1496348773050355216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_104
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 330
+        width: 25
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5611965571e74ad0800000000000000
+      internalID: -2717955956015032737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_105
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 303
+        width: 34
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ba9fd6c05748b4e0800000000000000
+      internalID: -1965742825087722823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_106
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 304
+        width: 34
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26608704cb8e7c560800000000000000
+      internalID: 7334086413429245538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_107
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 279
+        width: 26
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79a40c52debad6300800000000000000
+      internalID: 247042589604203159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_108
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 303
+        width: 35
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 975b443dfe5e72050800000000000000
+      internalID: 5775837865330390393
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_109
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 277
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80741854312713500800000000000000
+      internalID: 374205671144507144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_110
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 303
+        width: 36
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a79c1d145109c7e40800000000000000
+      internalID: 5655553653043480954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_111
+      rect:
+        serializedVersion: 2
+        x: 617
+        y: 276
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 517c96e2fc276f510800000000000000
+      internalID: 1582578553229788949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_112
+      rect:
+        serializedVersion: 2
+        x: 646
+        y: 302
+        width: 36
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10cf24050eb4023b0800000000000000
+      internalID: -5539344114874385407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_113
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 275
+        width: 38
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e9dca72a221e4200800000000000000
+      internalID: 166090208522852840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_114
+      rect:
+        serializedVersion: 2
+        x: 838
+        y: 303
+        width: 35
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 759e69cea2eaeacd0800000000000000
+      internalID: -2544905240036578985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_115
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 283
+        width: 22
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58eed36674af973a0800000000000000
+      internalID: -6667022588780351867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_116
+      rect:
+        serializedVersion: 2
+        x: 53
+        y: 281
+        width: 13
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32fdc9e8c42a72570800000000000000
+      internalID: 8441894476223143715
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_117
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 246
+        width: 52
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dafc41f1fb61f340800000000000000
+      internalID: 4895812956808084178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_118
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 256
+        width: 36
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d254e1952a12ba2d0800000000000000
+      internalID: -3266480123563588307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_119
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 247
+        width: 53
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ecb512fa23447f60800000000000000
+      internalID: 8031117887237635299
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_120
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 256
+        width: 35
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af7de5e5d59827e60800000000000000
+      internalID: 7958574525625325562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_121
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 247
+        width: 53
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99ad18e6c3daaf4b0800000000000000
+      internalID: -5405817927641212263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_122
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 255
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df5b75dd6fb411af0800000000000000
+      internalID: -427476965975935491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_123
+      rect:
+        serializedVersion: 2
+        x: 656
+        y: 248
+        width: 32
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bee26925a48714ec0800000000000000
+      internalID: -3584451567801717013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_124
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 255
+        width: 34
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72fc281dc19d43f00800000000000000
+      internalID: 1095739327155195687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_125
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 249
+        width: 30
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 157b7984da73b7130800000000000000
+      internalID: 3565504747380651857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_126
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 256
+        width: 37
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aca9dc6de82ad4250800000000000000
+      internalID: 5930575018689665738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_127
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 269
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0dac594ec243b4a0800000000000000
+      internalID: -6578841176896656116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_128
+      rect:
+        serializedVersion: 2
+        x: 636
+        y: 250
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f5686317d46169e0800000000000000
+      internalID: -1629910715225053707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_129
+      rect:
+        serializedVersion: 2
+        x: 829
+        y: 252
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bd1d44d85e53aa80800000000000000
+      internalID: -8456811939659702863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_130
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 205
+        width: 110
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 751617d196b03fac0800000000000000
+      internalID: -3822699112613977769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_131
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 204
+        width: 112
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8a1d710e21526680800000000000000
+      internalID: -8763352666874242421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_132
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 204
+        width: 110
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 932b6ee4bf722bb70800000000000000
+      internalID: 8913230572833649209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_133
+      rect:
+        serializedVersion: 2
+        x: 618
+        y: 205
+        width: 108
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83631147c14599f90800000000000000
+      internalID: -6946428469059176904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_134
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 205
+        width: 104
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 161989b98e0a277f0800000000000000
+      internalID: -616253278093012639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_135
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 139
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 286402a80db893de0800000000000000
+      internalID: -1352896485261293950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_136
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 112
+        width: 33
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78aaefe2567a6ae70800000000000000
+      internalID: 9126165747934866055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_137
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 138
+        width: 24
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad65ef54d34692780800000000000000
+      internalID: -8707318190214064422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_138
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 113
+        width: 31
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a08401f0f60a6f2e0800000000000000
+      internalID: -2092308578012477430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_139
+      rect:
+        serializedVersion: 2
+        x: 231
+        y: 85
+        width: 65
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c19bfa66f138b4620800000000000000
+      internalID: 2759443367584577820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_140
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 116
+        width: 29
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cd9041e9b3136550800000000000000
+      internalID: 6152783204987215304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_141
+      rect:
+        serializedVersion: 2
+        x: 423
+        y: 137
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3de616203023c7bd0800000000000000
+      internalID: -2631173093784981805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_142
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 86
+        width: 64
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 441d44dcf050d4df0800000000000000
+      internalID: -194493643480575676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_143
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 117
+        width: 26
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecd4e03f28b65ad50800000000000000
+      internalID: 6747917826852277710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_144
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 84
+        width: 40
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d63094c8c4281b80800000000000000
+      internalID: -8423942658286668073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_145
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 58
+        width: 29
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6119496b9993d0d30800000000000000
+      internalID: 4399235743366811926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_146
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 64
+        width: 39
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8f83157df6eeb210800000000000000
+      internalID: 1350770914523058058
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_147
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 84
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 208b1fb3173fdd2c0800000000000000
+      internalID: -4405097192835926014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_148
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 60
+        width: 26
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d728270c0a030d70800000000000000
+      internalID: 9008054726447081424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_149
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 63
+        width: 40
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e6e3c8d6b866d9d0800000000000000
+      internalID: -2749895387933055256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_150
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 62
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3236dbf8a27f4d8d0800000000000000
+      internalID: -2822359304282217693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_151
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 62
+        width: 40
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7227162a7304a780800000000000000
+      internalID: -8672803159248788867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_152
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 62
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58b1bf60b48142790800000000000000
+      internalID: -7555887564302115963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_153
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 63
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e79e699a120643280800000000000000
+      internalID: -9064514452294538882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_154
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 65
+        width: 17
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62d78716fe91016d0800000000000000
+      internalID: -3021886834042438362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_155
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 14
+        width: 100
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7a0df009f582ff10800000000000000
+      internalID: 2302049664049678971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_156
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 14
+        width: 100
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a484967cc3254a470800000000000000
+      internalID: 8404933225577269322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: sparkle_loop_fire_157
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 13
+        width: 102
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2429e4dfcd81fd310800000000000000
+      internalID: 1431890543948763714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      sparkle_loop_fire_0: 7659605061180605987
+      sparkle_loop_fire_1: 7971393007257165392
+      sparkle_loop_fire_10: -2600283303137101883
+      sparkle_loop_fire_100: 7516111260942878351
+      sparkle_loop_fire_101: 6975226114315343231
+      sparkle_loop_fire_102: -4524638467636547864
+      sparkle_loop_fire_103: 1496348773050355216
+      sparkle_loop_fire_104: -2717955956015032737
+      sparkle_loop_fire_105: -1965742825087722823
+      sparkle_loop_fire_106: 7334086413429245538
+      sparkle_loop_fire_107: 247042589604203159
+      sparkle_loop_fire_108: 5775837865330390393
+      sparkle_loop_fire_109: 374205671144507144
+      sparkle_loop_fire_11: -5535000834522314766
+      sparkle_loop_fire_110: 5655553653043480954
+      sparkle_loop_fire_111: 1582578553229788949
+      sparkle_loop_fire_112: -5539344114874385407
+      sparkle_loop_fire_113: 166090208522852840
+      sparkle_loop_fire_114: -2544905240036578985
+      sparkle_loop_fire_115: -6667022588780351867
+      sparkle_loop_fire_116: 8441894476223143715
+      sparkle_loop_fire_117: 4895812956808084178
+      sparkle_loop_fire_118: -3266480123563588307
+      sparkle_loop_fire_119: 8031117887237635299
+      sparkle_loop_fire_12: -2531515586376299597
+      sparkle_loop_fire_120: 7958574525625325562
+      sparkle_loop_fire_121: -5405817927641212263
+      sparkle_loop_fire_122: -427476965975935491
+      sparkle_loop_fire_123: -3584451567801717013
+      sparkle_loop_fire_124: 1095739327155195687
+      sparkle_loop_fire_125: 3565504747380651857
+      sparkle_loop_fire_126: 5930575018689665738
+      sparkle_loop_fire_127: -6578841176896656116
+      sparkle_loop_fire_128: -1629910715225053707
+      sparkle_loop_fire_129: -8456811939659702863
+      sparkle_loop_fire_13: -8853007617530114996
+      sparkle_loop_fire_130: -3822699112613977769
+      sparkle_loop_fire_131: -8763352666874242421
+      sparkle_loop_fire_132: 8913230572833649209
+      sparkle_loop_fire_133: -6946428469059176904
+      sparkle_loop_fire_134: -616253278093012639
+      sparkle_loop_fire_135: -1352896485261293950
+      sparkle_loop_fire_136: 9126165747934866055
+      sparkle_loop_fire_137: -8707318190214064422
+      sparkle_loop_fire_138: -2092308578012477430
+      sparkle_loop_fire_139: 2759443367584577820
+      sparkle_loop_fire_14: 7691528033910365256
+      sparkle_loop_fire_140: 6152783204987215304
+      sparkle_loop_fire_141: -2631173093784981805
+      sparkle_loop_fire_142: -194493643480575676
+      sparkle_loop_fire_143: 6747917826852277710
+      sparkle_loop_fire_144: -8423942658286668073
+      sparkle_loop_fire_145: 4399235743366811926
+      sparkle_loop_fire_146: 1350770914523058058
+      sparkle_loop_fire_147: -4405097192835926014
+      sparkle_loop_fire_148: 9008054726447081424
+      sparkle_loop_fire_149: -2749895387933055256
+      sparkle_loop_fire_15: -1388073454998590455
+      sparkle_loop_fire_150: -2822359304282217693
+      sparkle_loop_fire_151: -8672803159248788867
+      sparkle_loop_fire_152: -7555887564302115963
+      sparkle_loop_fire_153: -9064514452294538882
+      sparkle_loop_fire_154: -3021886834042438362
+      sparkle_loop_fire_155: 2302049664049678971
+      sparkle_loop_fire_156: 8404933225577269322
+      sparkle_loop_fire_157: 1431890543948763714
+      sparkle_loop_fire_16: 3184222703318529147
+      sparkle_loop_fire_17: 4728606012283701843
+      sparkle_loop_fire_18: -3968655211290048470
+      sparkle_loop_fire_19: 6431167761305362852
+      sparkle_loop_fire_2: -2547824400397993528
+      sparkle_loop_fire_20: 8478659788471026263
+      sparkle_loop_fire_21: -165252539948385401
+      sparkle_loop_fire_22: 7055983795997584550
+      sparkle_loop_fire_23: -3281612125044543135
+      sparkle_loop_fire_24: 1727808440163989861
+      sparkle_loop_fire_25: 8926460708647044200
+      sparkle_loop_fire_26: -469802514032934562
+      sparkle_loop_fire_27: -3562560107234601033
+      sparkle_loop_fire_28: 3465554326404185928
+      sparkle_loop_fire_29: -8185226643736226338
+      sparkle_loop_fire_3: 5853829004712460468
+      sparkle_loop_fire_30: -2940774802988718120
+      sparkle_loop_fire_31: 7247350415160131216
+      sparkle_loop_fire_32: 4290363111793337398
+      sparkle_loop_fire_33: -4361943422888694740
+      sparkle_loop_fire_34: -7502718516008451486
+      sparkle_loop_fire_35: -8923730270707021157
+      sparkle_loop_fire_36: 7401979867639026598
+      sparkle_loop_fire_37: -3244810417365865100
+      sparkle_loop_fire_38: -6504377133550821557
+      sparkle_loop_fire_39: -1080149395598331626
+      sparkle_loop_fire_4: 7093005156625462148
+      sparkle_loop_fire_40: -6339131673248287198
+      sparkle_loop_fire_41: -8632037294104839832
+      sparkle_loop_fire_42: 2610246416255646554
+      sparkle_loop_fire_43: 5605139265992752332
+      sparkle_loop_fire_44: -3718151798734719540
+      sparkle_loop_fire_45: 8980348314079840093
+      sparkle_loop_fire_46: -4769450689505048046
+      sparkle_loop_fire_47: 6851639542505470649
+      sparkle_loop_fire_48: 3827921927649686166
+      sparkle_loop_fire_49: -1496157725247998215
+      sparkle_loop_fire_5: -519094480392275634
+      sparkle_loop_fire_50: 2078073788639916716
+      sparkle_loop_fire_51: -2901291390955060447
+      sparkle_loop_fire_52: -7131930295962349875
+      sparkle_loop_fire_53: 4797962267981968128
+      sparkle_loop_fire_54: -4856464109292014913
+      sparkle_loop_fire_55: 6510097786398518100
+      sparkle_loop_fire_56: -5275630173311021212
+      sparkle_loop_fire_57: -4633809665198546322
+      sparkle_loop_fire_58: 7905962567618187909
+      sparkle_loop_fire_59: 9034417958327089934
+      sparkle_loop_fire_6: -4473841171665592945
+      sparkle_loop_fire_60: 2137355520787477333
+      sparkle_loop_fire_61: -8415488759780886469
+      sparkle_loop_fire_62: 3064987926485993563
+      sparkle_loop_fire_63: -3926381449893062157
+      sparkle_loop_fire_64: 6371132800235995714
+      sparkle_loop_fire_65: -4044894206858581202
+      sparkle_loop_fire_66: -7588144846209540292
+      sparkle_loop_fire_67: 7511134165457748594
+      sparkle_loop_fire_68: 8060695128727657094
+      sparkle_loop_fire_69: 5793690688102192223
+      sparkle_loop_fire_7: 7827207043580726561
+      sparkle_loop_fire_70: 5122393835973087678
+      sparkle_loop_fire_71: -8975606423593139204
+      sparkle_loop_fire_72: 7664032402934936807
+      sparkle_loop_fire_73: 295347656792381512
+      sparkle_loop_fire_74: 973663770849746252
+      sparkle_loop_fire_75: -7514107884876655780
+      sparkle_loop_fire_76: 1920637045527841377
+      sparkle_loop_fire_77: 2703717584239043973
+      sparkle_loop_fire_78: -259153243391299618
+      sparkle_loop_fire_79: 8345551398560768712
+      sparkle_loop_fire_8: -8231235079423504002
+      sparkle_loop_fire_80: 4563484032540087378
+      sparkle_loop_fire_81: -7636610532265049797
+      sparkle_loop_fire_82: -6295239062255536466
+      sparkle_loop_fire_83: 9017413141086934191
+      sparkle_loop_fire_84: -8213585581307536725
+      sparkle_loop_fire_85: -5969501059557764654
+      sparkle_loop_fire_86: -1824599475699835279
+      sparkle_loop_fire_87: -3592542547604505742
+      sparkle_loop_fire_88: 7644984786749048366
+      sparkle_loop_fire_89: -7019103198036416244
+      sparkle_loop_fire_9: -5399085819103747279
+      sparkle_loop_fire_90: -6909002736831385600
+      sparkle_loop_fire_91: 1064360052656161385
+      sparkle_loop_fire_92: 171323260518402631
+      sparkle_loop_fire_93: 4340226486791450
+      sparkle_loop_fire_94: -2546700501252823996
+      sparkle_loop_fire_95: -5735909207273755550
+      sparkle_loop_fire_96: 2804584410094005591
+      sparkle_loop_fire_97: 2725749499760965313
+      sparkle_loop_fire_98: 3777905314498646059
+      sparkle_loop_fire_99: -1244648425747782851
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

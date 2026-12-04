@@ -1,0 +1,715 @@
+fileFormatVersion: 2
+guid: cafeb23f701554b4d95b125e5aebd6e6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3563380714676055942
+    second: Chain_Lightning_Void_strip_0
+  - first:
+      213: 776882594219562734
+    second: Chain_Lightning_Void_strip_1
+  - first:
+      213: -174424283775421205
+    second: Chain_Lightning_Void_strip_2
+  - first:
+      213: 7645142708869421777
+    second: Chain_Lightning_Void_strip_3
+  - first:
+      213: -8972318619046134314
+    second: Chain_Lightning_Void_strip_4
+  - first:
+      213: 3639320732589501957
+    second: Chain_Lightning_Void_strip_5
+  - first:
+      213: -8558936255639375562
+    second: Chain_Lightning_Void_strip_6
+  - first:
+      213: -8921562855024416853
+    second: Chain_Lightning_Void_strip_7
+  - first:
+      213: -7606903186561860496
+    second: Chain_Lightning_Void_strip_8
+  - first:
+      213: -5776563676634939512
+    second: Chain_Lightning_Void_strip_9
+  - first:
+      213: -5847462649988361000
+    second: Chain_Lightning_Void_strip_10
+  - first:
+      213: 4306404077028866119
+    second: Chain_Lightning_Void_strip_11
+  - first:
+      213: -8228970143897334029
+    second: Chain_Lightning_Void_strip_12
+  - first:
+      213: 6621634770176375330
+    second: Chain_Lightning_Void_strip_13
+  - first:
+      213: 6931554045173845057
+    second: Chain_Lightning_Void_strip_14
+  - first:
+      213: 2397940223343919568
+    second: Chain_Lightning_Void_strip_15
+  - first:
+      213: 1894231747841973055
+    second: Chain_Lightning_Void_strip_16
+  - first:
+      213: 1393205981447341040
+    second: Chain_Lightning_Void_strip_17
+  - first:
+      213: -1739888442388495854
+    second: Chain_Lightning_Void_strip_18
+  - first:
+      213: -8354823293134544598
+    second: Chain_Lightning_Void_strip_19
+  - first:
+      213: 4349663270461993082
+    second: Chain_Lightning_Void_strip_20
+  - first:
+      213: -1145500714391708021
+    second: Chain_Lightning_Void_strip_21
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Chain_Lightning_Void_strip_0
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 62
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68f6eb161eba37130800000000000000
+      internalID: 3563380714676055942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chain_Lightning_Void_strip_1
+      rect:
+        serializedVersion: 2
+        x: 270
+        y: 60
+        width: 53
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee614a47a9a08ca00800000000000000
+      internalID: 776882594219562734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chain_Lightning_Void_strip_2
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 57
+        width: 21
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be43d5db902549df0800000000000000
+      internalID: -174424283775421205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chain_Lightning_Void_strip_3
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 47
+        width: 94
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1da545bb9c0091a60800000000000000
+      internalID: 7645142708869421777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chain_Lightning_Void_strip_4
+      rect:
+        serializedVersion: 2
+        x: 525
+        y: 43
+        width: 101
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ddb12cd0cbeb7380800000000000000
+      internalID: -8972318619046134314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chain_Lightning_Void_strip_5
+      rect:
+        serializedVersion: 2
+        x: 653
+        y: 43
+        width: 101
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50e26b1ace6718230800000000000000
+      internalID: 3639320732589501957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chain_Lightning_Void_strip_6
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 19
+        width: 103
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 631376b92dc883980800000000000000
+      internalID: -8558936255639375562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chain_Lightning_Void_strip_7
+      rect:
+        serializedVersion: 2
+        x: 908
+        y: 19
+        width: 101
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba723f01add303480800000000000000
+      internalID: -8921562855024416853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chain_Lightning_Void_strip_8
+      rect:
+        serializedVersion: 2
+        x: 1033
+        y: 18
+        width: 104
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07c713cdad9de6690800000000000000
+      internalID: -7606903186561860496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chain_Lightning_Void_strip_9
+      rect:
+        serializedVersion: 2
+        x: 1164
+        y: 19
+        width: 105
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88fffbf01f585dfa0800000000000000
+      internalID: -5776563676634939512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chain_Lightning_Void_strip_10
+      rect:
+        serializedVersion: 2
+        x: 1294
+        y: 21
+        width: 100
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d4541673b3a9dea0800000000000000
+      internalID: -5847462649988361000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chain_Lightning_Void_strip_11
+      rect:
+        serializedVersion: 2
+        x: 1423
+        y: 42
+        width: 93
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 748799611bb63cb30800000000000000
+      internalID: 4306404077028866119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chain_Lightning_Void_strip_12
+      rect:
+        serializedVersion: 2
+        x: 1548
+        y: 37
+        width: 105
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fe44b9c043dccd80800000000000000
+      internalID: -8228970143897334029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chain_Lightning_Void_strip_13
+      rect:
+        serializedVersion: 2
+        x: 1678
+        y: 19
+        width: 103
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22afcb49db5c4eb50800000000000000
+      internalID: 6621634770176375330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chain_Lightning_Void_strip_14
+      rect:
+        serializedVersion: 2
+        x: 1806
+        y: 19
+        width: 103
+        height: 85
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14c420cdda3d13060800000000000000
+      internalID: 6931554045173845057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chain_Lightning_Void_strip_15
+      rect:
+        serializedVersion: 2
+        x: 1934
+        y: 19
+        width: 103
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d10905ade1374120800000000000000
+      internalID: 2397940223343919568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chain_Lightning_Void_strip_16
+      rect:
+        serializedVersion: 2
+        x: 2061
+        y: 19
+        width: 104
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3b53641db9a94a10800000000000000
+      internalID: 1894231747841973055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chain_Lightning_Void_strip_17
+      rect:
+        serializedVersion: 2
+        x: 2190
+        y: 20
+        width: 103
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f34e176579a55310800000000000000
+      internalID: 1393205981447341040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chain_Lightning_Void_strip_18
+      rect:
+        serializedVersion: 2
+        x: 2318
+        y: 20
+        width: 107
+        height: 83
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21240a21eacaad7e0800000000000000
+      internalID: -1739888442388495854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chain_Lightning_Void_strip_19
+      rect:
+        serializedVersion: 2
+        x: 2446
+        y: 20
+        width: 103
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a216e8b0b74bd0c80800000000000000
+      internalID: -8354823293134544598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chain_Lightning_Void_strip_20
+      rect:
+        serializedVersion: 2
+        x: 2574
+        y: 19
+        width: 103
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a707370f2bb1d5c30800000000000000
+      internalID: 4349663270461993082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chain_Lightning_Void_strip_21
+      rect:
+        serializedVersion: 2
+        x: 353
+        y: 41
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8ed9bc5b2d5a10f0800000000000000
+      internalID: -1145500714391708021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Chain_Lightning_Void_strip_0: 3563380714676055942
+      Chain_Lightning_Void_strip_1: 776882594219562734
+      Chain_Lightning_Void_strip_10: -5847462649988361000
+      Chain_Lightning_Void_strip_11: 4306404077028866119
+      Chain_Lightning_Void_strip_12: -8228970143897334029
+      Chain_Lightning_Void_strip_13: 6621634770176375330
+      Chain_Lightning_Void_strip_14: 6931554045173845057
+      Chain_Lightning_Void_strip_15: 2397940223343919568
+      Chain_Lightning_Void_strip_16: 1894231747841973055
+      Chain_Lightning_Void_strip_17: 1393205981447341040
+      Chain_Lightning_Void_strip_18: -1739888442388495854
+      Chain_Lightning_Void_strip_19: -8354823293134544598
+      Chain_Lightning_Void_strip_2: -174424283775421205
+      Chain_Lightning_Void_strip_20: 4349663270461993082
+      Chain_Lightning_Void_strip_21: -1145500714391708021
+      Chain_Lightning_Void_strip_3: 7645142708869421777
+      Chain_Lightning_Void_strip_4: -8972318619046134314
+      Chain_Lightning_Void_strip_5: 3639320732589501957
+      Chain_Lightning_Void_strip_6: -8558936255639375562
+      Chain_Lightning_Void_strip_7: -8921562855024416853
+      Chain_Lightning_Void_strip_8: -7606903186561860496
+      Chain_Lightning_Void_strip_9: -5776563676634939512
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

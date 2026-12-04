@@ -1,0 +1,2249 @@
+fileFormatVersion: 2
+guid: 2a5b4bc853346fd4d81d4a2f5a79c8e6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1351304550267853472
+    second: star_burst_coral_0
+  - first:
+      213: -5594235154540142135
+    second: star_burst_coral_1
+  - first:
+      213: -7203574723386468003
+    second: star_burst_coral_2
+  - first:
+      213: 3411307823462004646
+    second: star_burst_coral_3
+  - first:
+      213: -8640878030278358127
+    second: star_burst_coral_4
+  - first:
+      213: -6185687339168281277
+    second: star_burst_coral_5
+  - first:
+      213: -5372215728478020506
+    second: star_burst_coral_6
+  - first:
+      213: 4481657186630390208
+    second: star_burst_coral_7
+  - first:
+      213: -748454711700632861
+    second: star_burst_coral_8
+  - first:
+      213: 5988317906459627703
+    second: star_burst_coral_9
+  - first:
+      213: -4084580460660272199
+    second: star_burst_coral_10
+  - first:
+      213: -1642325029302458597
+    second: star_burst_coral_11
+  - first:
+      213: 915146055895119855
+    second: star_burst_coral_12
+  - first:
+      213: 157216418295993980
+    second: star_burst_coral_13
+  - first:
+      213: 3324778600578110844
+    second: star_burst_coral_14
+  - first:
+      213: -2326504751086984974
+    second: star_burst_coral_15
+  - first:
+      213: 181533061314897602
+    second: star_burst_coral_16
+  - first:
+      213: -4931683014578335494
+    second: star_burst_coral_17
+  - first:
+      213: 6735760505486145943
+    second: star_burst_coral_18
+  - first:
+      213: -3924085602046729495
+    second: star_burst_coral_19
+  - first:
+      213: -8986490076813781884
+    second: star_burst_coral_20
+  - first:
+      213: 7032945501569357196
+    second: star_burst_coral_21
+  - first:
+      213: 8336490895271268676
+    second: star_burst_coral_22
+  - first:
+      213: 7780617777764164179
+    second: star_burst_coral_23
+  - first:
+      213: -2692864364388358878
+    second: star_burst_coral_24
+  - first:
+      213: 2110310259894381328
+    second: star_burst_coral_25
+  - first:
+      213: 5097066046278944656
+    second: star_burst_coral_26
+  - first:
+      213: 1768638531174174136
+    second: star_burst_coral_27
+  - first:
+      213: -8657815588898177415
+    second: star_burst_coral_28
+  - first:
+      213: 7325255080327414425
+    second: star_burst_coral_29
+  - first:
+      213: 5590072213414712704
+    second: star_burst_coral_30
+  - first:
+      213: 6901523819556547054
+    second: star_burst_coral_31
+  - first:
+      213: -5068333484353148596
+    second: star_burst_coral_32
+  - first:
+      213: -2078341966153505377
+    second: star_burst_coral_33
+  - first:
+      213: -8387867224711392264
+    second: star_burst_coral_34
+  - first:
+      213: -8008217818526441744
+    second: star_burst_coral_35
+  - first:
+      213: -8162367154066079263
+    second: star_burst_coral_36
+  - first:
+      213: 5295358740757846227
+    second: star_burst_coral_37
+  - first:
+      213: -8126308959944981053
+    second: star_burst_coral_38
+  - first:
+      213: -807001724234815084
+    second: star_burst_coral_39
+  - first:
+      213: 2635567786541552265
+    second: star_burst_coral_40
+  - first:
+      213: 3561160413147579321
+    second: star_burst_coral_41
+  - first:
+      213: -270963114991284145
+    second: star_burst_coral_42
+  - first:
+      213: -6384992209971510726
+    second: star_burst_coral_43
+  - first:
+      213: -4113389321606419006
+    second: star_burst_coral_44
+  - first:
+      213: -8701739472979521042
+    second: star_burst_coral_45
+  - first:
+      213: 6874879698548708605
+    second: star_burst_coral_46
+  - first:
+      213: -2643355175078715012
+    second: star_burst_coral_47
+  - first:
+      213: 2537091319059880370
+    second: star_burst_coral_48
+  - first:
+      213: -3886943664233721874
+    second: star_burst_coral_49
+  - first:
+      213: 8467215838933149994
+    second: star_burst_coral_50
+  - first:
+      213: 3172978774084999810
+    second: star_burst_coral_51
+  - first:
+      213: 3668146836469405132
+    second: star_burst_coral_52
+  - first:
+      213: -7640386865875669002
+    second: star_burst_coral_53
+  - first:
+      213: 2351166942996983499
+    second: star_burst_coral_54
+  - first:
+      213: 6066127259571977868
+    second: star_burst_coral_55
+  - first:
+      213: -7097876430929616983
+    second: star_burst_coral_56
+  - first:
+      213: -2953128344252512924
+    second: star_burst_coral_57
+  - first:
+      213: 8805658666529664704
+    second: star_burst_coral_58
+  - first:
+      213: -7434714699248945443
+    second: star_burst_coral_59
+  - first:
+      213: -6174211028906124362
+    second: star_burst_coral_60
+  - first:
+      213: 3975593570393381275
+    second: star_burst_coral_61
+  - first:
+      213: -3705911085569473154
+    second: star_burst_coral_62
+  - first:
+      213: -7815212630548267702
+    second: star_burst_coral_63
+  - first:
+      213: 8576540554192796405
+    second: star_burst_coral_64
+  - first:
+      213: 397737794890856417
+    second: star_burst_coral_65
+  - first:
+      213: 4899896834536629042
+    second: star_burst_coral_66
+  - first:
+      213: -6185539772524094800
+    second: star_burst_coral_67
+  - first:
+      213: 2838902851596383594
+    second: star_burst_coral_68
+  - first:
+      213: 4476352756120907565
+    second: star_burst_coral_69
+  - first:
+      213: -4717030162415426713
+    second: star_burst_coral_70
+  - first:
+      213: 5706682958843999441
+    second: star_burst_coral_71
+  - first:
+      213: 1856701794380681514
+    second: star_burst_coral_72
+  - first:
+      213: 759786109989814977
+    second: star_burst_coral_73
+  - first:
+      213: 2719720878684926082
+    second: star_burst_coral_74
+  - first:
+      213: -2067004587933248261
+    second: star_burst_coral_75
+  - first:
+      213: 4469931484888622279
+    second: star_burst_coral_76
+  - first:
+      213: 8800825619174626615
+    second: star_burst_coral_77
+  - first:
+      213: -7586681104924906570
+    second: star_burst_coral_78
+  - first:
+      213: -3053553890813757854
+    second: star_burst_coral_79
+  - first:
+      213: 359616496231413398
+    second: star_burst_coral_80
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: star_burst_coral_0
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 1367
+        width: 81
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0aa9516345cc0c210800000000000000
+      internalID: 1351304550267853472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_coral_1
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 1350
+        width: 114
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c1e1a734c84d52b0800000000000000
+      internalID: -5594235154540142135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_coral_2
+      rect:
+        serializedVersion: 2
+        x: 573
+        y: 1335
+        width: 141
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d59119b84f2c70c90800000000000000
+      internalID: -7203574723386468003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_coral_3
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 1325
+        width: 162
+        height: 167
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a7b6fc3466675f20800000000000000
+      internalID: 3411307823462004646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_coral_4
+      rect:
+        serializedVersion: 2
+        x: 1069
+        y: 1319
+        width: 176
+        height: 180
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19b08c9763f651880800000000000000
+      internalID: -8640878030278358127
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_coral_5
+      rect:
+        serializedVersion: 2
+        x: 1321
+        y: 1317
+        width: 183
+        height: 185
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34d4e316326082aa0800000000000000
+      internalID: -6185687339168281277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_coral_6
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 1064
+        width: 181
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66c1d47124e0275b0800000000000000
+      internalID: -5372215728478020506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_coral_7
+      rect:
+        serializedVersion: 2
+        x: 298
+        y: 1067
+        width: 177
+        height: 177
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c15e26677b023e30800000000000000
+      internalID: 4481657186630390208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_coral_8
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 1064
+        width: 176
+        height: 176
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eacd9ab764fc95f0800000000000000
+      internalID: -748454711700632861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_coral_9
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 1056
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b013a09867ca1350800000000000000
+      internalID: 5988317906459627703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_coral_10
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 1050
+        width: 204
+        height: 204
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b3d7d946b7a057c0800000000000000
+      internalID: -4084580460660272199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_coral_11
+      rect:
+        serializedVersion: 2
+        x: 1300
+        y: 1044
+        width: 216
+        height: 216
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b17a1b6561a4539e0800000000000000
+      internalID: -1642325029302458597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_coral_12
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 784
+        width: 224
+        height: 224
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe77a3b3d7043bc00800000000000000
+      internalID: 915146055895119855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_coral_13
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 779
+        width: 234
+        height: 234
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c76546ddf7b8e2200800000000000000
+      internalID: 157216418295993980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_coral_14
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 776
+        width: 240
+        height: 240
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c755744958cf32e20800000000000000
+      internalID: 3324778600578110844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_coral_15
+      rect:
+        serializedVersion: 2
+        x: 774
+        y: 774
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f0a337514896bfd0800000000000000
+      internalID: -2326504751086984974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_coral_16
+      rect:
+        serializedVersion: 2
+        x: 1028
+        y: 772
+        width: 248
+        height: 248
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c6e9a28b5fe48200800000000000000
+      internalID: 181533061314897602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_coral_17
+      rect:
+        serializedVersion: 2
+        x: 1283
+        y: 771
+        width: 250
+        height: 250
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af01b3b6d642f8bb0800000000000000
+      internalID: -4931683014578335494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_coral_18
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 515
+        width: 250
+        height: 250
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7997b9dfd7a3a7d50800000000000000
+      internalID: 6735760505486145943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_coral_19
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 515
+        width: 252
+        height: 251
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e2a7c58fe8da89c0800000000000000
+      internalID: -3924085602046729495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_coral_20
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 515
+        width: 252
+        height: 251
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48411f933e2994380800000000000000
+      internalID: -8986490076813781884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_coral_21
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 515
+        width: 251
+        height: 251
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8519b9ebaa0a9160800000000000000
+      internalID: 7032945501569357196
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_coral_22
+      rect:
+        serializedVersion: 2
+        x: 1026
+        y: 516
+        width: 250
+        height: 250
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4411ce5fc4a21b370800000000000000
+      internalID: 8336490895271268676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_coral_23
+      rect:
+        serializedVersion: 2
+        x: 1282
+        y: 516
+        width: 249
+        height: 249
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 352e8b835ae4afb60800000000000000
+      internalID: 7780617777764164179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_coral_24
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 261
+        width: 184
+        height: 248
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 225e254c02601aad0800000000000000
+      internalID: -2692864364388358878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_coral_25
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 306
+        width: 87
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01bedde1004594d10800000000000000
+      internalID: 2110310259894381328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_coral_26
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 360
+        width: 160
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 097492d409a6cb640800000000000000
+      internalID: 5097066046278944656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_coral_27
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 379
+        width: 76
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bd84ba9f577b8810800000000000000
+      internalID: 1768638531174174136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_coral_28
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 387
+        width: 131
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97e72ecc79249d780800000000000000
+      internalID: -8657815588898177415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_coral_29
+      rect:
+        serializedVersion: 2
+        x: 678
+        y: 380
+        width: 73
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9928a084fa888a560800000000000000
+      internalID: 7325255080327414425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_coral_30
+      rect:
+        serializedVersion: 2
+        x: 789
+        y: 388
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0859d558f0de39d40800000000000000
+      internalID: 5590072213414712704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_coral_31
+      rect:
+        serializedVersion: 2
+        x: 853
+        y: 429
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee9a099195327cf50800000000000000
+      internalID: 6901523819556547054
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_coral_32
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 381
+        width: 70
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c49a9e59c89a9a9b0800000000000000
+      internalID: -5068333484353148596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_coral_33
+      rect:
+        serializedVersion: 2
+        x: 1046
+        y: 389
+        width: 68
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9522a94efe3823e0800000000000000
+      internalID: -2078341966153505377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_coral_34
+      rect:
+        serializedVersion: 2
+        x: 1110
+        y: 430
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f39fef233f489b80800000000000000
+      internalID: -8387867224711392264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_coral_35
+      rect:
+        serializedVersion: 2
+        x: 1194
+        y: 382
+        width: 68
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fe17cac2581dd090800000000000000
+      internalID: -8008217818526441744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_coral_36
+      rect:
+        serializedVersion: 2
+        x: 1303
+        y: 390
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e14397c15279be80800000000000000
+      internalID: -8162367154066079263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_coral_37
+      rect:
+        serializedVersion: 2
+        x: 1367
+        y: 431
+        width: 62
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d8912df7b4ec7940800000000000000
+      internalID: 5295358740757846227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_coral_38
+      rect:
+        serializedVersion: 2
+        x: 1452
+        y: 383
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c5c7635e0d893f80800000000000000
+      internalID: -8126308959944981053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_coral_39
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 261
+        width: 148
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4992bdd1534fcc4f0800000000000000
+      internalID: -807001724234815084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_coral_40
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 306
+        width: 76
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 982954220fa639420800000000000000
+      internalID: 2635567786541552265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_coral_41
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 261
+        width: 129
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b348d52788cb6130800000000000000
+      internalID: 3561160413147579321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_coral_42
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 305
+        width: 68
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4016b78b785d3cf0800000000000000
+      internalID: -270963114991284145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_coral_43
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 261
+        width: 128
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3203070a63f367a0800000000000000
+      internalID: -6384992209971510726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_coral_44
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 305
+        width: 66
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cda3c6a43e4ae6c0800000000000000
+      internalID: -4113389321606419006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_coral_45
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 296
+        width: 65
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee19f099d063d3780800000000000000
+      internalID: -8701739472979521042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_coral_46
+      rect:
+        serializedVersion: 2
+        x: 1109
+        y: 261
+        width: 68
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df45a8149aa786f50800000000000000
+      internalID: 6874879698548708605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_coral_47
+      rect:
+        serializedVersion: 2
+        x: 1195
+        y: 306
+        width: 65
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c712e3e297ae05bd0800000000000000
+      internalID: -2643355175078715012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_coral_48
+      rect:
+        serializedVersion: 2
+        x: 1307
+        y: 296
+        width: 62
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b99a43dc1f853320800000000000000
+      internalID: 2537091319059880370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_coral_49
+      rect:
+        serializedVersion: 2
+        x: 1366
+        y: 261
+        width: 65
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eefc46fc45dce0ac0800000000000000
+      internalID: -3886943664233721874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_coral_50
+      rect:
+        serializedVersion: 2
+        x: 1453
+        y: 306
+        width: 62
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a29eb2cb1f7918570800000000000000
+      internalID: 8467215838933149994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_coral_51
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 135
+        width: 62
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28ad035426fa80c20800000000000000
+      internalID: 3172978774084999810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_coral_52
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 176
+        width: 60
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc55bb3fc10e7e230800000000000000
+      internalID: 3668146836469405132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_coral_53
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 128
+        width: 62
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ffabe040a4e7f590800000000000000
+      internalID: -7640386865875669002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_coral_54
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 136
+        width: 59
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcee9fca0e501a020800000000000000
+      internalID: 2351166942996983499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_coral_55
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 177
+        width: 57
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8ef9155a963f2450800000000000000
+      internalID: 6066127259571977868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_coral_56
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 129
+        width: 60
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9af92d20ef64f7d90800000000000000
+      internalID: -7097876430929616983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_coral_57
+      rect:
+        serializedVersion: 2
+        x: 539
+        y: 137
+        width: 55
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46501b0da616407d0800000000000000
+      internalID: -2953128344252512924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_coral_58
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 178
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ce27df17ebf33a70800000000000000
+      internalID: 8805658666529664704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_coral_59
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 130
+        width: 56
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd634e03f5692d890800000000000000
+      internalID: -7434714699248945443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_coral_60
+      rect:
+        serializedVersion: 2
+        x: 797
+        y: 139
+        width: 51
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bb50c518cbc05aa0800000000000000
+      internalID: -6174211028906124362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_coral_61
+      rect:
+        serializedVersion: 2
+        x: 862
+        y: 180
+        width: 47
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b99df96e9452c2730800000000000000
+      internalID: 3975593570393381275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_coral_62
+      rect:
+        serializedVersion: 2
+        x: 1057
+        y: 142
+        width: 43
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e75037f9085f19cc0800000000000000
+      internalID: -3705911085569473154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_coral_63
+      rect:
+        serializedVersion: 2
+        x: 1122
+        y: 184
+        width: 39
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4d3600f489ca8390800000000000000
+      internalID: -7815212630548267702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_coral_64
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 132
+        width: 51
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fab46e813ef50770800000000000000
+      internalID: 8576540554192796405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_coral_65
+      rect:
+        serializedVersion: 2
+        x: 1208
+        y: 135
+        width: 43
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e7773aca6c058500800000000000000
+      internalID: 397737794890856417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_coral_66
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 40
+        width: 59
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 233ed92d53eeff340800000000000000
+      internalID: 4899896834536629042
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_coral_67
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 5
+        width: 62
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ba96aa695c882aa0800000000000000
+      internalID: -6185539772524094800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_coral_68
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 50
+        width: 60
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a65fe353a1fc56720800000000000000
+      internalID: 2838902851596383594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_coral_69
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 41
+        width: 57
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2f6ded6d133f1e30800000000000000
+      internalID: 4476352756120907565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_coral_70
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 5
+        width: 60
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 763ec662f0eb98eb0800000000000000
+      internalID: -4717030162415426713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_coral_71
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 51
+        width: 57
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d4fbaf6ae5323f40800000000000000
+      internalID: 5706682958843999441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_coral_72
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 42
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2114ebd17454c910800000000000000
+      internalID: 1856701794380681514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_coral_73
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 6
+        width: 56
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c20837017d4b8a00800000000000000
+      internalID: 759786109989814977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_coral_74
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 52
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2807a3ebab36eb520800000000000000
+      internalID: 2719720878684926082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_coral_75
+      rect:
+        serializedVersion: 2
+        x: 801
+        y: 44
+        width: 48
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf4d22b57468053e0800000000000000
+      internalID: -2067004587933248261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_coral_76
+      rect:
+        serializedVersion: 2
+        x: 862
+        y: 7
+        width: 50
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c4ee17b003680e30800000000000000
+      internalID: 4469931484888622279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_coral_77
+      rect:
+        serializedVersion: 2
+        x: 949
+        y: 54
+        width: 48
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7359f099540d22a70800000000000000
+      internalID: 8800825619174626615
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_coral_78
+      rect:
+        serializedVersion: 2
+        x: 1061
+        y: 47
+        width: 40
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bb68c42bb1b6b690800000000000000
+      internalID: -7586681104924906570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_coral_79
+      rect:
+        serializedVersion: 2
+        x: 1209
+        y: 57
+        width: 40
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 266b88b2ae89f95d0800000000000000
+      internalID: -3053553890813757854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_coral_80
+      rect:
+        serializedVersion: 2
+        x: 1122
+        y: 9
+        width: 42
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6967e394c4d9df400800000000000000
+      internalID: 359616496231413398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      star_burst_coral_0: 1351304550267853472
+      star_burst_coral_1: -5594235154540142135
+      star_burst_coral_10: -4084580460660272199
+      star_burst_coral_11: -1642325029302458597
+      star_burst_coral_12: 915146055895119855
+      star_burst_coral_13: 157216418295993980
+      star_burst_coral_14: 3324778600578110844
+      star_burst_coral_15: -2326504751086984974
+      star_burst_coral_16: 181533061314897602
+      star_burst_coral_17: -4931683014578335494
+      star_burst_coral_18: 6735760505486145943
+      star_burst_coral_19: -3924085602046729495
+      star_burst_coral_2: -7203574723386468003
+      star_burst_coral_20: -8986490076813781884
+      star_burst_coral_21: 7032945501569357196
+      star_burst_coral_22: 8336490895271268676
+      star_burst_coral_23: 7780617777764164179
+      star_burst_coral_24: -2692864364388358878
+      star_burst_coral_25: 2110310259894381328
+      star_burst_coral_26: 5097066046278944656
+      star_burst_coral_27: 1768638531174174136
+      star_burst_coral_28: -8657815588898177415
+      star_burst_coral_29: 7325255080327414425
+      star_burst_coral_3: 3411307823462004646
+      star_burst_coral_30: 5590072213414712704
+      star_burst_coral_31: 6901523819556547054
+      star_burst_coral_32: -5068333484353148596
+      star_burst_coral_33: -2078341966153505377
+      star_burst_coral_34: -8387867224711392264
+      star_burst_coral_35: -8008217818526441744
+      star_burst_coral_36: -8162367154066079263
+      star_burst_coral_37: 5295358740757846227
+      star_burst_coral_38: -8126308959944981053
+      star_burst_coral_39: -807001724234815084
+      star_burst_coral_4: -8640878030278358127
+      star_burst_coral_40: 2635567786541552265
+      star_burst_coral_41: 3561160413147579321
+      star_burst_coral_42: -270963114991284145
+      star_burst_coral_43: -6384992209971510726
+      star_burst_coral_44: -4113389321606419006
+      star_burst_coral_45: -8701739472979521042
+      star_burst_coral_46: 6874879698548708605
+      star_burst_coral_47: -2643355175078715012
+      star_burst_coral_48: 2537091319059880370
+      star_burst_coral_49: -3886943664233721874
+      star_burst_coral_5: -6185687339168281277
+      star_burst_coral_50: 8467215838933149994
+      star_burst_coral_51: 3172978774084999810
+      star_burst_coral_52: 3668146836469405132
+      star_burst_coral_53: -7640386865875669002
+      star_burst_coral_54: 2351166942996983499
+      star_burst_coral_55: 6066127259571977868
+      star_burst_coral_56: -7097876430929616983
+      star_burst_coral_57: -2953128344252512924
+      star_burst_coral_58: 8805658666529664704
+      star_burst_coral_59: -7434714699248945443
+      star_burst_coral_6: -5372215728478020506
+      star_burst_coral_60: -6174211028906124362
+      star_burst_coral_61: 3975593570393381275
+      star_burst_coral_62: -3705911085569473154
+      star_burst_coral_63: -7815212630548267702
+      star_burst_coral_64: 8576540554192796405
+      star_burst_coral_65: 397737794890856417
+      star_burst_coral_66: 4899896834536629042
+      star_burst_coral_67: -6185539772524094800
+      star_burst_coral_68: 2838902851596383594
+      star_burst_coral_69: 4476352756120907565
+      star_burst_coral_7: 4481657186630390208
+      star_burst_coral_70: -4717030162415426713
+      star_burst_coral_71: 5706682958843999441
+      star_burst_coral_72: 1856701794380681514
+      star_burst_coral_73: 759786109989814977
+      star_burst_coral_74: 2719720878684926082
+      star_burst_coral_75: -2067004587933248261
+      star_burst_coral_76: 4469931484888622279
+      star_burst_coral_77: 8800825619174626615
+      star_burst_coral_78: -7586681104924906570
+      star_burst_coral_79: -3053553890813757854
+      star_burst_coral_8: -748454711700632861
+      star_burst_coral_80: 359616496231413398
+      star_burst_coral_9: 5988317906459627703
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,1105 @@
+fileFormatVersion: 2
+guid: 135a9cf639a01994999542dc477e0275
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4106883037606922179
+    second: Arcane_Implosion_Void_strip_0
+  - first:
+      213: -1771639656101313377
+    second: Arcane_Implosion_Void_strip_1
+  - first:
+      213: -7490729923161655316
+    second: Arcane_Implosion_Void_strip_2
+  - first:
+      213: -5732839366556802380
+    second: Arcane_Implosion_Void_strip_3
+  - first:
+      213: 5155415223681085407
+    second: Arcane_Implosion_Void_strip_4
+  - first:
+      213: 1798222394769774733
+    second: Arcane_Implosion_Void_strip_5
+  - first:
+      213: -786467265353735504
+    second: Arcane_Implosion_Void_strip_6
+  - first:
+      213: -1682131057657132283
+    second: Arcane_Implosion_Void_strip_7
+  - first:
+      213: 8039811617443089963
+    second: Arcane_Implosion_Void_strip_8
+  - first:
+      213: -1855802150172240866
+    second: Arcane_Implosion_Void_strip_9
+  - first:
+      213: -6699434310042732550
+    second: Arcane_Implosion_Void_strip_10
+  - first:
+      213: -5009370800705189837
+    second: Arcane_Implosion_Void_strip_11
+  - first:
+      213: -5698862860009287072
+    second: Arcane_Implosion_Void_strip_12
+  - first:
+      213: 2761019766772471063
+    second: Arcane_Implosion_Void_strip_13
+  - first:
+      213: 6384957068005032789
+    second: Arcane_Implosion_Void_strip_14
+  - first:
+      213: -2653681641621505695
+    second: Arcane_Implosion_Void_strip_15
+  - first:
+      213: 5664709634916245654
+    second: Arcane_Implosion_Void_strip_16
+  - first:
+      213: 1065395706587793508
+    second: Arcane_Implosion_Void_strip_17
+  - first:
+      213: 3519538320748467005
+    second: Arcane_Implosion_Void_strip_18
+  - first:
+      213: 3772617038058307527
+    second: Arcane_Implosion_Void_strip_19
+  - first:
+      213: -7751437113886026333
+    second: Arcane_Implosion_Void_strip_20
+  - first:
+      213: 697227206143996801
+    second: Arcane_Implosion_Void_strip_21
+  - first:
+      213: 4812565452404124894
+    second: Arcane_Implosion_Void_strip_22
+  - first:
+      213: 4633004873635928121
+    second: Arcane_Implosion_Void_strip_23
+  - first:
+      213: -5169295507759764756
+    second: Arcane_Implosion_Void_strip_24
+  - first:
+      213: 6460661934750817178
+    second: Arcane_Implosion_Void_strip_25
+  - first:
+      213: 7782473415271980204
+    second: Arcane_Implosion_Void_strip_26
+  - first:
+      213: 4978346879923904287
+    second: Arcane_Implosion_Void_strip_27
+  - first:
+      213: 3604977652269240945
+    second: Arcane_Implosion_Void_strip_28
+  - first:
+      213: 2093771881126390795
+    second: Arcane_Implosion_Void_strip_29
+  - first:
+      213: -1121967749926640354
+    second: Arcane_Implosion_Void_strip_30
+  - first:
+      213: 8310739184059840901
+    second: Arcane_Implosion_Void_strip_31
+  - first:
+      213: 5675818071647375108
+    second: Arcane_Implosion_Void_strip_32
+  - first:
+      213: 6544789310695013983
+    second: Arcane_Implosion_Void_strip_33
+  - first:
+      213: 6084154896060842563
+    second: Arcane_Implosion_Void_strip_34
+  - first:
+      213: -654226437460628526
+    second: Arcane_Implosion_Void_strip_35
+  - first:
+      213: 2913732321249657939
+    second: Arcane_Implosion_Void_strip_36
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Arcane_Implosion_Void_strip_0
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 33
+        width: 93
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c743ae0d549ef830800000000000000
+      internalID: 4106883037606922179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Implosion_Void_strip_1
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 100
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f94061c8e1fd967e0800000000000000
+      internalID: -1771639656101313377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Implosion_Void_strip_2
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 25
+        width: 86
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce77f8d82d49b0890800000000000000
+      internalID: -7490729923161655316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Implosion_Void_strip_3
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 19
+        width: 94
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b2a10258fcd070b0800000000000000
+      internalID: -5732839366556802380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Implosion_Void_strip_4
+      rect:
+        serializedVersion: 2
+        x: 909
+        y: 19
+        width: 99
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdfe625d4d6bb8740800000000000000
+      internalID: 5155415223681085407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Implosion_Void_strip_5
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 19
+        width: 94
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d88976b9db194f810800000000000000
+      internalID: 1798222394769774733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Implosion_Void_strip_6
+      rect:
+        serializedVersion: 2
+        x: 1167
+        y: 18
+        width: 93
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b22e156038e515f0800000000000000
+      internalID: -786467265353735504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Implosion_Void_strip_7
+      rect:
+        serializedVersion: 2
+        x: 1296
+        y: 18
+        width: 91
+        height: 93
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50bc1b227bed7a8e0800000000000000
+      internalID: -1682131057657132283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Implosion_Void_strip_8
+      rect:
+        serializedVersion: 2
+        x: 1425
+        y: 19
+        width: 89
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2e01ceb116239f60800000000000000
+      internalID: 8039811617443089963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Implosion_Void_strip_9
+      rect:
+        serializedVersion: 2
+        x: 1557
+        y: 21
+        width: 83
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e14d391e6cdde36e0800000000000000
+      internalID: -1855802150172240866
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Implosion_Void_strip_10
+      rect:
+        serializedVersion: 2
+        x: 1689
+        y: 27
+        width: 77
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af7b6d97df3d603a0800000000000000
+      internalID: -6699434310042732550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Implosion_Void_strip_11
+      rect:
+        serializedVersion: 2
+        x: 1821
+        y: 29
+        width: 71
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 338c0cb2cc32b7ab0800000000000000
+      internalID: -5009370800705189837
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Implosion_Void_strip_12
+      rect:
+        serializedVersion: 2
+        x: 1950
+        y: 31
+        width: 68
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 062da753c6299e0b0800000000000000
+      internalID: -5698862860009287072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Implosion_Void_strip_13
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 57
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7151e4079dc115620800000000000000
+      internalID: 2761019766772471063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Implosion_Void_strip_14
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 47
+        width: 36
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5534f88df9ceb9850800000000000000
+      internalID: 6384957068005032789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Implosion_Void_strip_15
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 38
+        width: 59
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 169bc245b9a3c2bd0800000000000000
+      internalID: -2653681641621505695
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Implosion_Void_strip_16
+      rect:
+        serializedVersion: 2
+        x: 746
+        y: 67
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6906ae866671d9e40800000000000000
+      internalID: 5664709634916245654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Implosion_Void_strip_17
+      rect:
+        serializedVersion: 2
+        x: 2079
+        y: 32
+        width: 65
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 468446c10cb09ce00800000000000000
+      internalID: 1065395706587793508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Implosion_Void_strip_18
+      rect:
+        serializedVersion: 2
+        x: 2208
+        y: 33
+        width: 62
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3356959479e7d030800000000000000
+      internalID: 3519538320748467005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Implosion_Void_strip_19
+      rect:
+        serializedVersion: 2
+        x: 2338
+        y: 36
+        width: 57
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cf3d0b35370b5430800000000000000
+      internalID: 3772617038058307527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Implosion_Void_strip_20
+      rect:
+        serializedVersion: 2
+        x: 2469
+        y: 39
+        width: 51
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a55b08830d5d6490800000000000000
+      internalID: -7751437113886026333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Implosion_Void_strip_21
+      rect:
+        serializedVersion: 2
+        x: 2602
+        y: 43
+        width: 43
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18373fd237c0da900800000000000000
+      internalID: 697227206143996801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Implosion_Void_strip_22
+      rect:
+        serializedVersion: 2
+        x: 2736
+        y: 49
+        width: 32
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edc6dd8e7caa9c240800000000000000
+      internalID: 4812565452404124894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Implosion_Void_strip_23
+      rect:
+        serializedVersion: 2
+        x: 2866
+        y: 52
+        width: 26
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93819b7c26dbb4040800000000000000
+      internalID: 4633004873635928121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Implosion_Void_strip_24
+      rect:
+        serializedVersion: 2
+        x: 2999
+        y: 55
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ceae4f0bf19f248b0800000000000000
+      internalID: -5169295507759764756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Implosion_Void_strip_25
+      rect:
+        serializedVersion: 2
+        x: 3115
+        y: 43
+        width: 42
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9bd5b2bcc1e8a950800000000000000
+      internalID: 6460661934750817178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Implosion_Void_strip_26
+      rect:
+        serializedVersion: 2
+        x: 3239
+        y: 40
+        width: 50
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cac153f7656e00c60800000000000000
+      internalID: 7782473415271980204
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Implosion_Void_strip_27
+      rect:
+        serializedVersion: 2
+        x: 3367
+        y: 39
+        width: 50
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1fd9826c14a61540800000000000000
+      internalID: 4978346879923904287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Implosion_Void_strip_28
+      rect:
+        serializedVersion: 2
+        x: 3498
+        y: 43
+        width: 44
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 172dab22314770230800000000000000
+      internalID: 3604977652269240945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Implosion_Void_strip_29
+      rect:
+        serializedVersion: 2
+        x: 3634
+        y: 50
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0c6d3fbe629e0d10800000000000000
+      internalID: 2093771881126390795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Implosion_Void_strip_30
+      rect:
+        serializedVersion: 2
+        x: 3771
+        y: 59
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e15ad20a648fd60f0800000000000000
+      internalID: -1121967749926640354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Implosion_Void_strip_31
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 54
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5897ec6714da55370800000000000000
+      internalID: 8310739184059840901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Implosion_Void_strip_32
+      rect:
+        serializedVersion: 2
+        x: 1168
+        y: 48
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40fc842e67e84ce40800000000000000
+      internalID: 5675818071647375108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Implosion_Void_strip_33
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 23
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5effb9c333c3da50800000000000000
+      internalID: 6544789310695013983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Implosion_Void_strip_34
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 17
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 342092a84a24f6450800000000000000
+      internalID: 6084154896060842563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Implosion_Void_strip_35
+      rect:
+        serializedVersion: 2
+        x: 1076
+        y: 17
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2db6d787588bbe6f0800000000000000
+      internalID: -654226437460628526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Implosion_Void_strip_36
+      rect:
+        serializedVersion: 2
+        x: 1736
+        y: 24
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35409aacb18af6820800000000000000
+      internalID: 2913732321249657939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Arcane_Implosion_Void_strip_0: 4106883037606922179
+      Arcane_Implosion_Void_strip_1: -1771639656101313377
+      Arcane_Implosion_Void_strip_10: -6699434310042732550
+      Arcane_Implosion_Void_strip_11: -5009370800705189837
+      Arcane_Implosion_Void_strip_12: -5698862860009287072
+      Arcane_Implosion_Void_strip_13: 2761019766772471063
+      Arcane_Implosion_Void_strip_14: 6384957068005032789
+      Arcane_Implosion_Void_strip_15: -2653681641621505695
+      Arcane_Implosion_Void_strip_16: 5664709634916245654
+      Arcane_Implosion_Void_strip_17: 1065395706587793508
+      Arcane_Implosion_Void_strip_18: 3519538320748467005
+      Arcane_Implosion_Void_strip_19: 3772617038058307527
+      Arcane_Implosion_Void_strip_2: -7490729923161655316
+      Arcane_Implosion_Void_strip_20: -7751437113886026333
+      Arcane_Implosion_Void_strip_21: 697227206143996801
+      Arcane_Implosion_Void_strip_22: 4812565452404124894
+      Arcane_Implosion_Void_strip_23: 4633004873635928121
+      Arcane_Implosion_Void_strip_24: -5169295507759764756
+      Arcane_Implosion_Void_strip_25: 6460661934750817178
+      Arcane_Implosion_Void_strip_26: 7782473415271980204
+      Arcane_Implosion_Void_strip_27: 4978346879923904287
+      Arcane_Implosion_Void_strip_28: 3604977652269240945
+      Arcane_Implosion_Void_strip_29: 2093771881126390795
+      Arcane_Implosion_Void_strip_3: -5732839366556802380
+      Arcane_Implosion_Void_strip_30: -1121967749926640354
+      Arcane_Implosion_Void_strip_31: 8310739184059840901
+      Arcane_Implosion_Void_strip_32: 5675818071647375108
+      Arcane_Implosion_Void_strip_33: 6544789310695013983
+      Arcane_Implosion_Void_strip_34: 6084154896060842563
+      Arcane_Implosion_Void_strip_35: -654226437460628526
+      Arcane_Implosion_Void_strip_36: 2913732321249657939
+      Arcane_Implosion_Void_strip_4: 5155415223681085407
+      Arcane_Implosion_Void_strip_5: 1798222394769774733
+      Arcane_Implosion_Void_strip_6: -786467265353735504
+      Arcane_Implosion_Void_strip_7: -1682131057657132283
+      Arcane_Implosion_Void_strip_8: 8039811617443089963
+      Arcane_Implosion_Void_strip_9: -1855802150172240866
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

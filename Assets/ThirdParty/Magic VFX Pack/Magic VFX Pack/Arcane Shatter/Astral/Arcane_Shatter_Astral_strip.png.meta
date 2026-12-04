@@ -1,0 +1,4381 @@
+fileFormatVersion: 2
+guid: 0c2b71ab88ab28547b0942c39faca2f8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -297497851005602700
+    second: Arcane_Shatter_Astral_strip_0
+  - first:
+      213: -2749898802430755625
+    second: Arcane_Shatter_Astral_strip_1
+  - first:
+      213: 4922409517230895056
+    second: Arcane_Shatter_Astral_strip_2
+  - first:
+      213: 3891005005489955293
+    second: Arcane_Shatter_Astral_strip_3
+  - first:
+      213: 5759799298459573154
+    second: Arcane_Shatter_Astral_strip_4
+  - first:
+      213: -2155144977974372919
+    second: Arcane_Shatter_Astral_strip_5
+  - first:
+      213: -4558635507993770874
+    second: Arcane_Shatter_Astral_strip_6
+  - first:
+      213: -2749211725847986655
+    second: Arcane_Shatter_Astral_strip_7
+  - first:
+      213: -2768200240517367891
+    second: Arcane_Shatter_Astral_strip_8
+  - first:
+      213: 9044451314189515414
+    second: Arcane_Shatter_Astral_strip_9
+  - first:
+      213: -4757519009342730598
+    second: Arcane_Shatter_Astral_strip_10
+  - first:
+      213: -1006269943592421368
+    second: Arcane_Shatter_Astral_strip_11
+  - first:
+      213: 6814353266539792200
+    second: Arcane_Shatter_Astral_strip_12
+  - first:
+      213: -4805380710385207250
+    second: Arcane_Shatter_Astral_strip_13
+  - first:
+      213: 1079837955271670020
+    second: Arcane_Shatter_Astral_strip_14
+  - first:
+      213: 8560388381903946198
+    second: Arcane_Shatter_Astral_strip_15
+  - first:
+      213: -3442809158335154151
+    second: Arcane_Shatter_Astral_strip_16
+  - first:
+      213: 786903567893438805
+    second: Arcane_Shatter_Astral_strip_17
+  - first:
+      213: -8633686389267753099
+    second: Arcane_Shatter_Astral_strip_18
+  - first:
+      213: 1993081193473273729
+    second: Arcane_Shatter_Astral_strip_19
+  - first:
+      213: -6845360246549982391
+    second: Arcane_Shatter_Astral_strip_20
+  - first:
+      213: -8345682602707548603
+    second: Arcane_Shatter_Astral_strip_21
+  - first:
+      213: -3597933060046271927
+    second: Arcane_Shatter_Astral_strip_22
+  - first:
+      213: 3236467523085388724
+    second: Arcane_Shatter_Astral_strip_23
+  - first:
+      213: 2202373599882264798
+    second: Arcane_Shatter_Astral_strip_24
+  - first:
+      213: -1903163647365145670
+    second: Arcane_Shatter_Astral_strip_25
+  - first:
+      213: 7149732324002592317
+    second: Arcane_Shatter_Astral_strip_26
+  - first:
+      213: -2463308232932860486
+    second: Arcane_Shatter_Astral_strip_27
+  - first:
+      213: -6013103293119227118
+    second: Arcane_Shatter_Astral_strip_28
+  - first:
+      213: -3902577099141251906
+    second: Arcane_Shatter_Astral_strip_29
+  - first:
+      213: -3840628865704881767
+    second: Arcane_Shatter_Astral_strip_30
+  - first:
+      213: 3575377262566903657
+    second: Arcane_Shatter_Astral_strip_31
+  - first:
+      213: 6190589217183409520
+    second: Arcane_Shatter_Astral_strip_32
+  - first:
+      213: -6374125380810926977
+    second: Arcane_Shatter_Astral_strip_33
+  - first:
+      213: 1974744480047589259
+    second: Arcane_Shatter_Astral_strip_34
+  - first:
+      213: 870645339150356106
+    second: Arcane_Shatter_Astral_strip_35
+  - first:
+      213: 4664808565112749923
+    second: Arcane_Shatter_Astral_strip_36
+  - first:
+      213: -2251360665221381070
+    second: Arcane_Shatter_Astral_strip_37
+  - first:
+      213: -5167346224223714246
+    second: Arcane_Shatter_Astral_strip_38
+  - first:
+      213: 6199788896504945982
+    second: Arcane_Shatter_Astral_strip_39
+  - first:
+      213: -7384803283784011272
+    second: Arcane_Shatter_Astral_strip_40
+  - first:
+      213: -4131229018399359290
+    second: Arcane_Shatter_Astral_strip_41
+  - first:
+      213: 3181044074702394287
+    second: Arcane_Shatter_Astral_strip_42
+  - first:
+      213: -1116071003247700320
+    second: Arcane_Shatter_Astral_strip_43
+  - first:
+      213: -3022088002619429238
+    second: Arcane_Shatter_Astral_strip_44
+  - first:
+      213: 3273900907057831288
+    second: Arcane_Shatter_Astral_strip_45
+  - first:
+      213: -2842979722181613749
+    second: Arcane_Shatter_Astral_strip_46
+  - first:
+      213: 3583386099514347222
+    second: Arcane_Shatter_Astral_strip_47
+  - first:
+      213: 6804990566964413243
+    second: Arcane_Shatter_Astral_strip_48
+  - first:
+      213: 6680767275035868492
+    second: Arcane_Shatter_Astral_strip_49
+  - first:
+      213: 746657025138410763
+    second: Arcane_Shatter_Astral_strip_50
+  - first:
+      213: 5173861108727929900
+    second: Arcane_Shatter_Astral_strip_51
+  - first:
+      213: -7340816311696818395
+    second: Arcane_Shatter_Astral_strip_52
+  - first:
+      213: -5137579416325620212
+    second: Arcane_Shatter_Astral_strip_53
+  - first:
+      213: 3501209387884297078
+    second: Arcane_Shatter_Astral_strip_54
+  - first:
+      213: -9174489265345104639
+    second: Arcane_Shatter_Astral_strip_55
+  - first:
+      213: 5774638625969666087
+    second: Arcane_Shatter_Astral_strip_56
+  - first:
+      213: 8374797135674529732
+    second: Arcane_Shatter_Astral_strip_57
+  - first:
+      213: -8599982218040945734
+    second: Arcane_Shatter_Astral_strip_58
+  - first:
+      213: 4405324813644479612
+    second: Arcane_Shatter_Astral_strip_59
+  - first:
+      213: 4253392476250584832
+    second: Arcane_Shatter_Astral_strip_60
+  - first:
+      213: 6848519876187027267
+    second: Arcane_Shatter_Astral_strip_61
+  - first:
+      213: 4701361710578034474
+    second: Arcane_Shatter_Astral_strip_62
+  - first:
+      213: 3068212790761487738
+    second: Arcane_Shatter_Astral_strip_63
+  - first:
+      213: -3140165903280045197
+    second: Arcane_Shatter_Astral_strip_64
+  - first:
+      213: -7644865187377796475
+    second: Arcane_Shatter_Astral_strip_65
+  - first:
+      213: 7893789701344489515
+    second: Arcane_Shatter_Astral_strip_66
+  - first:
+      213: -2923337022033286857
+    second: Arcane_Shatter_Astral_strip_67
+  - first:
+      213: -1976314374857501588
+    second: Arcane_Shatter_Astral_strip_68
+  - first:
+      213: 572427204399364483
+    second: Arcane_Shatter_Astral_strip_69
+  - first:
+      213: 5392603976272044683
+    second: Arcane_Shatter_Astral_strip_70
+  - first:
+      213: 8918209822631161426
+    second: Arcane_Shatter_Astral_strip_71
+  - first:
+      213: 5796770719315055983
+    second: Arcane_Shatter_Astral_strip_72
+  - first:
+      213: 8040975943768747157
+    second: Arcane_Shatter_Astral_strip_73
+  - first:
+      213: 3678048215518952950
+    second: Arcane_Shatter_Astral_strip_74
+  - first:
+      213: -4906689088607306337
+    second: Arcane_Shatter_Astral_strip_75
+  - first:
+      213: 3924724852688889137
+    second: Arcane_Shatter_Astral_strip_76
+  - first:
+      213: -4869129147673279978
+    second: Arcane_Shatter_Astral_strip_77
+  - first:
+      213: 790220400973131453
+    second: Arcane_Shatter_Astral_strip_78
+  - first:
+      213: -808694679612938173
+    second: Arcane_Shatter_Astral_strip_79
+  - first:
+      213: 2777131930614070018
+    second: Arcane_Shatter_Astral_strip_80
+  - first:
+      213: -4549860557813251747
+    second: Arcane_Shatter_Astral_strip_81
+  - first:
+      213: -5402981414489444908
+    second: Arcane_Shatter_Astral_strip_82
+  - first:
+      213: -5457600521811996815
+    second: Arcane_Shatter_Astral_strip_83
+  - first:
+      213: 780935783822237098
+    second: Arcane_Shatter_Astral_strip_84
+  - first:
+      213: 1645146090287274056
+    second: Arcane_Shatter_Astral_strip_85
+  - first:
+      213: -1608665796994094407
+    second: Arcane_Shatter_Astral_strip_86
+  - first:
+      213: 7504501048704886872
+    second: Arcane_Shatter_Astral_strip_87
+  - first:
+      213: -5125304809318416149
+    second: Arcane_Shatter_Astral_strip_88
+  - first:
+      213: 8909441755535537259
+    second: Arcane_Shatter_Astral_strip_89
+  - first:
+      213: 4133338588030590939
+    second: Arcane_Shatter_Astral_strip_90
+  - first:
+      213: -8913685154352665759
+    second: Arcane_Shatter_Astral_strip_91
+  - first:
+      213: 1527910790535590484
+    second: Arcane_Shatter_Astral_strip_92
+  - first:
+      213: -6526162602618720880
+    second: Arcane_Shatter_Astral_strip_93
+  - first:
+      213: 223940194697913147
+    second: Arcane_Shatter_Astral_strip_94
+  - first:
+      213: -4211373405601238587
+    second: Arcane_Shatter_Astral_strip_95
+  - first:
+      213: -4898052725336963981
+    second: Arcane_Shatter_Astral_strip_96
+  - first:
+      213: -6793222539668673694
+    second: Arcane_Shatter_Astral_strip_97
+  - first:
+      213: -6049543748915380201
+    second: Arcane_Shatter_Astral_strip_98
+  - first:
+      213: 6406561290891423929
+    second: Arcane_Shatter_Astral_strip_99
+  - first:
+      213: -6822264738312091884
+    second: Arcane_Shatter_Astral_strip_100
+  - first:
+      213: -4438532105649643980
+    second: Arcane_Shatter_Astral_strip_101
+  - first:
+      213: -6893850979362823528
+    second: Arcane_Shatter_Astral_strip_102
+  - first:
+      213: 5113221372079680682
+    second: Arcane_Shatter_Astral_strip_103
+  - first:
+      213: 7112550935112839269
+    second: Arcane_Shatter_Astral_strip_104
+  - first:
+      213: -4052778495699297578
+    second: Arcane_Shatter_Astral_strip_105
+  - first:
+      213: -8554828256810698039
+    second: Arcane_Shatter_Astral_strip_106
+  - first:
+      213: 1134781569495714974
+    second: Arcane_Shatter_Astral_strip_107
+  - first:
+      213: 3139755661861765171
+    second: Arcane_Shatter_Astral_strip_108
+  - first:
+      213: 6830429111761464876
+    second: Arcane_Shatter_Astral_strip_109
+  - first:
+      213: -5215656700028346605
+    second: Arcane_Shatter_Astral_strip_110
+  - first:
+      213: -3351593824451193566
+    second: Arcane_Shatter_Astral_strip_111
+  - first:
+      213: 8045598854272226708
+    second: Arcane_Shatter_Astral_strip_112
+  - first:
+      213: -6174282907665841491
+    second: Arcane_Shatter_Astral_strip_113
+  - first:
+      213: 6771086703205304413
+    second: Arcane_Shatter_Astral_strip_114
+  - first:
+      213: 3300831945175148747
+    second: Arcane_Shatter_Astral_strip_115
+  - first:
+      213: -7429831740628449171
+    second: Arcane_Shatter_Astral_strip_116
+  - first:
+      213: -6649167089066412174
+    second: Arcane_Shatter_Astral_strip_117
+  - first:
+      213: 8732695600420879410
+    second: Arcane_Shatter_Astral_strip_118
+  - first:
+      213: -4267294508619890758
+    second: Arcane_Shatter_Astral_strip_119
+  - first:
+      213: 1175517180396695092
+    second: Arcane_Shatter_Astral_strip_120
+  - first:
+      213: 6070525489921048711
+    second: Arcane_Shatter_Astral_strip_121
+  - first:
+      213: -3463866888712028085
+    second: Arcane_Shatter_Astral_strip_122
+  - first:
+      213: -1303830672897533975
+    second: Arcane_Shatter_Astral_strip_123
+  - first:
+      213: -8011643941327565687
+    second: Arcane_Shatter_Astral_strip_124
+  - first:
+      213: -6097330004215323686
+    second: Arcane_Shatter_Astral_strip_125
+  - first:
+      213: 2582769551966263858
+    second: Arcane_Shatter_Astral_strip_126
+  - first:
+      213: 7097070330972910873
+    second: Arcane_Shatter_Astral_strip_127
+  - first:
+      213: 2759168601803958301
+    second: Arcane_Shatter_Astral_strip_128
+  - first:
+      213: 8624340856369434594
+    second: Arcane_Shatter_Astral_strip_129
+  - first:
+      213: 813678260045289593
+    second: Arcane_Shatter_Astral_strip_130
+  - first:
+      213: 5599635855477254509
+    second: Arcane_Shatter_Astral_strip_131
+  - first:
+      213: 316466307263711822
+    second: Arcane_Shatter_Astral_strip_132
+  - first:
+      213: 4936218694002026364
+    second: Arcane_Shatter_Astral_strip_133
+  - first:
+      213: 3377060466493358412
+    second: Arcane_Shatter_Astral_strip_134
+  - first:
+      213: -8160938085187799037
+    second: Arcane_Shatter_Astral_strip_135
+  - first:
+      213: 9060526351281870422
+    second: Arcane_Shatter_Astral_strip_136
+  - first:
+      213: 4238010686012610563
+    second: Arcane_Shatter_Astral_strip_137
+  - first:
+      213: 2704346450378491852
+    second: Arcane_Shatter_Astral_strip_138
+  - first:
+      213: -5591952541936623183
+    second: Arcane_Shatter_Astral_strip_139
+  - first:
+      213: -4645277788333209736
+    second: Arcane_Shatter_Astral_strip_140
+  - first:
+      213: -479803044467334570
+    second: Arcane_Shatter_Astral_strip_141
+  - first:
+      213: 5602696130734004190
+    second: Arcane_Shatter_Astral_strip_142
+  - first:
+      213: -6573618042503524812
+    second: Arcane_Shatter_Astral_strip_143
+  - first:
+      213: 2370084959851972125
+    second: Arcane_Shatter_Astral_strip_144
+  - first:
+      213: -5667212136768716516
+    second: Arcane_Shatter_Astral_strip_145
+  - first:
+      213: -6929777531904104970
+    second: Arcane_Shatter_Astral_strip_146
+  - first:
+      213: -5510069746538465464
+    second: Arcane_Shatter_Astral_strip_147
+  - first:
+      213: 7354959002194845889
+    second: Arcane_Shatter_Astral_strip_148
+  - first:
+      213: 7584112694062183847
+    second: Arcane_Shatter_Astral_strip_149
+  - first:
+      213: 6508849097284568177
+    second: Arcane_Shatter_Astral_strip_150
+  - first:
+      213: -6015213196863103416
+    second: Arcane_Shatter_Astral_strip_151
+  - first:
+      213: 7913942339786086113
+    second: Arcane_Shatter_Astral_strip_152
+  - first:
+      213: 2138922870867287121
+    second: Arcane_Shatter_Astral_strip_153
+  - first:
+      213: 8013939539244214663
+    second: Arcane_Shatter_Astral_strip_154
+  - first:
+      213: 8119552711155421256
+    second: Arcane_Shatter_Astral_strip_155
+  - first:
+      213: 2152152000975187003
+    second: Arcane_Shatter_Astral_strip_156
+  - first:
+      213: 4321918103309003200
+    second: Arcane_Shatter_Astral_strip_157
+  - first:
+      213: -7301194990281188001
+    second: Arcane_Shatter_Astral_strip_158
+  - first:
+      213: 5907225045707098843
+    second: Arcane_Shatter_Astral_strip_159
+  - first:
+      213: 2867260348978970089
+    second: Arcane_Shatter_Astral_strip_160
+  - first:
+      213: 7637015260295139525
+    second: Arcane_Shatter_Astral_strip_161
+  - first:
+      213: 7668982455362859825
+    second: Arcane_Shatter_Astral_strip_162
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_0
+      rect:
+        serializedVersion: 2
+        x: 2206
+        y: 27
+        width: 69
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4747e5dd7431fdbf0800000000000000
+      internalID: -297497851005602700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_1
+      rect:
+        serializedVersion: 2
+        x: 2333
+        y: 26
+        width: 74
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dcb7d8db9566d9d0800000000000000
+      internalID: -2749898802430755625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_2
+      rect:
+        serializedVersion: 2
+        x: 2460
+        y: 24
+        width: 79
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dfac893069ef4440800000000000000
+      internalID: 4922409517230895056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_3
+      rect:
+        serializedVersion: 2
+        x: 2587
+        y: 40
+        width: 59
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd1ee73ef60aff530800000000000000
+      internalID: 3891005005489955293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_4
+      rect:
+        serializedVersion: 2
+        x: 2722
+        y: 84
+        width: 41
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ab1a3af1faeeef40800000000000000
+      internalID: 5759799298459573154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_5
+      rect:
+        serializedVersion: 2
+        x: 2752
+        y: 79
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c5de5c9f036712e0800000000000000
+      internalID: -2155144977974372919
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_6
+      rect:
+        serializedVersion: 2
+        x: 2848
+        y: 85
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6848c8d78297cb0c0800000000000000
+      internalID: -4558635507993770874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_7
+      rect:
+        serializedVersion: 2
+        x: 2859
+        y: 84
+        width: 41
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12efd745086d8d9d0800000000000000
+      internalID: -2749211725847986655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_8
+      rect:
+        serializedVersion: 2
+        x: 2975
+        y: 85
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da7bfcc3c806599d0800000000000000
+      internalID: -2768200240517367891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_9
+      rect:
+        serializedVersion: 2
+        x: 2987
+        y: 98
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69ab49afc88548d70800000000000000
+      internalID: 9044451314189515414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_10
+      rect:
+        serializedVersion: 2
+        x: 2990
+        y: 86
+        width: 39
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9e45fbdaa5e9fdb0800000000000000
+      internalID: -4757519009342730598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_11
+      rect:
+        serializedVersion: 2
+        x: 3108
+        y: 91
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 808750851d20902f0800000000000000
+      internalID: -1006269943592421368
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_12
+      rect:
+        serializedVersion: 2
+        x: 3115
+        y: 98
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84780222132719e50800000000000000
+      internalID: 6814353266539792200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_13
+      rect:
+        serializedVersion: 2
+        x: 3129
+        y: 88
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e28b9f234bbdf4db0800000000000000
+      internalID: -4805380710385207250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_14
+      rect:
+        serializedVersion: 2
+        x: 3147
+        y: 88
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 409b3fa26ea5cfe00800000000000000
+      internalID: 1079837955271670020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_15
+      rect:
+        serializedVersion: 2
+        x: 3235
+        y: 92
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d104c2e0eb9cc670800000000000000
+      internalID: 8560388381903946198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_16
+      rect:
+        serializedVersion: 2
+        x: 3243
+        y: 99
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 918b8ffaf4fa830d0800000000000000
+      internalID: -3442809158335154151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_17
+      rect:
+        serializedVersion: 2
+        x: 3256
+        y: 93
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 551a6c430a4abea00800000000000000
+      internalID: 786903567893438805
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_18
+      rect:
+        serializedVersion: 2
+        x: 3266
+        y: 89
+        width: 9
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5771291e8fbfe2880800000000000000
+      internalID: -8633686389267753099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_19
+      rect:
+        serializedVersion: 2
+        x: 3276
+        y: 90
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18f6c7129c8d8ab10800000000000000
+      internalID: 1993081193473273729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_20
+      rect:
+        serializedVersion: 2
+        x: 3353
+        y: 76
+        width: 15
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 943dec0cf156001a0800000000000000
+      internalID: -6845360246549982391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_21
+      rect:
+        serializedVersion: 2
+        x: 3363
+        y: 93
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5468571e3ed2e2c80800000000000000
+      internalID: -8345682602707548603
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_22
+      rect:
+        serializedVersion: 2
+        x: 3371
+        y: 100
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94ace4ec1f2911ec0800000000000000
+      internalID: -3597933060046271927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_23
+      rect:
+        serializedVersion: 2
+        x: 3384
+        y: 95
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bbc790901e3aec20800000000000000
+      internalID: 3236467523085388724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_24
+      rect:
+        serializedVersion: 2
+        x: 3394
+        y: 90
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed04ea3de17609e10800000000000000
+      internalID: 2202373599882264798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_25
+      rect:
+        serializedVersion: 2
+        x: 3406
+        y: 91
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abb1d510fba9695e0800000000000000
+      internalID: -1903163647365145670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_26
+      rect:
+        serializedVersion: 2
+        x: 3483
+        y: 90
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d367d43faa3f83360800000000000000
+      internalID: 7149732324002592317
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_27
+      rect:
+        serializedVersion: 2
+        x: 3490
+        y: 94
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abdddbb963290ddd0800000000000000
+      internalID: -2463308232932860486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_28
+      rect:
+        serializedVersion: 2
+        x: 3498
+        y: 102
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21b95e7e96a2d8ca0800000000000000
+      internalID: -6013103293119227118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_29
+      rect:
+        serializedVersion: 2
+        x: 3512
+        y: 97
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebc7c191ec247d9c0800000000000000
+      internalID: -3902577099141251906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_30
+      rect:
+        serializedVersion: 2
+        x: 3523
+        y: 95
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9919c89256853bac0800000000000000
+      internalID: -3840628865704881767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_31
+      rect:
+        serializedVersion: 2
+        x: 3535
+        y: 93
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96f0f495daa4e9130800000000000000
+      internalID: 3575377262566903657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_32
+      rect:
+        serializedVersion: 2
+        x: 3544
+        y: 91
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 075a498081469e550800000000000000
+      internalID: 6190589217183409520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_33
+      rect:
+        serializedVersion: 2
+        x: 3610
+        y: 90
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7496fadcbe8a87a0800000000000000
+      internalID: -6374125380810926977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_34
+      rect:
+        serializedVersion: 2
+        x: 3618
+        y: 95
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b87666754a3b76b10800000000000000
+      internalID: 1974744480047589259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_35
+      rect:
+        serializedVersion: 2
+        x: 3626
+        y: 98
+        width: 23
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8e0865b257251c00800000000000000
+      internalID: 870645339150356106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_36
+      rect:
+        serializedVersion: 2
+        x: 3651
+        y: 97
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36fbebcbcaabcb040800000000000000
+      internalID: 4664808565112749923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_37
+      rect:
+        serializedVersion: 2
+        x: 3664
+        y: 92
+        width: 19
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2344138376f81c0e0800000000000000
+      internalID: -2251360665221381070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_38
+      rect:
+        serializedVersion: 2
+        x: 3731
+        y: 50
+        width: 47
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3480b1acf5e948b0800000000000000
+      internalID: -5167346224223714246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_39
+      rect:
+        serializedVersion: 2
+        x: 3756
+        y: 98
+        width: 31
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3d969a47231a0650800000000000000
+      internalID: 6199788896504945982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_40
+      rect:
+        serializedVersion: 2
+        x: 3792
+        y: 18
+        width: 159
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f17aed2a88e38990800000000000000
+      internalID: -7384803283784011272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_41
+      rect:
+        serializedVersion: 2
+        x: 3793
+        y: 95
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ce3580981deaa6c0800000000000000
+      internalID: -4131229018399359290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_42
+      rect:
+        serializedVersion: 2
+        x: 3802
+        y: 92
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fa35f776bb6552c20800000000000000
+      internalID: 3181044074702394287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_43
+      rect:
+        serializedVersion: 2
+        x: 1830
+        y: 34
+        width: 54
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a69e43f55be280f0800000000000000
+      internalID: -1116071003247700320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_44
+      rect:
+        serializedVersion: 2
+        x: 1954
+        y: 31
+        width: 61
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8e26eb29f26f06d0800000000000000
+      internalID: -3022088002619429238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_45
+      rect:
+        serializedVersion: 2
+        x: 2080
+        y: 29
+        width: 65
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87dd203778b3f6d20800000000000000
+      internalID: 3273900907057831288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_46
+      rect:
+        serializedVersion: 2
+        x: 2639
+        y: 52
+        width: 31
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b47e9b36105bb88d0800000000000000
+      internalID: -2842979722181613749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_47
+      rect:
+        serializedVersion: 2
+        x: 2770
+        y: 49
+        width: 31
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6de00a20caebab130800000000000000
+      internalID: 3583386099514347222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_48
+      rect:
+        serializedVersion: 2
+        x: 2898
+        y: 60
+        width: 31
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b334cc3cdde207e50800000000000000
+      internalID: 6804990566964413243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_49
+      rect:
+        serializedVersion: 2
+        x: 3027
+        y: 61
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4d319fb07ad6bc50800000000000000
+      internalID: 6680767275035868492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_50
+      rect:
+        serializedVersion: 2
+        x: 3099
+        y: 75
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b05cc60cb98ac5a00800000000000000
+      internalID: 746657025138410763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_51
+      rect:
+        serializedVersion: 2
+        x: 3102
+        y: 86
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2cdfee144f3dc740800000000000000
+      internalID: 5173861108727929900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_52
+      rect:
+        serializedVersion: 2
+        x: 3158
+        y: 78
+        width: 15
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52ffae3357e202a90800000000000000
+      internalID: -7340816311696818395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_53
+      rect:
+        serializedVersion: 2
+        x: 3226
+        y: 75
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0e7d8cadb6a3b8b0800000000000000
+      internalID: -5137579416325620212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_54
+      rect:
+        serializedVersion: 2
+        x: 3279
+        y: 75
+        width: 23
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67b3b19536bc69030800000000000000
+      internalID: 3501209387884297078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_55
+      rect:
+        serializedVersion: 2
+        x: 3287
+        y: 88
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10578772f9aada080800000000000000
+      internalID: -9174489265345104639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_56
+      rect:
+        serializedVersion: 2
+        x: 3408
+        y: 76
+        width: 18
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 728fb272c33a32050800000000000000
+      internalID: 5774638625969666087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_57
+      rect:
+        serializedVersion: 2
+        x: 3420
+        y: 79
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c7d6d19f91493470800000000000000
+      internalID: 8374797135674529732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_58
+      rect:
+        serializedVersion: 2
+        x: 3481
+        y: 81
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab35ef2ccb9b6a880800000000000000
+      internalID: -8599982218040945734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_59
+      rect:
+        serializedVersion: 2
+        x: 3537
+        y: 77
+        width: 22
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7c3e7dd39bd22d30800000000000000
+      internalID: 4405324813644479612
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_60
+      rect:
+        serializedVersion: 2
+        x: 3608
+        y: 82
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0073c35fbe5170b30800000000000000
+      internalID: 4253392476250584832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_61
+      rect:
+        serializedVersion: 2
+        x: 3666
+        y: 78
+        width: 22
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3477459da84da0f50800000000000000
+      internalID: 6848519876187027267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_62
+      rect:
+        serializedVersion: 2
+        x: 1075
+        y: 51
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2760af11979e3140800000000000000
+      internalID: 4701361710578034474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_63
+      rect:
+        serializedVersion: 2
+        x: 1202
+        y: 50
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7df5a0f64b749a20800000000000000
+      internalID: 3068212790761487738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_64
+      rect:
+        serializedVersion: 2
+        x: 1330
+        y: 50
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 373033f8fb3eb64d0800000000000000
+      internalID: -3140165903280045197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_65
+      rect:
+        serializedVersion: 2
+        x: 1457
+        y: 47
+        width: 31
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58aa896cd9bf7e590800000000000000
+      internalID: -7644865187377796475
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_66
+      rect:
+        serializedVersion: 2
+        x: 1583
+        y: 43
+        width: 37
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b20764809ef5c8d60800000000000000
+      internalID: 7893789701344489515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_67
+      rect:
+        serializedVersion: 2
+        x: 1706
+        y: 38
+        width: 46
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73925fa87783e67d0800000000000000
+      internalID: -2923337022033286857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_68
+      rect:
+        serializedVersion: 2
+        x: 2715
+        y: 59
+        width: 21
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c64de1a0c88b294e0800000000000000
+      internalID: -1976314374857501588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_69
+      rect:
+        serializedVersion: 2
+        x: 2734
+        y: 48
+        width: 33
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3897ef1728ba1f700800000000000000
+      internalID: 572427204399364483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_70
+      rect:
+        serializedVersion: 2
+        x: 2765
+        y: 71
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b82ed04ceb066da40800000000000000
+      internalID: 5392603976272044683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_71
+      rect:
+        serializedVersion: 2
+        x: 2840
+        y: 59
+        width: 24
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25e645e3598d3cb70800000000000000
+      internalID: 8918209822631161426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_72
+      rect:
+        serializedVersion: 2
+        x: 2866
+        y: 49
+        width: 33
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f65d821b144427050800000000000000
+      internalID: 5796770719315055983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_73
+      rect:
+        serializedVersion: 2
+        x: 2967
+        y: 59
+        width: 23
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59c2cc79409479f60800000000000000
+      internalID: 8040975943768747157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_74
+      rect:
+        serializedVersion: 2
+        x: 2995
+        y: 51
+        width: 34
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fd34c86d5d0b0330800000000000000
+      internalID: 3678048215518952950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_75
+      rect:
+        serializedVersion: 2
+        x: 3090
+        y: 59
+        width: 24
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9db64a4540f7ebb0800000000000000
+      internalID: -4906689088607306337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_76
+      rect:
+        serializedVersion: 2
+        x: 3125
+        y: 77
+        width: 18
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1352bad957c677630800000000000000
+      internalID: 3924724852688889137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_77
+      rect:
+        serializedVersion: 2
+        x: 3148
+        y: 64
+        width: 12
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6120f6386d06d6cb0800000000000000
+      internalID: -4869129147673279978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_78
+      rect:
+        serializedVersion: 2
+        x: 3164
+        y: 61
+        width: 24
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbe2546944d67fa00800000000000000
+      internalID: 790220400973131453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_79
+      rect:
+        serializedVersion: 2
+        x: 3224
+        y: 69
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3482ce93970f6c4f0800000000000000
+      internalID: -808694679612938173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_80
+      rect:
+        serializedVersion: 2
+        x: 3293
+        y: 61
+        width: 23
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20b75aae6ca5a8620800000000000000
+      internalID: 2777131930614070018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_81
+      rect:
+        serializedVersion: 2
+        x: 3344
+        y: 59
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d510bf9cde5abd0c0800000000000000
+      internalID: -4549860557813251747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_82
+      rect:
+        serializedVersion: 2
+        x: 3422
+        y: 70
+        width: 17
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dda15d9701c405b0800000000000000
+      internalID: -5402981414489444908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_83
+      rect:
+        serializedVersion: 2
+        x: 3471
+        y: 61
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17fc863bd35b244b0800000000000000
+      internalID: -5457600521811996815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_84
+      rect:
+        serializedVersion: 2
+        x: 3552
+        y: 70
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aad9d1335f076da00800000000000000
+      internalID: 780935783822237098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_85
+      rect:
+        serializedVersion: 2
+        x: 3599
+        y: 61
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 848123b17abb4d610800000000000000
+      internalID: 1645146090287274056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_86
+      rect:
+        serializedVersion: 2
+        x: 3681
+        y: 62
+        width: 14
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9baa8df0bfedca9e0800000000000000
+      internalID: -1608665796994094407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_87
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 59
+        width: 137
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 858e99871f7552860800000000000000
+      internalID: 7504501048704886872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_88
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 56
+        width: 14
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be089f25e624fd8b0800000000000000
+      internalID: -5125304809318416149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_89
+      rect:
+        serializedVersion: 2
+        x: 567
+        y: 55
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b647ab98212b4ab70800000000000000
+      internalID: 8909441755535537259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_90
+      rect:
+        serializedVersion: 2
+        x: 693
+        y: 53
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdf5af3eb819c5930800000000000000
+      internalID: 4133338588030590939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_91
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 52
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 16be22f249a3c4480800000000000000
+      internalID: -8913685154352665759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_92
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 52
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4523c5ec4ca343510800000000000000
+      internalID: 1527910790535590484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_93
+      rect:
+        serializedVersion: 2
+        x: 2724
+        y: 42
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09de874a0b96e65a0800000000000000
+      internalID: -6526162602618720880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_94
+      rect:
+        serializedVersion: 2
+        x: 3116
+        y: 60
+        width: 8
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b33a6ebab689b1300800000000000000
+      internalID: 223940194697913147
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_95
+      rect:
+        serializedVersion: 2
+        x: 3123
+        y: 53
+        width: 26
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c17c9e43323e85c0800000000000000
+      internalID: -4211373405601238587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_96
+      rect:
+        serializedVersion: 2
+        x: 3218
+        y: 61
+        width: 20
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 374082f4ffe960cb0800000000000000
+      internalID: -4898052725336963981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_97
+      rect:
+        serializedVersion: 2
+        x: 3224
+        y: 48
+        width: 16
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26b2fda9710a9b1a0800000000000000
+      internalID: -6793222539668673694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_98
+      rect:
+        serializedVersion: 2
+        x: 3249
+        y: 43
+        width: 24
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 710c6b02304bb0ca0800000000000000
+      internalID: -6049543748915380201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_99
+      rect:
+        serializedVersion: 2
+        x: 3294
+        y: 64
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b0f957fc8da8e850800000000000000
+      internalID: 6406561290891423929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_100
+      rect:
+        serializedVersion: 2
+        x: 3385
+        y: 57
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4170c3dcd527251a0800000000000000
+      internalID: -6822264738312091884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_101
+      rect:
+        serializedVersion: 2
+        x: 3423
+        y: 62
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43e1696f09a2762c0800000000000000
+      internalID: -4438532105649643980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_102
+      rect:
+        serializedVersion: 2
+        x: 3515
+        y: 59
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 892a9983f0f1450a0800000000000000
+      internalID: -6893850979362823528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_103
+      rect:
+        serializedVersion: 2
+        x: 3553
+        y: 62
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aacaeb43fbfc5f640800000000000000
+      internalID: 5113221372079680682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_104
+      rect:
+        serializedVersion: 2
+        x: 3644
+        y: 60
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 560f54e346bd4b260800000000000000
+      internalID: 7112550935112839269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_105
+      rect:
+        serializedVersion: 2
+        x: 2631
+        y: 29
+        width: 27
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6da50824e63a1c7c0800000000000000
+      internalID: -4052778495699297578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_106
+      rect:
+        serializedVersion: 2
+        x: 2762
+        y: 26
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9caf25e9605274980800000000000000
+      internalID: -8554828256810698039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_107
+      rect:
+        serializedVersion: 2
+        x: 2848
+        y: 14
+        width: 33
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9cc37b33dd8fbf00800000000000000
+      internalID: 1134781569495714974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_108
+      rect:
+        serializedVersion: 2
+        x: 2891
+        y: 25
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 330cacaa327a29b20800000000000000
+      internalID: 3139755661861765171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_109
+      rect:
+        serializedVersion: 2
+        x: 2901
+        y: 48
+        width: 22
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2e6706861f8ace50800000000000000
+      internalID: 6830429111761464876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_110
+      rect:
+        serializedVersion: 2
+        x: 2973
+        y: 22
+        width: 33
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31f9c647dd34e97b0800000000000000
+      internalID: -5215656700028346605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_111
+      rect:
+        serializedVersion: 2
+        x: 3017
+        y: 23
+        width: 25
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22591369c2fbc71d0800000000000000
+      internalID: -3351593824451193566
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_112
+      rect:
+        serializedVersion: 2
+        x: 3031
+        y: 47
+        width: 21
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4959f22d785b7af60800000000000000
+      internalID: 8045598854272226708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_113
+      rect:
+        serializedVersion: 2
+        x: 3098
+        y: 48
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da2cfc1886a805aa0800000000000000
+      internalID: -6174282907665841491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_114
+      rect:
+        serializedVersion: 2
+        x: 3103
+        y: 40
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d584ce75b7bb7fd50800000000000000
+      internalID: 6771086703205304413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_115
+      rect:
+        serializedVersion: 2
+        x: 3120
+        y: 44
+        width: 15
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc82d636a29eecd20800000000000000
+      internalID: 3300831945175148747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_116
+      rect:
+        serializedVersion: 2
+        x: 3140
+        y: 44
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d684be6956fe3e890800000000000000
+      internalID: -7429831740628449171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_117
+      rect:
+        serializedVersion: 2
+        x: 3153
+        y: 32
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2777af3e2c969b3a0800000000000000
+      internalID: -6649167089066412174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_118
+      rect:
+        serializedVersion: 2
+        x: 3160
+        y: 46
+        width: 22
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23cf3ba7164c03970800000000000000
+      internalID: 8732695600420879410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_119
+      rect:
+        serializedVersion: 2
+        x: 3230
+        y: 40
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abf7cb5e04687c4c0800000000000000
+      internalID: -4267294508619890758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_120
+      rect:
+        serializedVersion: 2
+        x: 3289
+        y: 48
+        width: 24
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43ee9ecb5a6405010800000000000000
+      internalID: 1175517180396695092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_121
+      rect:
+        serializedVersion: 2
+        x: 3290
+        y: 37
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 780c2b225c6de3450800000000000000
+      internalID: 6070525489921048711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_122
+      rect:
+        serializedVersion: 2
+        x: 3351
+        y: 49
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b400515ca6fddefc0800000000000000
+      internalID: -3463866888712028085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_123
+      rect:
+        serializedVersion: 2
+        x: 3357
+        y: 39
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e71fa639ecd7ede0800000000000000
+      internalID: -1303830672897533975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_124
+      rect:
+        serializedVersion: 2
+        x: 3363
+        y: 31
+        width: 21
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98c824a684ce0d090800000000000000
+      internalID: -8011643941327565687
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_125
+      rect:
+        serializedVersion: 2
+        x: 3420
+        y: 36
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad32a6c8aaee16ba0800000000000000
+      internalID: -6097330004215323686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_126
+      rect:
+        serializedVersion: 2
+        x: 3424
+        y: 47
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 23ad4a13937d7d320800000000000000
+      internalID: 2582769551966263858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_127
+      rect:
+        serializedVersion: 2
+        x: 3477
+        y: 49
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 915ba973ddbdd7260800000000000000
+      internalID: 7097070330972910873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_128
+      rect:
+        serializedVersion: 2
+        x: 3484
+        y: 38
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d18afe189398a4620800000000000000
+      internalID: 2759168601803958301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_129
+      rect:
+        serializedVersion: 2
+        x: 3550
+        y: 36
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2efc9cda050dfa770800000000000000
+      internalID: 8624340856369434594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_130
+      rect:
+        serializedVersion: 2
+        x: 3554
+        y: 47
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97815730114ca4b00800000000000000
+      internalID: 813678260045289593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_131
+      rect:
+        serializedVersion: 2
+        x: 3604
+        y: 50
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6923457427e5bd40800000000000000
+      internalID: 5599635855477254509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_132
+      rect:
+        serializedVersion: 2
+        x: 3612
+        y: 38
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4a45d30e60546400800000000000000
+      internalID: 316466307263711822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_133
+      rect:
+        serializedVersion: 2
+        x: 3683
+        y: 48
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7722adbfb8f08440800000000000000
+      internalID: 4936218694002026364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_134
+      rect:
+        serializedVersion: 2
+        x: 3740
+        y: 16
+        width: 37
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c410a521a9abdde20800000000000000
+      internalID: 3377060466493358412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_135
+      rect:
+        serializedVersion: 2
+        x: 2470
+        y: 27
+        width: 24
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 308bc6ecc068ebe80800000000000000
+      internalID: -8160938085187799037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_136
+      rect:
+        serializedVersion: 2
+        x: 2598
+        y: 22
+        width: 29
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 656d83636b47dbd70800000000000000
+      internalID: 9060526351281870422
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_137
+      rect:
+        serializedVersion: 2
+        x: 2724
+        y: 17
+        width: 31
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3085716d34070da30800000000000000
+      internalID: 4238010686012610563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_138
+      rect:
+        serializedVersion: 2
+        x: 3108
+        y: 35
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc70664b4c4c78520800000000000000
+      internalID: 2704346450378491852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_139
+      rect:
+        serializedVersion: 2
+        x: 3109
+        y: 23
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b166016ac46562b0800000000000000
+      internalID: -5591952541936623183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_140
+      rect:
+        serializedVersion: 2
+        x: 3148
+        y: 21
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87703679678a88fb0800000000000000
+      internalID: -4645277788333209736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_141
+      rect:
+        serializedVersion: 2
+        x: 3235
+        y: 32
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 652af545ca56759f0800000000000000
+      internalID: -479803044467334570
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_142
+      rect:
+        serializedVersion: 2
+        x: 3282
+        y: 31
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed71bd05276c0cd40800000000000000
+      internalID: 5602696130734004190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_143
+      rect:
+        serializedVersion: 2
+        x: 3412
+        y: 30
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43e8a770831d5c4a0800000000000000
+      internalID: -6573618042503524812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_144
+      rect:
+        serializedVersion: 2
+        x: 3491
+        y: 21
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d160977b6bb34e020800000000000000
+      internalID: 2370084959851972125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_145
+      rect:
+        serializedVersion: 2
+        x: 3541
+        y: 30
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c114e1976940a51b0800000000000000
+      internalID: -5667212136768716516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_146
+      rect:
+        serializedVersion: 2
+        x: 3619
+        y: 30
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f56f5edc0c74df90800000000000000
+      internalID: -6929777531904104970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_147
+      rect:
+        serializedVersion: 2
+        x: 3670
+        y: 29
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 847b2f552cc4883b0800000000000000
+      internalID: -5510069746538465464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_148
+      rect:
+        serializedVersion: 2
+        x: 3679
+        y: 36
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c0a2678e30121660800000000000000
+      internalID: 7354959002194845889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_149
+      rect:
+        serializedVersion: 2
+        x: 3001
+        y: 12
+        width: 8
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a57b1a105e204960800000000000000
+      internalID: 7584112694062183847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_150
+      rect:
+        serializedVersion: 2
+        x: 3120
+        y: 12
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 174c444c4c3145a50800000000000000
+      internalID: 6508849097284568177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_151
+      rect:
+        serializedVersion: 2
+        x: 3236
+        y: 22
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84e9bb8a77ba58ca0800000000000000
+      internalID: -6015213196863103416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_152
+      rect:
+        serializedVersion: 2
+        x: 3248
+        y: 11
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e69fdfc0a8f3dd60800000000000000
+      internalID: 7913942339786086113
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_153
+      rect:
+        serializedVersion: 2
+        x: 3276
+        y: 19
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15cd000c40bfead10800000000000000
+      internalID: 2138922870867287121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_154
+      rect:
+        serializedVersion: 2
+        x: 3363
+        y: 22
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 789eb102d8b373f60800000000000000
+      internalID: 8013939539244214663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_155
+      rect:
+        serializedVersion: 2
+        x: 3376
+        y: 11
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8409a7beb227ea070800000000000000
+      internalID: 8119552711155421256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_156
+      rect:
+        serializedVersion: 2
+        x: 3405
+        y: 18
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3ca5c0a7dafddd10800000000000000
+      internalID: 2152152000975187003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_157
+      rect:
+        serializedVersion: 2
+        x: 3503
+        y: 19
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c92010dd998afb30800000000000000
+      internalID: 4321918103309003200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_158
+      rect:
+        serializedVersion: 2
+        x: 3512
+        y: 17
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5d9d68f6d1fcaa90800000000000000
+      internalID: -7301194990281188001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_159
+      rect:
+        serializedVersion: 2
+        x: 3533
+        y: 21
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bda89a991edaaf150800000000000000
+      internalID: 5907225045707098843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_160
+      rect:
+        serializedVersion: 2
+        x: 3618
+        y: 21
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ed3473981e8ac720800000000000000
+      internalID: 2867260348978970089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_161
+      rect:
+        serializedVersion: 2
+        x: 3631
+        y: 16
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c01126aae02cf960800000000000000
+      internalID: 7637015260295139525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Shatter_Astral_strip_162
+      rect:
+        serializedVersion: 2
+        x: 3662
+        y: 20
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1333b9049e2bd6a60800000000000000
+      internalID: 7668982455362859825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Arcane_Shatter_Astral_strip_0: -297497851005602700
+      Arcane_Shatter_Astral_strip_1: -2749898802430755625
+      Arcane_Shatter_Astral_strip_10: -4757519009342730598
+      Arcane_Shatter_Astral_strip_100: -6822264738312091884
+      Arcane_Shatter_Astral_strip_101: -4438532105649643980
+      Arcane_Shatter_Astral_strip_102: -6893850979362823528
+      Arcane_Shatter_Astral_strip_103: 5113221372079680682
+      Arcane_Shatter_Astral_strip_104: 7112550935112839269
+      Arcane_Shatter_Astral_strip_105: -4052778495699297578
+      Arcane_Shatter_Astral_strip_106: -8554828256810698039
+      Arcane_Shatter_Astral_strip_107: 1134781569495714974
+      Arcane_Shatter_Astral_strip_108: 3139755661861765171
+      Arcane_Shatter_Astral_strip_109: 6830429111761464876
+      Arcane_Shatter_Astral_strip_11: -1006269943592421368
+      Arcane_Shatter_Astral_strip_110: -5215656700028346605
+      Arcane_Shatter_Astral_strip_111: -3351593824451193566
+      Arcane_Shatter_Astral_strip_112: 8045598854272226708
+      Arcane_Shatter_Astral_strip_113: -6174282907665841491
+      Arcane_Shatter_Astral_strip_114: 6771086703205304413
+      Arcane_Shatter_Astral_strip_115: 3300831945175148747
+      Arcane_Shatter_Astral_strip_116: -7429831740628449171
+      Arcane_Shatter_Astral_strip_117: -6649167089066412174
+      Arcane_Shatter_Astral_strip_118: 8732695600420879410
+      Arcane_Shatter_Astral_strip_119: -4267294508619890758
+      Arcane_Shatter_Astral_strip_12: 6814353266539792200
+      Arcane_Shatter_Astral_strip_120: 1175517180396695092
+      Arcane_Shatter_Astral_strip_121: 6070525489921048711
+      Arcane_Shatter_Astral_strip_122: -3463866888712028085
+      Arcane_Shatter_Astral_strip_123: -1303830672897533975
+      Arcane_Shatter_Astral_strip_124: -8011643941327565687
+      Arcane_Shatter_Astral_strip_125: -6097330004215323686
+      Arcane_Shatter_Astral_strip_126: 2582769551966263858
+      Arcane_Shatter_Astral_strip_127: 7097070330972910873
+      Arcane_Shatter_Astral_strip_128: 2759168601803958301
+      Arcane_Shatter_Astral_strip_129: 8624340856369434594
+      Arcane_Shatter_Astral_strip_13: -4805380710385207250
+      Arcane_Shatter_Astral_strip_130: 813678260045289593
+      Arcane_Shatter_Astral_strip_131: 5599635855477254509
+      Arcane_Shatter_Astral_strip_132: 316466307263711822
+      Arcane_Shatter_Astral_strip_133: 4936218694002026364
+      Arcane_Shatter_Astral_strip_134: 3377060466493358412
+      Arcane_Shatter_Astral_strip_135: -8160938085187799037
+      Arcane_Shatter_Astral_strip_136: 9060526351281870422
+      Arcane_Shatter_Astral_strip_137: 4238010686012610563
+      Arcane_Shatter_Astral_strip_138: 2704346450378491852
+      Arcane_Shatter_Astral_strip_139: -5591952541936623183
+      Arcane_Shatter_Astral_strip_14: 1079837955271670020
+      Arcane_Shatter_Astral_strip_140: -4645277788333209736
+      Arcane_Shatter_Astral_strip_141: -479803044467334570
+      Arcane_Shatter_Astral_strip_142: 5602696130734004190
+      Arcane_Shatter_Astral_strip_143: -6573618042503524812
+      Arcane_Shatter_Astral_strip_144: 2370084959851972125
+      Arcane_Shatter_Astral_strip_145: -5667212136768716516
+      Arcane_Shatter_Astral_strip_146: -6929777531904104970
+      Arcane_Shatter_Astral_strip_147: -5510069746538465464
+      Arcane_Shatter_Astral_strip_148: 7354959002194845889
+      Arcane_Shatter_Astral_strip_149: 7584112694062183847
+      Arcane_Shatter_Astral_strip_15: 8560388381903946198
+      Arcane_Shatter_Astral_strip_150: 6508849097284568177
+      Arcane_Shatter_Astral_strip_151: -6015213196863103416
+      Arcane_Shatter_Astral_strip_152: 7913942339786086113
+      Arcane_Shatter_Astral_strip_153: 2138922870867287121
+      Arcane_Shatter_Astral_strip_154: 8013939539244214663
+      Arcane_Shatter_Astral_strip_155: 8119552711155421256
+      Arcane_Shatter_Astral_strip_156: 2152152000975187003
+      Arcane_Shatter_Astral_strip_157: 4321918103309003200
+      Arcane_Shatter_Astral_strip_158: -7301194990281188001
+      Arcane_Shatter_Astral_strip_159: 5907225045707098843
+      Arcane_Shatter_Astral_strip_16: -3442809158335154151
+      Arcane_Shatter_Astral_strip_160: 2867260348978970089
+      Arcane_Shatter_Astral_strip_161: 7637015260295139525
+      Arcane_Shatter_Astral_strip_162: 7668982455362859825
+      Arcane_Shatter_Astral_strip_17: 786903567893438805
+      Arcane_Shatter_Astral_strip_18: -8633686389267753099
+      Arcane_Shatter_Astral_strip_19: 1993081193473273729
+      Arcane_Shatter_Astral_strip_2: 4922409517230895056
+      Arcane_Shatter_Astral_strip_20: -6845360246549982391
+      Arcane_Shatter_Astral_strip_21: -8345682602707548603
+      Arcane_Shatter_Astral_strip_22: -3597933060046271927
+      Arcane_Shatter_Astral_strip_23: 3236467523085388724
+      Arcane_Shatter_Astral_strip_24: 2202373599882264798
+      Arcane_Shatter_Astral_strip_25: -1903163647365145670
+      Arcane_Shatter_Astral_strip_26: 7149732324002592317
+      Arcane_Shatter_Astral_strip_27: -2463308232932860486
+      Arcane_Shatter_Astral_strip_28: -6013103293119227118
+      Arcane_Shatter_Astral_strip_29: -3902577099141251906
+      Arcane_Shatter_Astral_strip_3: 3891005005489955293
+      Arcane_Shatter_Astral_strip_30: -3840628865704881767
+      Arcane_Shatter_Astral_strip_31: 3575377262566903657
+      Arcane_Shatter_Astral_strip_32: 6190589217183409520
+      Arcane_Shatter_Astral_strip_33: -6374125380810926977
+      Arcane_Shatter_Astral_strip_34: 1974744480047589259
+      Arcane_Shatter_Astral_strip_35: 870645339150356106
+      Arcane_Shatter_Astral_strip_36: 4664808565112749923
+      Arcane_Shatter_Astral_strip_37: -2251360665221381070
+      Arcane_Shatter_Astral_strip_38: -5167346224223714246
+      Arcane_Shatter_Astral_strip_39: 6199788896504945982
+      Arcane_Shatter_Astral_strip_4: 5759799298459573154
+      Arcane_Shatter_Astral_strip_40: -7384803283784011272
+      Arcane_Shatter_Astral_strip_41: -4131229018399359290
+      Arcane_Shatter_Astral_strip_42: 3181044074702394287
+      Arcane_Shatter_Astral_strip_43: -1116071003247700320
+      Arcane_Shatter_Astral_strip_44: -3022088002619429238
+      Arcane_Shatter_Astral_strip_45: 3273900907057831288
+      Arcane_Shatter_Astral_strip_46: -2842979722181613749
+      Arcane_Shatter_Astral_strip_47: 3583386099514347222
+      Arcane_Shatter_Astral_strip_48: 6804990566964413243
+      Arcane_Shatter_Astral_strip_49: 6680767275035868492
+      Arcane_Shatter_Astral_strip_5: -2155144977974372919
+      Arcane_Shatter_Astral_strip_50: 746657025138410763
+      Arcane_Shatter_Astral_strip_51: 5173861108727929900
+      Arcane_Shatter_Astral_strip_52: -7340816311696818395
+      Arcane_Shatter_Astral_strip_53: -5137579416325620212
+      Arcane_Shatter_Astral_strip_54: 3501209387884297078
+      Arcane_Shatter_Astral_strip_55: -9174489265345104639
+      Arcane_Shatter_Astral_strip_56: 5774638625969666087
+      Arcane_Shatter_Astral_strip_57: 8374797135674529732
+      Arcane_Shatter_Astral_strip_58: -8599982218040945734
+      Arcane_Shatter_Astral_strip_59: 4405324813644479612
+      Arcane_Shatter_Astral_strip_6: -4558635507993770874
+      Arcane_Shatter_Astral_strip_60: 4253392476250584832
+      Arcane_Shatter_Astral_strip_61: 6848519876187027267
+      Arcane_Shatter_Astral_strip_62: 4701361710578034474
+      Arcane_Shatter_Astral_strip_63: 3068212790761487738
+      Arcane_Shatter_Astral_strip_64: -3140165903280045197
+      Arcane_Shatter_Astral_strip_65: -7644865187377796475
+      Arcane_Shatter_Astral_strip_66: 7893789701344489515
+      Arcane_Shatter_Astral_strip_67: -2923337022033286857
+      Arcane_Shatter_Astral_strip_68: -1976314374857501588
+      Arcane_Shatter_Astral_strip_69: 572427204399364483
+      Arcane_Shatter_Astral_strip_7: -2749211725847986655
+      Arcane_Shatter_Astral_strip_70: 5392603976272044683
+      Arcane_Shatter_Astral_strip_71: 8918209822631161426
+      Arcane_Shatter_Astral_strip_72: 5796770719315055983
+      Arcane_Shatter_Astral_strip_73: 8040975943768747157
+      Arcane_Shatter_Astral_strip_74: 3678048215518952950
+      Arcane_Shatter_Astral_strip_75: -4906689088607306337
+      Arcane_Shatter_Astral_strip_76: 3924724852688889137
+      Arcane_Shatter_Astral_strip_77: -4869129147673279978
+      Arcane_Shatter_Astral_strip_78: 790220400973131453
+      Arcane_Shatter_Astral_strip_79: -808694679612938173
+      Arcane_Shatter_Astral_strip_8: -2768200240517367891
+      Arcane_Shatter_Astral_strip_80: 2777131930614070018
+      Arcane_Shatter_Astral_strip_81: -4549860557813251747
+      Arcane_Shatter_Astral_strip_82: -5402981414489444908
+      Arcane_Shatter_Astral_strip_83: -5457600521811996815
+      Arcane_Shatter_Astral_strip_84: 780935783822237098
+      Arcane_Shatter_Astral_strip_85: 1645146090287274056
+      Arcane_Shatter_Astral_strip_86: -1608665796994094407
+      Arcane_Shatter_Astral_strip_87: 7504501048704886872
+      Arcane_Shatter_Astral_strip_88: -5125304809318416149
+      Arcane_Shatter_Astral_strip_89: 8909441755535537259
+      Arcane_Shatter_Astral_strip_9: 9044451314189515414
+      Arcane_Shatter_Astral_strip_90: 4133338588030590939
+      Arcane_Shatter_Astral_strip_91: -8913685154352665759
+      Arcane_Shatter_Astral_strip_92: 1527910790535590484
+      Arcane_Shatter_Astral_strip_93: -6526162602618720880
+      Arcane_Shatter_Astral_strip_94: 223940194697913147
+      Arcane_Shatter_Astral_strip_95: -4211373405601238587
+      Arcane_Shatter_Astral_strip_96: -4898052725336963981
+      Arcane_Shatter_Astral_strip_97: -6793222539668673694
+      Arcane_Shatter_Astral_strip_98: -6049543748915380201
+      Arcane_Shatter_Astral_strip_99: 6406561290891423929
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

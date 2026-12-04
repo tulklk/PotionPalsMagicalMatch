@@ -1,0 +1,819 @@
+fileFormatVersion: 2
+guid: 1229ab221e3782a4bb3b3a74a7d04bed
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8634618160636246808
+    second: Magic_Rift_Void_strip_0
+  - first:
+      213: -3971190493690476850
+    second: Magic_Rift_Void_strip_1
+  - first:
+      213: 4910640084875149977
+    second: Magic_Rift_Void_strip_2
+  - first:
+      213: -908623321753394788
+    second: Magic_Rift_Void_strip_3
+  - first:
+      213: 7436325924104702467
+    second: Magic_Rift_Void_strip_4
+  - first:
+      213: 2781062859954394304
+    second: Magic_Rift_Void_strip_5
+  - first:
+      213: -3895465853379810403
+    second: Magic_Rift_Void_strip_6
+  - first:
+      213: 8420258058455675952
+    second: Magic_Rift_Void_strip_7
+  - first:
+      213: -4056882348099530649
+    second: Magic_Rift_Void_strip_8
+  - first:
+      213: -7330669211926946168
+    second: Magic_Rift_Void_strip_9
+  - first:
+      213: -1275989947470820163
+    second: Magic_Rift_Void_strip_10
+  - first:
+      213: -918706143000843296
+    second: Magic_Rift_Void_strip_11
+  - first:
+      213: -3630981850620475462
+    second: Magic_Rift_Void_strip_12
+  - first:
+      213: 1813559118667573645
+    second: Magic_Rift_Void_strip_13
+  - first:
+      213: -4676285259884799000
+    second: Magic_Rift_Void_strip_14
+  - first:
+      213: 3884910516380363700
+    second: Magic_Rift_Void_strip_15
+  - first:
+      213: -2796221944583498669
+    second: Magic_Rift_Void_strip_16
+  - first:
+      213: -7424621966041861525
+    second: Magic_Rift_Void_strip_17
+  - first:
+      213: 1033987482840297140
+    second: Magic_Rift_Void_strip_18
+  - first:
+      213: 3447853703532765012
+    second: Magic_Rift_Void_strip_19
+  - first:
+      213: -4842780623597625767
+    second: Magic_Rift_Void_strip_20
+  - first:
+      213: -2680872197290358939
+    second: Magic_Rift_Void_strip_21
+  - first:
+      213: 8272710991916774840
+    second: Magic_Rift_Void_strip_22
+  - first:
+      213: 7110423994015481271
+    second: Magic_Rift_Void_strip_23
+  - first:
+      213: -353904995227646293
+    second: Magic_Rift_Void_strip_24
+  - first:
+      213: 7512487855501448047
+    second: Magic_Rift_Void_strip_25
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Magic_Rift_Void_strip_0
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 16
+        width: 67
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e4c324f78cab2880800000000000000
+      internalID: -8634618160636246808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Void_strip_1
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 15
+        width: 68
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec6cb28494f73e8c0800000000000000
+      internalID: -3971190493690476850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Void_strip_2
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 15
+        width: 68
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99207c6b329162440800000000000000
+      internalID: 4910640084875149977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Void_strip_3
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 15
+        width: 67
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c91e04827ebe363f0800000000000000
+      internalID: -908623321753394788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Void_strip_4
+      rect:
+        serializedVersion: 2
+        x: 670
+        y: 14
+        width: 69
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30a0a445703233760800000000000000
+      internalID: 7436325924104702467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Void_strip_5
+      rect:
+        serializedVersion: 2
+        x: 797
+        y: 14
+        width: 71
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c41d99bfe1589620800000000000000
+      internalID: 2781062859954394304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Void_strip_6
+      rect:
+        serializedVersion: 2
+        x: 925
+        y: 14
+        width: 72
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9be1a6027680f9c0800000000000000
+      internalID: -3895465853379810403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Void_strip_7
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 14
+        width: 75
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 034fe5b7714cad470800000000000000
+      internalID: 8420258058455675952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Void_strip_8
+      rect:
+        serializedVersion: 2
+        x: 1179
+        y: 14
+        width: 76
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76099f9affe03b7c0800000000000000
+      internalID: -4056882348099530649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Void_strip_9
+      rect:
+        serializedVersion: 2
+        x: 1306
+        y: 14
+        width: 77
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88e9339f03b344a90800000000000000
+      internalID: -7330669211926946168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Void_strip_10
+      rect:
+        serializedVersion: 2
+        x: 1434
+        y: 14
+        width: 77
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbc480c37e5ca4ee0800000000000000
+      internalID: -1275989947470820163
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Void_strip_11
+      rect:
+        serializedVersion: 2
+        x: 1562
+        y: 14
+        width: 78
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0eb277561a91043f0800000000000000
+      internalID: -918706143000843296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Void_strip_12
+      rect:
+        serializedVersion: 2
+        x: 1690
+        y: 14
+        width: 78
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab740ef9e392c9dc0800000000000000
+      internalID: -3630981850620475462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Void_strip_13
+      rect:
+        serializedVersion: 2
+        x: 1818
+        y: 14
+        width: 78
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d89e957e86e0b2910800000000000000
+      internalID: 1813559118667573645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Void_strip_14
+      rect:
+        serializedVersion: 2
+        x: 1946
+        y: 14
+        width: 78
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ebdb28055f7a1fb0800000000000000
+      internalID: -4676285259884799000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Void_strip_15
+      rect:
+        serializedVersion: 2
+        x: 2074
+        y: 14
+        width: 77
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bbe7011889f9e530800000000000000
+      internalID: 3884910516380363700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Void_strip_16
+      rect:
+        serializedVersion: 2
+        x: 2203
+        y: 14
+        width: 76
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 354d2f7d4f2d139d0800000000000000
+      internalID: -2796221944583498669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Void_strip_17
+      rect:
+        serializedVersion: 2
+        x: 2332
+        y: 14
+        width: 74
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b623382c8a176f890800000000000000
+      internalID: -7424621966041861525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Void_strip_18
+      rect:
+        serializedVersion: 2
+        x: 2461
+        y: 14
+        width: 72
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4be65e82326795e00800000000000000
+      internalID: 1033987482840297140
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Void_strip_19
+      rect:
+        serializedVersion: 2
+        x: 2591
+        y: 14
+        width: 68
+        height: 100
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45fd5940dac39df20800000000000000
+      internalID: 3447853703532765012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Void_strip_20
+      rect:
+        serializedVersion: 2
+        x: 2719
+        y: 15
+        width: 66
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95e91555eacfaccb0800000000000000
+      internalID: -4842780623597625767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Void_strip_21
+      rect:
+        serializedVersion: 2
+        x: 2847
+        y: 15
+        width: 66
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5678940c0f0abcad0800000000000000
+      internalID: -2680872197290358939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Void_strip_22
+      rect:
+        serializedVersion: 2
+        x: 2975
+        y: 15
+        width: 66
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b53ba201d29ec270800000000000000
+      internalID: 8272710991916774840
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Void_strip_23
+      rect:
+        serializedVersion: 2
+        x: 3103
+        y: 15
+        width: 66
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bdf4bd23fc4da260800000000000000
+      internalID: 7110423994015481271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Void_strip_24
+      rect:
+        serializedVersion: 2
+        x: 3231
+        y: 15
+        width: 66
+        height: 98
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba6483b284da61bf0800000000000000
+      internalID: -353904995227646293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Rift_Void_strip_25
+      rect:
+        serializedVersion: 2
+        x: 3361
+        y: 16
+        width: 63
+        height: 96
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f639996d6e7b14860800000000000000
+      internalID: 7512487855501448047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Magic_Rift_Void_strip_0: -8634618160636246808
+      Magic_Rift_Void_strip_1: -3971190493690476850
+      Magic_Rift_Void_strip_10: -1275989947470820163
+      Magic_Rift_Void_strip_11: -918706143000843296
+      Magic_Rift_Void_strip_12: -3630981850620475462
+      Magic_Rift_Void_strip_13: 1813559118667573645
+      Magic_Rift_Void_strip_14: -4676285259884799000
+      Magic_Rift_Void_strip_15: 3884910516380363700
+      Magic_Rift_Void_strip_16: -2796221944583498669
+      Magic_Rift_Void_strip_17: -7424621966041861525
+      Magic_Rift_Void_strip_18: 1033987482840297140
+      Magic_Rift_Void_strip_19: 3447853703532765012
+      Magic_Rift_Void_strip_2: 4910640084875149977
+      Magic_Rift_Void_strip_20: -4842780623597625767
+      Magic_Rift_Void_strip_21: -2680872197290358939
+      Magic_Rift_Void_strip_22: 8272710991916774840
+      Magic_Rift_Void_strip_23: 7110423994015481271
+      Magic_Rift_Void_strip_24: -353904995227646293
+      Magic_Rift_Void_strip_25: 7512487855501448047
+      Magic_Rift_Void_strip_3: -908623321753394788
+      Magic_Rift_Void_strip_4: 7436325924104702467
+      Magic_Rift_Void_strip_5: 2781062859954394304
+      Magic_Rift_Void_strip_6: -3895465853379810403
+      Magic_Rift_Void_strip_7: 8420258058455675952
+      Magic_Rift_Void_strip_8: -4056882348099530649
+      Magic_Rift_Void_strip_9: -7330669211926946168
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

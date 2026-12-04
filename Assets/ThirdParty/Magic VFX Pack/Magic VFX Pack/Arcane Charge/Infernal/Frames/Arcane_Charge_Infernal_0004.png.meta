@@ -1,0 +1,611 @@
+fileFormatVersion: 2
+guid: c8cf0a89aed02c645a0866b296f18676
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4765472048942929052
+    second: Arcane_Charge_Infernal_0004_0
+  - first:
+      213: -5595071853432591043
+    second: Arcane_Charge_Infernal_0004_1
+  - first:
+      213: 1628700644892626329
+    second: Arcane_Charge_Infernal_0004_2
+  - first:
+      213: -6984464293294031396
+    second: Arcane_Charge_Infernal_0004_3
+  - first:
+      213: -2296985143327554481
+    second: Arcane_Charge_Infernal_0004_4
+  - first:
+      213: -2470640629485329607
+    second: Arcane_Charge_Infernal_0004_5
+  - first:
+      213: 1838368983836593316
+    second: Arcane_Charge_Infernal_0004_6
+  - first:
+      213: 5988051092549315336
+    second: Arcane_Charge_Infernal_0004_7
+  - first:
+      213: -8930341348864864953
+    second: Arcane_Charge_Infernal_0004_8
+  - first:
+      213: 948583028642068882
+    second: Arcane_Charge_Infernal_0004_9
+  - first:
+      213: 7651825057230736116
+    second: Arcane_Charge_Infernal_0004_10
+  - first:
+      213: -5719962817581769426
+    second: Arcane_Charge_Infernal_0004_11
+  - first:
+      213: 2451436498517680972
+    second: Arcane_Charge_Infernal_0004_12
+  - first:
+      213: 573455304499089713
+    second: Arcane_Charge_Infernal_0004_13
+  - first:
+      213: 5126645693589020104
+    second: Arcane_Charge_Infernal_0004_14
+  - first:
+      213: 3945669774710864897
+    second: Arcane_Charge_Infernal_0004_15
+  - first:
+      213: 1581744938967110020
+    second: Arcane_Charge_Infernal_0004_16
+  - first:
+      213: 7787207708678168750
+    second: Arcane_Charge_Infernal_0004_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Arcane_Charge_Infernal_0004_0
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 87
+        width: 32
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c94db48749b522240800000000000000
+      internalID: 4765472048942929052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Infernal_0004_1
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 96
+        width: 39
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3d2d531bcf4a52b0800000000000000
+      internalID: -5595071853432591043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Infernal_0004_2
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 114
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99d46487b9e4a9610800000000000000
+      internalID: 1628700644892626329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Infernal_0004_3
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 100
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cdd3fc30bb2321f90800000000000000
+      internalID: -6984464293294031396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Infernal_0004_4
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 82
+        width: 28
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f448c9d9e287f10e0800000000000000
+      internalID: -2296985143327554481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Infernal_0004_5
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 75
+        width: 30
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93321efff6586bdd0800000000000000
+      internalID: -2470640629485329607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Infernal_0004_6
+      rect:
+        serializedVersion: 2
+        x: 9
+        y: 46
+        width: 13
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ac0da7c9d2338910800000000000000
+      internalID: 1838368983836593316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Infernal_0004_7
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 38
+        width: 17
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80baa4c1eb4d91350800000000000000
+      internalID: 5988051092549315336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Infernal_0004_8
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 56
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74d4de1bbdd011480800000000000000
+      internalID: -8930341348864864953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Infernal_0004_9
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 33
+        width: 21
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 299bc2e1d3b0a2d00800000000000000
+      internalID: 948583028642068882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Infernal_0004_10
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 57
+        width: 15
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4facba3395eb03a60800000000000000
+      internalID: 7651825057230736116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Infernal_0004_11
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 58
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2d98918f1c9e90b0800000000000000
+      internalID: -5719962817581769426
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Infernal_0004_12
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 35
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c43e293d180450220800000000000000
+      internalID: 2451436498517680972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Infernal_0004_13
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 12
+        width: 36
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1315b37af8255f700800000000000000
+      internalID: 573455304499089713
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Infernal_0004_14
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 24
+        width: 29
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cdd8af9811852740800000000000000
+      internalID: 5126645693589020104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Infernal_0004_15
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 32
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10cf2aa41c5d1c630800000000000000
+      internalID: 3945669774710864897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Infernal_0004_16
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 11
+        width: 36
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 481186c34ac73f510800000000000000
+      internalID: 1581744938967110020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Charge_Infernal_0004_17
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 6
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea022f31728b11c60800000000000000
+      internalID: 7787207708678168750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Arcane_Charge_Infernal_0004_0: 4765472048942929052
+      Arcane_Charge_Infernal_0004_1: -5595071853432591043
+      Arcane_Charge_Infernal_0004_10: 7651825057230736116
+      Arcane_Charge_Infernal_0004_11: -5719962817581769426
+      Arcane_Charge_Infernal_0004_12: 2451436498517680972
+      Arcane_Charge_Infernal_0004_13: 573455304499089713
+      Arcane_Charge_Infernal_0004_14: 5126645693589020104
+      Arcane_Charge_Infernal_0004_15: 3945669774710864897
+      Arcane_Charge_Infernal_0004_16: 1581744938967110020
+      Arcane_Charge_Infernal_0004_17: 7787207708678168750
+      Arcane_Charge_Infernal_0004_2: 1628700644892626329
+      Arcane_Charge_Infernal_0004_3: -6984464293294031396
+      Arcane_Charge_Infernal_0004_4: -2296985143327554481
+      Arcane_Charge_Infernal_0004_5: -2470640629485329607
+      Arcane_Charge_Infernal_0004_6: 1838368983836593316
+      Arcane_Charge_Infernal_0004_7: 5988051092549315336
+      Arcane_Charge_Infernal_0004_8: -8930341348864864953
+      Arcane_Charge_Infernal_0004_9: 948583028642068882
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

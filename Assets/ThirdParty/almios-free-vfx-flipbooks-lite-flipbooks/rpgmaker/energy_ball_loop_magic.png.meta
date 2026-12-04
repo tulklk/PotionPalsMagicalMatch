@@ -1,0 +1,611 @@
+fileFormatVersion: 2
+guid: e29ddb3af1eda5b4a8a38cec18b782d0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5838426813524995842
+    second: energy_ball_loop_magic_0
+  - first:
+      213: -8899466427511037623
+    second: energy_ball_loop_magic_1
+  - first:
+      213: -2781875798196739494
+    second: energy_ball_loop_magic_2
+  - first:
+      213: -2482540155134453440
+    second: energy_ball_loop_magic_3
+  - first:
+      213: 3245320670901853162
+    second: energy_ball_loop_magic_4
+  - first:
+      213: 3194742408198399395
+    second: energy_ball_loop_magic_5
+  - first:
+      213: -7041138532675887216
+    second: energy_ball_loop_magic_6
+  - first:
+      213: 4387421881649878984
+    second: energy_ball_loop_magic_7
+  - first:
+      213: -8007934527678812258
+    second: energy_ball_loop_magic_8
+  - first:
+      213: -4681608619145039565
+    second: energy_ball_loop_magic_9
+  - first:
+      213: -5034808100251708471
+    second: energy_ball_loop_magic_10
+  - first:
+      213: -7600960404439768777
+    second: energy_ball_loop_magic_11
+  - first:
+      213: 2279477065119853446
+    second: energy_ball_loop_magic_12
+  - first:
+      213: -1961241320376758965
+    second: energy_ball_loop_magic_13
+  - first:
+      213: 2899550257367905302
+    second: energy_ball_loop_magic_14
+  - first:
+      213: -5523211929652914912
+    second: energy_ball_loop_magic_15
+  - first:
+      213: -404368454763603628
+    second: energy_ball_loop_magic_16
+  - first:
+      213: 3385586378322988137
+    second: energy_ball_loop_magic_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: energy_ball_loop_magic_0
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 604
+        width: 142
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef01ab41fbdb9fea0800000000000000
+      internalID: -5838426813524995842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_magic_1
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 603
+        width: 138
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 941a0b18f6ebe7480800000000000000
+      internalID: -8899466427511037623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_magic_2
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 604
+        width: 141
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a522a3753bac469d0800000000000000
+      internalID: -2781875798196739494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_magic_3
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 605
+        width: 143
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0495198c1ee3c8dd0800000000000000
+      internalID: -2482540155134453440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_magic_4
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 606
+        width: 141
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aeb565ba4f1b90d20800000000000000
+      internalID: 3245320670901853162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_magic_5
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 416
+        width: 140
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a5aa853b41065c20800000000000000
+      internalID: 3194742408198399395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_magic_6
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 413
+        width: 136
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09fd9816fc9d84e90800000000000000
+      internalID: -7041138532675887216
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_magic_7
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 412
+        width: 135
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c7548fa4f043ec30800000000000000
+      internalID: 4387421881649878984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_magic_8
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 410
+        width: 138
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9f6e1599f91ed090800000000000000
+      internalID: -8007934527678812258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_magic_9
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 408
+        width: 139
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 331f37ed3c5970fb0800000000000000
+      internalID: -4681608619145039565
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_magic_10
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 215
+        width: 138
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c3dc3855b4c02ab0800000000000000
+      internalID: -5034808100251708471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_magic_11
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 215
+        width: 141
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 731ee85a8c6f38690800000000000000
+      internalID: -7600960404439768777
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_magic_12
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 215
+        width: 143
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68b6e14405452af10800000000000000
+      internalID: 2279477065119853446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_magic_13
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 216
+        width: 141
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4d0024096548c4e0800000000000000
+      internalID: -1961241320376758965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_magic_14
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 218
+        width: 139
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6147ecab8954d3820800000000000000
+      internalID: 2899550257367905302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_magic_15
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 27
+        width: 136
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02596d1630c9953b0800000000000000
+      internalID: -5523211929652914912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_magic_16
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 28
+        width: 135
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45911776805636af0800000000000000
+      internalID: -404368454763603628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_magic_17
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 28
+        width: 138
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96cc75c9fd40cfe20800000000000000
+      internalID: 3385586378322988137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      energy_ball_loop_magic_0: -5838426813524995842
+      energy_ball_loop_magic_1: -8899466427511037623
+      energy_ball_loop_magic_10: -5034808100251708471
+      energy_ball_loop_magic_11: -7600960404439768777
+      energy_ball_loop_magic_12: 2279477065119853446
+      energy_ball_loop_magic_13: -1961241320376758965
+      energy_ball_loop_magic_14: 2899550257367905302
+      energy_ball_loop_magic_15: -5523211929652914912
+      energy_ball_loop_magic_16: -404368454763603628
+      energy_ball_loop_magic_17: 3385586378322988137
+      energy_ball_loop_magic_2: -2781875798196739494
+      energy_ball_loop_magic_3: -2482540155134453440
+      energy_ball_loop_magic_4: 3245320670901853162
+      energy_ball_loop_magic_5: 3194742408198399395
+      energy_ball_loop_magic_6: -7041138532675887216
+      energy_ball_loop_magic_7: 4387421881649878984
+      energy_ball_loop_magic_8: -8007934527678812258
+      energy_ball_loop_magic_9: -4681608619145039565
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

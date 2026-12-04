@@ -1,0 +1,2249 @@
+fileFormatVersion: 2
+guid: 71c10b69fb528eb479275afa1d0597a9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8380424685145341170
+    second: star_burst_gold_0
+  - first:
+      213: -390648449425417670
+    second: star_burst_gold_1
+  - first:
+      213: -28933747962998714
+    second: star_burst_gold_2
+  - first:
+      213: 5406631329474563325
+    second: star_burst_gold_3
+  - first:
+      213: 4171341347210801198
+    second: star_burst_gold_4
+  - first:
+      213: 4943385580872038012
+    second: star_burst_gold_5
+  - first:
+      213: -8526995182230731483
+    second: star_burst_gold_6
+  - first:
+      213: -8836366213568789439
+    second: star_burst_gold_7
+  - first:
+      213: 5692382639307357740
+    second: star_burst_gold_8
+  - first:
+      213: 5464168309471410646
+    second: star_burst_gold_9
+  - first:
+      213: -2418679963589096973
+    second: star_burst_gold_10
+  - first:
+      213: 6531762377275107676
+    second: star_burst_gold_11
+  - first:
+      213: -3145199179023089673
+    second: star_burst_gold_12
+  - first:
+      213: 4817739087772154174
+    second: star_burst_gold_13
+  - first:
+      213: 5765275235122418654
+    second: star_burst_gold_14
+  - first:
+      213: 7911467033649330536
+    second: star_burst_gold_15
+  - first:
+      213: -7387434256353699349
+    second: star_burst_gold_16
+  - first:
+      213: 1650678851523669
+    second: star_burst_gold_17
+  - first:
+      213: -1854875748998358406
+    second: star_burst_gold_18
+  - first:
+      213: -830148929425635277
+    second: star_burst_gold_19
+  - first:
+      213: 572462994423260404
+    second: star_burst_gold_20
+  - first:
+      213: 8295945018163002521
+    second: star_burst_gold_21
+  - first:
+      213: -3516078456657678641
+    second: star_burst_gold_22
+  - first:
+      213: 7964710575895064690
+    second: star_burst_gold_23
+  - first:
+      213: 5992757577276638243
+    second: star_burst_gold_24
+  - first:
+      213: 6290250569249620527
+    second: star_burst_gold_25
+  - first:
+      213: -6494313189064591039
+    second: star_burst_gold_26
+  - first:
+      213: -6210619147553297841
+    second: star_burst_gold_27
+  - first:
+      213: -2073146367767570473
+    second: star_burst_gold_28
+  - first:
+      213: 5637784136744375449
+    second: star_burst_gold_29
+  - first:
+      213: -6675076863866112001
+    second: star_burst_gold_30
+  - first:
+      213: -7622340637597829704
+    second: star_burst_gold_31
+  - first:
+      213: -4908813932266176441
+    second: star_burst_gold_32
+  - first:
+      213: 2434792765529937743
+    second: star_burst_gold_33
+  - first:
+      213: 5701176097049680020
+    second: star_burst_gold_34
+  - first:
+      213: 3672996408212504030
+    second: star_burst_gold_35
+  - first:
+      213: -274469113661395750
+    second: star_burst_gold_36
+  - first:
+      213: -1502062891177681974
+    second: star_burst_gold_37
+  - first:
+      213: 546160216349000855
+    second: star_burst_gold_38
+  - first:
+      213: -6270360930557613097
+    second: star_burst_gold_39
+  - first:
+      213: 847014121669940382
+    second: star_burst_gold_40
+  - first:
+      213: 7853546202504639229
+    second: star_burst_gold_41
+  - first:
+      213: 7328224361170304404
+    second: star_burst_gold_42
+  - first:
+      213: -7433546781529217981
+    second: star_burst_gold_43
+  - first:
+      213: 7609443146575761065
+    second: star_burst_gold_44
+  - first:
+      213: -3994285102608534203
+    second: star_burst_gold_45
+  - first:
+      213: -6960080671844792107
+    second: star_burst_gold_46
+  - first:
+      213: 1519315215029205485
+    second: star_burst_gold_47
+  - first:
+      213: -2183253215718921897
+    second: star_burst_gold_48
+  - first:
+      213: 5601643758195946453
+    second: star_burst_gold_49
+  - first:
+      213: -3996420772146891764
+    second: star_burst_gold_50
+  - first:
+      213: 6912472446162130680
+    second: star_burst_gold_51
+  - first:
+      213: 7420373117791808604
+    second: star_burst_gold_52
+  - first:
+      213: 5148152918126436792
+    second: star_burst_gold_53
+  - first:
+      213: 5188924479066560162
+    second: star_burst_gold_54
+  - first:
+      213: 1776289410357604949
+    second: star_burst_gold_55
+  - first:
+      213: 3048688805499698520
+    second: star_burst_gold_56
+  - first:
+      213: -6177413245133684294
+    second: star_burst_gold_57
+  - first:
+      213: -4170453303687253548
+    second: star_burst_gold_58
+  - first:
+      213: -508917945896421077
+    second: star_burst_gold_59
+  - first:
+      213: 3003589100012451887
+    second: star_burst_gold_60
+  - first:
+      213: -1086317697403120782
+    second: star_burst_gold_61
+  - first:
+      213: -6745316223086705084
+    second: star_burst_gold_62
+  - first:
+      213: -6118757457509621998
+    second: star_burst_gold_63
+  - first:
+      213: 3078657200976774899
+    second: star_burst_gold_64
+  - first:
+      213: 5216615691692626874
+    second: star_burst_gold_65
+  - first:
+      213: 4435056842067776250
+    second: star_burst_gold_66
+  - first:
+      213: 883573240633984348
+    second: star_burst_gold_67
+  - first:
+      213: -5288191919801220988
+    second: star_burst_gold_68
+  - first:
+      213: 7295390012334985346
+    second: star_burst_gold_69
+  - first:
+      213: -5855122079089327325
+    second: star_burst_gold_70
+  - first:
+      213: 1748551033108248400
+    second: star_burst_gold_71
+  - first:
+      213: -6065492933196585794
+    second: star_burst_gold_72
+  - first:
+      213: 357828070771610667
+    second: star_burst_gold_73
+  - first:
+      213: 3344741451878651433
+    second: star_burst_gold_74
+  - first:
+      213: 4780426175957252793
+    second: star_burst_gold_75
+  - first:
+      213: 4459320160748787150
+    second: star_burst_gold_76
+  - first:
+      213: 2830243173087296402
+    second: star_burst_gold_77
+  - first:
+      213: -2114704086722391090
+    second: star_burst_gold_78
+  - first:
+      213: -7200482912907125820
+    second: star_burst_gold_79
+  - first:
+      213: 841589269122631189
+    second: star_burst_gold_80
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 1
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 0
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 50
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: star_burst_gold_0
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 1367
+        width: 82
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e034ff67620c2bb80800000000000000
+      internalID: -8380424685145341170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_gold_1
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 1350
+        width: 114
+        height: 115
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3ad0f31e43249af0800000000000000
+      internalID: -390648449425417670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_gold_2
+      rect:
+        serializedVersion: 2
+        x: 573
+        y: 1335
+        width: 142
+        height: 145
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64015a6d8e4399ff0800000000000000
+      internalID: -28933747962998714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_gold_3
+      rect:
+        serializedVersion: 2
+        x: 820
+        y: 1324
+        width: 163
+        height: 168
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfc44d07c86380b40800000000000000
+      internalID: 5406631329474563325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_gold_4
+      rect:
+        serializedVersion: 2
+        x: 1068
+        y: 1318
+        width: 178
+        height: 182
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e203665cad493e930800000000000000
+      internalID: 4171341347210801198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_gold_5
+      rect:
+        serializedVersion: 2
+        x: 1321
+        y: 1317
+        width: 183
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c767aaf9efe6a9440800000000000000
+      internalID: 4943385580872038012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_gold_6
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 1063
+        width: 183
+        height: 183
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5258ba94f070aa980800000000000000
+      internalID: -8526995182230731483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_gold_7
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 1067
+        width: 179
+        height: 178
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14408feeebbee5580800000000000000
+      internalID: -8836366213568789439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_gold_8
+      rect:
+        serializedVersion: 2
+        x: 552
+        y: 1064
+        width: 176
+        height: 176
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c2ef385d9d76ffe40800000000000000
+      internalID: 5692382639307357740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_gold_9
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 1056
+        width: 192
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d97df68020a4db40800000000000000
+      internalID: 5464168309471410646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_gold_10
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 1050
+        width: 204
+        height: 204
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f9cae8436f1f6ed0800000000000000
+      internalID: -2418679963589096973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_gold_11
+      rect:
+        serializedVersion: 2
+        x: 1300
+        y: 1044
+        width: 216
+        height: 216
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c596ebe764b75aa50800000000000000
+      internalID: 6531762377275107676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_gold_12
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 784
+        width: 224
+        height: 224
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ff7a7ab2020a54d0800000000000000
+      internalID: -3145199179023089673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_gold_13
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 779
+        width: 234
+        height: 234
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e397c23cc2c0cd240800000000000000
+      internalID: 4817739087772154174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_gold_14
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 776
+        width: 240
+        height: 240
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed314d5d74f520050800000000000000
+      internalID: 5765275235122418654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_gold_15
+      rect:
+        serializedVersion: 2
+        x: 774
+        y: 774
+        width: 244
+        height: 244
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 869b1e0b95d2bcd60800000000000000
+      internalID: 7911467033649330536
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_gold_16
+      rect:
+        serializedVersion: 2
+        x: 1028
+        y: 772
+        width: 248
+        height: 248
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be95c742faf8a7990800000000000000
+      internalID: -7387434256353699349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_gold_17
+      rect:
+        serializedVersion: 2
+        x: 1283
+        y: 771
+        width: 250
+        height: 250
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 554559e984dd50000800000000000000
+      internalID: 1650678851523669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_gold_18
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 515
+        width: 250
+        height: 250
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7a577675582246e0800000000000000
+      internalID: -1854875748998358406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_gold_19
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 515
+        width: 252
+        height: 251
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3380aee62f7ba74f0800000000000000
+      internalID: -830148929425635277
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_gold_20
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 515
+        width: 252
+        height: 251
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f4a7a57f0cc1f700800000000000000
+      internalID: 572462994423260404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_gold_21
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 515
+        width: 251
+        height: 251
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99cf6cb4a0e112370800000000000000
+      internalID: 8295945018163002521
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_gold_22
+      rect:
+        serializedVersion: 2
+        x: 1026
+        y: 516
+        width: 250
+        height: 250
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fcee38cc541643fc0800000000000000
+      internalID: -3516078456657678641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_gold_23
+      rect:
+        serializedVersion: 2
+        x: 1282
+        y: 516
+        width: 249
+        height: 249
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 270b507e116588e60800000000000000
+      internalID: 7964710575895064690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_gold_24
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 261
+        width: 184
+        height: 248
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 324ca9af34d8a2350800000000000000
+      internalID: 5992757577276638243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_gold_25
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 306
+        width: 87
+        height: 158
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f228258c0957b4750800000000000000
+      internalID: 6290250569249620527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_gold_26
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 360
+        width: 160
+        height: 144
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 149bba910909fd5a0800000000000000
+      internalID: -6494313189064591039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_gold_27
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 378
+        width: 76
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4aa8d26ac27fc9a0800000000000000
+      internalID: -6210619147553297841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_gold_28
+      rect:
+        serializedVersion: 2
+        x: 533
+        y: 387
+        width: 132
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d792ddcc54ba33e0800000000000000
+      internalID: -2073146367767570473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_gold_29
+      rect:
+        serializedVersion: 2
+        x: 678
+        y: 380
+        width: 73
+        height: 73
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9941bf65dce6d3e40800000000000000
+      internalID: 5637784136744375449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_gold_30
+      rect:
+        serializedVersion: 2
+        x: 789
+        y: 388
+        width: 71
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff7f4d855fc5d53a0800000000000000
+      internalID: -6675076863866112001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_gold_31
+      rect:
+        serializedVersion: 2
+        x: 853
+        y: 429
+        width: 66
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b5f4f23391083690800000000000000
+      internalID: -7622340637597829704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_gold_32
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 381
+        width: 70
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74049c29cb360ebb0800000000000000
+      internalID: -4908813932266176441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_gold_33
+      rect:
+        serializedVersion: 2
+        x: 1046
+        y: 389
+        width: 68
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f475a13ce1f1ac120800000000000000
+      internalID: 2434792765529937743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_gold_34
+      rect:
+        serializedVersion: 2
+        x: 1110
+        y: 430
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49818924475ae1f40800000000000000
+      internalID: 5701176097049680020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_gold_35
+      rect:
+        serializedVersion: 2
+        x: 1194
+        y: 382
+        width: 68
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eddbaccd5ca19f230800000000000000
+      internalID: 3672996408212504030
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_gold_36
+      rect:
+        serializedVersion: 2
+        x: 1303
+        y: 390
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adc656a9bc3e03cf0800000000000000
+      internalID: -274469113661395750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_gold_37
+      rect:
+        serializedVersion: 2
+        x: 1367
+        y: 431
+        width: 62
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acbde0d32c9972be0800000000000000
+      internalID: -1502062891177681974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_gold_38
+      rect:
+        serializedVersion: 2
+        x: 1452
+        y: 383
+        width: 65
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 794cee5b2d9549700800000000000000
+      internalID: 546160216349000855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_gold_39
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 261
+        width: 149
+        height: 105
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7db20a894f33bf8a0800000000000000
+      internalID: -6270360930557613097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_gold_40
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 305
+        width: 76
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9450e12bd231cb00800000000000000
+      internalID: 847014121669940382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_gold_41
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 261
+        width: 131
+        height: 103
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df2386b49a66dfc60800000000000000
+      internalID: 7853546202504639229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_gold_42
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 305
+        width: 68
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49d7be9da3513b560800000000000000
+      internalID: 7328224361170304404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_gold_43
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 261
+        width: 128
+        height: 101
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 344e3b9369cb6d890800000000000000
+      internalID: -7433546781529217981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_gold_44
+      rect:
+        serializedVersion: 2
+        x: 937
+        y: 305
+        width: 67
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9aecd2aa93c2a9960800000000000000
+      internalID: 7609443146575761065
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_gold_45
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 296
+        width: 65
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 545326f9cd27198c0800000000000000
+      internalID: -3994285102608534203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_gold_46
+      rect:
+        serializedVersion: 2
+        x: 1109
+        y: 261
+        width: 68
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d801aa4183d86f90800000000000000
+      internalID: -6960080671844792107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_gold_47
+      rect:
+        serializedVersion: 2
+        x: 1195
+        y: 305
+        width: 65
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de979ad6321b51510800000000000000
+      internalID: 1519315215029205485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_gold_48
+      rect:
+        serializedVersion: 2
+        x: 1307
+        y: 296
+        width: 62
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 759285684c683b1e0800000000000000
+      internalID: -2183253215718921897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_gold_49
+      rect:
+        serializedVersion: 2
+        x: 1366
+        y: 261
+        width: 66
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d3bd8db1590dbd40800000000000000
+      internalID: 5601643758195946453
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_gold_50
+      rect:
+        serializedVersion: 2
+        x: 1453
+        y: 306
+        width: 62
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c04313f4b7cd988c0800000000000000
+      internalID: -3996420772146891764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_gold_51
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 135
+        width: 62
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f65b21e0190eef50800000000000000
+      internalID: 6912472446162130680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_gold_52
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 176
+        width: 60
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5ca6da29067af660800000000000000
+      internalID: 7420373117791808604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_gold_53
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 128
+        width: 63
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b1215e8dc9e17740800000000000000
+      internalID: 5148152918126436792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_gold_54
+      rect:
+        serializedVersion: 2
+        x: 281
+        y: 136
+        width: 60
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a657155253c20840800000000000000
+      internalID: 5188924479066560162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_gold_55
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 177
+        width: 57
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55237aabec5a6a810800000000000000
+      internalID: 1776289410357604949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_gold_56
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 129
+        width: 60
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85df482e05e1f4a20800000000000000
+      internalID: 3048688805499698520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_gold_57
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 137
+        width: 57
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab18305026b654aa0800000000000000
+      internalID: -6177413245133684294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_gold_58
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 178
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d1fd59f0d29f16c0800000000000000
+      internalID: -4170453303687253548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_gold_59
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 130
+        width: 56
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b29b50713d5ffe8f0800000000000000
+      internalID: -508917945896421077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_gold_60
+      rect:
+        serializedVersion: 2
+        x: 797
+        y: 139
+        width: 51
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f283a7d6f54eea920800000000000000
+      internalID: 3003589100012451887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_gold_61
+      rect:
+        serializedVersion: 2
+        x: 862
+        y: 180
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 273111d4fcf9ce0f0800000000000000
+      internalID: -1086317697403120782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_gold_62
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 132
+        width: 51
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 446cc3122a2d362a0800000000000000
+      internalID: -6745316223086705084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_gold_63
+      rect:
+        serializedVersion: 2
+        x: 1057
+        y: 142
+        width: 43
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21fdd5ec28ec51ba0800000000000000
+      internalID: -6118757457509621998
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_gold_64
+      rect:
+        serializedVersion: 2
+        x: 1122
+        y: 183
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f64b61b96699ba20800000000000000
+      internalID: 3078657200976774899
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_gold_65
+      rect:
+        serializedVersion: 2
+        x: 1208
+        y: 135
+        width: 43
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab351113554256840800000000000000
+      internalID: 5216615691692626874
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_gold_66
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 40
+        width: 60
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af29d1e23bc7c8d30800000000000000
+      internalID: 4435056842067776250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_gold_67
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 5
+        width: 62
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5587055e25134c00800000000000000
+      internalID: 883573240633984348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_gold_68
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 50
+        width: 60
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 480482c87719c96b0800000000000000
+      internalID: -5288191919801220988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_gold_69
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 41
+        width: 57
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 280d827409e6e3560800000000000000
+      internalID: 7295390012334985346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_gold_70
+      rect:
+        serializedVersion: 2
+        x: 345
+        y: 5
+        width: 60
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3238557ad7d6ebea0800000000000000
+      internalID: -5855122079089327325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_gold_71
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 51
+        width: 57
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0573f0086e9144810800000000000000
+      internalID: 1748551033108248400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_gold_72
+      rect:
+        serializedVersion: 2
+        x: 543
+        y: 42
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb4ec29405a03dba0800000000000000
+      internalID: -6065492933196585794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_gold_73
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 6
+        width: 56
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2451090cb247f400800000000000000
+      internalID: 357828070771610667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_gold_74
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 52
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92650c811a8ea6e20800000000000000
+      internalID: 3344741451878651433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_gold_75
+      rect:
+        serializedVersion: 2
+        x: 801
+        y: 43
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ba39ec774c775240800000000000000
+      internalID: 4780426175957252793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_gold_76
+      rect:
+        serializedVersion: 2
+        x: 861
+        y: 7
+        width: 51
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec55b294f00b2ed30800000000000000
+      internalID: 4459320160748787150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_gold_77
+      rect:
+        serializedVersion: 2
+        x: 949
+        y: 53
+        width: 48
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29bb7dfab2b074720800000000000000
+      internalID: 2830243173087296402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_gold_78
+      rect:
+        serializedVersion: 2
+        x: 1061
+        y: 47
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec358d956df07a2e0800000000000000
+      internalID: -2114704086722391090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_gold_79
+      rect:
+        serializedVersion: 2
+        x: 1209
+        y: 57
+        width: 40
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cb96e4c0feb21c90800000000000000
+      internalID: -7200482912907125820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: star_burst_gold_80
+      rect:
+        serializedVersion: 2
+        x: 1122
+        y: 9
+        width: 42
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 516c5d83bfcedab00800000000000000
+      internalID: 841589269122631189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      star_burst_gold_0: -8380424685145341170
+      star_burst_gold_1: -390648449425417670
+      star_burst_gold_10: -2418679963589096973
+      star_burst_gold_11: 6531762377275107676
+      star_burst_gold_12: -3145199179023089673
+      star_burst_gold_13: 4817739087772154174
+      star_burst_gold_14: 5765275235122418654
+      star_burst_gold_15: 7911467033649330536
+      star_burst_gold_16: -7387434256353699349
+      star_burst_gold_17: 1650678851523669
+      star_burst_gold_18: -1854875748998358406
+      star_burst_gold_19: -830148929425635277
+      star_burst_gold_2: -28933747962998714
+      star_burst_gold_20: 572462994423260404
+      star_burst_gold_21: 8295945018163002521
+      star_burst_gold_22: -3516078456657678641
+      star_burst_gold_23: 7964710575895064690
+      star_burst_gold_24: 5992757577276638243
+      star_burst_gold_25: 6290250569249620527
+      star_burst_gold_26: -6494313189064591039
+      star_burst_gold_27: -6210619147553297841
+      star_burst_gold_28: -2073146367767570473
+      star_burst_gold_29: 5637784136744375449
+      star_burst_gold_3: 5406631329474563325
+      star_burst_gold_30: -6675076863866112001
+      star_burst_gold_31: -7622340637597829704
+      star_burst_gold_32: -4908813932266176441
+      star_burst_gold_33: 2434792765529937743
+      star_burst_gold_34: 5701176097049680020
+      star_burst_gold_35: 3672996408212504030
+      star_burst_gold_36: -274469113661395750
+      star_burst_gold_37: -1502062891177681974
+      star_burst_gold_38: 546160216349000855
+      star_burst_gold_39: -6270360930557613097
+      star_burst_gold_4: 4171341347210801198
+      star_burst_gold_40: 847014121669940382
+      star_burst_gold_41: 7853546202504639229
+      star_burst_gold_42: 7328224361170304404
+      star_burst_gold_43: -7433546781529217981
+      star_burst_gold_44: 7609443146575761065
+      star_burst_gold_45: -3994285102608534203
+      star_burst_gold_46: -6960080671844792107
+      star_burst_gold_47: 1519315215029205485
+      star_burst_gold_48: -2183253215718921897
+      star_burst_gold_49: 5601643758195946453
+      star_burst_gold_5: 4943385580872038012
+      star_burst_gold_50: -3996420772146891764
+      star_burst_gold_51: 6912472446162130680
+      star_burst_gold_52: 7420373117791808604
+      star_burst_gold_53: 5148152918126436792
+      star_burst_gold_54: 5188924479066560162
+      star_burst_gold_55: 1776289410357604949
+      star_burst_gold_56: 3048688805499698520
+      star_burst_gold_57: -6177413245133684294
+      star_burst_gold_58: -4170453303687253548
+      star_burst_gold_59: -508917945896421077
+      star_burst_gold_6: -8526995182230731483
+      star_burst_gold_60: 3003589100012451887
+      star_burst_gold_61: -1086317697403120782
+      star_burst_gold_62: -6745316223086705084
+      star_burst_gold_63: -6118757457509621998
+      star_burst_gold_64: 3078657200976774899
+      star_burst_gold_65: 5216615691692626874
+      star_burst_gold_66: 4435056842067776250
+      star_burst_gold_67: 883573240633984348
+      star_burst_gold_68: -5288191919801220988
+      star_burst_gold_69: 7295390012334985346
+      star_burst_gold_7: -8836366213568789439
+      star_burst_gold_70: -5855122079089327325
+      star_burst_gold_71: 1748551033108248400
+      star_burst_gold_72: -6065492933196585794
+      star_burst_gold_73: 357828070771610667
+      star_burst_gold_74: 3344741451878651433
+      star_burst_gold_75: 4780426175957252793
+      star_burst_gold_76: 4459320160748787150
+      star_burst_gold_77: 2830243173087296402
+      star_burst_gold_78: -2114704086722391090
+      star_burst_gold_79: -7200482912907125820
+      star_burst_gold_8: 5692382639307357740
+      star_burst_gold_80: 841589269122631189
+      star_burst_gold_9: 5464168309471410646
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

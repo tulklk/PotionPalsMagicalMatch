@@ -1,0 +1,923 @@
+fileFormatVersion: 2
+guid: 77b035fe8d598954290a6231e987d1b1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2787853157582062425
+    second: Magic_Beam_Verdant_strip_0
+  - first:
+      213: -4626089367320980551
+    second: Magic_Beam_Verdant_strip_1
+  - first:
+      213: 2597091662725755796
+    second: Magic_Beam_Verdant_strip_2
+  - first:
+      213: -6412801720523082892
+    second: Magic_Beam_Verdant_strip_3
+  - first:
+      213: 8655976770155845798
+    second: Magic_Beam_Verdant_strip_4
+  - first:
+      213: 54400499782330769
+    second: Magic_Beam_Verdant_strip_5
+  - first:
+      213: -3969466692232473747
+    second: Magic_Beam_Verdant_strip_6
+  - first:
+      213: 8912471806883738964
+    second: Magic_Beam_Verdant_strip_7
+  - first:
+      213: 6820279191558484171
+    second: Magic_Beam_Verdant_strip_8
+  - first:
+      213: 5542657748278676474
+    second: Magic_Beam_Verdant_strip_9
+  - first:
+      213: -5382895343874505480
+    second: Magic_Beam_Verdant_strip_10
+  - first:
+      213: -157371459140391182
+    second: Magic_Beam_Verdant_strip_11
+  - first:
+      213: 3631832211099719778
+    second: Magic_Beam_Verdant_strip_12
+  - first:
+      213: 8713868003872198575
+    second: Magic_Beam_Verdant_strip_13
+  - first:
+      213: -3186747512767975379
+    second: Magic_Beam_Verdant_strip_14
+  - first:
+      213: 7163195883893238315
+    second: Magic_Beam_Verdant_strip_15
+  - first:
+      213: -4125706912335701828
+    second: Magic_Beam_Verdant_strip_16
+  - first:
+      213: -6228893609839022534
+    second: Magic_Beam_Verdant_strip_17
+  - first:
+      213: -8593233654415472883
+    second: Magic_Beam_Verdant_strip_18
+  - first:
+      213: -6547657320576650269
+    second: Magic_Beam_Verdant_strip_19
+  - first:
+      213: -3004086570935698085
+    second: Magic_Beam_Verdant_strip_20
+  - first:
+      213: -3633007436781857432
+    second: Magic_Beam_Verdant_strip_21
+  - first:
+      213: 943300882584072497
+    second: Magic_Beam_Verdant_strip_22
+  - first:
+      213: -4884079506298857847
+    second: Magic_Beam_Verdant_strip_23
+  - first:
+      213: 3771791824027104372
+    second: Magic_Beam_Verdant_strip_24
+  - first:
+      213: 8914710000668591835
+    second: Magic_Beam_Verdant_strip_25
+  - first:
+      213: -5498570747534047375
+    second: Magic_Beam_Verdant_strip_26
+  - first:
+      213: 5966954816912984403
+    second: Magic_Beam_Verdant_strip_27
+  - first:
+      213: 3418352316905731880
+    second: Magic_Beam_Verdant_strip_28
+  - first:
+      213: -8692020853680020460
+    second: Magic_Beam_Verdant_strip_29
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Magic_Beam_Verdant_strip_0
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 55
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7acbe58e25e8f49d0800000000000000
+      internalID: -2787853157582062425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Beam_Verdant_strip_1
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 54
+        width: 45
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b31f910b34dccfb0800000000000000
+      internalID: -4626089367320980551
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Beam_Verdant_strip_2
+      rect:
+        serializedVersion: 2
+        x: 391
+        y: 54
+        width: 86
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 493b5e57b19ba0420800000000000000
+      internalID: 2597091662725755796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Beam_Verdant_strip_3
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 54
+        width: 136
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4733539cfc62107a0800000000000000
+      internalID: -6412801720523082892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Beam_Verdant_strip_4
+      rect:
+        serializedVersion: 2
+        x: 648
+        y: 53
+        width: 113
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a81c29d205302870800000000000000
+      internalID: 8655976770155845798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Beam_Verdant_strip_5
+      rect:
+        serializedVersion: 2
+        x: 776
+        y: 52
+        width: 113
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 199212167f441c000800000000000000
+      internalID: 54400499782330769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Beam_Verdant_strip_6
+      rect:
+        serializedVersion: 2
+        x: 904
+        y: 52
+        width: 113
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d631db5131f99e8c0800000000000000
+      internalID: -3969466692232473747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Beam_Verdant_strip_7
+      rect:
+        serializedVersion: 2
+        x: 1032
+        y: 52
+        width: 113
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4553df753e57fab70800000000000000
+      internalID: 8912471806883738964
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Beam_Verdant_strip_8
+      rect:
+        serializedVersion: 2
+        x: 1160
+        y: 52
+        width: 112
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc0f4d11acf76ae50800000000000000
+      internalID: 6820279191558484171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Beam_Verdant_strip_9
+      rect:
+        serializedVersion: 2
+        x: 1288
+        y: 53
+        width: 112
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afb87b51bd97bec40800000000000000
+      internalID: 5542657748278676474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Beam_Verdant_strip_10
+      rect:
+        serializedVersion: 2
+        x: 1416
+        y: 53
+        width: 112
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f4814d543d1c45b0800000000000000
+      internalID: -5382895343874505480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Beam_Verdant_strip_11
+      rect:
+        serializedVersion: 2
+        x: 1544
+        y: 54
+        width: 112
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fee620ed77e0ddf0800000000000000
+      internalID: -157371459140391182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Beam_Verdant_strip_12
+      rect:
+        serializedVersion: 2
+        x: 1672
+        y: 54
+        width: 112
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2689b6a572cd66230800000000000000
+      internalID: 3631832211099719778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Beam_Verdant_strip_13
+      rect:
+        serializedVersion: 2
+        x: 1800
+        y: 54
+        width: 112
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fafc17e08c0ede870800000000000000
+      internalID: 8713868003872198575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Beam_Verdant_strip_14
+      rect:
+        serializedVersion: 2
+        x: 1928
+        y: 53
+        width: 113
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d20fa90750666c3d0800000000000000
+      internalID: -3186747512767975379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Beam_Verdant_strip_15
+      rect:
+        serializedVersion: 2
+        x: 2056
+        y: 53
+        width: 113
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2a2ff344b8c86360800000000000000
+      internalID: 7163195883893238315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Beam_Verdant_strip_16
+      rect:
+        serializedVersion: 2
+        x: 2184
+        y: 53
+        width: 113
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb85bd21c6b8eb6c0800000000000000
+      internalID: -4125706912335701828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Beam_Verdant_strip_17
+      rect:
+        serializedVersion: 2
+        x: 2312
+        y: 53
+        width: 113
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3e28d193468e89a0800000000000000
+      internalID: -6228893609839022534
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Beam_Verdant_strip_18
+      rect:
+        serializedVersion: 2
+        x: 2440
+        y: 53
+        width: 112
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0742ac2583beb880800000000000000
+      internalID: -8593233654415472883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Beam_Verdant_strip_19
+      rect:
+        serializedVersion: 2
+        x: 2568
+        y: 53
+        width: 112
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e3fa00ab5c0225a0800000000000000
+      internalID: -6547657320576650269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Beam_Verdant_strip_20
+      rect:
+        serializedVersion: 2
+        x: 2696
+        y: 53
+        width: 112
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5d3bd81e275f46d0800000000000000
+      internalID: -3004086570935698085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Beam_Verdant_strip_21
+      rect:
+        serializedVersion: 2
+        x: 2824
+        y: 53
+        width: 112
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 865d3481cf6f49dc0800000000000000
+      internalID: -3633007436781857432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Beam_Verdant_strip_22
+      rect:
+        serializedVersion: 2
+        x: 2952
+        y: 53
+        width: 112
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1317cb6a727471d00800000000000000
+      internalID: 943300882584072497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Beam_Verdant_strip_23
+      rect:
+        serializedVersion: 2
+        x: 3080
+        y: 53
+        width: 112
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9869a44e093483cb0800000000000000
+      internalID: -4884079506298857847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Beam_Verdant_strip_24
+      rect:
+        serializedVersion: 2
+        x: 3209
+        y: 53
+        width: 110
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 474bbdd1ea8185430800000000000000
+      internalID: 3771791824027104372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Beam_Verdant_strip_25
+      rect:
+        serializedVersion: 2
+        x: 3337
+        y: 51
+        width: 110
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd64971738967bb70800000000000000
+      internalID: 8914710000668591835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Beam_Verdant_strip_26
+      rect:
+        serializedVersion: 2
+        x: 3466
+        y: 50
+        width: 108
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17701eca90721b3b0800000000000000
+      internalID: -5498570747534047375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Beam_Verdant_strip_27
+      rect:
+        serializedVersion: 2
+        x: 3596
+        y: 49
+        width: 107
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35987ecaac1eec250800000000000000
+      internalID: 5966954816912984403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Beam_Verdant_strip_28
+      rect:
+        serializedVersion: 2
+        x: 3683
+        y: 71
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 827bc4e225d607f20800000000000000
+      internalID: 3418352316905731880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Magic_Beam_Verdant_strip_29
+      rect:
+        serializedVersion: 2
+        x: 3741
+        y: 47
+        width: 217
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4146d1cf51dbf5780800000000000000
+      internalID: -8692020853680020460
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Magic_Beam_Verdant_strip_0: -2787853157582062425
+      Magic_Beam_Verdant_strip_1: -4626089367320980551
+      Magic_Beam_Verdant_strip_10: -5382895343874505480
+      Magic_Beam_Verdant_strip_11: -157371459140391182
+      Magic_Beam_Verdant_strip_12: 3631832211099719778
+      Magic_Beam_Verdant_strip_13: 8713868003872198575
+      Magic_Beam_Verdant_strip_14: -3186747512767975379
+      Magic_Beam_Verdant_strip_15: 7163195883893238315
+      Magic_Beam_Verdant_strip_16: -4125706912335701828
+      Magic_Beam_Verdant_strip_17: -6228893609839022534
+      Magic_Beam_Verdant_strip_18: -8593233654415472883
+      Magic_Beam_Verdant_strip_19: -6547657320576650269
+      Magic_Beam_Verdant_strip_2: 2597091662725755796
+      Magic_Beam_Verdant_strip_20: -3004086570935698085
+      Magic_Beam_Verdant_strip_21: -3633007436781857432
+      Magic_Beam_Verdant_strip_22: 943300882584072497
+      Magic_Beam_Verdant_strip_23: -4884079506298857847
+      Magic_Beam_Verdant_strip_24: 3771791824027104372
+      Magic_Beam_Verdant_strip_25: 8914710000668591835
+      Magic_Beam_Verdant_strip_26: -5498570747534047375
+      Magic_Beam_Verdant_strip_27: 5966954816912984403
+      Magic_Beam_Verdant_strip_28: 3418352316905731880
+      Magic_Beam_Verdant_strip_29: -8692020853680020460
+      Magic_Beam_Verdant_strip_3: -6412801720523082892
+      Magic_Beam_Verdant_strip_4: 8655976770155845798
+      Magic_Beam_Verdant_strip_5: 54400499782330769
+      Magic_Beam_Verdant_strip_6: -3969466692232473747
+      Magic_Beam_Verdant_strip_7: 8912471806883738964
+      Magic_Beam_Verdant_strip_8: 6820279191558484171
+      Magic_Beam_Verdant_strip_9: 5542657748278676474
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,1079 @@
+fileFormatVersion: 2
+guid: 9a2446cdf1230324eac80c6930b8d041
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4334611735539080981
+    second: Arcane_Nova_Void_strip_0
+  - first:
+      213: 138662657772345291
+    second: Arcane_Nova_Void_strip_1
+  - first:
+      213: 7433229981343666102
+    second: Arcane_Nova_Void_strip_2
+  - first:
+      213: -4668053691655563014
+    second: Arcane_Nova_Void_strip_3
+  - first:
+      213: -1374499607691706343
+    second: Arcane_Nova_Void_strip_4
+  - first:
+      213: -7410808912533344510
+    second: Arcane_Nova_Void_strip_5
+  - first:
+      213: -375692853254678656
+    second: Arcane_Nova_Void_strip_6
+  - first:
+      213: 7956894364737852225
+    second: Arcane_Nova_Void_strip_7
+  - first:
+      213: 2619210635640449075
+    second: Arcane_Nova_Void_strip_8
+  - first:
+      213: 4074861138136500253
+    second: Arcane_Nova_Void_strip_9
+  - first:
+      213: -4231136315700925799
+    second: Arcane_Nova_Void_strip_10
+  - first:
+      213: 2731220767477166833
+    second: Arcane_Nova_Void_strip_11
+  - first:
+      213: -2892469647270539841
+    second: Arcane_Nova_Void_strip_12
+  - first:
+      213: 686800603976948171
+    second: Arcane_Nova_Void_strip_13
+  - first:
+      213: 1718542155468384654
+    second: Arcane_Nova_Void_strip_14
+  - first:
+      213: -1560762586175345100
+    second: Arcane_Nova_Void_strip_15
+  - first:
+      213: 9007736242951904355
+    second: Arcane_Nova_Void_strip_16
+  - first:
+      213: 2470135411393171240
+    second: Arcane_Nova_Void_strip_17
+  - first:
+      213: -3803329646358874743
+    second: Arcane_Nova_Void_strip_18
+  - first:
+      213: 6853277230062199103
+    second: Arcane_Nova_Void_strip_19
+  - first:
+      213: 210994813111208090
+    second: Arcane_Nova_Void_strip_20
+  - first:
+      213: 988285914234797989
+    second: Arcane_Nova_Void_strip_21
+  - first:
+      213: -4311474392652989972
+    second: Arcane_Nova_Void_strip_22
+  - first:
+      213: -7306925236869952586
+    second: Arcane_Nova_Void_strip_23
+  - first:
+      213: 4176300204488163088
+    second: Arcane_Nova_Void_strip_24
+  - first:
+      213: 1032958581394538726
+    second: Arcane_Nova_Void_strip_25
+  - first:
+      213: -8596357172632624900
+    second: Arcane_Nova_Void_strip_26
+  - first:
+      213: 694261957465987472
+    second: Arcane_Nova_Void_strip_27
+  - first:
+      213: 3228191796548812724
+    second: Arcane_Nova_Void_strip_28
+  - first:
+      213: -571249020551697599
+    second: Arcane_Nova_Void_strip_29
+  - first:
+      213: -8021247783551481900
+    second: Arcane_Nova_Void_strip_30
+  - first:
+      213: -3662761265702140162
+    second: Arcane_Nova_Void_strip_31
+  - first:
+      213: -3163401675254126571
+    second: Arcane_Nova_Void_strip_32
+  - first:
+      213: -5077083966605600097
+    second: Arcane_Nova_Void_strip_33
+  - first:
+      213: -675430848617782664
+    second: Arcane_Nova_Void_strip_34
+  - first:
+      213: -1547996598848562292
+    second: Arcane_Nova_Void_strip_35
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Arcane_Nova_Void_strip_0
+      rect:
+        serializedVersion: 2
+        x: 555
+        y: 46
+        width: 43
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51fdb006862a72c30800000000000000
+      internalID: 4334611735539080981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Void_strip_1
+      rect:
+        serializedVersion: 2
+        x: 681
+        y: 44
+        width: 48
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc7d12cd3f0ace100800000000000000
+      internalID: 138662657772345291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Void_strip_2
+      rect:
+        serializedVersion: 2
+        x: 806
+        y: 42
+        width: 54
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bfc5cbf843282760800000000000000
+      internalID: 7433229981343666102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Void_strip_3
+      rect:
+        serializedVersion: 2
+        x: 932
+        y: 39
+        width: 57
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af85b6c56edb73fb0800000000000000
+      internalID: -4668053691655563014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Void_strip_4
+      rect:
+        serializedVersion: 2
+        x: 1058
+        y: 38
+        width: 63
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9104f93a3ebccece0800000000000000
+      internalID: -1374499607691706343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Void_strip_5
+      rect:
+        serializedVersion: 2
+        x: 1184
+        y: 37
+        width: 67
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20fa626ee84872990800000000000000
+      internalID: -7410808912533344510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Void_strip_6
+      rect:
+        serializedVersion: 2
+        x: 1309
+        y: 36
+        width: 72
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0871a19275549caf0800000000000000
+      internalID: -375692853254678656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Void_strip_7
+      rect:
+        serializedVersion: 2
+        x: 1435
+        y: 34
+        width: 74
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 143d18d64419c6e60800000000000000
+      internalID: 7956894364737852225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Void_strip_8
+      rect:
+        serializedVersion: 2
+        x: 1561
+        y: 33
+        width: 78
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3382649223e495420800000000000000
+      internalID: 2619210635640449075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Void_strip_9
+      rect:
+        serializedVersion: 2
+        x: 1687
+        y: 32
+        width: 81
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d188ba79d90dc8830800000000000000
+      internalID: 4074861138136500253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Void_strip_10
+      rect:
+        serializedVersion: 2
+        x: 1814
+        y: 31
+        width: 83
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99a246a30fbf745c0800000000000000
+      internalID: -4231136315700925799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Void_strip_11
+      rect:
+        serializedVersion: 2
+        x: 1940
+        y: 30
+        width: 87
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f275a041de37e520800000000000000
+      internalID: 2731220767477166833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Void_strip_12
+      rect:
+        serializedVersion: 2
+        x: 2067
+        y: 29
+        width: 88
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbd07d64e22ebd7d0800000000000000
+      internalID: -2892469647270539841
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Void_strip_13
+      rect:
+        serializedVersion: 2
+        x: 2199
+        y: 73
+        width: 28
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc9d19fa281088900800000000000000
+      internalID: 686800603976948171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Void_strip_14
+      rect:
+        serializedVersion: 2
+        x: 2226
+        y: 81
+        width: 38
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e892a343cfc79d710800000000000000
+      internalID: 1718542155468384654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Void_strip_15
+      rect:
+        serializedVersion: 2
+        x: 2259
+        y: 40
+        width: 23
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43e6c4872be075ae0800000000000000
+      internalID: -1560762586175345100
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Void_strip_16
+      rect:
+        serializedVersion: 2
+        x: 2326
+        y: 70
+        width: 27
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36c5f8f4368e10d70800000000000000
+      internalID: 9007736242951904355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Void_strip_17
+      rect:
+        serializedVersion: 2
+        x: 2352
+        y: 81
+        width: 40
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82f043fb11fa74220800000000000000
+      internalID: 2470135411393171240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Void_strip_18
+      rect:
+        serializedVersion: 2
+        x: 2391
+        y: 44
+        width: 20
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 985311966dbd73bc0800000000000000
+      internalID: -3803329646358874743
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Void_strip_19
+      rect:
+        serializedVersion: 2
+        x: 2459
+        y: 75
+        width: 30
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f31612d945bbb1f50800000000000000
+      internalID: 6853277230062199103
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Void_strip_20
+      rect:
+        serializedVersion: 2
+        x: 2510
+        y: 81
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9881f42aaa9de200800000000000000
+      internalID: 210994813111208090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Void_strip_21
+      rect:
+        serializedVersion: 2
+        x: 2517
+        y: 44
+        width: 23
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5afbc768dc817bd00800000000000000
+      internalID: 988285914234797989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Void_strip_22
+      rect:
+        serializedVersion: 2
+        x: 2586
+        y: 78
+        width: 22
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce9b9bf02e09a24c0800000000000000
+      internalID: -4311474392652989972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Void_strip_23
+      rect:
+        serializedVersion: 2
+        x: 2608
+        y: 81
+        width: 43
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bb8708f536989a90800000000000000
+      internalID: -7306925236869952586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Void_strip_24
+      rect:
+        serializedVersion: 2
+        x: 2652
+        y: 44
+        width: 15
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01f78e3b8e235f930800000000000000
+      internalID: 4176300204488163088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Void_strip_25
+      rect:
+        serializedVersion: 2
+        x: 184
+        y: 55
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e086bf5b5ec55e00800000000000000
+      internalID: 1032958581394538726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Void_strip_26
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 53
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf0e9da62ba93b880800000000000000
+      internalID: -8596357172632624900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Void_strip_27
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 50
+        width: 37
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 099d3db629382a900800000000000000
+      internalID: 694261957465987472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Void_strip_28
+      rect:
+        serializedVersion: 2
+        x: 2198
+        y: 49
+        width: 13
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bf3f14d557dccc20800000000000000
+      internalID: 3228191796548812724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Void_strip_29
+      rect:
+        serializedVersion: 2
+        x: 2326
+        y: 49
+        width: 12
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 14be9bbda048218f0800000000000000
+      internalID: -571249020551697599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Void_strip_30
+      rect:
+        serializedVersion: 2
+        x: 2451
+        y: 49
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d74606a3adcea090800000000000000
+      internalID: -8021247783551481900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Void_strip_31
+      rect:
+        serializedVersion: 2
+        x: 2581
+        y: 42
+        width: 23
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef683c4f8024b2dc0800000000000000
+      internalID: -3662761265702140162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Void_strip_32
+      rect:
+        serializedVersion: 2
+        x: 2202
+        y: 33
+        width: 56
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5182a90dfe65914d0800000000000000
+      internalID: -3163401675254126571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Void_strip_33
+      rect:
+        serializedVersion: 2
+        x: 2336
+        y: 33
+        width: 50
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9a54ab28039a89b0800000000000000
+      internalID: -5077083966605600097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Void_strip_34
+      rect:
+        serializedVersion: 2
+        x: 2464
+        y: 33
+        width: 43
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 872ebc5c83360a6f0800000000000000
+      internalID: -675430848617782664
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Nova_Void_strip_35
+      rect:
+        serializedVersion: 2
+        x: 2617
+        y: 32
+        width: 25
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8b5e148b49648ae0800000000000000
+      internalID: -1547996598848562292
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Arcane_Nova_Void_strip_0: 4334611735539080981
+      Arcane_Nova_Void_strip_1: 138662657772345291
+      Arcane_Nova_Void_strip_10: -4231136315700925799
+      Arcane_Nova_Void_strip_11: 2731220767477166833
+      Arcane_Nova_Void_strip_12: -2892469647270539841
+      Arcane_Nova_Void_strip_13: 686800603976948171
+      Arcane_Nova_Void_strip_14: 1718542155468384654
+      Arcane_Nova_Void_strip_15: -1560762586175345100
+      Arcane_Nova_Void_strip_16: 9007736242951904355
+      Arcane_Nova_Void_strip_17: 2470135411393171240
+      Arcane_Nova_Void_strip_18: -3803329646358874743
+      Arcane_Nova_Void_strip_19: 6853277230062199103
+      Arcane_Nova_Void_strip_2: 7433229981343666102
+      Arcane_Nova_Void_strip_20: 210994813111208090
+      Arcane_Nova_Void_strip_21: 988285914234797989
+      Arcane_Nova_Void_strip_22: -4311474392652989972
+      Arcane_Nova_Void_strip_23: -7306925236869952586
+      Arcane_Nova_Void_strip_24: 4176300204488163088
+      Arcane_Nova_Void_strip_25: 1032958581394538726
+      Arcane_Nova_Void_strip_26: -8596357172632624900
+      Arcane_Nova_Void_strip_27: 694261957465987472
+      Arcane_Nova_Void_strip_28: 3228191796548812724
+      Arcane_Nova_Void_strip_29: -571249020551697599
+      Arcane_Nova_Void_strip_3: -4668053691655563014
+      Arcane_Nova_Void_strip_30: -8021247783551481900
+      Arcane_Nova_Void_strip_31: -3662761265702140162
+      Arcane_Nova_Void_strip_32: -3163401675254126571
+      Arcane_Nova_Void_strip_33: -5077083966605600097
+      Arcane_Nova_Void_strip_34: -675430848617782664
+      Arcane_Nova_Void_strip_35: -1547996598848562292
+      Arcane_Nova_Void_strip_4: -1374499607691706343
+      Arcane_Nova_Void_strip_5: -7410808912533344510
+      Arcane_Nova_Void_strip_6: -375692853254678656
+      Arcane_Nova_Void_strip_7: 7956894364737852225
+      Arcane_Nova_Void_strip_8: 2619210635640449075
+      Arcane_Nova_Void_strip_9: 4074861138136500253
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

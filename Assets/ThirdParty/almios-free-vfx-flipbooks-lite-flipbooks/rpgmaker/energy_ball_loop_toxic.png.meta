@@ -1,0 +1,611 @@
+fileFormatVersion: 2
+guid: b7a3f0bd8647cd04596ad7c7586e1766
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -775375311348693592
+    second: energy_ball_loop_toxic_0
+  - first:
+      213: 6282208756721581184
+    second: energy_ball_loop_toxic_1
+  - first:
+      213: -4621032058481313273
+    second: energy_ball_loop_toxic_2
+  - first:
+      213: -8634009464343072093
+    second: energy_ball_loop_toxic_3
+  - first:
+      213: -2384006744156290136
+    second: energy_ball_loop_toxic_4
+  - first:
+      213: -4035145580474168768
+    second: energy_ball_loop_toxic_5
+  - first:
+      213: -3538005589235166229
+    second: energy_ball_loop_toxic_6
+  - first:
+      213: -3062567470038829614
+    second: energy_ball_loop_toxic_7
+  - first:
+      213: -4739500747302180688
+    second: energy_ball_loop_toxic_8
+  - first:
+      213: 3499896790392840853
+    second: energy_ball_loop_toxic_9
+  - first:
+      213: 3502968360315117435
+    second: energy_ball_loop_toxic_10
+  - first:
+      213: -7908721674284662302
+    second: energy_ball_loop_toxic_11
+  - first:
+      213: 2058940101808947778
+    second: energy_ball_loop_toxic_12
+  - first:
+      213: 7314046804238418752
+    second: energy_ball_loop_toxic_13
+  - first:
+      213: -300523134515904669
+    second: energy_ball_loop_toxic_14
+  - first:
+      213: -8835136612633861071
+    second: energy_ball_loop_toxic_15
+  - first:
+      213: 858574184541929942
+    second: energy_ball_loop_toxic_16
+  - first:
+      213: 176582786654119176
+    second: energy_ball_loop_toxic_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: energy_ball_loop_toxic_0
+      rect:
+        serializedVersion: 2
+        x: 28
+        y: 604
+        width: 142
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a5047f23405d35f0800000000000000
+      internalID: -775375311348693592
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_toxic_1
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 603
+        width: 138
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 08cfc356493ee2750800000000000000
+      internalID: 6282208756721581184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_toxic_2
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 604
+        width: 141
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70a778a73dbcedfb0800000000000000
+      internalID: -4621032058481313273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_toxic_3
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 605
+        width: 143
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a2787a1326dd2880800000000000000
+      internalID: -8634009464343072093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_toxic_4
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 606
+        width: 141
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a3cd684f7e4aeed0800000000000000
+      internalID: -2384006744156290136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_toxic_5
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 416
+        width: 140
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04a89d249784008c0800000000000000
+      internalID: -4035145580474168768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_toxic_6
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 413
+        width: 136
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be39a4869aa76eec0800000000000000
+      internalID: -3538005589235166229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_toxic_7
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 412
+        width: 135
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d53ba7bc139f75d0800000000000000
+      internalID: -3062567470038829614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_toxic_8
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 410
+        width: 138
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b8ea586e29e93eb0800000000000000
+      internalID: -4739500747302180688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_toxic_9
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 408
+        width: 139
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59225ed6691229030800000000000000
+      internalID: 3499896790392840853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_toxic_10
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 215
+        width: 138
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7fd3080a2b0d9030800000000000000
+      internalID: 3502968360315117435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_toxic_11
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 215
+        width: 141
+        height: 141
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e184d81a839e3290800000000000000
+      internalID: -7908721674284662302
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_toxic_12
+      rect:
+        serializedVersion: 2
+        x: 409
+        y: 215
+        width: 143
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24201262d13d29c10800000000000000
+      internalID: 2058940101808947778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_toxic_13
+      rect:
+        serializedVersion: 2
+        x: 603
+        y: 216
+        width: 141
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 043463521d6b08560800000000000000
+      internalID: 7314046804238418752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_toxic_14
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 218
+        width: 139
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36f74682dc354dbf0800000000000000
+      internalID: -300523134515904669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_toxic_15
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 27
+        width: 136
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13429e5bf0a436580800000000000000
+      internalID: -8835136612633861071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_toxic_16
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 28
+        width: 135
+        height: 136
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d141f20ca44aeb00800000000000000
+      internalID: 858574184541929942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: energy_ball_loop_toxic_17
+      rect:
+        serializedVersion: 2
+        x: 415
+        y: 28
+        width: 138
+        height: 138
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 805a7ffdb19537200800000000000000
+      internalID: 176582786654119176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      energy_ball_loop_toxic_0: -775375311348693592
+      energy_ball_loop_toxic_1: 6282208756721581184
+      energy_ball_loop_toxic_10: 3502968360315117435
+      energy_ball_loop_toxic_11: -7908721674284662302
+      energy_ball_loop_toxic_12: 2058940101808947778
+      energy_ball_loop_toxic_13: 7314046804238418752
+      energy_ball_loop_toxic_14: -300523134515904669
+      energy_ball_loop_toxic_15: -8835136612633861071
+      energy_ball_loop_toxic_16: 858574184541929942
+      energy_ball_loop_toxic_17: 176582786654119176
+      energy_ball_loop_toxic_2: -4621032058481313273
+      energy_ball_loop_toxic_3: -8634009464343072093
+      energy_ball_loop_toxic_4: -2384006744156290136
+      energy_ball_loop_toxic_5: -4035145580474168768
+      energy_ball_loop_toxic_6: -3538005589235166229
+      energy_ball_loop_toxic_7: -3062567470038829614
+      energy_ball_loop_toxic_8: -4739500747302180688
+      energy_ball_loop_toxic_9: 3499896790392840853
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

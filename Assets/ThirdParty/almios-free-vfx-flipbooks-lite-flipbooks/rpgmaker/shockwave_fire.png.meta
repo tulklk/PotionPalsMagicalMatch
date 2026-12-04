@@ -1,0 +1,1157 @@
+fileFormatVersion: 2
+guid: f442d0851b3255342b417c04e45cf0e1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2618934924739815927
+    second: shockwave_fire_0
+  - first:
+      213: -7888152494500392992
+    second: shockwave_fire_1
+  - first:
+      213: -4213105519265477370
+    second: shockwave_fire_2
+  - first:
+      213: -3943387112755830398
+    second: shockwave_fire_3
+  - first:
+      213: -6067114441339770846
+    second: shockwave_fire_4
+  - first:
+      213: 7211860801908335356
+    second: shockwave_fire_5
+  - first:
+      213: -3265424465564751522
+    second: shockwave_fire_6
+  - first:
+      213: 5785446063981091307
+    second: shockwave_fire_7
+  - first:
+      213: 3982470306746472280
+    second: shockwave_fire_8
+  - first:
+      213: -2810500981075022815
+    second: shockwave_fire_9
+  - first:
+      213: 2014127708900439246
+    second: shockwave_fire_10
+  - first:
+      213: 2341913916978559282
+    second: shockwave_fire_11
+  - first:
+      213: -7752109860018414705
+    second: shockwave_fire_12
+  - first:
+      213: 9040828046298172394
+    second: shockwave_fire_13
+  - first:
+      213: 9217344490278539135
+    second: shockwave_fire_14
+  - first:
+      213: -2089808447254455624
+    second: shockwave_fire_15
+  - first:
+      213: 6566544819719940762
+    second: shockwave_fire_16
+  - first:
+      213: 3583782977967590918
+    second: shockwave_fire_17
+  - first:
+      213: -163713159553575861
+    second: shockwave_fire_18
+  - first:
+      213: 5857529598822621284
+    second: shockwave_fire_19
+  - first:
+      213: 7993724842494819188
+    second: shockwave_fire_20
+  - first:
+      213: 3388988174453246006
+    second: shockwave_fire_21
+  - first:
+      213: -513909563160050865
+    second: shockwave_fire_22
+  - first:
+      213: 7831559516038400793
+    second: shockwave_fire_23
+  - first:
+      213: 5066628333238904372
+    second: shockwave_fire_24
+  - first:
+      213: -1659334218793444361
+    second: shockwave_fire_25
+  - first:
+      213: -1491066807889855596
+    second: shockwave_fire_26
+  - first:
+      213: -4888151916646660268
+    second: shockwave_fire_27
+  - first:
+      213: 8134265404122385284
+    second: shockwave_fire_28
+  - first:
+      213: 481284989020260590
+    second: shockwave_fire_29
+  - first:
+      213: -2419974625642790406
+    second: shockwave_fire_30
+  - first:
+      213: -7542140771517248585
+    second: shockwave_fire_31
+  - first:
+      213: -6118836772558352232
+    second: shockwave_fire_32
+  - first:
+      213: 5122411891634887719
+    second: shockwave_fire_33
+  - first:
+      213: -238131623175794773
+    second: shockwave_fire_34
+  - first:
+      213: 170838161095107443
+    second: shockwave_fire_35
+  - first:
+      213: 2845398936938236865
+    second: shockwave_fire_36
+  - first:
+      213: -8802638126556323207
+    second: shockwave_fire_37
+  - first:
+      213: -5879232370804384791
+    second: shockwave_fire_38
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: shockwave_fire_0
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 622
+        width: 68
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f92bf63073585420800000000000000
+      internalID: 2618934924739815927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_fire_1
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 632
+        width: 82
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ef41377917a78290800000000000000
+      internalID: -7888152494500392992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_fire_2
+      rect:
+        serializedVersion: 2
+        x: 431
+        y: 627
+        width: 105
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60d81fa2ada0885c0800000000000000
+      internalID: -4213105519265477370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_fire_3
+      rect:
+        serializedVersion: 2
+        x: 614
+        y: 622
+        width: 125
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 281e55c50564649c0800000000000000
+      internalID: -3943387112755830398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_fire_4
+      rect:
+        serializedVersion: 2
+        x: 799
+        y: 619
+        width: 139
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 228ec408f874dcba0800000000000000
+      internalID: -6067114441339770846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_fire_5
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 425
+        width: 150
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf26f43703da51460800000000000000
+      internalID: 7211860801908335356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_fire_6
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 425
+        width: 159
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e59a421efb1eea2d0800000000000000
+      internalID: -3265424465564751522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_fire_7
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 424
+        width: 166
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be956c6ea880a4050800000000000000
+      internalID: 5785446063981091307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_fire_8
+      rect:
+        serializedVersion: 2
+        x: 592
+        y: 424
+        width: 171
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8571a2ad4a3944730800000000000000
+      internalID: 3982470306746472280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_fire_9
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 425
+        width: 174
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12ce2269f381ff8d0800000000000000
+      internalID: -2810500981075022815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_fire_10
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 234
+        width: 175
+        height: 81
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec4384dda7e93fb10800000000000000
+      internalID: 2014127708900439246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_fire_11
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 236
+        width: 175
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 239fc0cac46208020800000000000000
+      internalID: 2341913916978559282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_fire_12
+      rect:
+        serializedVersion: 2
+        x: 397
+        y: 236
+        width: 174
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8b9ccd9729fa6490800000000000000
+      internalID: -7752109860018414705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_fire_13
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 236
+        width: 173
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aebcdfe2539777d70800000000000000
+      internalID: 9040828046298172394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_fire_14
+      rect:
+        serializedVersion: 2
+        x: 790
+        y: 279
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7fc4737af59aef70800000000000000
+      internalID: 9217344490278539135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_fire_15
+      rect:
+        serializedVersion: 2
+        x: 811
+        y: 287
+        width: 45
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ba99cc1a428ff2e0800000000000000
+      internalID: -2089808447254455624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_fire_16
+      rect:
+        serializedVersion: 2
+        x: 865
+        y: 292
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9aa615f8bd012b50800000000000000
+      internalID: 6566544819719940762
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_fire_17
+      rect:
+        serializedVersion: 2
+        x: 889
+        y: 256
+        width: 64
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60e89d971a72cb130800000000000000
+      internalID: 3583782977967590918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_fire_18
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 248
+        width: 35
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4490cfafbf5abdf0800000000000000
+      internalID: -163713159553575861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_fire_19
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 241
+        width: 60
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 460a827b2202a4150800000000000000
+      internalID: 5857529598822621284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_fire_20
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 88
+        width: 21
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47b7e15446a6fee60800000000000000
+      internalID: 7993724842494819188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_fire_21
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 96
+        width: 44
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 638094ef9ca180f20800000000000000
+      internalID: 3388988174453246006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_fire_22
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 101
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f434b21a9f93ed8f0800000000000000
+      internalID: -513909563160050865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_fire_23
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 95
+        width: 25
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 91b8ccee2e94fac60800000000000000
+      internalID: 7831559516038400793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_fire_24
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 64
+        width: 39
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43662abff97405640800000000000000
+      internalID: 5066628333238904372
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_fire_25
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 90
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fb9a2dc15cd8f8e0800000000000000
+      internalID: -1659334218793444361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_fire_26
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 97
+        width: 29
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49b795363aaae4be0800000000000000
+      internalID: -1491066807889855596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_fire_27
+      rect:
+        serializedVersion: 2
+        x: 291
+        y: 102
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4578128fabbc92cb0800000000000000
+      internalID: -4888151916646660268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_fire_28
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 97
+        width: 22
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48bc671b947b2e070800000000000000
+      internalID: 8134265404122385284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_fire_29
+      rect:
+        serializedVersion: 2
+        x: 339
+        y: 75
+        width: 35
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee8c746c52edda600800000000000000
+      internalID: 481284989020260590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_fire_30
+      rect:
+        serializedVersion: 2
+        x: 15
+        y: 65
+        width: 23
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af14a1946e58a6ed0800000000000000
+      internalID: -2419974625642790406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_fire_31
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 57
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bb49b3adeee45790800000000000000
+      internalID: -7542140771517248585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_fire_32
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 54
+        width: 22
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 890df05df56851ba0800000000000000
+      internalID: -6118836772558352232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_fire_33
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 51
+        width: 32
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72c522ac976761740800000000000000
+      internalID: 5122411891634887719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_fire_34
+      rect:
+        serializedVersion: 2
+        x: 208
+        y: 66
+        width: 21
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bafc1d6ec8cf1bcf0800000000000000
+      internalID: -238131623175794773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_fire_35
+      rect:
+        serializedVersion: 2
+        x: 225
+        y: 58
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 373a7220760fe5200800000000000000
+      internalID: 170838161095107443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_fire_36
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 56
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cb4a70f143ec7720800000000000000
+      internalID: 2845398936938236865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_fire_37
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 53
+        width: 16
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 972ec44234fb6d580800000000000000
+      internalID: -8802638126556323207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: shockwave_fire_38
+      rect:
+        serializedVersion: 2
+        x: 324
+        y: 54
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9eb1a3aee45c86ea0800000000000000
+      internalID: -5879232370804384791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      shockwave_fire_0: 2618934924739815927
+      shockwave_fire_1: -7888152494500392992
+      shockwave_fire_10: 2014127708900439246
+      shockwave_fire_11: 2341913916978559282
+      shockwave_fire_12: -7752109860018414705
+      shockwave_fire_13: 9040828046298172394
+      shockwave_fire_14: 9217344490278539135
+      shockwave_fire_15: -2089808447254455624
+      shockwave_fire_16: 6566544819719940762
+      shockwave_fire_17: 3583782977967590918
+      shockwave_fire_18: -163713159553575861
+      shockwave_fire_19: 5857529598822621284
+      shockwave_fire_2: -4213105519265477370
+      shockwave_fire_20: 7993724842494819188
+      shockwave_fire_21: 3388988174453246006
+      shockwave_fire_22: -513909563160050865
+      shockwave_fire_23: 7831559516038400793
+      shockwave_fire_24: 5066628333238904372
+      shockwave_fire_25: -1659334218793444361
+      shockwave_fire_26: -1491066807889855596
+      shockwave_fire_27: -4888151916646660268
+      shockwave_fire_28: 8134265404122385284
+      shockwave_fire_29: 481284989020260590
+      shockwave_fire_3: -3943387112755830398
+      shockwave_fire_30: -2419974625642790406
+      shockwave_fire_31: -7542140771517248585
+      shockwave_fire_32: -6118836772558352232
+      shockwave_fire_33: 5122411891634887719
+      shockwave_fire_34: -238131623175794773
+      shockwave_fire_35: 170838161095107443
+      shockwave_fire_36: 2845398936938236865
+      shockwave_fire_37: -8802638126556323207
+      shockwave_fire_38: -5879232370804384791
+      shockwave_fire_4: -6067114441339770846
+      shockwave_fire_5: 7211860801908335356
+      shockwave_fire_6: -3265424465564751522
+      shockwave_fire_7: 5785446063981091307
+      shockwave_fire_8: 3982470306746472280
+      shockwave_fire_9: -2810500981075022815
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

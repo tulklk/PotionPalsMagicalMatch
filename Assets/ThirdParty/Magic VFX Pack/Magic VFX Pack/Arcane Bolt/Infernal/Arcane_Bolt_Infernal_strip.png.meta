@@ -1,0 +1,767 @@
+fileFormatVersion: 2
+guid: 2ddecf27d338e79448b5d42f8455cda0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7232570012779804883
+    second: Arcane_Bolt_Infernal_strip_0
+  - first:
+      213: -6381048457275005545
+    second: Arcane_Bolt_Infernal_strip_1
+  - first:
+      213: 2250229321696263108
+    second: Arcane_Bolt_Infernal_strip_2
+  - first:
+      213: 1149266700563481909
+    second: Arcane_Bolt_Infernal_strip_3
+  - first:
+      213: 5997665135746932157
+    second: Arcane_Bolt_Infernal_strip_4
+  - first:
+      213: 4510973055012414400
+    second: Arcane_Bolt_Infernal_strip_5
+  - first:
+      213: -4116937706118546318
+    second: Arcane_Bolt_Infernal_strip_6
+  - first:
+      213: 3597390312680659933
+    second: Arcane_Bolt_Infernal_strip_7
+  - first:
+      213: 6826901159385864255
+    second: Arcane_Bolt_Infernal_strip_8
+  - first:
+      213: -1146698699128494115
+    second: Arcane_Bolt_Infernal_strip_9
+  - first:
+      213: -833569788929885575
+    second: Arcane_Bolt_Infernal_strip_10
+  - first:
+      213: -6320340342642931968
+    second: Arcane_Bolt_Infernal_strip_11
+  - first:
+      213: 2254440657613810329
+    second: Arcane_Bolt_Infernal_strip_12
+  - first:
+      213: 3254179917562532692
+    second: Arcane_Bolt_Infernal_strip_13
+  - first:
+      213: 4197203534903704384
+    second: Arcane_Bolt_Infernal_strip_14
+  - first:
+      213: -3110184518381388981
+    second: Arcane_Bolt_Infernal_strip_15
+  - first:
+      213: -323618458555700559
+    second: Arcane_Bolt_Infernal_strip_16
+  - first:
+      213: -438707342836120975
+    second: Arcane_Bolt_Infernal_strip_17
+  - first:
+      213: -8379640365906831406
+    second: Arcane_Bolt_Infernal_strip_18
+  - first:
+      213: -3052346449800181222
+    second: Arcane_Bolt_Infernal_strip_19
+  - first:
+      213: -577296428796628474
+    second: Arcane_Bolt_Infernal_strip_20
+  - first:
+      213: -8798800997332602573
+    second: Arcane_Bolt_Infernal_strip_21
+  - first:
+      213: -4245705940162092102
+    second: Arcane_Bolt_Infernal_strip_22
+  - first:
+      213: -6657664787263143684
+    second: Arcane_Bolt_Infernal_strip_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Arcane_Bolt_Infernal_strip_0
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 42
+        width: 94
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d270e17a4efb0ab90800000000000000
+      internalID: -7232570012779804883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Bolt_Infernal_strip_1
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 42
+        width: 94
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 795a1918c36f177a0800000000000000
+      internalID: -6381048457275005545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Bolt_Infernal_strip_2
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 42
+        width: 94
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cbbfd655ab6a3f10800000000000000
+      internalID: 2250229321696263108
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Bolt_Infernal_strip_3
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 43
+        width: 94
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 535854f99f303ff00800000000000000
+      internalID: 1149266700563481909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Bolt_Infernal_strip_4
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 43
+        width: 94
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbdd0f9f9acfb3350800000000000000
+      internalID: 5997665135746932157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Bolt_Infernal_strip_5
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 43
+        width: 94
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c3af57e7123a9e30800000000000000
+      internalID: 4510973055012414400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Bolt_Infernal_strip_6
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 42
+        width: 94
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27c746008f2bdd6c0800000000000000
+      internalID: -4116937706118546318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Bolt_Infernal_strip_7
+      rect:
+        serializedVersion: 2
+        x: 915
+        y: 43
+        width: 94
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ddb13c9fd6f7ce130800000000000000
+      internalID: 3597390312680659933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Bolt_Infernal_strip_8
+      rect:
+        serializedVersion: 2
+        x: 1043
+        y: 43
+        width: 94
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3895e91f660ebe50800000000000000
+      internalID: 6826901159385864255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Bolt_Infernal_strip_9
+      rect:
+        serializedVersion: 2
+        x: 1171
+        y: 42
+        width: 94
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd72b0ecb9b1610f0800000000000000
+      internalID: -1146698699128494115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Bolt_Infernal_strip_10
+      rect:
+        serializedVersion: 2
+        x: 1299
+        y: 42
+        width: 94
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97a365381b09e64f0800000000000000
+      internalID: -833569788929885575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Bolt_Infernal_strip_11
+      rect:
+        serializedVersion: 2
+        x: 1427
+        y: 42
+        width: 94
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0078239e1f3a948a0800000000000000
+      internalID: -6320340342642931968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Bolt_Infernal_strip_12
+      rect:
+        serializedVersion: 2
+        x: 1555
+        y: 43
+        width: 94
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99ae44465d1694f10800000000000000
+      internalID: 2254440657613810329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Bolt_Infernal_strip_13
+      rect:
+        serializedVersion: 2
+        x: 1683
+        y: 43
+        width: 94
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4535685c46b292d20800000000000000
+      internalID: 3254179917562532692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Bolt_Infernal_strip_14
+      rect:
+        serializedVersion: 2
+        x: 1811
+        y: 43
+        width: 94
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04bf2f390667f3a30800000000000000
+      internalID: 4197203534903704384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Bolt_Infernal_strip_15
+      rect:
+        serializedVersion: 2
+        x: 1939
+        y: 43
+        width: 94
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4b35f3b8a766d4d0800000000000000
+      internalID: -3110184518381388981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Bolt_Infernal_strip_16
+      rect:
+        serializedVersion: 2
+        x: 2067
+        y: 42
+        width: 94
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ba270ff9b6428bf0800000000000000
+      internalID: -323618458555700559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Bolt_Infernal_strip_17
+      rect:
+        serializedVersion: 2
+        x: 2195
+        y: 43
+        width: 94
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 172c5edfef569e9f0800000000000000
+      internalID: -438707342836120975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Bolt_Infernal_strip_18
+      rect:
+        serializedVersion: 2
+        x: 2323
+        y: 42
+        width: 94
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d759940c7985bb80800000000000000
+      internalID: -8379640365906831406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Bolt_Infernal_strip_19
+      rect:
+        serializedVersion: 2
+        x: 2451
+        y: 42
+        width: 94
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1a4c307313e3a5d0800000000000000
+      internalID: -3052346449800181222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Bolt_Infernal_strip_20
+      rect:
+        serializedVersion: 2
+        x: 2579
+        y: 42
+        width: 94
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 602b977e4f70df7f0800000000000000
+      internalID: -577296428796628474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Bolt_Infernal_strip_21
+      rect:
+        serializedVersion: 2
+        x: 2707
+        y: 44
+        width: 94
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33133a86c1164e580800000000000000
+      internalID: -8798800997332602573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Bolt_Infernal_strip_22
+      rect:
+        serializedVersion: 2
+        x: 2835
+        y: 45
+        width: 94
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab36fdf21f83415c0800000000000000
+      internalID: -4245705940162092102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Bolt_Infernal_strip_23
+      rect:
+        serializedVersion: 2
+        x: 2963
+        y: 43
+        width: 94
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf0cd8956293b93a0800000000000000
+      internalID: -6657664787263143684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Arcane_Bolt_Infernal_strip_0: -7232570012779804883
+      Arcane_Bolt_Infernal_strip_1: -6381048457275005545
+      Arcane_Bolt_Infernal_strip_10: -833569788929885575
+      Arcane_Bolt_Infernal_strip_11: -6320340342642931968
+      Arcane_Bolt_Infernal_strip_12: 2254440657613810329
+      Arcane_Bolt_Infernal_strip_13: 3254179917562532692
+      Arcane_Bolt_Infernal_strip_14: 4197203534903704384
+      Arcane_Bolt_Infernal_strip_15: -3110184518381388981
+      Arcane_Bolt_Infernal_strip_16: -323618458555700559
+      Arcane_Bolt_Infernal_strip_17: -438707342836120975
+      Arcane_Bolt_Infernal_strip_18: -8379640365906831406
+      Arcane_Bolt_Infernal_strip_19: -3052346449800181222
+      Arcane_Bolt_Infernal_strip_2: 2250229321696263108
+      Arcane_Bolt_Infernal_strip_20: -577296428796628474
+      Arcane_Bolt_Infernal_strip_21: -8798800997332602573
+      Arcane_Bolt_Infernal_strip_22: -4245705940162092102
+      Arcane_Bolt_Infernal_strip_23: -6657664787263143684
+      Arcane_Bolt_Infernal_strip_3: 1149266700563481909
+      Arcane_Bolt_Infernal_strip_4: 5997665135746932157
+      Arcane_Bolt_Infernal_strip_5: 4510973055012414400
+      Arcane_Bolt_Infernal_strip_6: -4116937706118546318
+      Arcane_Bolt_Infernal_strip_7: 3597390312680659933
+      Arcane_Bolt_Infernal_strip_8: 6826901159385864255
+      Arcane_Bolt_Infernal_strip_9: -1146698699128494115
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

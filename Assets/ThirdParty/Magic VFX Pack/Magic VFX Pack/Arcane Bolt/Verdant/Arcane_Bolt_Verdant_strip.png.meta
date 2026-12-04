@@ -1,0 +1,767 @@
+fileFormatVersion: 2
+guid: b40ccfcacfc63c84fb7320fe2d2d31ef
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1106015877681190848
+    second: Arcane_Bolt_Verdant_strip_0
+  - first:
+      213: 5042119522991179010
+    second: Arcane_Bolt_Verdant_strip_1
+  - first:
+      213: 7369860821371974071
+    second: Arcane_Bolt_Verdant_strip_2
+  - first:
+      213: 4415561195438808088
+    second: Arcane_Bolt_Verdant_strip_3
+  - first:
+      213: -5407880543194232263
+    second: Arcane_Bolt_Verdant_strip_4
+  - first:
+      213: 8973780709906146588
+    second: Arcane_Bolt_Verdant_strip_5
+  - first:
+      213: -7322885955541685785
+    second: Arcane_Bolt_Verdant_strip_6
+  - first:
+      213: 302563284466233087
+    second: Arcane_Bolt_Verdant_strip_7
+  - first:
+      213: -5450262214678275266
+    second: Arcane_Bolt_Verdant_strip_8
+  - first:
+      213: 7208701834954745189
+    second: Arcane_Bolt_Verdant_strip_9
+  - first:
+      213: -3316850430190801983
+    second: Arcane_Bolt_Verdant_strip_10
+  - first:
+      213: 6296311950067585671
+    second: Arcane_Bolt_Verdant_strip_11
+  - first:
+      213: 3457019021956223953
+    second: Arcane_Bolt_Verdant_strip_12
+  - first:
+      213: 3514549127567432300
+    second: Arcane_Bolt_Verdant_strip_13
+  - first:
+      213: -5957353908729584029
+    second: Arcane_Bolt_Verdant_strip_14
+  - first:
+      213: -5328861344961619006
+    second: Arcane_Bolt_Verdant_strip_15
+  - first:
+      213: 1210426533557521946
+    second: Arcane_Bolt_Verdant_strip_16
+  - first:
+      213: 904805801605658877
+    second: Arcane_Bolt_Verdant_strip_17
+  - first:
+      213: -2959962959557260634
+    second: Arcane_Bolt_Verdant_strip_18
+  - first:
+      213: -251578510953814578
+    second: Arcane_Bolt_Verdant_strip_19
+  - first:
+      213: 5567996875852434678
+    second: Arcane_Bolt_Verdant_strip_20
+  - first:
+      213: -3877431652152233754
+    second: Arcane_Bolt_Verdant_strip_21
+  - first:
+      213: -2981676241346125483
+    second: Arcane_Bolt_Verdant_strip_22
+  - first:
+      213: 1943137731415643222
+    second: Arcane_Bolt_Verdant_strip_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Arcane_Bolt_Verdant_strip_0
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 42
+        width: 94
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c71121b49b595f00800000000000000
+      internalID: 1106015877681190848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Bolt_Verdant_strip_1
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 42
+        width: 94
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20583faedf439f540800000000000000
+      internalID: 5042119522991179010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Bolt_Verdant_strip_2
+      rect:
+        serializedVersion: 2
+        x: 275
+        y: 42
+        width: 94
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b1f1fdae51074660800000000000000
+      internalID: 7369860821371974071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Bolt_Verdant_strip_3
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 43
+        width: 94
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81c112a3389374d30800000000000000
+      internalID: 4415561195438808088
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Bolt_Verdant_strip_4
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 43
+        width: 94
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93a49235c4953f4b0800000000000000
+      internalID: -5407880543194232263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Bolt_Verdant_strip_5
+      rect:
+        serializedVersion: 2
+        x: 659
+        y: 43
+        width: 94
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c156532b206498c70800000000000000
+      internalID: 8973780709906146588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Bolt_Verdant_strip_6
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 42
+        width: 94
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e9ad319502ef5a90800000000000000
+      internalID: -7322885955541685785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Bolt_Verdant_strip_7
+      rect:
+        serializedVersion: 2
+        x: 915
+        y: 43
+        width: 94
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffe6fa444bbe23400800000000000000
+      internalID: 302563284466233087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Bolt_Verdant_strip_8
+      rect:
+        serializedVersion: 2
+        x: 1043
+        y: 43
+        width: 94
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3b1e597467cc54b0800000000000000
+      internalID: -5450262214678275266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Bolt_Verdant_strip_9
+      rect:
+        serializedVersion: 2
+        x: 1171
+        y: 42
+        width: 94
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5652f2420247a0460800000000000000
+      internalID: 7208701834954745189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Bolt_Verdant_strip_10
+      rect:
+        serializedVersion: 2
+        x: 1299
+        y: 42
+        width: 94
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1cb206f6b1e28f1d0800000000000000
+      internalID: -3316850430190801983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Bolt_Verdant_strip_11
+      rect:
+        serializedVersion: 2
+        x: 1427
+        y: 42
+        width: 94
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78253dafb5ef06750800000000000000
+      internalID: 6296311950067585671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Bolt_Verdant_strip_12
+      rect:
+        serializedVersion: 2
+        x: 1555
+        y: 43
+        width: 94
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d318710c7cc9ff20800000000000000
+      internalID: 3457019021956223953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Bolt_Verdant_strip_13
+      rect:
+        serializedVersion: 2
+        x: 1683
+        y: 43
+        width: 94
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6ad0568fcf26c030800000000000000
+      internalID: 3514549127567432300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Bolt_Verdant_strip_14
+      rect:
+        serializedVersion: 2
+        x: 1811
+        y: 43
+        width: 94
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36663e4fe2a335da0800000000000000
+      internalID: -5957353908729584029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Bolt_Verdant_strip_15
+      rect:
+        serializedVersion: 2
+        x: 1939
+        y: 43
+        width: 94
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cb904c17d41c06b0800000000000000
+      internalID: -5328861344961619006
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Bolt_Verdant_strip_16
+      rect:
+        serializedVersion: 2
+        x: 2067
+        y: 42
+        width: 94
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1e4767e48c4cc010800000000000000
+      internalID: 1210426533557521946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Bolt_Verdant_strip_17
+      rect:
+        serializedVersion: 2
+        x: 2195
+        y: 43
+        width: 94
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df8fa6b25148e8c00800000000000000
+      internalID: 904805801605658877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Bolt_Verdant_strip_18
+      rect:
+        serializedVersion: 2
+        x: 2323
+        y: 42
+        width: 94
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6aa864fee591ce6d0800000000000000
+      internalID: -2959962959557260634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Bolt_Verdant_strip_19
+      rect:
+        serializedVersion: 2
+        x: 2451
+        y: 42
+        width: 94
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec5e97d5da6328cf0800000000000000
+      internalID: -251578510953814578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Bolt_Verdant_strip_20
+      rect:
+        serializedVersion: 2
+        x: 2579
+        y: 42
+        width: 94
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6fc4ba778af754d40800000000000000
+      internalID: 5567996875852434678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Bolt_Verdant_strip_21
+      rect:
+        serializedVersion: 2
+        x: 2707
+        y: 44
+        width: 94
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e03c94b478903ac0800000000000000
+      internalID: -3877431652152233754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Bolt_Verdant_strip_22
+      rect:
+        serializedVersion: 2
+        x: 2835
+        y: 45
+        width: 94
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 551a75f8145fe96d0800000000000000
+      internalID: -2981676241346125483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Arcane_Bolt_Verdant_strip_23
+      rect:
+        serializedVersion: 2
+        x: 2963
+        y: 43
+        width: 94
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65410b6b87967fa10800000000000000
+      internalID: 1943137731415643222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Arcane_Bolt_Verdant_strip_0: 1106015877681190848
+      Arcane_Bolt_Verdant_strip_1: 5042119522991179010
+      Arcane_Bolt_Verdant_strip_10: -3316850430190801983
+      Arcane_Bolt_Verdant_strip_11: 6296311950067585671
+      Arcane_Bolt_Verdant_strip_12: 3457019021956223953
+      Arcane_Bolt_Verdant_strip_13: 3514549127567432300
+      Arcane_Bolt_Verdant_strip_14: -5957353908729584029
+      Arcane_Bolt_Verdant_strip_15: -5328861344961619006
+      Arcane_Bolt_Verdant_strip_16: 1210426533557521946
+      Arcane_Bolt_Verdant_strip_17: 904805801605658877
+      Arcane_Bolt_Verdant_strip_18: -2959962959557260634
+      Arcane_Bolt_Verdant_strip_19: -251578510953814578
+      Arcane_Bolt_Verdant_strip_2: 7369860821371974071
+      Arcane_Bolt_Verdant_strip_20: 5567996875852434678
+      Arcane_Bolt_Verdant_strip_21: -3877431652152233754
+      Arcane_Bolt_Verdant_strip_22: -2981676241346125483
+      Arcane_Bolt_Verdant_strip_23: 1943137731415643222
+      Arcane_Bolt_Verdant_strip_3: 4415561195438808088
+      Arcane_Bolt_Verdant_strip_4: -5407880543194232263
+      Arcane_Bolt_Verdant_strip_5: 8973780709906146588
+      Arcane_Bolt_Verdant_strip_6: -7322885955541685785
+      Arcane_Bolt_Verdant_strip_7: 302563284466233087
+      Arcane_Bolt_Verdant_strip_8: -5450262214678275266
+      Arcane_Bolt_Verdant_strip_9: 7208701834954745189
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
