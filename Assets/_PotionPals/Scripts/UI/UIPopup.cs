@@ -20,6 +20,8 @@ namespace PotionPals.UI
         [SerializeField] private float inDuration = 0.28f;
         [SerializeField] private float outDuration = 0.18f;
         [SerializeField] private float stagger = 0.045f;
+        [Tooltip("Panel scale at the start of the open pop (OutBack overshoots to ~1.03 before settling at 1).")]
+        [SerializeField] private float startScale = 0.88f;
 
         public event Action Showing;
         public event Action Opened;
@@ -50,7 +52,7 @@ namespace PotionPals.UI
             _group.interactable = true;
             _group.alpha = 1f;
             if (dimmer != null) dimmer.color = WithAlpha(dimmer.color, 0f);
-            panel.localScale = Vector3.one * 0.82f;
+            panel.localScale = Vector3.one * startScale;
             var basePos = panel.anchoredPosition;
             panel.anchoredPosition = basePos + new Vector2(0f, -60f);
             Showing?.Invoke();

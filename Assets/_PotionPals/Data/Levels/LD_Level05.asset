@@ -1,0 +1,245 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ffbf4b08f7f28344c970db37ea487738, type: 3}
+  m_Name: LD_Level05
+  m_EditorClassIdentifier: PotionPals.Runtime::PotionPals.Gameplay.LevelDefinition
+  levelNumber: 5
+  seed: 1
+  tileTypes:
+  - {fileID: 11400000, guid: 8c012ae00589e4f45b16d2e7a179be3e, type: 2}
+  - {fileID: 11400000, guid: 5943c66c43e0f744a83fff813c95e8b2, type: 2}
+  - {fileID: 11400000, guid: 3a45ec4ec69ec00498ec5bb8d9090ffc, type: 2}
+  - {fileID: 11400000, guid: 93298ed7eb4ffe744937a5a5a3616db1, type: 2}
+  - {fileID: 11400000, guid: 6937d4aaa9d308d4f99b36b22a8c1817, type: 2}
+  - {fileID: 11400000, guid: b9d7cf4e043f5be4da5d269ea614bdb0, type: 2}
+  - {fileID: 11400000, guid: 89815f35d9099d64d9a035f06fdac610, type: 2}
+  - {fileID: 11400000, guid: 79b2f68639aa11f468dc88d615d499f5, type: 2}
+  placements:
+  - type: 3
+    position: {x: 2, y: 6}
+    layer: 0
+  - type: 0
+    position: {x: 3, y: 6}
+    layer: 0
+  - type: 6
+    position: {x: 4, y: 6}
+    layer: 0
+  - type: 5
+    position: {x: 1, y: 5}
+    layer: 0
+  - type: 6
+    position: {x: 2, y: 5}
+    layer: 0
+  - type: 6
+    position: {x: 3, y: 5}
+    layer: 0
+  - type: 1
+    position: {x: 4, y: 5}
+    layer: 0
+  - type: 7
+    position: {x: 5, y: 5}
+    layer: 0
+  - type: 6
+    position: {x: 0, y: 4}
+    layer: 0
+  - type: 7
+    position: {x: 1, y: 4}
+    layer: 0
+  - type: 0
+    position: {x: 2, y: 4}
+    layer: 0
+  - type: 6
+    position: {x: 3, y: 4}
+    layer: 0
+  - type: 4
+    position: {x: 4, y: 4}
+    layer: 0
+  - type: 4
+    position: {x: 5, y: 4}
+    layer: 0
+  - type: 1
+    position: {x: 6, y: 4}
+    layer: 0
+  - type: 3
+    position: {x: 0, y: 3}
+    layer: 0
+  - type: 5
+    position: {x: 1, y: 3}
+    layer: 0
+  - type: 5
+    position: {x: 2, y: 3}
+    layer: 0
+  - type: 5
+    position: {x: 3, y: 3}
+    layer: 0
+  - type: 7
+    position: {x: 4, y: 3}
+    layer: 0
+  - type: 0
+    position: {x: 5, y: 3}
+    layer: 0
+  - type: 0
+    position: {x: 6, y: 3}
+    layer: 0
+  - type: 0
+    position: {x: 0, y: 2}
+    layer: 0
+  - type: 7
+    position: {x: 1, y: 2}
+    layer: 0
+  - type: 2
+    position: {x: 2, y: 2}
+    layer: 0
+  - type: 4
+    position: {x: 3, y: 2}
+    layer: 0
+  - type: 0
+    position: {x: 4, y: 2}
+    layer: 0
+  - type: 3
+    position: {x: 5, y: 2}
+    layer: 0
+  - type: 5
+    position: {x: 6, y: 2}
+    layer: 0
+  - type: 0
+    position: {x: 1, y: 1}
+    layer: 0
+  - type: 7
+    position: {x: 2, y: 1}
+    layer: 0
+  - type: 2
+    position: {x: 3, y: 1}
+    layer: 0
+  - type: 2
+    position: {x: 4, y: 1}
+    layer: 0
+  - type: 6
+    position: {x: 5, y: 1}
+    layer: 0
+  - type: 4
+    position: {x: 2, y: 0}
+    layer: 0
+  - type: 2
+    position: {x: 3, y: 0}
+    layer: 0
+  - type: 2
+    position: {x: 4, y: 0}
+    layer: 0
+  - type: 2
+    position: {x: 2.5, y: 5.5}
+    layer: 1
+  - type: 0
+    position: {x: 3.5, y: 5.5}
+    layer: 1
+  - type: 1
+    position: {x: 1.5, y: 4.5}
+    layer: 1
+  - type: 1
+    position: {x: 2.5, y: 4.5}
+    layer: 1
+  - type: 7
+    position: {x: 3.5, y: 4.5}
+    layer: 1
+  - type: 0
+    position: {x: 4.5, y: 4.5}
+    layer: 1
+  - type: 3
+    position: {x: 0.5, y: 3.5}
+    layer: 1
+  - type: 5
+    position: {x: 1.5, y: 3.5}
+    layer: 1
+  - type: 3
+    position: {x: 2.5, y: 3.5}
+    layer: 1
+  - type: 1
+    position: {x: 3.5, y: 3.5}
+    layer: 1
+  - type: 4
+    position: {x: 4.5, y: 3.5}
+    layer: 1
+  - type: 4
+    position: {x: 5.5, y: 3.5}
+    layer: 1
+  - type: 1
+    position: {x: 0.5, y: 2.5}
+    layer: 1
+  - type: 7
+    position: {x: 1.5, y: 2.5}
+    layer: 1
+  - type: 3
+    position: {x: 2.5, y: 2.5}
+    layer: 1
+  - type: 1
+    position: {x: 3.5, y: 2.5}
+    layer: 1
+  - type: 3
+    position: {x: 4.5, y: 2.5}
+    layer: 1
+  - type: 7
+    position: {x: 5.5, y: 2.5}
+    layer: 1
+  - type: 6
+    position: {x: 1.5, y: 1.5}
+    layer: 1
+  - type: 5
+    position: {x: 2.5, y: 1.5}
+    layer: 1
+  - type: 2
+    position: {x: 3.5, y: 1.5}
+    layer: 1
+  - type: 3
+    position: {x: 4.5, y: 1.5}
+    layer: 1
+  - type: 3
+    position: {x: 2.5, y: 0.5}
+    layer: 1
+  - type: 5
+    position: {x: 3.5, y: 0.5}
+    layer: 1
+  - type: 2
+    position: {x: 3, y: 5}
+    layer: 2
+  - type: 5
+    position: {x: 2, y: 4}
+    layer: 2
+  - type: 6
+    position: {x: 3, y: 4}
+    layer: 2
+  - type: 1
+    position: {x: 4, y: 4}
+    layer: 2
+  - type: 6
+    position: {x: 2, y: 3}
+    layer: 2
+  - type: 7
+    position: {x: 3, y: 3}
+    layer: 2
+  - type: 1
+    position: {x: 4, y: 3}
+    layer: 2
+  - type: 4
+    position: {x: 2, y: 2}
+    layer: 2
+  - type: 4
+    position: {x: 3, y: 2}
+    layer: 2
+  - type: 4
+    position: {x: 4, y: 2}
+    layer: 2
+  - type: 2
+    position: {x: 3, y: 1}
+    layer: 2
+  trayCapacity: 7
+  matchSize: 3
+  maxTileSize: 190

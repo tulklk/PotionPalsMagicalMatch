@@ -8,7 +8,8 @@ using UnityEngine;
 namespace PotionPals.Presentation
 {
     /// <summary>
-    /// Visual tray: 7 slot anchors + the tile views currently in the tray, in the same order as the GameSession tray.
+    /// Visual tray: 7 slot anchors + the tile views currently in the tray, laid out live from the GameSession tray order
+    /// (matched tiles keep their slots until they burst, so picks may overlap).
     /// Signature motion: lift → cubic Bézier flight (tilt + shrink) → touchdown squash; match: anticipation → converge
     /// → burst → shader dissolve → close the gap. Every method returns a Sequence the GameFlowController can cancel.
     /// </summary>
@@ -19,117 +20,284 @@ namespace PotionPals.Presentation
         [Tooltip("Layer above the board where flying / tray tiles live (its own canvas, above trail VFX).")]
         [SerializeField] private RectTransform tileLayer;
         [SerializeField] private float trayTileSize = 124f;
+        [Tooltip("Tray tiles sit this much off the slot centre (up = poke over the tray rim, like a raised piece).")]
+        [SerializeField] private Vector2 trayTileOffset = Vector2.zero;
+        [SerializeField] private float landingWobble = 7f;
+        [Header("Slot band (raised-piece look)")]
+        [Tooltip("Vertical centre of the slot row inside the tray (0 = equal padding above and below).")]
+        [SerializeField] private float slotCenterY = 0f;
+        [Tooltip("Slot height (slightly shorter than wide): the tile face covers it completely and still pokes over the top rim.")]
+        [SerializeField] private float slotHeight = 124f;
+
+        private void Awake()
+        {
+            foreach (var s in slots)
+            {
+                if (s == null) continue;
+                s.anchoredPosition = new Vector2(s.anchoredPosition.x, slotCenterY);
+                s.sizeDelta = new Vector2(s.sizeDelta.x, slotHeight);
+            }
+        }
 
         private readonly Dictionary<int, TileView> _tiles = new Dictionary<int, TileView>();
+        [Tooltip("Match: delay between the left, middle and right tile bursting (one after another).")]
+        [SerializeField] private float matchStagger = 0.14f;
+
+        // ---- live layout: picks can overlap (the player may keep tapping while earlier tiles still fly / burst)
+        private readonly List<int> _order = new List<int>();                          // session tray order (left → right), bursting tiles excluded
+        private readonly Dictionary<int, int> _held = new Dictionary<int, int>();     // matched tiles waiting to burst → the slot they keep
+        private readonly Dictionary<int, int> _slotOf = new Dictionary<int, int>();
+        private readonly HashSet<int> _flying = new HashSet<int>();
+        private readonly Dictionary<int, Tween> _slide = new Dictionary<int, Tween>();
+        private readonly Dictionary<int, float> _landAt = new Dictionary<int, float>();
+        private float _lastLandAt;
+        private float _reorderDuration = 0.2f;
+        private Ease _reorderEase = Ease.OutQuad;
+
         public int Count => _tiles.Count;
         public int Capacity => slots.Length;
         public IReadOnlyDictionary<int, TileView> Tiles => _tiles;
         public RectTransform TileLayer => tileLayer;
+        /// <summary>Slots in use right now, including matched tiles that have not burst yet.</summary>
+        public int VisualCount => _order.Count + _held.Count;
+        /// <summary>True while a tile is still flying in or a matched group is still bursting.</summary>
+        public bool IsAnimating => _flying.Count > 0 || _held.Count > 0;
 
         /// <summary>Slot centre in tileLayer space — computed from world positions, so it is correct for any aspect ratio.</summary>
         public Vector2 SlotPosition(int index)
         {
             var world = slots[Mathf.Clamp(index, 0, slots.Length - 1)].position;
-            return (Vector2)tileLayer.InverseTransformPoint(world);
+            return (Vector2)tileLayer.InverseTransformPoint(world) + trayTileOffset;
         }
 
         public Vector3 SlotWorldPosition(int index) => slots[Mathf.Clamp(index, 0, slots.Length - 1)].position;
 
+        /// <summary>Slot a tray tile occupies (or flies to) right now.</summary>
+        public int SlotIndexOf(int tileId) => _slotOf.TryGetValue(tileId, out var s) ? s : 0;
+
+        private void SetOrder(int[] order)
+        {
+            _order.Clear();
+            if (order != null) _order.AddRange(order);
+            Assign();
+        }
+
+        /// <summary>Bursting tiles keep their slots; everything else fills the free slots in session order.</summary>
+        private void Assign()
+        {
+            _slotOf.Clear();
+            var taken = new HashSet<int>(_held.Values);
+            foreach (var kv in _held) _slotOf[kv.Key] = kv.Value;
+            int next = 0;
+            foreach (var id in _order)
+            {
+                if (_held.ContainsKey(id)) continue;
+                while (taken.Contains(next)) next++;
+                _slotOf[id] = next++;
+            }
+        }
+
+        /// <summary>Slides every landed tile to its current slot (flying tiles steer themselves, bursting ones stay put).</summary>
+        private void Relayout()
+        {
+            foreach (var id in _order)
+            {
+                if (_flying.Contains(id) || !_tiles.TryGetValue(id, out var v) || v == null) continue;
+                var rt = (RectTransform)v.transform;
+                var to = SlotPosition(SlotIndexOf(id));
+                if (_slide.TryGetValue(id, out var old) && old != null && old.IsActive()) old.Kill();
+                _slide.Remove(id);
+                if ((rt.anchoredPosition - to).sqrMagnitude < 0.01f) continue;
+                _slide[id] = rt.DOAnchorPos(to, _reorderDuration).SetEase(_reorderEase).SetLink(v.gameObject);
+            }
+        }
+
+        /// <summary>
+        /// Press (0.95) → lift (1.08) → curved Bézier flight with a soft tilt that settles to 0, scaling board size → tray size
+        /// (duration scales with distance, ≈ 0.2–0.35 s) → squash / stretch touchdown exactly on the slot.
+        /// The flight steers to the tile's <i>current</i> slot every frame, so later taps can reshuffle the tray mid-flight.
+        /// </summary>
         public Sequence AnimateInsert(TileView view, int[] orderAfterInsert, MotionSettings m)
         {
-            _tiles[view.TileId] = view;
+            int id = view.TileId;
+            _reorderDuration = m.trayReorder; _reorderEase = m.trayReorderEase;
+            _tiles[id] = view;
+            _flying.Add(id);
+            SetOrder(orderAfterInsert);
             var rt = (RectTransform)view.transform;
             rt.SetParent(tileLayer, true);            // worldPositionStays: no visual jump
             rt.SetAsLastSibling();
             view.SetInteractable(false);
-            view.SetHighlighted(true);
+            view.SetHighlighted(false);                // no glow frame: the tile flies as it looks on the board
             float scale = trayTileSize / rt.sizeDelta.x;
 
-            int index = Array.IndexOf(orderAfterInsert, view.TileId);
             Vector2 start = rt.anchoredPosition;
             Vector2 lifted = start + new Vector2(0f, m.selectLift);
-            Vector2 target = SlotPosition(index);
-            float dx = target.x - lifted.x;
-            Vector2 c1 = lifted + new Vector2(dx * 0.12f, m.flyArc);
-            Vector2 c2 = target + new Vector2(-dx * 0.08f, m.flyArc * 1.25f);
-            float tilt = -Mathf.Clamp(dx / 500f, -1f, 1f) * m.flyTilt;
+            Vector2 target = SlotPosition(SlotIndexOf(id));
+            float dx = target.x - lifted.x, dy = target.y - lifted.y;
+            float dist = Mathf.Sqrt(dx * dx + dy * dy);
+            // tray above the board: a modest hop over the slot; tray below: the classic high arc
+            float arc = dy > 0f ? Mathf.Min(m.flyArc * 0.55f, 60f + dist * 0.12f) : m.flyArc;
+            Vector2 c1 = lifted + new Vector2(dx * 0.15f, dy > 0f ? dy * 0.45f + arc : arc);
+            // a lively but readable lean: 8–15° toward the slot, settling back to exactly 0° on touchdown
+            float tilt = -Mathf.Sign(dx) * Mathf.Lerp(8f, Mathf.Clamp(m.flyTilt, 8f, 15f), Mathf.Clamp01(Mathf.Abs(dx) / 500f));
+            float fly = Mathf.Clamp(0.24f + dist / 4000f, 0.25f, 0.35f);                          // 0.25–0.35 s: snappy, played hundreds of times
+            const float press = 0.06f;                                                            // tap feedback 0.05–0.08 s
 
             var seq = DOTween.Sequence();
-            // anticipation: lift + pop
-            seq.Append(rt.DOAnchorPos(lifted, m.selectDuration).SetEase(Ease.OutQuad));
-            seq.Join(view.Body.DOScale(1.12f, m.selectDuration).SetEase(Ease.OutBack));
-            // make room in the tray while the tile flies
-            for (int i = 0; i < orderAfterInsert.Length; i++)
+            seq.Append(view.Body.DOScale(0.95f, press).SetEase(Ease.OutQuad));                     // press
+            seq.Append(rt.DOAnchorPos(lifted, m.selectDuration).SetEase(Ease.OutQuad));             // lift
+            seq.Join(view.Body.DOScale(1.12f, m.selectDuration).SetEase(Ease.OutBack, 2f));       // pop 1.0 → 1.12
+            float flightStart = press + m.selectDuration;
+            seq.InsertCallback(flightStart, Relayout);                                             // make room while the tile flies
+            float p = 0f;
+            seq.Insert(flightStart, DOTween.To(() => p, x =>
             {
-                if (orderAfterInsert[i] == view.TileId || !_tiles.TryGetValue(orderAfterInsert[i], out var other)) continue;
-                seq.Insert(m.selectDuration, ((RectTransform)other.transform).DOAnchorPos(SlotPosition(i), m.trayReorder).SetEase(m.trayReorderEase));
-            }
-            // flight
-            float flightStart = m.selectDuration;
-            seq.Insert(flightStart, Bezier.AnchoredPath(rt, lifted, c1, c2, target, m.flyDuration).SetEase(m.flyEase));
+                p = x;
+                var to = SlotPosition(SlotIndexOf(id));                                            // live target
+                rt.anchoredPosition = Bezier.Cubic(lifted, c1, to + new Vector2(-dx * 0.1f, arc), to, x);
+            }, 1f, fly).SetEase(m.flyEase).SetTarget(rt));
             float tr = 0f;
-            seq.Insert(flightStart, DOTween.To(() => tr, x => { tr = x; rt.localRotation = Quaternion.Euler(0, 0, tilt * Mathf.Sin(x * Mathf.PI)); }, 1f, m.flyDuration));
-            seq.Insert(flightStart, rt.DOScale(scale, m.flyDuration).SetEase(Ease.InOutQuad));
-            seq.Insert(flightStart, view.Body.DOScale(1f, m.flyDuration));
-            if (view.Shadow != null) seq.Insert(flightStart, view.Shadow.DOFade(0.25f, m.flyDuration));
+            seq.Insert(flightStart, DOTween.To(() => tr, x => { tr = x; rt.localRotation = Quaternion.Euler(0, 0, tilt * Mathf.Sin(x * Mathf.PI)); }, 1f, fly));
+            seq.Insert(flightStart, rt.DOScale(scale, fly).SetEase(Ease.InOutQuad));
+            seq.Insert(flightStart, view.Body.DOScale(1f, fly));
+            if (view.Shadow != null) seq.Insert(flightStart, view.Shadow.DOFade(0.25f, fly));
             // touchdown: squash/stretch runs on its own so input can resume immediately
             seq.AppendCallback(() =>
             {
+                _flying.Remove(id);
+                if (view == null) return;
                 rt.localRotation = Quaternion.identity;
+                rt.anchoredPosition = SlotPosition(SlotIndexOf(id)); // exact slot, no drift
                 view.SetHighlighted(false);
                 view.Body.DOKill();
-                view.Body.localScale = new Vector3(1.2f, 0.78f, 1f);
-                view.Body.DOScale(Vector3.one, m.landingDuration * 2.5f).SetEase(Ease.OutElastic, 1.05f, 0.35f).SetLink(view.gameObject);
+                view.Body.localScale = Vector3.one;
+                view.Body.localRotation = Quaternion.identity;
+                // touchdown 1.0 → 0.92 → 1.05 → 1.0 in ≈ 0.13 s (uniform: the tile never looks the wrong size in its slot)
+                DOTween.Sequence().SetLink(view.gameObject).SetTarget(view.Body)
+                    .Append(view.Body.DOScale(0.92f, 0.035f).SetEase(Ease.OutQuad))
+                    .Append(view.Body.DOScale(1.05f, 0.055f).SetEase(Ease.OutQuad))
+                    .Append(view.Body.DOScale(1f, 0.04f).SetEase(Ease.InOutQuad));
+                // gentle side-to-side wobble as it settles in the slot (damped, purely cosmetic)
+                if (landingWobble > 0f) view.Body.DOPunchRotation(new Vector3(0f, 0f, landingWobble), 0.55f, 5, 0.55f).SetLink(view.gameObject);
             });
+            _lastLandAt = Time.time + seq.Duration();
+            _landAt[id] = _lastLandAt;
             return seq;
         }
 
-        /// <summary>Anticipation pop → converge to the middle tile → onPop(world centre) → shader dissolve → close the gap.</summary>
-        public Sequence AnimateMatch(int[] matchedIds, int[] orderAfterResolve, MotionSettings m, Action<Vector3> onPop = null)
+        /// <summary>
+        /// Match: once the third tile has landed (and its partners, if the player tapped fast), the group bursts <b>left → right</b>,
+        /// one tile after another: no swelling — each tile flashes its cracks for a split second and shatters (onShatter with that
+        /// single tile). The matched tiles keep their slots until then; onPop (progress / cauldron / combo) fires with the last burst,
+        /// then the tray closes the gap. Gameplay state was already committed by the rules; nothing here can block it.
+        /// </summary>
+        public Sequence AnimateMatch(int[] matchedIds, int[] orderAfterResolve, MotionSettings m, Action<Vector3> onPop = null,
+                                     Action<IReadOnlyList<TileView>> onShatter = null)
         {
+            _reorderDuration = m.trayReorder; _reorderEase = m.trayReorderEase;
             var seq = DOTween.Sequence();
             var matched = new List<TileView>();
+            float wait = 0f;
             foreach (var id in matchedIds)
-                if (_tiles.TryGetValue(id, out var v)) { matched.Add(v); _tiles.Remove(id); }
-            if (matched.Count == 0) { seq.Append(Reorder(orderAfterResolve, m)); return seq; }
+            {
+                if (!_tiles.TryGetValue(id, out var v)) continue;
+                matched.Add(v);
+                _tiles.Remove(id);
+                _held[id] = SlotIndexOf(id);
+                if (_landAt.TryGetValue(id, out var la)) wait = Mathf.Max(wait, la - _lastLandAt);
+            }
+            SetOrder(orderAfterResolve);
+            if (matched.Count == 0) { seq.AppendCallback(Relayout); seq.AppendInterval(m.trayReorder + 0.05f); return seq; }
 
-            matched.Sort((a, b) => ((RectTransform)a.transform).anchoredPosition.x.CompareTo(((RectTransform)b.transform).anchoredPosition.x));
-            var middle = matched[matched.Count / 2];
-            Vector2 mid = ((RectTransform)middle.transform).anchoredPosition + new Vector2(0f, 16f);
+            // a partner tapped just before may still be in the air: burst only once all three sit in the tray
+            float offset = Mathf.Max(0f, wait);
+            // left → right by tray slot
+            var held = new Dictionary<TileView, int>();
+            foreach (var v in matched) held[v] = _held.TryGetValue(v.TileId, out var s) ? s : int.MaxValue;
+            matched.Sort((a, b) => held[a].CompareTo(held[b]));
 
-            foreach (var v in matched)
+            // no swelling: each tile flashes its cracks for a split second and bursts straight away (left → right)
+            const float crack = 0.06f;
+            const float burstAt = crack;                     // time from a tile's own start to its burst
+            float lastBurst = 0f;
+            for (int i = 0; i < matched.Count; i++)
             {
-                var rt = (RectTransform)v.transform;
-                v.Body.DOKill(true);
-                seq.Join(v.Body.DOScale(1.16f, m.matchPop).SetEase(Ease.OutQuad));
-                seq.Join(rt.DOAnchorPosY(rt.anchoredPosition.y + 16f, m.matchPop).SetEase(Ease.OutQuad));
+                var v = matched[i];
+                var body = v.Body;
+                float t0 = offset + i * matchStagger;
+                // stop the landing squash / wobble when this tile bursts (it breaks at its resting size)
+                seq.InsertCallback(t0, () => { if (body == null) return; body.DOKill(false); body.localRotation = Quaternion.identity; body.localScale = Vector3.one; });
+                seq.Insert(t0, v.ShowCrack(crack));
+                float burst = t0 + burstAt;
+                lastBurst = Mathf.Max(lastBurst, burst);
+                bool isLast = i == matched.Count - 1;
+                var single = new List<TileView> { v };
+                seq.InsertCallback(burst, () =>
+                {
+                    if (v == null) return;
+                    if (isLast) onPop?.Invoke(v.transform.position);  // progress / cauldron energy / combo with the final burst
+                    onShatter?.Invoke(single);
+                    v.KillTweens(); Destroy(v.gameObject);
+                });
             }
-            foreach (var v in matched)
+            if (seq.Duration() < lastBurst + 0.01f) seq.AppendInterval(lastBurst + 0.01f - seq.Duration());
+            var ids = (int[])matchedIds.Clone();
+            seq.AppendCallback(() =>
             {
-                var rt = (RectTransform)v.transform;
-                if (v == middle) continue;
-                var toward = Vector2.Lerp(rt.anchoredPosition + new Vector2(0, 16f), mid, 0.55f);
-                seq.Insert(m.matchPop, rt.DOAnchorPos(toward, m.matchConverge).SetEase(Ease.InBack, 2f));
-            }
-            seq.AppendCallback(() => onPop?.Invoke(middle != null ? middle.transform.position : transform.position));
-            foreach (var v in matched)
-            {
-                var edge = v.Definition != null ? v.Definition.themeColor : Color.white; // LDR hue × edge intensity (no white clipping)
-                seq.Join(v.DissolveOut(m.matchDissolve, edge));
-                seq.Join(v.Body.DOScale(1.02f, m.matchDissolve).SetEase(Ease.OutQuad));
-                if (v.Shadow != null) seq.Join(v.Shadow.DOFade(0f, m.matchDissolve * 0.6f));
-            }
-            seq.AppendCallback(() => { foreach (var v in matched) if (v != null) { v.KillTweens(); Destroy(v.gameObject); } });
-            seq.Append(Reorder(orderAfterResolve, m));
+                foreach (var id in ids) { _held.Remove(id); _landAt.Remove(id); _slotOf.Remove(id); }
+                Assign();
+                Relayout();                                   // close the gap
+            });
+            seq.AppendInterval(m.trayReorder + 0.05f); // outlast the slide tweens: the move counts as settled only once the tray rests
             return seq;
         }
 
-        public Sequence Reorder(int[] order, MotionSettings m)
+
+        /// <summary>
+        /// Undo: the tile leaves the tray (bookkeeping) and flies back along a reversed arc to <paramref name="boardWorld"/>,
+        /// regaining its board size. It stays in the tray tile layer during the flight (drawn above the tray frame).
+        /// </summary>
+        public Sequence AnimateReturn(int tileId, Vector3 boardWorld, float boardTileSize, MotionSettings m)
         {
             var seq = DOTween.Sequence();
-            for (int i = 0; i < order.Length; i++)
-                if (_tiles.TryGetValue(order[i], out var t))
-                    seq.Join(((RectTransform)t.transform).DOAnchorPos(SlotPosition(i), m.trayReorder).SetEase(m.trayReorderEase));
+            if (!_tiles.TryGetValue(tileId, out var view)) return seq;
+            _tiles.Remove(tileId);
+            _order.Remove(tileId);
+            _flying.Remove(tileId);
+            _landAt.Remove(tileId);
+            if (_slide.TryGetValue(tileId, out var sl) && sl != null && sl.IsActive()) sl.Kill();
+            _slide.Remove(tileId);
+            Assign();
+            var rt = (RectTransform)view.transform;
+            rt.DOKill(); view.Body.DOKill(true);
+            Vector2 start = rt.anchoredPosition;
+            Vector2 target = tileLayer.InverseTransformPoint(boardWorld);
+            float dx = target.x - start.x;
+            Vector2 c1 = start + new Vector2(dx * 0.1f, m.flyArc * 1.1f);
+            Vector2 c2 = target + new Vector2(-dx * 0.1f, m.flyArc * 0.8f);
+            float scale = boardTileSize / rt.sizeDelta.x;
+            float dur = m.flyDuration * 1.25f;
+            seq.Append(view.Body.DOScale(1.15f, 0.08f).SetEase(Ease.OutQuad));
+            seq.Append(Bezier.AnchoredPath(rt, start, c1, c2, target, dur).SetEase(Ease.InOutSine));
+            seq.Join(rt.DOScale(scale, dur).SetEase(Ease.InOutQuad));
+            seq.Join(view.Body.DOScale(1f, dur));
+            float tr = 0f;
+            seq.Join(DOTween.To(() => tr, x => { tr = x; rt.localRotation = Quaternion.Euler(0, 0, -360f * x); }, 1f, dur).SetEase(Ease.InOutSine));
+            if (view.Shadow != null) seq.Join(view.Shadow.DOFade(1f, dur));
+            return seq;
+        }
+
+        public TileView Peek(int tileId) => _tiles.TryGetValue(tileId, out var v) ? v : null;
+
+        /// <summary>Adopts the session order and slides every landed tile to its slot.</summary>
+        public Sequence Reorder(int[] order, MotionSettings m)
+        {
+            _reorderDuration = m.trayReorder; _reorderEase = m.trayReorderEase;
+            SetOrder(order);
+            var seq = DOTween.Sequence();
+            seq.AppendCallback(Relayout);
+            seq.AppendInterval(m.trayReorder + 0.05f); // outlast the slide tweens: the move counts as settled only once the tray rests
             return seq;
         }
 
@@ -142,6 +310,9 @@ namespace PotionPals.Presentation
                 Destroy(v.gameObject);
             }
             _tiles.Clear();
+            _order.Clear(); _held.Clear(); _slotOf.Clear(); _flying.Clear(); _landAt.Clear();
+            foreach (var t in _slide.Values) if (t != null && t.IsActive()) t.Kill();
+            _slide.Clear();
         }
     }
 }

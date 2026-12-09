@@ -199,22 +199,22 @@ namespace PotionPals.EditorTools
         }
 
         /// <summary>
-        /// PF_Tile: Shadow, VisualRoot{Base, BlockedOverlay, IngredientIcon, Highlight}, FXAnchor.
+        /// PF_Tile: VisualRoot{Base, BlockedOverlay, IngredientIcon, Highlight}, FXAnchor.
         /// Sizes come from measured visible bounds: Tile_Base 236×224 of 256; icons ~225 px tall of 256 → icon rect 0.84 × tile
-        /// gives a visible icon ≈ 74 % of the tile. Tile_Shadow's ellipse is centred in a 512 canvas → 2× rect, shifted down.
+        /// gives a visible icon ≈ 74 % of the tile. No Tile_Shadow plate under the tiles (art direction: cleaner layered board).
         /// </summary>
         private static GameObject BuildTile()
         {
             const float W = 184f;
             var root = NewRect("PF_Tile", null); root.sizeDelta = new Vector2(W, W);
             root.gameObject.AddComponent<CanvasGroup>();
-            var shadow = Img(Child("Shadow", root), Sp(PA.TileShadow), new Color(1f, 1f, 1f, 0.85f));
-            Stretch(shadow.rectTransform, -W * 0.5f, -W * 0.5f - W * 0.43f, -W * 0.5f, -W * 0.5f + W * 0.43f);
             var body = Child("VisualRoot", root); Stretch(body);
-            var baseImg = Img(Child("Base", body), Sp(PA.TileBase), Color.white, raycast: true); Stretch(baseImg.rectTransform);
+            var baseImg = Img(Child("Base", body), PotionPalsGameFeelBuilder.TileBaseSprite(), Color.white, raycast: true); Stretch(baseImg.rectTransform);
             var blocked = Img(Child("BlockedOverlay", body), Sp(PA.TileBlocked), new Color(1f, 1f, 1f, 0f)); Stretch(blocked.rectTransform);
             var icon = Img(Child("IngredientIcon", body), null, Color.white, preserve: true);
-            Place(icon.rectTransform, new Vector2(0.5f, 0.5f), new Vector2(0, 2), Vector2.one * (W * 0.84f));
+            Place(icon.rectTransform, new Vector2(0.5f, 0.5f), PotionPalsGameFeelBuilder.TileIconPos, Vector2.one * (W * PotionPalsGameFeelBuilder.TileIconScale));
+            var crack = Img(Child("Crack", body), AssetDatabase.LoadAssetAtPath<Sprite>(PotionPalsGameFeelBuilder.CrackPath), new Color(1f, 0.86f, 0.5f, 0f));
+            Stretch(crack.rectTransform); crack.material = AssetDatabase.LoadAssetAtPath<Material>(PotionPalsVfxBuilder.MatGlowHDR); crack.enabled = false;
             var hl = Img(Child("Highlight", body), Sp(PA.TileHighlight), Color.white);
             Place(hl.rectTransform, new Vector2(0.5f, 0.5f), Vector2.zero, Vector2.one * (W * 1.12f));
             hl.enabled = false;
@@ -223,7 +223,7 @@ namespace PotionPals.EditorTools
 
             var view = root.gameObject.AddComponent<TileView>();
             SetRef(view, "body", body); SetRef(view, "baseImage", baseImg); SetRef(view, "icon", icon); SetRef(view, "highlight", hl);
-            SetRef(view, "shadow", shadow); SetRef(view, "blockedOverlay", blocked); SetRef(view, "fxAnchor", fx);
+            SetRef(view, "blockedOverlay", blocked); SetRef(view, "crack", crack); SetRef(view, "fxAnchor", fx);
             var defs = PotionPalsArtPipeline.LoadTileDefinitions();
             if (defs.Length > 0) { SetRef(view, "definition", defs[0]); icon.sprite = defs[0].icon; }
 
@@ -231,7 +231,7 @@ namespace PotionPals.EditorTools
             var dissolveMat = AssetDatabase.LoadAssetAtPath<Material>(PotionPalsVfxBuilder.MatDissolve);
             if (dissolveMat != null)
             {
-                var targets = new[] { shadow, baseImg, blocked, icon };
+                var targets = new[] { baseImg, blocked, icon };
                 var vso = new SerializedObject(view);
                 var arr = vso.FindProperty("dissolveTargets"); arr.arraySize = targets.Length;
                 for (int i = 0; i < targets.Length; i++)
@@ -316,17 +316,17 @@ namespace PotionPals.EditorTools
             var group = screen.gameObject.AddComponent<CanvasGroup>();
 
             var settings = Instantiate(BtnIcon, screen, "SettingsButton");
-            Place(settings, new Vector2(1, 1), new Vector2(-96, -96), new Vector2(140, 140));
+            Place(settings, new Vector2(0, 1), new Vector2(256, -100), new Vector2(104, 104)); // small, right next to the profile avatar (top-left)
             SetIcon(settings, PA.IconSettings);
 
             // logo (already contains "Magical Match" → no duplicate subtitle text)
             var logo = Child("Logo", screen);
-            Place(logo, new Vector2(0.5f, 0.835f), Vector2.zero, new Vector2(900, 560));
+            Place(logo, new Vector2(0.5f, 0.835f), new Vector2(0, -60), new Vector2(860, 535)); // a little lower/smaller: clear of the header coin bar + Shop button
             var logoImg = Img(Child("Image", logo), Sp(PA.Logo), Color.white, preserve: true); Stretch(logoImg.rectTransform);
             Idle(logoImg.gameObject, UIIdleMotion.Motion.Bob, 8f, 3.4f);
             // "titlePlate" slot of the controller = a small sparkle accent group (enters after the logo)
             var plate = Child("LogoSparkles", screen);
-            Place(plate, new Vector2(0.5f, 0.835f), Vector2.zero, new Vector2(900, 560));
+            Place(plate, new Vector2(0.5f, 0.835f), new Vector2(0, -60), new Vector2(860, 535));
             Sparkle(plate, PA.Star, new Vector2(390, 150), 70, T.goldenGlow, 2.4f);
             Sparkle(plate, PA.Star, new Vector2(-410, -60), 52, T.lavender, 3.0f);
 
@@ -414,9 +414,11 @@ namespace PotionPals.EditorTools
         private static RectTransform BuildHomeBackground(Transform uiRoot)
         {
             var bg = Child("Home_Background", uiRoot); Stretch(bg);
-            CoverImage(bg, "BG_Play", PA.PlayBG);
+            CoverImage(bg, "BG_Play", PA.PlayBG).color = new Color(0.8f, 0.8f, 0.84f, 1f); // dusky veil; with the gameplay BackgroundDim (42 %) on top it lands a bit darker than Home
             var home = CoverImage(bg, "BG_Home", PA.HomeBG);
+            home.color = new Color(0.62f, 0.62f, 0.66f, 1f); // ~38 % darker, a hint cooler (dusky veil) so the header, logo and buttons stand out
             home.gameObject.AddComponent<CanvasGroup>();
+            PotionPalsAmbienceBuilder.Add(bg, null); // living backdrop (rays, fog, fireflies, dust, shooting stars); finds the flow at runtime
 
             var books = Img(Child("Deco_Books", bg), Sp(PA.DecoBooks), Color.white, preserve: true);
             books.rectTransform.pivot = new Vector2(0.5f, 0f);
@@ -579,6 +581,20 @@ namespace PotionPals.EditorTools
             var p = so.FindProperty(field);
             if (p == null) { Debug.LogError("[PotionPals] Field not found: " + target.GetType().Name + "." + field); return; }
             p.objectReferenceValue = value;
+            so.ApplyModifiedPropertiesWithoutUndo();
+        }
+
+        /// <summary>
+        /// Nested canvas sorting written through the serialized data: <c>Canvas.overrideSorting</c>'s setter is ignored while
+        /// the canvas counts as a root (e.g. it sits under an inactive screen at build time), which silently left it at 0.
+        /// </summary>
+        internal static void SetCanvasSorting(Canvas c, string layer, int order)
+        {
+            if (c == null) return;
+            var so = new SerializedObject(c);
+            so.FindProperty("m_OverrideSorting").boolValue = true;
+            so.FindProperty("m_SortingLayerID").intValue = SortingLayer.NameToID(layer);
+            so.FindProperty("m_SortingOrder").intValue = order;
             so.ApplyModifiedPropertiesWithoutUndo();
         }
 

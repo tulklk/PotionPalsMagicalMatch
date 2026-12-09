@@ -108,6 +108,19 @@ namespace PotionPals.Presentation
             }
         }
 
+        /// <summary>Tense beat on top of the current mood (tray at 6/7): a quick squeeze + stronger tremble.</summary>
+        public void Shiver()
+        {
+            body.DOKill(true);
+            _loop?.Kill();
+            body.localRotation = Quaternion.Euler(0, 0, -6f);
+            _seq = DOTween.Sequence().SetLink(gameObject)
+                .Append(body.DOScale(new Vector3(1.06f, 0.92f, 1f), 0.1f))
+                .Append(body.DOScale(Vector3.one, 0.25f).SetEase(Ease.OutBack))
+                .OnComplete(() => _loop = body.DOShakeAnchorPos(0.5f, new Vector2(5f, 1.5f), 24, 90f, false, false)
+                                              .SetLoops(-1, LoopType.Restart).SetLink(gameObject));
+        }
+
         private void StartBreathing(float period, float amount)
         {
             _loop?.Kill();

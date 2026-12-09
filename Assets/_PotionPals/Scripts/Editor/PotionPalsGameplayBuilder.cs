@@ -25,7 +25,7 @@ namespace PotionPals.EditorTools
 
         public static readonly string[] AudioClips =
         {
-            "Assets/ThirdParty/puzzle-loops-vol1/puzzle-loops-vol1/04_night_lab_loop.ogg",                        // BGM (CC0)
+            PotionPalsAudioSetup.HomeMusic,                                                                        // BGM (Home)
             "Assets/ThirdParty/Witchy_UI_Sounds/Witchy_UI_Sounds/OGG/click_02_potion_cork.ogg",                    // click
             "Assets/ThirdParty/Witchy_UI_Sounds/Witchy_UI_Sounds/OGG/collect_01_herb_pickup.ogg",                  // select
             "Assets/ThirdParty/Witchy_UI_Sounds/Witchy_UI_Sounds/OGG/error_01_hex_fizzle.ogg",                     // blocked

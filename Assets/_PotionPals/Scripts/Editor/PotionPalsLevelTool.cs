@@ -44,11 +44,12 @@ namespace PotionPals.EditorTools
             FillVfxColors(types);
 
             var positions = BottomPositions().Select(p => (p, 0)).Concat(TopPositions().Select(p => (p, 1))).ToArray();
-            for (int seed = 1; seed <= 2000; seed++)
+            for (int seed = 1; seed <= 20000; seed++) // ~1 seed in 250 satisfies the FTUE constraint
             {
                 var typeOf = Shuffle(Enumerable.Range(0, 8).SelectMany(t => new[] { t, t, t }).ToArray(), seed);
                 var layout = new LevelLayout(typeOf, positions.Select(p => p.p.x).ToArray(), positions.Select(p => p.p.y).ToArray(),
                                              positions.Select(p => p.Item2).ToArray(), 8);
+                if (!IsTutorialFriendly(typeOf)) continue;
                 var rep = LevelSolver.Analyze(layout);
                 if (!rep.IsValid || rep.CasualWinRate < MinCasualWinRate || rep.CasualWinRate > MaxCasualWinRate) continue;
 
@@ -68,8 +69,18 @@ namespace PotionPals.EditorTools
                 AssetDatabase.SaveAssets();
                 return $"Level 1 generated with seed {seed} (casual win {rep.CasualWinRate:P0}, random win {rep.RandomWinRate:P1})";
             }
-            return "No seed in 1..2000 satisfied the constraints";
+            return "No seed in 1..20000 satisfied the constraints";
         }
+
+        /// <summary>Tutorial Level 1 guided first match: tile ids of the top row of the upper layer (all selectable at start).</summary>
+        public static readonly int[] GuidedFirstMatch = { 16, 17, 18 };
+
+        /// <summary>FTUE constraint on top of the test rules: the three top-row tiles share one ingredient.</summary>
+        public static bool IsTutorialFriendly(int[] typeOf) =>
+            typeOf.Length == 24 && typeOf[GuidedFirstMatch[0]] == typeOf[GuidedFirstMatch[1]] && typeOf[GuidedFirstMatch[1]] == typeOf[GuidedFirstMatch[2]];
+
+        public static bool IsTutorialFriendly(LevelDefinition level) =>
+            level != null && IsTutorialFriendly(level.placements.Select(p => p.type).ToArray());
 
         private static void FillVfxColors(TileDefinition[] types)
         {

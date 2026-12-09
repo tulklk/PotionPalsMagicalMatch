@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 2550859461921781554}
   - component: {fileID: 484143115602970292}
   - component: {fileID: 2974846945623643829}
+  - component: {fileID: 1488027487030136277}
   m_Layer: 5
   m_Name: Label
   m_TagString: Untagged
@@ -67,15 +68,15 @@ MonoBehaviour:
       m_Calls: []
   m_text: PLAY
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: bac407ad259339748964ba2262a2cc1b, type: 2}
-  m_sharedMaterial: {fileID: 2100000, guid: 1120a51356697db41bd1504cf71c26d9, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 2de268c3feb5d0443a8dc88b34c62cb7, type: 2}
+  m_sharedMaterial: {fileID: 2100000, guid: f04acf0e7262b8e48a98dbea1981033f, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontColor: {r: 1, g: 0.9529412, b: 0.84705883, a: 1}
+  m_fontColor: {r: 1, g: 0.94509804, b: 0.8392157, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -92,17 +93,17 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 72
+  m_fontSize: 66
   m_fontSizeBase: 72
   m_fontWeight: 400
   m_enableAutoSizing: 1
-  m_fontSizeMin: 43.2
-  m_fontSizeMax: 72
-  m_fontStyle: 1
+  m_fontSizeMin: 36
+  m_fontSizeMax: 66
+  m_fontStyle: 0
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
   m_textAlignment: 65535
-  m_characterSpacing: 3
+  m_characterSpacing: 1
   m_characterHorizontalScale: 1
   m_wordSpacing: 0
   m_lineSpacing: 0
@@ -131,12 +132,27 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_margin: {x: 0, y: -15.839999, z: 0, w: -15.839999}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!114 &1488027487030136277
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 476380434975849417}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8ee3395c85bdddf498bd2c24260eda7e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: PotionPals.Runtime::PotionPals.UI.UITypography
+  theme: {fileID: 11400000, guid: 478ba33041e2a39458b31963bc4ff382, type: 2}
+  styleId: ButtonPrimary
+  manualOverride: 0
 --- !u!1 &3742569892383637456
 GameObject:
   m_ObjectHideFlags: 0

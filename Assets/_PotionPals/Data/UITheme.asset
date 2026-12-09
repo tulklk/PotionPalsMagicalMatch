@@ -19,13 +19,417 @@ MonoBehaviour:
   mintGreen: {r: 0.45882353, g: 0.8509804, b: 0.70980394, a: 1}
   creamIvory: {r: 1, g: 0.9529412, b: 0.84705883, a: 1}
   darkText: {r: 0.28627452, g: 0.1882353, b: 0.30980393, a: 1}
-  titleFont: {fileID: 11400000, guid: bac407ad259339748964ba2262a2cc1b, type: 2}
-  bodyFont: {fileID: 11400000, guid: 6a03edad8b146e9428bcb96f4d450c2f, type: 2}
-  logoMaterial: {fileID: 2100000, guid: a7d2f7a9cd8cd92419eb2beba95878f5, type: 2}
-  buttonLightMaterial: {fileID: 2100000, guid: 1120a51356697db41bd1504cf71c26d9, type: 2}
-  buttonDarkMaterial: {fileID: 2100000, guid: 15efc478e75dd9844876a9dbfebb274f, type: 2}
+  titleFont: {fileID: 11400000, guid: 2de268c3feb5d0443a8dc88b34c62cb7, type: 2}
+  bodyFont: {fileID: 11400000, guid: eb18a2acd56be084485c7b4d815dc954, type: 2}
+  logoMaterial: {fileID: 2100000, guid: 489e9a13e6281054db56d49f98fc3f65, type: 2}
+  buttonLightMaterial: {fileID: 2100000, guid: f04acf0e7262b8e48a98dbea1981033f, type: 2}
+  buttonDarkMaterial: {fileID: 2100000, guid: 910838193df87a84581ee2f7ded41f2b, type: 2}
   pressScale: 0.92
   pressDuration: 0.08
   releaseDuration: 0.35
   popupInDuration: 0.35
   popupOutDuration: 0.2
+  textStyles:
+  - id: HeadingLarge
+    font: {fileID: 11400000, guid: 2de268c3feb5d0443a8dc88b34c62cb7, type: 2}
+    material: {fileID: 2100000, guid: 489e9a13e6281054db56d49f98fc3f65, type: 2}
+    size: 80
+    autoSize: 1
+    minSize: 48
+    color: {r: 1, g: 0.94509804, b: 0.8392157, a: 1}
+    gradient: 0
+    gradientTop: {r: 1, g: 1, b: 1, a: 1}
+    gradientBottom: {r: 1, g: 1, b: 1, a: 1}
+    characterSpacing: 1
+    lineSpacing: 0
+    verticalBleed: 0.24
+  - id: HeadingMedium
+    font: {fileID: 11400000, guid: 2de268c3feb5d0443a8dc88b34c62cb7, type: 2}
+    material: {fileID: 2100000, guid: 489e9a13e6281054db56d49f98fc3f65, type: 2}
+    size: 64
+    autoSize: 1
+    minSize: 36
+    color: {r: 1, g: 0.94509804, b: 0.8392157, a: 1}
+    gradient: 0
+    gradientTop: {r: 1, g: 1, b: 1, a: 1}
+    gradientBottom: {r: 1, g: 1, b: 1, a: 1}
+    characterSpacing: 1
+    lineSpacing: 0
+    verticalBleed: 0.24
+  - id: HeadingDark
+    font: {fileID: 11400000, guid: 2de268c3feb5d0443a8dc88b34c62cb7, type: 2}
+    material: {fileID: 2100000, guid: 910838193df87a84581ee2f7ded41f2b, type: 2}
+    size: 56
+    autoSize: 1
+    minSize: 36
+    color: {r: 0.3137255, g: 0.1882353, b: 0.39215687, a: 1}
+    gradient: 0
+    gradientTop: {r: 1, g: 1, b: 1, a: 1}
+    gradientBottom: {r: 1, g: 1, b: 1, a: 1}
+    characterSpacing: 0
+    lineSpacing: 0
+    verticalBleed: 0.24
+  - id: ButtonPlay
+    font: {fileID: 11400000, guid: 2de268c3feb5d0443a8dc88b34c62cb7, type: 2}
+    material: {fileID: 2100000, guid: f04acf0e7262b8e48a98dbea1981033f, type: 2}
+    size: 80
+    autoSize: 1
+    minSize: 48
+    color: {r: 1, g: 0.94509804, b: 0.8392157, a: 1}
+    gradient: 0
+    gradientTop: {r: 1, g: 1, b: 1, a: 1}
+    gradientBottom: {r: 1, g: 1, b: 1, a: 1}
+    characterSpacing: 2
+    lineSpacing: 0
+    verticalBleed: 0.24
+  - id: ButtonPrimary
+    font: {fileID: 11400000, guid: 2de268c3feb5d0443a8dc88b34c62cb7, type: 2}
+    material: {fileID: 2100000, guid: f04acf0e7262b8e48a98dbea1981033f, type: 2}
+    size: 66
+    autoSize: 1
+    minSize: 36
+    color: {r: 1, g: 0.94509804, b: 0.8392157, a: 1}
+    gradient: 0
+    gradientTop: {r: 1, g: 1, b: 1, a: 1}
+    gradientBottom: {r: 1, g: 1, b: 1, a: 1}
+    characterSpacing: 1
+    lineSpacing: 0
+    verticalBleed: 0.24
+  - id: ButtonSecondary
+    font: {fileID: 11400000, guid: 2de268c3feb5d0443a8dc88b34c62cb7, type: 2}
+    material: {fileID: 2100000, guid: 374da0bcbad31b143a6da643bc5af5c9, type: 2}
+    size: 52
+    autoSize: 1
+    minSize: 30
+    color: {r: 1, g: 0.94509804, b: 0.8392157, a: 1}
+    gradient: 0
+    gradientTop: {r: 1, g: 1, b: 1, a: 1}
+    gradientBottom: {r: 1, g: 1, b: 1, a: 1}
+    characterSpacing: 0
+    lineSpacing: 0
+    verticalBleed: 0.24
+  - id: LevelTitle
+    font: {fileID: 11400000, guid: 2de268c3feb5d0443a8dc88b34c62cb7, type: 2}
+    material: {fileID: 2100000, guid: 489e9a13e6281054db56d49f98fc3f65, type: 2}
+    size: 72
+    autoSize: 1
+    minSize: 44
+    color: {r: 1, g: 0.94509804, b: 0.8392157, a: 1}
+    gradient: 0
+    gradientTop: {r: 1, g: 1, b: 1, a: 1}
+    gradientBottom: {r: 1, g: 1, b: 1, a: 1}
+    characterSpacing: 2
+    lineSpacing: 0
+    verticalBleed: 0.24
+  - id: VictoryTitle
+    font: {fileID: 11400000, guid: 2de268c3feb5d0443a8dc88b34c62cb7, type: 2}
+    material: {fileID: 2100000, guid: f42f63c0a0979e84ba539faf194f2969, type: 2}
+    size: 112
+    autoSize: 1
+    minSize: 72
+    color: {r: 1, g: 1, b: 1, a: 1}
+    gradient: 1
+    gradientTop: {r: 1, g: 0.89411765, b: 0.60784316, a: 1}
+    gradientBottom: {r: 1, g: 0.8352941, b: 0.43137255, a: 1}
+    characterSpacing: 2
+    lineSpacing: 0
+    verticalBleed: 0.24
+  - id: VictorySubtitle
+    font: {fileID: 11400000, guid: 2902803ae4314004287cec8ed04229dc, type: 2}
+    material: {fileID: 2100000, guid: 03de24bc74a39764db4e0237c4d1dbf8, type: 2}
+    size: 58
+    autoSize: 1
+    minSize: 40
+    color: {r: 1, g: 0.94509804, b: 0.8392157, a: 1}
+    gradient: 0
+    gradientTop: {r: 1, g: 1, b: 1, a: 1}
+    gradientBottom: {r: 1, g: 1, b: 1, a: 1}
+    characterSpacing: 0
+    lineSpacing: 0
+    verticalBleed: 0.24
+  - id: ComboFeedback
+    font: {fileID: 11400000, guid: 2de268c3feb5d0443a8dc88b34c62cb7, type: 2}
+    material: {fileID: 2100000, guid: f7a5d3dbed5bce84a96cfe5da9550e86, type: 2}
+    size: 92
+    autoSize: 1
+    minSize: 56
+    color: {r: 1, g: 0.8352941, b: 0.43137255, a: 1}
+    gradient: 0
+    gradientTop: {r: 1, g: 1, b: 1, a: 1}
+    gradientBottom: {r: 1, g: 1, b: 1, a: 1}
+    characterSpacing: 0
+    lineSpacing: 0
+    verticalBleed: 0.24
+  - id: NumericCounter
+    font: {fileID: 11400000, guid: 2902803ae4314004287cec8ed04229dc, type: 2}
+    material: {fileID: 2100000, guid: 03de24bc74a39764db4e0237c4d1dbf8, type: 2}
+    size: 42
+    autoSize: 1
+    minSize: 28
+    color: {r: 1, g: 0.94509804, b: 0.8392157, a: 1}
+    gradient: 0
+    gradientTop: {r: 1, g: 1, b: 1, a: 1}
+    gradientBottom: {r: 1, g: 1, b: 1, a: 1}
+    characterSpacing: 1
+    lineSpacing: 0
+    verticalBleed: 0.24
+  - id: LoadingPercent
+    font: {fileID: 11400000, guid: 2902803ae4314004287cec8ed04229dc, type: 2}
+    material: {fileID: 2100000, guid: 03de24bc74a39764db4e0237c4d1dbf8, type: 2}
+    size: 50
+    autoSize: 0
+    minSize: 34
+    color: {r: 1, g: 0.8352941, b: 0.43137255, a: 1}
+    gradient: 0
+    gradientTop: {r: 1, g: 1, b: 1, a: 1}
+    gradientBottom: {r: 1, g: 1, b: 1, a: 1}
+    characterSpacing: 0
+    lineSpacing: 0
+    verticalBleed: 0.24
+  - id: BoosterCounter
+    font: {fileID: 11400000, guid: 2de268c3feb5d0443a8dc88b34c62cb7, type: 2}
+    material: {fileID: 2100000, guid: 17e8321a73c23ca47a78923b15797d84, type: 2}
+    size: 40
+    autoSize: 1
+    minSize: 26
+    color: {r: 1, g: 0.94509804, b: 0.8392157, a: 1}
+    gradient: 0
+    gradientTop: {r: 1, g: 1, b: 1, a: 1}
+    gradientBottom: {r: 1, g: 1, b: 1, a: 1}
+    characterSpacing: 0
+    lineSpacing: 0
+    verticalBleed: 0.24
+  - id: UnlockTag
+    font: {fileID: 11400000, guid: 2902803ae4314004287cec8ed04229dc, type: 2}
+    material: {fileID: 2100000, guid: d00980bd91ab88e4295c01a20bbd2fe8, type: 2}
+    size: 30
+    autoSize: 1
+    minSize: 20
+    color: {r: 0.3137255, g: 0.1882353, b: 0.39215687, a: 1}
+    gradient: 0
+    gradientTop: {r: 1, g: 1, b: 1, a: 1}
+    gradientBottom: {r: 1, g: 1, b: 1, a: 1}
+    characterSpacing: 0
+    lineSpacing: 0
+    verticalBleed: 0.24
+  - id: RewardQuantity
+    font: {fileID: 11400000, guid: 2de268c3feb5d0443a8dc88b34c62cb7, type: 2}
+    material: {fileID: 2100000, guid: 910838193df87a84581ee2f7ded41f2b, type: 2}
+    size: 52
+    autoSize: 1
+    minSize: 34
+    color: {r: 0.3137255, g: 0.1882353, b: 0.39215687, a: 1}
+    gradient: 0
+    gradientTop: {r: 1, g: 1, b: 1, a: 1}
+    gradientBottom: {r: 1, g: 1, b: 1, a: 1}
+    characterSpacing: 0
+    lineSpacing: 0
+    verticalBleed: 0.24
+  - id: BodyBold
+    font: {fileID: 11400000, guid: eb18a2acd56be084485c7b4d815dc954, type: 2}
+    material: {fileID: 2100000, guid: b9bb631f4065eb0449cf84d6b8347b86, type: 2}
+    size: 44
+    autoSize: 1
+    minSize: 28
+    color: {r: 0.3137255, g: 0.1882353, b: 0.39215687, a: 1}
+    gradient: 0
+    gradientTop: {r: 1, g: 1, b: 1, a: 1}
+    gradientBottom: {r: 1, g: 1, b: 1, a: 1}
+    characterSpacing: 0
+    lineSpacing: 0
+    verticalBleed: 0
+  - id: BodyCream
+    font: {fileID: 11400000, guid: eb18a2acd56be084485c7b4d815dc954, type: 2}
+    material: {fileID: 2100000, guid: 7f5ea2dc9c5d61e41bf490f8d0b8fa63, type: 2}
+    size: 42
+    autoSize: 1
+    minSize: 30
+    color: {r: 1, g: 0.94509804, b: 0.8392157, a: 1}
+    gradient: 0
+    gradientTop: {r: 1, g: 1, b: 1, a: 1}
+    gradientBottom: {r: 1, g: 1, b: 1, a: 1}
+    characterSpacing: 0
+    lineSpacing: 0
+    verticalBleed: 0.1
+  - id: BodyRegular
+    font: {fileID: 11400000, guid: 32b4405eab88faf4293b73f2e41778b8, type: 2}
+    material: {fileID: 2100000, guid: 9f9de50905d785646ae7c815ec2f0f19, type: 2}
+    size: 38
+    autoSize: 1
+    minSize: 26
+    color: {r: 0.3137255, g: 0.1882353, b: 0.39215687, a: 1}
+    gradient: 0
+    gradientTop: {r: 1, g: 1, b: 1, a: 1}
+    gradientBottom: {r: 1, g: 1, b: 1, a: 1}
+    characterSpacing: 0
+    lineSpacing: 0
+    verticalBleed: 0.1
+  - id: TutorialDialogue
+    font: {fileID: 11400000, guid: 2902803ae4314004287cec8ed04229dc, type: 2}
+    material: {fileID: 2100000, guid: d00980bd91ab88e4295c01a20bbd2fe8, type: 2}
+    size: 44
+    autoSize: 1
+    minSize: 30
+    color: {r: 0.3137255, g: 0.1882353, b: 0.39215687, a: 1}
+    gradient: 0
+    gradientTop: {r: 1, g: 1, b: 1, a: 1}
+    gradientBottom: {r: 1, g: 1, b: 1, a: 1}
+    characterSpacing: 0
+    lineSpacing: -14
+    verticalBleed: 0
+  - id: LoadingTip
+    font: {fileID: 11400000, guid: eb18a2acd56be084485c7b4d815dc954, type: 2}
+    material: {fileID: 2100000, guid: 7f5ea2dc9c5d61e41bf490f8d0b8fa63, type: 2}
+    size: 50
+    autoSize: 1
+    minSize: 36
+    color: {r: 1, g: 0.94509804, b: 0.8392157, a: 1}
+    gradient: 0
+    gradientTop: {r: 1, g: 1, b: 1, a: 1}
+    gradientBottom: {r: 1, g: 1, b: 1, a: 1}
+    characterSpacing: 0
+    lineSpacing: 0
+    verticalBleed: 0
+  - id: Tagline
+    font: {fileID: 11400000, guid: eb18a2acd56be084485c7b4d815dc954, type: 2}
+    material: {fileID: 2100000, guid: 7f5ea2dc9c5d61e41bf490f8d0b8fa63, type: 2}
+    size: 48
+    autoSize: 1
+    minSize: 36
+    color: {r: 1, g: 0.94509804, b: 0.8392157, a: 1}
+    gradient: 0
+    gradientTop: {r: 1, g: 1, b: 1, a: 1}
+    gradientBottom: {r: 1, g: 1, b: 1, a: 1}
+    characterSpacing: 0
+    lineSpacing: 0
+    verticalBleed: 0
+  - id: PopupTitle
+    font: {fileID: 11400000, guid: 2de268c3feb5d0443a8dc88b34c62cb7, type: 2}
+    material: {fileID: 2100000, guid: 489e9a13e6281054db56d49f98fc3f65, type: 2}
+    size: 70
+    autoSize: 1
+    minSize: 44
+    color: {r: 1, g: 0.94509804, b: 0.8392157, a: 1}
+    gradient: 0
+    gradientTop: {r: 1, g: 1, b: 1, a: 1}
+    gradientBottom: {r: 1, g: 1, b: 1, a: 1}
+    characterSpacing: 2
+    lineSpacing: 0
+    verticalBleed: 0.24
+  - id: SettingsLabel
+    font: {fileID: 11400000, guid: eb18a2acd56be084485c7b4d815dc954, type: 2}
+    material: {fileID: 2100000, guid: 7f5ea2dc9c5d61e41bf490f8d0b8fa63, type: 2}
+    size: 38
+    autoSize: 1
+    minSize: 26
+    color: {r: 1, g: 0.94509804, b: 0.8392157, a: 1}
+    gradient: 0
+    gradientTop: {r: 1, g: 1, b: 1, a: 1}
+    gradientBottom: {r: 1, g: 1, b: 1, a: 1}
+    characterSpacing: 0
+    lineSpacing: 0
+    verticalBleed: 0.1
+  - id: SettingsButton
+    font: {fileID: 11400000, guid: 2902803ae4314004287cec8ed04229dc, type: 2}
+    material: {fileID: 2100000, guid: 03de24bc74a39764db4e0237c4d1dbf8, type: 2}
+    size: 48
+    autoSize: 1
+    minSize: 30
+    color: {r: 1, g: 0.94509804, b: 0.8392157, a: 1}
+    gradient: 0
+    gradientTop: {r: 1, g: 1, b: 1, a: 1}
+    gradientBottom: {r: 1, g: 1, b: 1, a: 1}
+    characterSpacing: 0
+    lineSpacing: 0
+    verticalBleed: 0.24
+  - id: SettingsPrimary
+    font: {fileID: 11400000, guid: 2de268c3feb5d0443a8dc88b34c62cb7, type: 2}
+    material: {fileID: 2100000, guid: 910838193df87a84581ee2f7ded41f2b, type: 2}
+    size: 64
+    autoSize: 1
+    minSize: 40
+    color: {r: 0.41960785, g: 0.21960784, b: 0.078431375, a: 1}
+    gradient: 0
+    gradientTop: {r: 1, g: 1, b: 1, a: 1}
+    gradientBottom: {r: 1, g: 1, b: 1, a: 1}
+    characterSpacing: 0
+    lineSpacing: 0
+    verticalBleed: 0.24
+  - id: ContinueHint
+    font: {fileID: 11400000, guid: 2902803ae4314004287cec8ed04229dc, type: 2}
+    material: {fileID: 2100000, guid: 03de24bc74a39764db4e0237c4d1dbf8, type: 2}
+    size: 34
+    autoSize: 1
+    minSize: 24
+    color: {r: 1, g: 0.94509804, b: 0.8392157, a: 1}
+    gradient: 0
+    gradientTop: {r: 1, g: 1, b: 1, a: 1}
+    gradientBottom: {r: 1, g: 1, b: 1, a: 1}
+    characterSpacing: 0
+    lineSpacing: 0
+    verticalBleed: 0.24
+  - id: LoadingStatus
+    font: {fileID: 11400000, guid: eb18a2acd56be084485c7b4d815dc954, type: 2}
+    material: {fileID: 2100000, guid: 7f5ea2dc9c5d61e41bf490f8d0b8fa63, type: 2}
+    size: 46
+    autoSize: 0
+    minSize: 34
+    color: {r: 1, g: 1, b: 1, a: 1}
+    gradient: 0
+    gradientTop: {r: 1, g: 1, b: 1, a: 1}
+    gradientBottom: {r: 1, g: 1, b: 1, a: 1}
+    characterSpacing: 0
+    lineSpacing: 0
+    verticalBleed: 0.1
+  - id: SmallCaption
+    font: {fileID: 11400000, guid: 32b4405eab88faf4293b73f2e41778b8, type: 2}
+    material: {fileID: 2100000, guid: ea0db3a1862e0014da6d69698e303731, type: 2}
+    size: 28
+    autoSize: 0
+    minSize: 24
+    color: {r: 0.84705883, g: 0.7529412, b: 0.92941177, a: 1}
+    gradient: 0
+    gradientTop: {r: 1, g: 1, b: 1, a: 1}
+    gradientBottom: {r: 1, g: 1, b: 1, a: 1}
+    characterSpacing: 0
+    lineSpacing: 0
+    verticalBleed: 0.1
+  - id: HintCaption
+    font: {fileID: 11400000, guid: 32b4405eab88faf4293b73f2e41778b8, type: 2}
+    material: {fileID: 2100000, guid: ea0db3a1862e0014da6d69698e303731, type: 2}
+    size: 30
+    autoSize: 0
+    minSize: 24
+    color: {r: 1, g: 0.94509804, b: 0.8392157, a: 1}
+    gradient: 0
+    gradientTop: {r: 1, g: 1, b: 1, a: 1}
+    gradientBottom: {r: 1, g: 1, b: 1, a: 1}
+    characterSpacing: 0
+    lineSpacing: 0
+    verticalBleed: 0.1
+  - id: FantasyTitle
+    font: {fileID: 11400000, guid: a1369bd57e475704fb607bf30e613947, type: 2}
+    material: {fileID: 2100000, guid: 6512b7601e6b6c84fbef5412f80f5216, type: 2}
+    size: 52
+    autoSize: 1
+    minSize: 36
+    color: {r: 1, g: 1, b: 1, a: 1}
+    gradient: 1
+    gradientTop: {r: 1, g: 0.89411765, b: 0.60784316, a: 1}
+    gradientBottom: {r: 1, g: 0.8352941, b: 0.43137255, a: 1}
+    characterSpacing: 0
+    lineSpacing: 0
+    verticalBleed: 0.18
+  - id: FantasyArea
+    font: {fileID: 11400000, guid: a1369bd57e475704fb607bf30e613947, type: 2}
+    material: {fileID: 2100000, guid: 1b94d772e50b0c44aaa39d8d7911d53c, type: 2}
+    size: 56
+    autoSize: 1
+    minSize: 40
+    color: {r: 1, g: 0.94509804, b: 0.8392157, a: 1}
+    gradient: 0
+    gradientTop: {r: 1, g: 1, b: 1, a: 1}
+    gradientBottom: {r: 1, g: 1, b: 1, a: 1}
+    characterSpacing: 0
+    lineSpacing: 0
+    verticalBleed: 0.18

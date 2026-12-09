@@ -1,0 +1,105 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b6e64a7b0a9e58e438524ff47e712db9, type: 3}
+  m_Name: DSC_DailyMagicStreak
+  m_EditorClassIdentifier: PotionPals.Runtime::PotionPals.Core.DailyStreakConfig
+  unlockAfterLevel: 4
+  countGuidedTutorialWins: 0
+  countReplays: 1
+  daysPerCycle: 7
+  resetUtcOffsetMinutes: 420
+  rollbackToleranceMinutes: 10
+  days:
+  - chest: 1
+    reward:
+      items:
+      - kind: 0
+        amount: 10
+    chestSprite: {fileID: 21300000, guid: 107ec1162046c0c45865f2c1a2f3622d, type: 3}
+    chestOpenSprite: {fileID: 0}
+    chestTint: {r: 1, g: 0.74, b: 0.5, a: 1}
+    nameKey: streak_chest_bronze
+  - chest: 0
+    reward:
+      items: []
+    chestSprite: {fileID: 0}
+    chestOpenSprite: {fileID: 0}
+    chestTint: {r: 1, g: 1, b: 1, a: 1}
+    nameKey: 
+  - chest: 2
+    reward:
+      items:
+      - kind: 0
+        amount: 30
+    chestSprite: {fileID: 21300000, guid: 107ec1162046c0c45865f2c1a2f3622d, type: 3}
+    chestOpenSprite: {fileID: 0}
+    chestTint: {r: 1, g: 1, b: 1, a: 1}
+    nameKey: streak_chest_silver
+  - chest: 0
+    reward:
+      items: []
+    chestSprite: {fileID: 0}
+    chestOpenSprite: {fileID: 0}
+    chestTint: {r: 1, g: 1, b: 1, a: 1}
+    nameKey: 
+  - chest: 3
+    reward:
+      items:
+      - kind: 0
+        amount: 50
+      - kind: 1
+        amount: 1
+    chestSprite: {fileID: 21300000, guid: b5e5ee075ac568941becc70e68d8be2d, type: 3}
+    chestOpenSprite: {fileID: 0}
+    chestTint: {r: 1, g: 1, b: 1, a: 1}
+    nameKey: streak_chest_golden
+  - chest: 0
+    reward:
+      items: []
+    chestSprite: {fileID: 0}
+    chestOpenSprite: {fileID: 0}
+    chestTint: {r: 1, g: 1, b: 1, a: 1}
+    nameKey: 
+  - chest: 4
+    reward:
+      items:
+      - kind: 0
+        amount: 100
+      - kind: 2
+        amount: 1
+      - kind: 3
+        amount: 1
+    chestSprite: {fileID: 21300000, guid: 5e9708171a177ee46a154131b1829f6a, type: 3}
+    chestOpenSprite: {fileID: 0}
+    chestTint: {r: 1, g: 1, b: 1, a: 1}
+    nameKey: streak_chest_legendary
+  autoOpen: 1
+  autoOpenDelay: 1.6
+  counterPunch: 0.45
+  trackFill: 0.6
+  chestAppear: 0.55
+  chestShake: 0.4
+  chestOpen: 0.3
+  rewardPop: 0.32
+  flight: 0.65
+  flyingCoins: 8
+  popupOpen: 6
+  popupClose: 7
+  streakUp: 21
+  nodeLight: 10
+  chestAppearSfx: 25
+  chestShakeSfx: 23
+  chestOpenSfx: 24
+  coinCollect: 10
+  boosterCollect: 18
+  legendary: 15
+  tooltip: 29

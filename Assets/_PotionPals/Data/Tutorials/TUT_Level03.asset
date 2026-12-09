@@ -1,0 +1,101 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 35ad83ab48516804aa4c0aa20fb91e07, type: 3}
+  m_Name: TUT_Level03
+  m_EditorClassIdentifier: PotionPals.Runtime::PotionPals.Tutorial.TutorialDefinition
+  version: 2
+  levelNumber: 3
+  level: {fileID: 0}
+  title: Magic Shuffle
+  unlockBooster: 1
+  victorySubtitle: Amazing work, potion apprentice!
+  steps:
+  - stepId: tray_capacity
+    parallel: 0
+    trigger: 0
+    triggerValue: 0
+    targetKind: 3
+    targetTileIds: 
+    targetBooster: -1
+    restrictInput: 1
+    allowedActions: 0
+    dialogue: Be careful! Your tray only holds seven ingredients.
+    expression: 2
+    spotlight: 2
+    showHand: 0
+    unlockPresentation: 0
+    playCue: 0
+    cue: 26
+    completion: 0
+    completionValue: 0
+    completeOnAnyPick: 0
+    nextStepId: 
+  - stepId: guided_shuffle
+    parallel: 0
+    trigger: 1
+    triggerValue: 4
+    targetKind: 4
+    targetTileIds: 
+    targetBooster: 1
+    restrictInput: 1
+    allowedActions: 8
+    dialogue: Need a little help? Try a magical shuffle!
+    expression: 0
+    spotlight: 2
+    showHand: 1
+    unlockPresentation: 1
+    playCue: 0
+    cue: 26
+    completion: 3
+    completionValue: 0
+    completeOnAnyPick: 0
+    nextStepId: 
+  - stepId: free_play
+    parallel: 0
+    trigger: 0
+    triggerValue: 0
+    targetKind: 0
+    targetTileIds: 
+    targetBooster: -1
+    restrictInput: 1
+    allowedActions: 0
+    dialogue: A fresh board! Keep the tray tidy and brew on.
+    expression: 1
+    spotlight: 1
+    showHand: 0
+    unlockPresentation: 0
+    playCue: 0
+    cue: 26
+    completion: 0
+    completionValue: 0
+    completeOnAnyPick: 1
+    nextStepId: 
+  - stepId: tray_warning
+    parallel: 1
+    trigger: 2
+    triggerValue: 5
+    targetKind: 3
+    targetTileIds: 
+    targetBooster: -1
+    restrictInput: 0
+    allowedActions: 0
+    dialogue: Careful! Don't fill your tray!
+    expression: 2
+    spotlight: 2
+    showHand: 0
+    unlockPresentation: 0
+    playCue: 0
+    cue: 26
+    completion: 4
+    completionValue: 5
+    completeOnAnyPick: 0
+    nextStepId: 

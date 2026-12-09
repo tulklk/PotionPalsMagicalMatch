@@ -17,7 +17,7 @@ namespace PotionPals.EditorTools
     /// </summary>
     public static class PotionPalsProductionArt
     {
-        private static readonly List<string> s_Log = new List<string>();
+        internal static readonly List<string> s_Log = new List<string>();
 
         [MenuItem("Tools/Potion Pals/Art/Apply Production Art (imports, renames, atlases, tiles)", priority = 39)]
         public static void RunMenu() => Debug.Log("[PotionPals] Production art: " + string.Join("\n", Run()));
@@ -60,7 +60,7 @@ namespace PotionPals.EditorTools
             [PA.PopupPanel] = new Vector4(112, 84, 112, 150),
         };
 
-        private enum Kind { Atlased, Standalone, Background, Vfx }
+        internal enum Kind { Atlased, Standalone, Background, Vfx }
 
         private static void ConfigureImports()
         {
@@ -73,7 +73,7 @@ namespace PotionPals.EditorTools
             foreach (var p in PA.VfxTextures) Configure(p, Kind.Vfx, 512, TextureImporterFormat.ASTC_6x6);
         }
 
-        private static void Configure(string path, Kind kind, int maxSize, TextureImporterFormat android = TextureImporterFormat.ASTC_6x6)
+        internal static void Configure(string path, Kind kind, int maxSize, TextureImporterFormat android = TextureImporterFormat.ASTC_6x6)
         {
             var imp = AssetImporter.GetAtPath(path) as TextureImporter;
             if (imp == null) { s_Log.Add("Missing texture " + path); return; }
@@ -158,7 +158,7 @@ namespace PotionPals.EditorTools
         // ------------------------------------------------------------------ atlases (existing 4, exact content)
         public static void SetAtlases()
         {
-            SetAtlas("SA_Tiles", Sel.TilePaths().Concat(PA.AtlasTiles));
+            SetAtlas("SA_Tiles", Sel.TilePaths().Concat(PA.AtlasTiles).Append(PotionPalsGameFeelBuilder.TileBaseThickPath)); // + the thick tile base
             SetAtlas("SA_UI", PA.AtlasUI);
             SetAtlas("SA_Characters", PA.AtlasCharacters);
             SetAtlas("SA_Props", PA.Decorations);

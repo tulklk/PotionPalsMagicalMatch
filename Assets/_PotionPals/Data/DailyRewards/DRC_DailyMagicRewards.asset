@@ -1,0 +1,185 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 20ff0adf56aabe142b2e8c026f2b8f0d, type: 3}
+  m_Name: DRC_DailyMagicRewards
+  m_EditorClassIdentifier: PotionPals.Runtime::PotionPals.Core.DailyRewardConfig
+  unlockAfterTutorialLevel: 4
+  daysPerCycle: 7
+  giftCount: 3
+  resetUtcOffsetMinutes: 420
+  rollbackToleranceMinutes: 10
+  autoOpen: 1
+  autoOpenDelay: 0.9
+  days:
+  - entries:
+    - reward:
+        items:
+        - kind: 0
+          amount: 50
+      weight: 50
+    - reward:
+        items:
+        - kind: 0
+          amount: 75
+      weight: 35
+    - reward:
+        items:
+        - kind: 0
+          amount: 100
+      weight: 15
+  - entries:
+    - reward:
+        items:
+        - kind: 0
+          amount: 50
+      weight: 40
+    - reward:
+        items:
+        - kind: 0
+          amount: 100
+      weight: 30
+    - reward:
+        items:
+        - kind: 0
+          amount: 150
+      weight: 20
+    - reward:
+        items:
+        - kind: 1
+          amount: 1
+      weight: 10
+  - entries:
+    - reward:
+        items:
+        - kind: 0
+          amount: 100
+      weight: 40
+    - reward:
+        items:
+        - kind: 0
+          amount: 150
+      weight: 30
+    - reward:
+        items:
+        - kind: 0
+          amount: 200
+      weight: 15
+    - reward:
+        items:
+        - kind: 2
+          amount: 1
+      weight: 15
+  - entries:
+    - reward:
+        items:
+        - kind: 0
+          amount: 100
+      weight: 35
+    - reward:
+        items:
+        - kind: 0
+          amount: 200
+      weight: 30
+    - reward:
+        items:
+        - kind: 0
+          amount: 250
+      weight: 20
+    - reward:
+        items:
+        - kind: 3
+          amount: 1
+      weight: 15
+  - entries:
+    - reward:
+        items:
+        - kind: 0
+          amount: 150
+      weight: 35
+    - reward:
+        items:
+        - kind: 0
+          amount: 200
+      weight: 30
+    - reward:
+        items:
+        - kind: 0
+          amount: 300
+      weight: 20
+    - reward:
+        items:
+        - kind: 1
+          amount: 2
+      weight: 15
+  - entries:
+    - reward:
+        items:
+        - kind: 0
+          amount: 200
+      weight: 35
+    - reward:
+        items:
+        - kind: 0
+          amount: 300
+      weight: 30
+    - reward:
+        items:
+        - kind: 0
+          amount: 400
+      weight: 20
+    - reward:
+        items:
+        - kind: 2
+          amount: 2
+      weight: 15
+  grandChest:
+    items:
+    - kind: 0
+      amount: 500
+    - kind: 1
+      amount: 1
+    - kind: 2
+      amount: 1
+    - kind: 3
+      amount: 1
+  grandChestBonus:
+  - reward:
+      items:
+      - kind: 0
+        amount: 50
+    weight: 60
+  - reward:
+      items:
+      - kind: 0
+        amount: 100
+    weight: 25
+  - reward:
+      items:
+      - kind: 3
+        amount: 1
+    weight: 15
+  selectFeedback: 0.08
+  moveToCenter: 0.25
+  anticipationShake: 0.26
+  opening: 0.24
+  rewardReveal: 0.34
+  flyingCoins: 9
+  coinFlight: 0.62
+  panelOpen: 6
+  panelClose: 7
+  giftTap: 29
+  giftShake: 23
+  giftOpen: 24
+  magicReveal: 25
+  coinCollect: 10
+  boosterReward: 18
+  grandCelebration: 15

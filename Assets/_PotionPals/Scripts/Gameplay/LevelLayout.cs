@@ -39,6 +39,20 @@ namespace PotionPals.Gameplay
             }
         }
 
+        /// <summary>Copy that shares geometry (positions, layers, cover graph) but owns its own type array (solver / shuffle what-ifs).</summary>
+        public LevelLayout WithTypes(int[] types)
+        {
+            if (types == null || types.Length != Types.Length) throw new ArgumentException("Type array must match the tile count.");
+            return new LevelLayout(this, (int[])types.Clone());
+        }
+
+        private LevelLayout(LevelLayout src, int[] types)
+        {
+            Types = types; X = src.X; Y = src.Y; Layers = src.Layers;
+            TypeCount = src.TypeCount; TrayCapacity = src.TrayCapacity; MatchSize = src.MatchSize;
+            CoveredBy = src.CoveredBy;
+        }
+
         /// <summary>Axis-aligned overlap of two tiles' logical bounds (touching edges do not overlap).</summary>
         public bool Overlaps(int a, int b) =>
             Math.Abs(X[a] - X[b]) < TileSize - Epsilon && Math.Abs(Y[a] - Y[b]) < TileSize - Epsilon;

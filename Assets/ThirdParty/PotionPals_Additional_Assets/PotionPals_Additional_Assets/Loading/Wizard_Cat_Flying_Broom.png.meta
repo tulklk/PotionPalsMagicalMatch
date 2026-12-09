@@ -5,6 +5,87 @@ TextureImporter:
   - first:
       213: 4710330633771105290
     second: Wizard_Cat_Flying_Broom_0
+  - first:
+      213: -4626994826305412082
+    second: Wizard_Cat_Flying_Broom_1
+  - first:
+      213: 3634602692073522431
+    second: Wizard_Cat_Flying_Broom_2
+  - first:
+      213: 7295901527483823560
+    second: Wizard_Cat_Flying_Broom_3
+  - first:
+      213: 8901565590092252642
+    second: Wizard_Cat_Flying_Broom_4
+  - first:
+      213: 2092915112838528209
+    second: Wizard_Cat_Flying_Broom_5
+  - first:
+      213: 5932928859578482384
+    second: Wizard_Cat_Flying_Broom_6
+  - first:
+      213: -8444320680081319679
+    second: Wizard_Cat_Flying_Broom_7
+  - first:
+      213: 5668218116073243383
+    second: Wizard_Cat_Flying_Broom_8
+  - first:
+      213: -1176221927991438654
+    second: Wizard_Cat_Flying_Broom_9
+  - first:
+      213: 7487419747378438994
+    second: Wizard_Cat_Flying_Broom_10
+  - first:
+      213: -871175563119832872
+    second: Wizard_Cat_Flying_Broom_11
+  - first:
+      213: 5621498451441433934
+    second: Wizard_Cat_Flying_Broom_12
+  - first:
+      213: -3999188334266723461
+    second: Wizard_Cat_Flying_Broom_13
+  - first:
+      213: -6118335582785023576
+    second: Wizard_Cat_Flying_Broom_14
+  - first:
+      213: 2466369695841317330
+    second: Wizard_Cat_Flying_Broom_15
+  - first:
+      213: -3453586821194093276
+    second: Wizard_Cat_Flying_Broom_16
+  - first:
+      213: -2231003636170052640
+    second: Wizard_Cat_Flying_Broom_17
+  - first:
+      213: 8066796430294496618
+    second: Wizard_Cat_Flying_Broom_18
+  - first:
+      213: -1975345492329496334
+    second: Wizard_Cat_Flying_Broom_19
+  - first:
+      213: -3550307205081765289
+    second: Wizard_Cat_Flying_Broom_20
+  - first:
+      213: -4250781540115389112
+    second: Wizard_Cat_Flying_Broom_21
+  - first:
+      213: 4453139385104041124
+    second: Wizard_Cat_Flying_Broom_22
+  - first:
+      213: -3446229892666246332
+    second: Wizard_Cat_Flying_Broom_23
+  - first:
+      213: 6060308468171353721
+    second: Wizard_Cat_Flying_Broom_24
+  - first:
+      213: -8291258008197872243
+    second: Wizard_Cat_Flying_Broom_25
+  - first:
+      213: 900246592330909896
+    second: Wizard_Cat_Flying_Broom_26
+  - first:
+      213: 7263578164845423655
+    second: Wizard_Cat_Flying_Broom_27
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -46,9 +127,9 @@ TextureImporter:
   nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
-  spriteMode: 2
+  spriteMode: 1
   spriteExtrude: 1
-  spriteMeshType: 1
+  spriteMeshType: 0
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
   spritePixelsToUnits: 100
@@ -129,10 +210,10 @@ TextureImporter:
       name: Wizard_Cat_Flying_Broom_0
       rect:
         serializedVersion: 2
-        x: 41
-        y: 22
-        width: 686
-        height: 466
+        x: 0
+        y: 0
+        width: 1245
+        height: 1254
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -147,11 +228,605 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
+    - serializedVersion: 2
+      name: Wizard_Cat_Flying_Broom_1
+      rect:
+        serializedVersion: 2
+        x: 538
+        y: 1199
+        width: 12
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e04ee7868bc99cfb0800000000000000
+      internalID: -4626994826305412082
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_Cat_Flying_Broom_2
+      rect:
+        serializedVersion: 2
+        x: 621
+        y: 1203
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff488b834e3b07230800000000000000
+      internalID: 3634602692073522431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_Cat_Flying_Broom_3
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 1205
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c537eda8cf304560800000000000000
+      internalID: 7295901527483823560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_Cat_Flying_Broom_4
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 1183
+        width: 23
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e50a4eddb6b88b70800000000000000
+      internalID: 8901565590092252642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_Cat_Flying_Broom_5
+      rect:
+        serializedVersion: 2
+        x: 480
+        y: 1116
+        width: 98
+        height: 84
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dc79c5d4378b0d10800000000000000
+      internalID: 2092915112838528209
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_Cat_Flying_Broom_6
+      rect:
+        serializedVersion: 2
+        x: 1133
+        y: 1197
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0deb6d02d5ff55250800000000000000
+      internalID: 5932928859578482384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_Cat_Flying_Broom_7
+      rect:
+        serializedVersion: 2
+        x: 892
+        y: 1183
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1099446d41fbfca80800000000000000
+      internalID: -8444320680081319679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_Cat_Flying_Broom_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 972
+        width: 6
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f2caf5585e89ae40800000000000000
+      internalID: 5668218116073243383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_Cat_Flying_Broom_9
+      rect:
+        serializedVersion: 2
+        x: 1103
+        y: 469
+        width: 88
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c29b0d63683dafe0800000000000000
+      internalID: -1176221927991438654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_Cat_Flying_Broom_10
+      rect:
+        serializedVersion: 2
+        x: 1190
+        y: 451
+        width: 19
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 253acb61798a8e760800000000000000
+      internalID: 7487419747378438994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_Cat_Flying_Broom_11
+      rect:
+        serializedVersion: 2
+        x: 1216
+        y: 461
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d0dd37e076f8e3f0800000000000000
+      internalID: -871175563119832872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_Cat_Flying_Broom_12
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 374
+        width: 26
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4d339fbe03930e40800000000000000
+      internalID: 5621498451441433934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_Cat_Flying_Broom_13
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 270
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b73552a06670088c0800000000000000
+      internalID: -3999188334266723461
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_Cat_Flying_Broom_14
+      rect:
+        serializedVersion: 2
+        x: 92
+        y: 89
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a1577b243e471ba0800000000000000
+      internalID: -6118335582785023576
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_Cat_Flying_Broom_15
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 87
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d1f865cb2e4a3220800000000000000
+      internalID: 2466369695841317330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_Cat_Flying_Broom_16
+      rect:
+        serializedVersion: 2
+        x: 502
+        y: 91
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42d61c185156210d0800000000000000
+      internalID: -3453586821194093276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_Cat_Flying_Broom_17
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 79
+        width: 20
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ebaa756302e901e0800000000000000
+      internalID: -2231003636170052640
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_Cat_Flying_Broom_18
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 89
+        width: 22
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a65b7171d9403ff60800000000000000
+      internalID: 8066796430294496618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_Cat_Flying_Broom_19
+      rect:
+        serializedVersion: 2
+        x: 595
+        y: 83
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f008059db92694e0800000000000000
+      internalID: -1975345492329496334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_Cat_Flying_Broom_20
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 93
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75a67954866cabec0800000000000000
+      internalID: -3550307205081765289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_Cat_Flying_Broom_21
+      rect:
+        serializedVersion: 2
+        x: 697
+        y: 94
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84562abf5b03205c0800000000000000
+      internalID: -4250781540115389112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_Cat_Flying_Broom_22
+      rect:
+        serializedVersion: 2
+        x: 713
+        y: 69
+        width: 20
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a48d605daabccd30800000000000000
+      internalID: 4453139385104041124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_Cat_Flying_Broom_23
+      rect:
+        serializedVersion: 2
+        x: 518
+        y: 73
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44bbb49eb288c20d0800000000000000
+      internalID: -3446229892666246332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_Cat_Flying_Broom_24
+      rect:
+        serializedVersion: 2
+        x: 619
+        y: 47
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97e25a2617a8a1450800000000000000
+      internalID: 6060308468171353721
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_Cat_Flying_Broom_25
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 52
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d85c04045c88fec80800000000000000
+      internalID: -8291258008197872243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_Cat_Flying_Broom_26
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 18
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c8c32a81815e7c00800000000000000
+      internalID: 900246592330909896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_Cat_Flying_Broom_27
+      rect:
+        serializedVersion: 2
+        x: 954
+        y: 38
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72c25e95bd96dc460800000000000000
+      internalID: 7263578164845423655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 5e97eb03825dee720800000000000000
     internalID: 0
     vertices: []
     indices: 
@@ -162,6 +837,33 @@ TextureImporter:
       entries: []
     nameFileIdTable:
       Wizard_Cat_Flying_Broom_0: 4710330633771105290
+      Wizard_Cat_Flying_Broom_1: -4626994826305412082
+      Wizard_Cat_Flying_Broom_10: 7487419747378438994
+      Wizard_Cat_Flying_Broom_11: -871175563119832872
+      Wizard_Cat_Flying_Broom_12: 5621498451441433934
+      Wizard_Cat_Flying_Broom_13: -3999188334266723461
+      Wizard_Cat_Flying_Broom_14: -6118335582785023576
+      Wizard_Cat_Flying_Broom_15: 2466369695841317330
+      Wizard_Cat_Flying_Broom_16: -3453586821194093276
+      Wizard_Cat_Flying_Broom_17: -2231003636170052640
+      Wizard_Cat_Flying_Broom_18: 8066796430294496618
+      Wizard_Cat_Flying_Broom_19: -1975345492329496334
+      Wizard_Cat_Flying_Broom_2: 3634602692073522431
+      Wizard_Cat_Flying_Broom_20: -3550307205081765289
+      Wizard_Cat_Flying_Broom_21: -4250781540115389112
+      Wizard_Cat_Flying_Broom_22: 4453139385104041124
+      Wizard_Cat_Flying_Broom_23: -3446229892666246332
+      Wizard_Cat_Flying_Broom_24: 6060308468171353721
+      Wizard_Cat_Flying_Broom_25: -8291258008197872243
+      Wizard_Cat_Flying_Broom_26: 900246592330909896
+      Wizard_Cat_Flying_Broom_27: 7263578164845423655
+      Wizard_Cat_Flying_Broom_3: 7295901527483823560
+      Wizard_Cat_Flying_Broom_4: 8901565590092252642
+      Wizard_Cat_Flying_Broom_5: 2092915112838528209
+      Wizard_Cat_Flying_Broom_6: 5932928859578482384
+      Wizard_Cat_Flying_Broom_7: -8444320680081319679
+      Wizard_Cat_Flying_Broom_8: 5668218116073243383
+      Wizard_Cat_Flying_Broom_9: -1176221927991438654
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

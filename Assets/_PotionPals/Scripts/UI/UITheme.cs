@@ -1,3 +1,4 @@
+using System;
 using TMPro;
 using UnityEngine;
 
@@ -31,5 +32,59 @@ namespace PotionPals.UI
         public float releaseDuration = 0.35f;
         public float popupInDuration = 0.35f;
         public float popupOutDuration = 0.2f;
+
+        [Header("Typography styles (Baloo 2 / Nunito / Sansita Swashed)")]
+        [Tooltip("Authored by Tools → Potion Pals → Typography. Each style pairs a font asset with a material of the SAME atlas.")]
+        public TextStyle[] textStyles = new TextStyle[0];
+
+        public TextStyle Style(string id)
+        {
+            if (textStyles == null) return null;
+            foreach (var s in textStyles) if (s != null && s.id == id) return s;
+            return null;
+        }
+    }
+
+    /// <summary>One reusable text style (font + shared material + size rules + colour). No synthetic bold / italic.</summary>
+    [Serializable]
+    public sealed class TextStyle
+    {
+        public string id = "BodyBold";
+        public TMP_FontAsset font;
+        [Tooltip("Shared preset material – must belong to the font's atlas.")]
+        public Material material;
+        public float size = 40f;
+        [Tooltip("Auto Size shrinks long strings down to Min Size (never above Size).")]
+        public bool autoSize = true;
+        public float minSize = 26f;
+        public Color color = Color.white;
+        public bool gradient;
+        public Color gradientTop = Color.white;
+        public Color gradientBottom = Color.white;
+        public float characterSpacing;
+        public float lineSpacing;
+        [Tooltip("Negative top/bottom margin as a fraction of Size. Baloo 2 has very tall ascenders/descenders (~1.6 em line), so " +
+                 "single-line labels may use the empty line-box space above/below the glyphs instead of auto-shrinking. 0 for multi-line text.")]
+        [Range(0f, 0.4f)] public float verticalBleed;
+
+        /// <summary>Applies the style; alignment, wrapping and the text itself are left to the layout.</summary>
+        public void ApplyTo(TMP_Text t)
+        {
+            if (t == null || font == null) return;
+            t.font = font;
+            t.fontSharedMaterial = material != null ? material : font.material;
+            t.fontStyle = FontStyles.Normal; // real weights only: no faux bold / italic
+            t.enableAutoSizing = autoSize;
+            t.fontSize = size;
+            if (autoSize) { t.fontSizeMax = size; t.fontSizeMin = Mathf.Min(minSize, size); }
+            t.color = color;
+            t.enableVertexGradient = gradient;
+            if (gradient) t.colorGradient = new VertexGradient(gradientTop, gradientTop, gradientBottom, gradientBottom);
+            t.characterSpacing = characterSpacing;
+            t.lineSpacing = lineSpacing;
+            var m = t.margin; float bleed = verticalBleed * size;
+            t.margin = new Vector4(m.x, -bleed, m.z, -bleed);
+            t.extraPadding = false;
+        }
     }
 }

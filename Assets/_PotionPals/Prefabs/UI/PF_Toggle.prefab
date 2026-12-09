@@ -86,6 +86,7 @@ GameObject:
   - component: {fileID: 1168263581207100821}
   - component: {fileID: 8299111186904296424}
   - component: {fileID: 4789671063789579003}
+  - component: {fileID: 8570132452790211981}
   m_Layer: 5
   m_Name: Label
   m_TagString: Untagged
@@ -142,15 +143,15 @@ MonoBehaviour:
       m_Calls: []
   m_text: Music
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: bac407ad259339748964ba2262a2cc1b, type: 2}
-  m_sharedMaterial: {fileID: 2100000, guid: 15efc478e75dd9844876a9dbfebb274f, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: eb18a2acd56be084485c7b4d815dc954, type: 2}
+  m_sharedMaterial: {fileID: 2100000, guid: b9bb631f4065eb0449cf84d6b8347b86, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontColor: {r: 0.28627452, g: 0.1882353, b: 0.30980393, a: 1}
+  m_fontColor: {r: 0.3137255, g: 0.1882353, b: 0.39215687, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -167,13 +168,13 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 46
+  m_fontSize: 44
   m_fontSizeBase: 46
   m_fontWeight: 400
-  m_enableAutoSizing: 0
-  m_fontSizeMin: 18
-  m_fontSizeMax: 72
-  m_fontStyle: 1
+  m_enableAutoSizing: 1
+  m_fontSizeMin: 28
+  m_fontSizeMax: 44
+  m_fontStyle: 0
   m_HorizontalAlignment: 1
   m_VerticalAlignment: 4096
   m_textAlignment: 65535
@@ -212,6 +213,21 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
+--- !u!114 &8570132452790211981
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2380279029700976541}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8ee3395c85bdddf498bd2c24260eda7e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: PotionPals.Runtime::PotionPals.UI.UITypography
+  theme: {fileID: 11400000, guid: 478ba33041e2a39458b31963bc4ff382, type: 2}
+  styleId: BodyBold
+  manualOverride: 0
 --- !u!1 &4428617046495841808
 GameObject:
   m_ObjectHideFlags: 0

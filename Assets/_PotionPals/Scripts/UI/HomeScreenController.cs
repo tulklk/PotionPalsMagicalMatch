@@ -2,6 +2,8 @@ using System;
 using DG.Tweening;
 using UnityEngine;
 using UnityEngine.UI;
+using TMPro;
+using PotionPals.Core;
 
 namespace PotionPals.UI
 {
@@ -26,6 +28,14 @@ namespace PotionPals.UI
         [SerializeField] private Button playButton;
         [SerializeField] private Button settingsButton;
         [SerializeField] private UIPopup settingsPopup;
+        [Tooltip("Redesigned settings: opened from Home without the Home button, primary CTA = DONE.")]
+        [SerializeField] private SettingsController settingsController;
+
+        [Header("Polish")]
+        [SerializeField] private TextMeshProUGUI versionText;
+        [Tooltip("Masked shine that sweeps across the golden LEVEL button every few seconds (never continuous).")]
+        [SerializeField] private RectTransform playShine;
+        [SerializeField] private float shineInterval = 4.2f;
 
         [Header("Timing")]
         [SerializeField] private float playIdleScale = 1.045f;
@@ -35,6 +45,7 @@ namespace PotionPals.UI
 
         private Sequence _entrance;
         private Tween _playIdle;
+        private Sequence _shine;
         private Vector2 _logoPos, _platePos, _playPos;
 
         private void Awake()
@@ -43,15 +54,40 @@ namespace PotionPals.UI
             _platePos = titlePlate.anchoredPosition;
             _playPos = playButtonRoot.anchoredPosition;
             if (playButton != null) playButton.onClick.AddListener(OnPlay);
-            if (settingsButton != null && settingsPopup != null) settingsButton.onClick.AddListener(settingsPopup.Show);
+            if (settingsButton != null) settingsButton.onClick.AddListener(OpenSettings);
+            Loc.Changed += RefreshPlayLabel;
         }
 
-        private void OnEnable() => PlayEntrance();
+        private void OnDestroy() => Loc.Changed -= RefreshPlayLabel;
+
+        private void OpenSettings()
+        {
+            if (settingsController != null) settingsController.Open(false);
+            else if (settingsPopup != null) settingsPopup.Show();
+        }
+
+        private void OnEnable()
+        {
+            RefreshPlayLabel();
+            if (versionText != null) versionText.text = "v" + Application.version; // real build version, never hardcoded
+            PlayEntrance();
+        }
+
+        /// <summary>PLAY names the level it will start ("LEVEL 3"), so returning Home mid-progress reads as "continue".</summary>
+        public void RefreshPlayLabel()
+        {
+            if (playButton == null) return;
+            var label = playButton.GetComponentInChildren<TextMeshProUGUI>(true);
+            if (label == null) return;
+            int n = ProgressRules.LevelToPlay(PlayerProgressService.Load());
+            label.text = UIText.Normalize(Loc.T("level_n", n));
+        }
 
         private void OnDisable()
         {
             _entrance?.Kill();
             _playIdle?.Kill();
+            _shine?.Kill();
         }
 
         public void PlayEntrance()
@@ -86,6 +122,18 @@ namespace PotionPals.UI
         {
             _playIdle = playButtonRoot.DOScale(playIdleScale, 0.9f).SetEase(Ease.InOutSine)
                                       .SetLoops(-1, LoopType.Yoyo).SetLink(gameObject);
+            StartShine();
+        }
+
+        private void StartShine()
+        {
+            _shine?.Kill();
+            if (playShine == null || playShine.parent == null) return;
+            float w = ((RectTransform)playShine.parent).rect.width * 0.5f + playShine.rect.width;
+            playShine.anchoredPosition = new Vector2(-w, 0f);
+            _shine = DOTween.Sequence().SetLink(gameObject).AppendInterval(0.8f)
+                .Append(playShine.DOAnchorPosX(w, 0.75f).From(new Vector2(-w, 0f)).SetEase(Ease.InOutQuad))
+                .AppendInterval(shineInterval).SetLoops(-1);
         }
 
         private void OnPlay()

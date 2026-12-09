@@ -1,0 +1,385 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 074bb625b541ac74684507a8a648acb3, type: 3}
+  m_Name: SC_MagicShop
+  m_EditorClassIdentifier: PotionPals.Runtime::PotionPals.Core.ShopCatalog
+  products:
+  - productId: offer_starter
+    type: 3
+    category: 0
+    nameKey: shop_starter_name
+    descriptionKey: shop_starter_desc
+    artwork: {fileID: 21300000, guid: 6af387c09d982f644981426f7f97e244, type: 3}
+    artworkScale: 1
+    rewards:
+    - kind: 0
+      amount: 800
+    - kind: 1
+      amount: 2
+    - kind: 2
+      amount: 2
+    - kind: 3
+      amount: 2
+    currency: 0
+    coinCost: 0
+    demoPriceVnd: 49000
+    storeProductId: com.potionpals.offer_starter
+    unlockLevel: 0
+    purchaseLimit: 1
+    sortOrder: 0
+    badge: 3
+    enabled: 1
+  - productId: offer_daily_gift
+    type: 4
+    category: 0
+    nameKey: shop_daily_name
+    descriptionKey: shop_daily_desc
+    artwork: {fileID: 21300000, guid: 3f789566ee594384aabd28f188fc5980, type: 3}
+    artworkScale: 0.95
+    rewards: []
+    currency: 2
+    coinCost: 0
+    demoPriceVnd: 0
+    storeProductId: 
+    unlockLevel: 0
+    purchaseLimit: 0
+    sortOrder: 1
+    badge: 0
+    enabled: 1
+  - productId: offer_remove_ads
+    type: 5
+    category: 0
+    nameKey: shop_noads_name
+    descriptionKey: shop_noads_desc
+    artwork: {fileID: 21300000, guid: ad4016a4401eb5e4e8513953ca3acfcb, type: 3}
+    artworkScale: 1
+    rewards: []
+    currency: 3
+    coinCost: 0
+    demoPriceVnd: 79000
+    storeProductId: 
+    unlockLevel: 0
+    purchaseLimit: 0
+    sortOrder: 2
+    badge: 0
+    enabled: 1
+  - productId: offer_restore
+    type: 6
+    category: 0
+    nameKey: shop_restore_name
+    descriptionKey: shop_restore_desc
+    artwork: {fileID: 21300000, guid: 4883237c38ed39c42b1e538bb86ca138, type: 3}
+    artworkScale: 1
+    rewards: []
+    currency: 3
+    coinCost: 0
+    demoPriceVnd: 0
+    storeProductId: 
+    unlockLevel: 0
+    purchaseLimit: 0
+    sortOrder: 3
+    badge: 0
+    enabled: 1
+  - productId: bundle_apprentice
+    type: 0
+    category: 1
+    nameKey: shop_bundle_apprentice
+    descriptionKey: 
+    artwork: {fileID: 21300000, guid: 6e25c76a987099c44aa068ba4f5aa9ff, type: 3}
+    artworkScale: 0.9
+    rewards:
+    - kind: 0
+      amount: 1200
+    - kind: 1
+      amount: 3
+    - kind: 2
+      amount: 3
+    - kind: 3
+      amount: 3
+    currency: 0
+    coinCost: 0
+    demoPriceVnd: 149000
+    storeProductId: com.potionpals.bundle_apprentice
+    unlockLevel: 0
+    purchaseLimit: 0
+    sortOrder: 0
+    badge: 0
+    enabled: 1
+  - productId: bundle_alchemist
+    type: 0
+    category: 1
+    nameKey: shop_bundle_alchemist
+    descriptionKey: 
+    artwork: {fileID: 21300000, guid: 00ae61d5651253a40ba8f8610a38caa0, type: 3}
+    artworkScale: 0.95
+    rewards:
+    - kind: 0
+      amount: 3000
+    - kind: 1
+      amount: 6
+    - kind: 2
+      amount: 6
+    - kind: 3
+      amount: 6
+    currency: 0
+    coinCost: 0
+    demoPriceVnd: 299000
+    storeProductId: com.potionpals.bundle_alchemist
+    unlockLevel: 0
+    purchaseLimit: 0
+    sortOrder: 1
+    badge: 1
+    enabled: 1
+  - productId: bundle_grand_wizard
+    type: 0
+    category: 1
+    nameKey: shop_bundle_grand
+    descriptionKey: 
+    artwork: {fileID: 21300000, guid: b5e5ee075ac568941becc70e68d8be2d, type: 3}
+    artworkScale: 1.02
+    rewards:
+    - kind: 0
+      amount: 6800
+    - kind: 1
+      amount: 12
+    - kind: 2
+      amount: 12
+    - kind: 3
+      amount: 12
+    currency: 0
+    coinCost: 0
+    demoPriceVnd: 599000
+    storeProductId: com.potionpals.bundle_grand_wizard
+    unlockLevel: 0
+    purchaseLimit: 0
+    sortOrder: 2
+    badge: 0
+    enabled: 1
+  - productId: bundle_legendary
+    type: 0
+    category: 1
+    nameKey: shop_bundle_legendary
+    descriptionKey: 
+    artwork: {fileID: 21300000, guid: 5e9708171a177ee46a154131b1829f6a, type: 3}
+    artworkScale: 1.08
+    rewards:
+    - kind: 0
+      amount: 15000
+    - kind: 1
+      amount: 25
+    - kind: 2
+      amount: 25
+    - kind: 3
+      amount: 25
+    currency: 0
+    coinCost: 0
+    demoPriceVnd: 999000
+    storeProductId: com.potionpals.bundle_legendary
+    unlockLevel: 0
+    purchaseLimit: 0
+    sortOrder: 3
+    badge: 2
+    enabled: 1
+  - productId: coin_small
+    type: 1
+    category: 2
+    nameKey: shop_coin_small
+    descriptionKey: 
+    artwork: {fileID: 21300000, guid: dac6f171513bc7f4b814d276c5c49a3a, type: 3}
+    artworkScale: 0.62
+    rewards:
+    - kind: 0
+      amount: 240
+    currency: 0
+    coinCost: 0
+    demoPriceVnd: 19000
+    storeProductId: com.potionpals.coin_small
+    unlockLevel: 0
+    purchaseLimit: 0
+    sortOrder: 0
+    badge: 0
+    enabled: 1
+  - productId: coin_medium
+    type: 1
+    category: 2
+    nameKey: shop_coin_medium
+    descriptionKey: 
+    artwork: {fileID: 21300000, guid: 6e25c76a987099c44aa068ba4f5aa9ff, type: 3}
+    artworkScale: 0.74
+    rewards:
+    - kind: 0
+      amount: 720
+    currency: 0
+    coinCost: 0
+    demoPriceVnd: 59000
+    storeProductId: com.potionpals.coin_medium
+    unlockLevel: 0
+    purchaseLimit: 0
+    sortOrder: 1
+    badge: 0
+    enabled: 1
+  - productId: coin_large
+    type: 1
+    category: 2
+    nameKey: shop_coin_large
+    descriptionKey: 
+    artwork: {fileID: 21300000, guid: 00ae61d5651253a40ba8f8610a38caa0, type: 3}
+    artworkScale: 0.84
+    rewards:
+    - kind: 0
+      amount: 1500
+    currency: 0
+    coinCost: 0
+    demoPriceVnd: 119000
+    storeProductId: com.potionpals.coin_large
+    unlockLevel: 0
+    purchaseLimit: 0
+    sortOrder: 2
+    badge: 0
+    enabled: 1
+  - productId: coin_extra_large
+    type: 1
+    category: 2
+    nameKey: shop_coin_xl
+    descriptionKey: 
+    artwork: {fileID: 21300000, guid: 4ca6d81914b952842b36939adbb94451, type: 3}
+    artworkScale: 0.92
+    rewards:
+    - kind: 0
+      amount: 3200
+    currency: 0
+    coinCost: 0
+    demoPriceVnd: 239000
+    storeProductId: com.potionpals.coin_extra_large
+    unlockLevel: 0
+    purchaseLimit: 0
+    sortOrder: 3
+    badge: 0
+    enabled: 1
+  - productId: coin_mega
+    type: 1
+    category: 2
+    nameKey: shop_coin_mega
+    descriptionKey: 
+    artwork: {fileID: 21300000, guid: b5e5ee075ac568941becc70e68d8be2d, type: 3}
+    artworkScale: 1
+    rewards:
+    - kind: 0
+      amount: 6200
+    currency: 0
+    coinCost: 0
+    demoPriceVnd: 449000
+    storeProductId: com.potionpals.coin_mega
+    unlockLevel: 0
+    purchaseLimit: 0
+    sortOrder: 4
+    badge: 0
+    enabled: 1
+  - productId: coin_legendary
+    type: 1
+    category: 2
+    nameKey: shop_coin_legendary
+    descriptionKey: 
+    artwork: {fileID: 21300000, guid: 5e9708171a177ee46a154131b1829f6a, type: 3}
+    artworkScale: 1.08
+    rewards:
+    - kind: 0
+      amount: 15000
+    currency: 0
+    coinCost: 0
+    demoPriceVnd: 899000
+    storeProductId: com.potionpals.coin_legendary
+    unlockLevel: 0
+    purchaseLimit: 0
+    sortOrder: 5
+    badge: 0
+    enabled: 1
+  - productId: booster_undo
+    type: 2
+    category: 3
+    nameKey: shop_booster_undo
+    descriptionKey: shop_booster_undo_desc
+    artwork: {fileID: 21300000, guid: ec593d990e7066b4eb83f19b2addb959, type: 3}
+    artworkScale: 1
+    rewards:
+    - kind: 1
+      amount: 3
+    currency: 1
+    coinCost: 150
+    demoPriceVnd: 0
+    storeProductId: 
+    unlockLevel: 0
+    purchaseLimit: 0
+    sortOrder: 0
+    badge: 0
+    enabled: 1
+  - productId: booster_shuffle
+    type: 2
+    category: 3
+    nameKey: shop_booster_shuffle
+    descriptionKey: shop_booster_shuffle_desc
+    artwork: {fileID: 21300000, guid: fcfffeb06f300b846b9ccde7e811b19c, type: 3}
+    artworkScale: 1
+    rewards:
+    - kind: 2
+      amount: 3
+    currency: 1
+    coinCost: 200
+    demoPriceVnd: 0
+    storeProductId: 
+    unlockLevel: 0
+    purchaseLimit: 0
+    sortOrder: 1
+    badge: 0
+    enabled: 1
+  - productId: booster_magic
+    type: 2
+    category: 3
+    nameKey: shop_booster_magic
+    descriptionKey: shop_booster_magic_desc
+    artwork: {fileID: 21300000, guid: 798679f2c2fce174ea29f901be8a35c9, type: 3}
+    artworkScale: 1
+    rewards:
+    - kind: 3
+      amount: 3
+    currency: 1
+    coinCost: 300
+    demoPriceVnd: 0
+    storeProductId: 
+    unlockLevel: 0
+    purchaseLimit: 0
+    sortOrder: 2
+    badge: 0
+    enabled: 1
+  - productId: booster_bundle
+    type: 2
+    category: 3
+    nameKey: shop_booster_bundle
+    descriptionKey: shop_booster_bundle_desc
+    artwork: {fileID: 21300000, guid: 82d0738746a860e43b00deae5d4dff5d, type: 3}
+    artworkScale: 1
+    rewards:
+    - kind: 1
+      amount: 3
+    - kind: 2
+      amount: 3
+    - kind: 3
+      amount: 3
+    currency: 1
+    coinCost: 550
+    demoPriceVnd: 0
+    storeProductId: 
+    unlockLevel: 0
+    purchaseLimit: 0
+    sortOrder: 3
+    badge: 0
+    enabled: 1

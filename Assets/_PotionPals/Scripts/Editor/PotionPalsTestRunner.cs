@@ -26,11 +26,17 @@ namespace PotionPals.EditorTools
         [MenuItem("Tools/Potion Pals/Run PlayMode Tests", priority = 21)]
         public static void RunPlayMode() => Run(TestMode.PlayMode, "PotionPals.Tests.PlayMode");
 
-        public static void Run(TestMode mode, string assembly)
+        public static void Run(TestMode mode, string assembly, params string[] groupNames)
         {
             var api = ScriptableObject.CreateInstance<TestRunnerApi>();
-            api.Execute(new ExecutionSettings(new Filter { testMode = mode, assemblyNames = new[] { assembly } }));
+            var filter = new Filter { testMode = mode, assemblyNames = new[] { assembly } };
+            if (groupNames != null && groupNames.Length > 0) filter.groupNames = groupNames; // regex on full test names (fixture / test subset)
+            api.Execute(new ExecutionSettings(filter));
         }
+
+        /// <summary>Runs only the PlayMode tests whose full name matches one of the regexes (e.g. "FtueFlowTests").</summary>
+        public static void RunPlayMode(params string[] groupNames) => Run(TestMode.PlayMode, "PotionPals.Tests.PlayMode", groupNames);
+        public static void RunEditMode(params string[] groupNames) => Run(TestMode.EditMode, "PotionPals.Tests.EditMode", groupNames);
 
         private sealed class Callbacks : ICallbacks
         {

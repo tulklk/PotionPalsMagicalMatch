@@ -494,13 +494,18 @@ namespace PotionPals.EditorTools
         // ---------------------------------------------------------------- Build scene list
         public static void ApplyBuildScenes()
         {
+            // SCN_Loading boots first (when it exists), then SCN_Main; any other scene is kept but disabled.
+            var wanted = new List<string>();
+            if (AssetDatabase.LoadAssetAtPath<SceneAsset>(PotionPalsPaths.LoadingScene) != null) wanted.Add(PotionPalsPaths.LoadingScene);
+            wanted.Add(PotionPalsPaths.MainScene);
             var current = EditorBuildSettings.scenes.ToList();
-            if (current.Count > 0 && current[0].path == PotionPalsPaths.MainScene && current[0].enabled
-                && current.Skip(1).All(s => !s.enabled)) return;
+            bool ok = current.Count >= wanted.Count
+                      && wanted.Select((p, i) => current[i].path == p && current[i].enabled).All(b => b)
+                      && current.Skip(wanted.Count).All(s => !s.enabled);
+            if (ok) return;
 
-            var list = new List<EditorBuildSettingsScene> { new EditorBuildSettingsScene(PotionPalsPaths.MainScene, true) };
-            // Keep any other scene as a disabled entry (nothing removed).
-            list.AddRange(current.Where(s => s.path != PotionPalsPaths.MainScene).Select(s => new EditorBuildSettingsScene(s.path, false)));
+            var list = wanted.Select(p => new EditorBuildSettingsScene(p, true)).ToList();
+            list.AddRange(current.Where(s => !wanted.Contains(s.path)).Select(s => new EditorBuildSettingsScene(s.path, false)));
             Record("Build Scene List", string.Join(",", current.Select(s => s.path + (s.enabled ? "" : "(off)"))), string.Join(",", list.Select(s => s.path + (s.enabled ? "" : "(off)"))));
             EditorBuildSettings.scenes = list.ToArray();
         }

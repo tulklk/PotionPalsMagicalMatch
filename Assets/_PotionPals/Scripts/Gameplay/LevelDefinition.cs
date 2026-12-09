@@ -25,6 +25,8 @@ namespace PotionPals.Gameplay
         public Placement[] placements = new Placement[0];
         public int trayCapacity = 7;
         public int matchSize = 3;
+        [Tooltip("Largest tile size (px at 1080×1920). The board fits the gameplay area up to this size.")]
+        public float maxTileSize = 200f;
 
         public LevelLayout ToLayout()
         {

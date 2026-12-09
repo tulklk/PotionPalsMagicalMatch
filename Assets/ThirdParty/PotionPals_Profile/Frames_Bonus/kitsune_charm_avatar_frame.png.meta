@@ -1,0 +1,767 @@
+fileFormatVersion: 2
+guid: 879ff7de7d35ff74b9a7c7439ad75c98
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3774590177699869986
+    second: kitsune_charm_avatar_frame_0
+  - first:
+      213: 7002145457180926208
+    second: kitsune_charm_avatar_frame_1
+  - first:
+      213: -6362549371161551770
+    second: kitsune_charm_avatar_frame_2
+  - first:
+      213: -3962836368908731662
+    second: kitsune_charm_avatar_frame_3
+  - first:
+      213: -1802719440824945626
+    second: kitsune_charm_avatar_frame_4
+  - first:
+      213: 4114778321164912966
+    second: kitsune_charm_avatar_frame_5
+  - first:
+      213: -1670629701784154373
+    second: kitsune_charm_avatar_frame_6
+  - first:
+      213: -7474704013600008472
+    second: kitsune_charm_avatar_frame_7
+  - first:
+      213: 5628900741964843636
+    second: kitsune_charm_avatar_frame_8
+  - first:
+      213: 2218370353284030969
+    second: kitsune_charm_avatar_frame_9
+  - first:
+      213: 5913077715899619688
+    second: kitsune_charm_avatar_frame_10
+  - first:
+      213: -1561138237601731194
+    second: kitsune_charm_avatar_frame_11
+  - first:
+      213: -5281346746379884350
+    second: kitsune_charm_avatar_frame_12
+  - first:
+      213: 538297685822842224
+    second: kitsune_charm_avatar_frame_13
+  - first:
+      213: 367389794863998335
+    second: kitsune_charm_avatar_frame_14
+  - first:
+      213: -6265914745966054436
+    second: kitsune_charm_avatar_frame_15
+  - first:
+      213: -5300011659330113239
+    second: kitsune_charm_avatar_frame_16
+  - first:
+      213: 7228396320468329122
+    second: kitsune_charm_avatar_frame_17
+  - first:
+      213: -7363408483359422891
+    second: kitsune_charm_avatar_frame_18
+  - first:
+      213: -3295173933978352519
+    second: kitsune_charm_avatar_frame_19
+  - first:
+      213: -7163267347984018182
+    second: kitsune_charm_avatar_frame_20
+  - first:
+      213: -9017046148876897149
+    second: kitsune_charm_avatar_frame_21
+  - first:
+      213: -7440563422935775443
+    second: kitsune_charm_avatar_frame_22
+  - first:
+      213: 7076758722143584861
+    second: kitsune_charm_avatar_frame_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 512
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 512
+    resizeAlgorithm: 0
+    textureFormat: 48
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: kitsune_charm_avatar_frame_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1241
+        height: 1231
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eda45856b36fd9bc0800000000000000
+      internalID: -3774590177699869986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kitsune_charm_avatar_frame_1
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 1094
+        width: 271
+        height: 160
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00162e0c13e9c2160800000000000000
+      internalID: 7002145457180926208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kitsune_charm_avatar_frame_2
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 1177
+        width: 100
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66cd702ae0fa3b7a0800000000000000
+      internalID: -6362549371161551770
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kitsune_charm_avatar_frame_3
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 1190
+        width: 41
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fa3238815d2109c0800000000000000
+      internalID: -3962836368908731662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kitsune_charm_avatar_frame_4
+      rect:
+        serializedVersion: 2
+        x: 671
+        y: 1209
+        width: 48
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62430f348347bf6e0800000000000000
+      internalID: -1802719440824945626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kitsune_charm_avatar_frame_5
+      rect:
+        serializedVersion: 2
+        x: 783
+        y: 1229
+        width: 20
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64943820511aa1930800000000000000
+      internalID: 4114778321164912966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kitsune_charm_avatar_frame_6
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 1084
+        width: 292
+        height: 170
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfe40f9332bb0d8e0800000000000000
+      internalID: -1670629701784154373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kitsune_charm_avatar_frame_7
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 1196
+        width: 41
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e65f246d44844890800000000000000
+      internalID: -7474704013600008472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kitsune_charm_avatar_frame_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 741
+        width: 5
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47a4fb0d66fdd1e40800000000000000
+      internalID: 5628900741964843636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kitsune_charm_avatar_frame_9
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 29
+        width: 5
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f1a0c7351c39ce10800000000000000
+      internalID: 2218370353284030969
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kitsune_charm_avatar_frame_10
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 31
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86999719ad87f0250800000000000000
+      internalID: 5913077715899619688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kitsune_charm_avatar_frame_11
+      rect:
+        serializedVersion: 2
+        x: 237
+        y: 11
+        width: 29
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68d287e4b09b55ae0800000000000000
+      internalID: -1561138237601731194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kitsune_charm_avatar_frame_12
+      rect:
+        serializedVersion: 2
+        x: 285
+        y: 7
+        width: 60
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c8ac5ead13e4b6b0800000000000000
+      internalID: -5281346746379884350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kitsune_charm_avatar_frame_13
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 14
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 075a2eaa4ea687700800000000000000
+      internalID: 538297685822842224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kitsune_charm_avatar_frame_14
+      rect:
+        serializedVersion: 2
+        x: 669
+        y: 17
+        width: 23
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f75e8f8621b391500800000000000000
+      internalID: 367389794863998335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kitsune_charm_avatar_frame_15
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 21
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd3bfcd9cbffa09a0800000000000000
+      internalID: -6265914745966054436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kitsune_charm_avatar_frame_16
+      rect:
+        serializedVersion: 2
+        x: 956
+        y: 19
+        width: 190
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 921333cf9739276b0800000000000000
+      internalID: -5300011659330113239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kitsune_charm_avatar_frame_17
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 15
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a26141e72c605460800000000000000
+      internalID: 7228396320468329122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kitsune_charm_avatar_frame_18
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 18
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55683455ffaefc990800000000000000
+      internalID: -7363408483359422891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kitsune_charm_avatar_frame_19
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 7
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 974081004c03542d0800000000000000
+      internalID: -3295173933978352519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kitsune_charm_avatar_frame_20
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 13
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af41244bc46f69c90800000000000000
+      internalID: -7163267347984018182
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kitsune_charm_avatar_frame_21
+      rect:
+        serializedVersion: 2
+        x: 858
+        y: 23
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 38473ec4d440dd280800000000000000
+      internalID: -9017046148876897149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kitsune_charm_avatar_frame_22
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 0
+        width: 149
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2706271dfecdb890800000000000000
+      internalID: -7440563422935775443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: kitsune_charm_avatar_frame_23
+      rect:
+        serializedVersion: 2
+        x: 871
+        y: 0
+        width: 97
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5204824092b53260800000000000000
+      internalID: 7076758722143584861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      kitsune_charm_avatar_frame_0: -3774590177699869986
+      kitsune_charm_avatar_frame_1: 7002145457180926208
+      kitsune_charm_avatar_frame_10: 5913077715899619688
+      kitsune_charm_avatar_frame_11: -1561138237601731194
+      kitsune_charm_avatar_frame_12: -5281346746379884350
+      kitsune_charm_avatar_frame_13: 538297685822842224
+      kitsune_charm_avatar_frame_14: 367389794863998335
+      kitsune_charm_avatar_frame_15: -6265914745966054436
+      kitsune_charm_avatar_frame_16: -5300011659330113239
+      kitsune_charm_avatar_frame_17: 7228396320468329122
+      kitsune_charm_avatar_frame_18: -7363408483359422891
+      kitsune_charm_avatar_frame_19: -3295173933978352519
+      kitsune_charm_avatar_frame_2: -6362549371161551770
+      kitsune_charm_avatar_frame_20: -7163267347984018182
+      kitsune_charm_avatar_frame_21: -9017046148876897149
+      kitsune_charm_avatar_frame_22: -7440563422935775443
+      kitsune_charm_avatar_frame_23: 7076758722143584861
+      kitsune_charm_avatar_frame_3: -3962836368908731662
+      kitsune_charm_avatar_frame_4: -1802719440824945626
+      kitsune_charm_avatar_frame_5: 4114778321164912966
+      kitsune_charm_avatar_frame_6: -1670629701784154373
+      kitsune_charm_avatar_frame_7: -7474704013600008472
+      kitsune_charm_avatar_frame_8: 5628900741964843636
+      kitsune_charm_avatar_frame_9: 2218370353284030969
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

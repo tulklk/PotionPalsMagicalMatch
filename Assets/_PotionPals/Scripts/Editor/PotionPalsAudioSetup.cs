@@ -24,8 +24,21 @@ namespace PotionPals.EditorTools
         private const string WC = T + "Witchcraft_and_Potions_SFX/Witchcraft_and_Potions_SFX/OGG/";
         private const string CH = T + "chisper-magic-sound-effects/Chisper Magic Sound Effects/OGG/";
         private const string JI = T + "kenney_music-jingles/Audio/Pizzicato jingles/";
-        public const string HomeMusic = T + "puzzle-loops-vol1/puzzle-loops-vol1/02_quiet_library_loop.ogg";
-        public const string GameplayMusic = T + "puzzle-loops-vol1/puzzle-loops-vol1/04_night_lab_loop.ogg";
+        private const string FS = T + "Fantasy Song Pack Volume 1/";
+        public const string HomeMusic = FS + "back_to_nature.mp3";
+        /// <summary>Gameplay music per phase of <see cref="LevelsPerPhase"/> levels (phase 1 = levels 1-4, ...); wraps after the last.</summary>
+        public static readonly string[] GameplayPhaseMusic =
+        {
+            FS + "bells_of_winter.mp3",      // phase 1: levels 1-4
+            FS + "jaunt.mp3",                // phase 2: levels 5-8
+            FS + "fairy_lights.mp3",         // phase 3: levels 9-12
+            FS + "springly_sprigs.mp3",      // phase 4: levels 13-16
+            FS + "homestead.mp3",            // phase 5: levels 17-20
+            FS + "wandering_woodlands.mp3",  // phase 6: levels 21-24
+            FS + "snow_day.mp3",             // phase 7: levels 25-28
+        };
+        public const int LevelsPerPhase = 4;
+        public static string GameplayMusic => GameplayPhaseMusic[0];
         public const string AmbientLoop = WC + "cauldron_bubble_loop.ogg";
 
         /// <summary>Relative gains (spec): Master 80 %, BGM 30 %, UI 45 %, Gameplay 70 %, Magic 60 %, Ambient 15 %, Result 80 %.</summary>
@@ -55,6 +68,28 @@ namespace PotionPals.EditorTools
             (Sfx.Defeat, JI + "jingles_PIZZI01.ogg", AudioBus.Result, 1f, 0f, 1f),
             (Sfx.DefeatJingle, JI + "jingles_PIZZI01.ogg", AudioBus.Result, 1f, 0f, 1f),
             (Sfx.Smoke, WC + "vanish_in_smoke.ogg", AudioBus.Result, 0.8f, 0f, 1f),
+            // Expansion Phase 2
+            (Sfx.BoosterUnlock, WI + "success_05_familiar_unlocked.ogg", AudioBus.Magic, 0.9f, 0f, 0.5f),
+            (Sfx.Rewind, CH + "teleport-out.ogg", AudioBus.Magic, 0.8f, 0.03f, 0.2f),
+            (Sfx.ShuffleSwirl, CH + "magic-vortex-swirl.ogg", AudioBus.Magic, 0.8f, 0f, 0.3f),
+            (Sfx.MagicWand, CH + "magic-wand-sparkle.ogg", AudioBus.Magic, 0.9f, 0.03f, 0.2f),
+            (Sfx.Combo, SP + "star/star_01.ogg", AudioBus.Gameplay, 0.9f, 0f, 0.1f),
+            (Sfx.ChestCharge, CH + "magic-shimmer-swell.ogg", AudioBus.Magic, 0.85f, 0f, 0.5f),
+            (Sfx.ChestOpen, SP + "reward/reward_01.ogg", AudioBus.Result, 1f, 0f, 0.5f),
+            (Sfx.RewardReveal, WI + "success_02_coven_level_up.ogg", AudioBus.Result, 0.9f, 0f, 0.5f),
+            (Sfx.DialoguePop, SP + "text/text_01.ogg", AudioBus.UI, 0.7f, 0.03f, 0.15f),
+            (Sfx.WarningSoft, SP + "notify/notify_01.ogg", AudioBus.UI, 0.6f, 0f, 1f),
+            (Sfx.BoosterDenied, SP + "cancel/cancel_01.ogg", AudioBus.UI, 0.7f, 0f, 0.2f),
+            // Game-feel phase: ceramic crack → shatter, tiered combo chimes (polyphony limited by per-cue cooldowns)
+            (Sfx.TilePress, SP + "tap/tap_01.ogg", AudioBus.Gameplay, 0.55f, 0.06f, 0.05f),
+            (Sfx.TileCrack, WI + "error_02_cracked_crystal.ogg", AudioBus.Gameplay, 0.45f, 0.05f, 0.12f),
+            (Sfx.TileShatter, WC + "counterspell_break.ogg", AudioBus.Gameplay, 0.6f, 0.06f, 0.12f),
+            (Sfx.TileUnblock, WI + "hover_02_crystal_twinkle.ogg", AudioBus.Magic, 0.45f, 0.08f, 0.12f),
+            (Sfx.ComboNice, CH + "cartoon-wink-sparkle.ogg", AudioBus.Magic, 0.8f, 0.02f, 0.2f),
+            (Sfx.ComboGreat, CH + "healing-spell.ogg", AudioBus.Magic, 0.8f, 0.02f, 0.2f),
+            (Sfx.ComboAmazing, CH + "magical-transformation.ogg", AudioBus.Magic, 0.85f, 0f, 0.25f),
+            (Sfx.ComboMagical, WI + "success_04_moon_blessing.ogg", AudioBus.Magic, 0.9f, 0f, 0.3f),
+            (Sfx.FinalMatch, CH + "holy-light-spell.ogg", AudioBus.Result, 0.85f, 0f, 1f),
         };
 
         public static float ToDb(float linear) => linear <= 0.0001f ? -80f : 20f * Mathf.Log10(linear);
@@ -148,6 +183,9 @@ namespace PotionPals.EditorTools
             R("ambientGroup", Group(mixer, "Ambient")); R("resultGroup", Group(mixer, "Result"));
             R("musicSource", Src("Music")); R("musicSourceB", Src("MusicB")); R("ambientSource", Src("Ambient")); R("sfxSource", Src("SFX"));
             R("music", Clip(HomeMusic)); R("gameplayMusic", Clip(GameplayMusic)); R("ambientLoop", Clip(AmbientLoop));
+            var phases = so.FindProperty("gameplayPhaseMusic"); phases.arraySize = GameplayPhaseMusic.Length;
+            for (int i = 0; i < GameplayPhaseMusic.Length; i++) phases.GetArrayElementAtIndex(i).objectReferenceValue = Clip(GameplayPhaseMusic[i]);
+            so.FindProperty("levelsPerPhase").intValue = LevelsPerPhase;
             var list = so.FindProperty("cues"); list.arraySize = Cues.Length;
             for (int i = 0; i < Cues.Length; i++)
             {
@@ -175,7 +213,8 @@ namespace PotionPals.EditorTools
         private static void ConfigureImports(List<string> log)
         {
             var targets = Cues.Select(c => (c.path, AudioClipLoadType.DecompressOnLoad, true, 0.7f))
-                .Concat(new[] { (HomeMusic, AudioClipLoadType.Streaming, false, 0.5f), (GameplayMusic, AudioClipLoadType.Streaming, false, 0.5f),
+                .Concat(GameplayPhaseMusic.Select(p => (p, AudioClipLoadType.Streaming, false, 0.5f)))
+                .Concat(new[] { (HomeMusic, AudioClipLoadType.Streaming, false, 0.5f),
                                 (AmbientLoop, AudioClipLoadType.CompressedInMemory, true, 0.5f) })
                 .GroupBy(t => t.Item1).Select(g => g.First());
             foreach (var (path, load, mono, quality) in targets)

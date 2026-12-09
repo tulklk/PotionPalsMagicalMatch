@@ -30,9 +30,20 @@ namespace PotionPals.Gameplay
         public static MoveResult Rejected(RejectReason r, int id) => new MoveResult { Accepted = false, Reject = r, TileId = id };
     }
 
+    /// <summary>Result of an Undo: the tile went back to the board, the tray closed the gap, covered tiles are blocked again.</summary>
+    public sealed class UndoResult
+    {
+        public int TileId = -1;
+        public int[] TrayAfter = Array.Empty<int>();
+        /// <summary>Board tiles the returned tile covers again (they become blocked).</summary>
+        public int[] Reblocked = Array.Empty<int>();
+    }
+
     /// <summary>
     /// Pure game rules (no Unity). Board + tray + match + win/lose.
     /// A move is resolved atomically: insert → group → match → lose check, so a 7th tile that completes a match never loses.
+    /// Boosters: <see cref="Undo"/> returns the most recent unmatched pick; <see cref="ApplyBoardTypes"/> re-deals the
+    /// ingredient types of the tiles still on the board (Shuffle). <see cref="Reset"/> restores the authored types.
     /// </summary>
     public sealed class GameSession
     {
@@ -42,25 +53,77 @@ namespace PotionPals.Gameplay
         public int TotalMatches { get; }
         public int RemainingOnBoard { get; private set; }
         public IReadOnlyList<int> Tray => _tray;
+        /// <summary>Accepted picks since the level started (Undo does not decrease it).</summary>
+        public int Picks { get; private set; }
+        public bool CanUndo => State == SessionStatus.Playing && _history.Count > 0;
 
         private readonly bool[] _onBoard;
         private readonly List<int> _tray = new List<int>();
+        private readonly List<int> _history = new List<int>(); // tray tiles in pick order (matched tiles are removed)
+        private readonly int[] _authoredTypes;
 
         public GameSession(LevelLayout layout)
         {
             Layout = layout;
             _onBoard = new bool[layout.TileCount];
+            _authoredTypes = (int[])layout.Types.Clone();
             TotalMatches = layout.TileCount / layout.MatchSize;
             Reset();
         }
 
         public void Reset()
         {
+            Array.Copy(_authoredTypes, Layout.Types, _authoredTypes.Length); // a Shuffle never leaks into the next attempt
             for (int i = 0; i < _onBoard.Length; i++) _onBoard[i] = true;
             _tray.Clear();
+            _history.Clear();
             RemainingOnBoard = _onBoard.Length;
             MatchesCompleted = 0;
+            Picks = 0;
             State = SessionStatus.Playing;
+        }
+
+        public bool[] OnBoardSnapshot() => (bool[])_onBoard.Clone();
+
+        public int TrayCountOf(int type)
+        {
+            int c = 0;
+            foreach (var t in _tray) if (Layout.Types[t] == type) c++;
+            return c;
+        }
+
+        /// <summary>Undo the most recent pick that has not been matched. Rejected (null) when nothing can be undone.</summary>
+        public UndoResult Undo()
+        {
+            if (!CanUndo) return null;
+            int id = _history[_history.Count - 1];
+            _history.RemoveAt(_history.Count - 1);
+            _tray.Remove(id);
+            _onBoard[id] = true;
+            RemainingOnBoard++;
+            var reblocked = new List<int>();
+            for (int i = 0; i < _onBoard.Length; i++)
+                if (i != id && _onBoard[i] && Array.IndexOf(Layout.CoveredBy[i], id) >= 0) reblocked.Add(i);
+            return new UndoResult { TileId = id, TrayAfter = _tray.ToArray(), Reblocked = reblocked.ToArray() };
+        }
+
+        /// <summary>
+        /// Shuffle: assigns new types to tiles that are still on the board. Only a permutation of the current on-board
+        /// types is accepted (tile counts per ingredient, geometry, layers and blocking are untouched).
+        /// </summary>
+        public bool ApplyBoardTypes(int[] newTypes)
+        {
+            if (State != SessionStatus.Playing || newTypes == null || newTypes.Length != Layout.TileCount) return false;
+            var delta = new int[Layout.TypeCount];
+            for (int i = 0; i < newTypes.Length; i++)
+            {
+                if (!_onBoard[i]) { if (newTypes[i] != Layout.Types[i]) return false; continue; }
+                if (newTypes[i] < 0 || newTypes[i] >= Layout.TypeCount) return false;
+                delta[Layout.Types[i]]--; delta[newTypes[i]]++;
+            }
+            foreach (var d in delta) if (d != 0) return false;
+            Array.Copy(newTypes, Layout.Types, newTypes.Length);
+            return true;
         }
 
         public bool IsOnBoard(int id) => id >= 0 && id < _onBoard.Length && _onBoard[id];
@@ -100,6 +163,8 @@ namespace PotionPals.Gameplay
             for (int i = _tray.Count - 1; i >= 0; i--)
                 if (Layout.Types[_tray[i]] == r.Type) { insert = i + 1; break; }
             _tray.Insert(insert, id);
+            _history.Add(id);
+            Picks++;
             r.InsertIndex = insert;
             r.TrayAfterInsert = _tray.ToArray();
 
@@ -111,6 +176,7 @@ namespace PotionPals.Gameplay
             {
                 r.MatchedIds = _tray.GetRange(first, Layout.MatchSize).ToArray();
                 _tray.RemoveRange(first, Layout.MatchSize);
+                foreach (var m in r.MatchedIds) _history.Remove(m); // a completed match can never be undone
                 MatchesCompleted++;
             }
             r.TrayAfterResolve = _tray.ToArray();

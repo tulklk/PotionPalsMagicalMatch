@@ -44,7 +44,11 @@ namespace PotionPals.Tests
             {
                 var atlas = AssetDatabase.LoadAssetAtPath<SpriteAtlas>(PotionPalsArtPipeline.AtlasFolder + "/" + name + ".spriteatlasv2");
                 foreach (var o in atlas.GetPackables())
-                    StringAssert.StartsWith(PA.Root, AssetDatabase.GetAssetPath(o), name + " packs " + o.name);
+                {
+                    var p = AssetDatabase.GetAssetPath(o);
+                    if (p == PotionPalsGameFeelBuilder.TileBaseThickPath) continue; // derived from Tile_Base (Tools/TileArt), packed with the icons
+                    StringAssert.StartsWith(PA.Root, p, name + " packs " + o.name);
+                }
             }
         }
 
@@ -70,9 +74,13 @@ namespace PotionPals.Tests
         public void TilePrefab_HasProductionStructure()
         {
             var go = AssetDatabase.LoadAssetAtPath<GameObject>(PotionPalsUIBuilder.Tile);
-            foreach (var path in new[] { "Shadow", "VisualRoot/Base", "VisualRoot/BlockedOverlay", "VisualRoot/IngredientIcon", "VisualRoot/Highlight", "FXAnchor" })
+            Assert.IsNull(go.transform.Find("Shadow"), "no Tile_Shadow plate under the tiles");
+            foreach (var path in new[] { "VisualRoot/Base", "VisualRoot/BlockedOverlay", "VisualRoot/IngredientIcon", "VisualRoot/Highlight", "FXAnchor" })
                 Assert.NotNull(go.transform.Find(path), path);
-            Assert.AreEqual(PA.TileBase, AssetDatabase.GetAssetPath(go.transform.Find("VisualRoot/Base").GetComponent<Image>().sprite));
+            // the chunky base derived from Tile_Base (same canvas and opaque bounds, thicker side)
+            Assert.AreEqual(PotionPalsGameFeelBuilder.TileBaseThickPath, AssetDatabase.GetAssetPath(go.transform.Find("VisualRoot/Base").GetComponent<Image>().sprite));
+            Assert.AreEqual(PotionPalsGameFeelBuilder.TileBaseThickPath, AssetDatabase.GetAssetPath(go.transform.Find("VisualRoot/Depth").GetComponent<Image>().sprite));
+            Assert.IsFalse(go.transform.Find("VisualRoot/Depth").GetComponent<Image>().enabled, "no dark smear under the thick tile");
             Assert.AreEqual(PA.TileBlocked, AssetDatabase.GetAssetPath(go.transform.Find("VisualRoot/BlockedOverlay").GetComponent<Image>().sprite));
         }
 
@@ -91,7 +99,8 @@ namespace PotionPals.Tests
                 Assert.AreEqual(PA.Logo, Spr("SafeArea/Screen_Home/Logo/Image"));
                 Assert.AreEqual(PA.CatIdle, Spr("SafeArea/Screen_Home/Stage/Mascot/Visual"));
                 Assert.AreEqual(PA.CauldronBase, Spr("SafeArea/Screen_Home/Stage/Cauldron/Visual/Base"));
-                Assert.AreEqual(PA.TrayFrame, Spr("SafeArea/Screen_Gameplay/Tray/Panel"));
+                Assert.AreEqual(PotionPalsGameFeelBuilder.TrayFramePath, Spr("SafeArea/Screen_Gameplay/Tray/Panel"), "tray redrawn (procedural 9-slice frame)");
+                Assert.AreEqual(PotionPalsGameFeelBuilder.TraySlotPath, Spr("SafeArea/Screen_Gameplay/Tray/Slot0/Frame"), "procedural slot");
                 Assert.AreEqual(7, ui.Find("SafeArea/Screen_Gameplay/Tray").GetComponentsInChildren<TraySlotView>(true).Length);
                 Assert.IsNull(ui.Find("SafeArea/Screen_Home/Logo/LogoText"), "no duplicated text logo");
                 var mascot = ui.GetComponentsInChildren<MascotView>(true).Single();

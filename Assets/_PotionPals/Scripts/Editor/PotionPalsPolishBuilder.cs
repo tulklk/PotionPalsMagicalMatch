@@ -34,6 +34,7 @@ namespace PotionPals.EditorTools
             log.AddRange(V.BuildAll(false));
             log.AddRange(PotionPalsGameplayBuilder.RebuildAll());
             log.AddRange(BuildPolish());
+            log.AddRange(PotionPalsFtueBuilder.BuildAll()); // Expansion Phase 2 layout + FTUE wiring sit on top of the rebuilt screens
             return log;
         }
 
@@ -188,9 +189,7 @@ namespace PotionPals.EditorTools
             if (t == null) return;
             var c = t.GetComponent<Canvas>();
             if (c == null) c = t.gameObject.AddComponent<Canvas>();
-            c.overrideSorting = true;
-            c.sortingLayerName = layer;
-            c.sortingOrder = order;
+            B.SetCanvasSorting(c, layer, order); // serialized write: the setter is ignored while the screen is inactive
             c.additionalShaderChannels |= channels;
             if (raycaster && t.GetComponent<GraphicRaycaster>() == null) t.gameObject.AddComponent<GraphicRaycaster>();
         }

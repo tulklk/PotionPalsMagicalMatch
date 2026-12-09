@@ -11,6 +11,10 @@ namespace PotionPals.Audio
     {
         Click, Select, Blocked, Match, Victory, Defeat, Popup,
         PopupClose, Toggle, Landing, MatchSparkle, EnergyCharge, CauldronPlop, Warning, Transition, VictoryJingle, DefeatJingle, Smoke,
+        // Expansion Phase 2 (FTUE / boosters / rewards) – appended so serialized cue ids stay valid
+        BoosterUnlock, Rewind, ShuffleSwirl, MagicWand, Combo, ChestCharge, ChestOpen, RewardReveal, DialoguePop, WarningSoft, BoosterDenied,
+        // Game-feel phase (shatter / combo tiers)
+        TilePress, TileCrack, TileShatter, TileUnblock, ComboNice, ComboGreat, ComboAmazing, ComboMagical, FinalMatch,
     }
 
     public enum AudioBus { UI, Gameplay, Magic, Ambient, Result }
@@ -50,7 +54,10 @@ namespace PotionPals.Audio
 
         [Header("Music")]
         [SerializeField] private AudioClip music;          // Home loop
-        [SerializeField] private AudioClip gameplayMusic;
+        [SerializeField] private AudioClip gameplayMusic;  // fallback when no phase track is set
+        [Tooltip("Gameplay music per phase: element 0 plays for levels 1..levelsPerPhase, element 1 for the next phase, and so on. After the last phase the list starts over.")]
+        [SerializeField] private AudioClip[] gameplayPhaseMusic = Array.Empty<AudioClip>();
+        [SerializeField, Min(1)] private int levelsPerPhase = 4;
         [SerializeField] private AudioClip ambientLoop;
         [SerializeField] private float musicFade = 0.8f;
 
@@ -146,6 +153,24 @@ namespace PotionPals.Audio
         public void PlayHomeMusic() => PlayMusic(music);
         public void PlayGameplayMusic() => PlayMusic(gameplayMusic != null ? gameplayMusic : music);
 
+        /// <summary>Plays the phase track of <paramref name="levelNumber"/> (1-based). Replaying a level of the same phase does not restart it.</summary>
+        public void PlayGameplayMusic(int levelNumber) => PlayMusic(GameplayMusicFor(levelNumber) ?? (gameplayMusic != null ? gameplayMusic : music));
+
+        /// <summary>The phase track for a level, or null when no phase tracks are set.</summary>
+        public AudioClip GameplayMusicFor(int levelNumber)
+        {
+            int i = PhaseTrackIndex(levelNumber, levelsPerPhase, gameplayPhaseMusic != null ? gameplayPhaseMusic.Length : 0);
+            return i >= 0 ? gameplayPhaseMusic[i] : null;
+        }
+
+        /// <summary>Phase of a level (levels 1..perPhase = phase 0, ...), wrapped over <paramref name="trackCount"/>; -1 without tracks.</summary>
+        public static int PhaseTrackIndex(int levelNumber, int perPhase, int trackCount)
+        {
+            if (trackCount <= 0) return -1;
+            int phase = (Mathf.Max(1, levelNumber) - 1) / Mathf.Max(1, perPhase);
+            return phase % trackCount;
+        }
+
         /// <summary>Temporarily lowers the music (result stingers) and restores it.</summary>
         public void DuckMusic(float level, float hold)
         {
@@ -165,7 +190,10 @@ namespace PotionPals.Audio
         }
 
         // ------------------------------------------------------------------ sfx
-        public void Play(Sfx sfx, float volumeScale = 1f)
+        public void Play(Sfx sfx, float volumeScale = 1f) => Play(sfx, volumeScale, 0f);
+
+        /// <summary><paramref name="pitchOffset"/> raises the pitch on top of the cue's jitter (combo tiers).</summary>
+        public void Play(Sfx sfx, float volumeScale, float pitchOffset)
         {
             if (!GameSettings.SoundEnabled) return;
             var cue = ResolveCue(sfx);
@@ -178,7 +206,7 @@ namespace PotionPals.Audio
             voice.clip = cue.clip;
             voice.outputAudioMixerGroup = Group(cue.bus);
             voice.volume = cue.volume * volumeScale;
-            voice.pitch = 1f + (cue.pitchJitter > 0f ? UnityEngine.Random.Range(-cue.pitchJitter, cue.pitchJitter) : 0f);
+            voice.pitch = 1f + pitchOffset + (cue.pitchJitter > 0f ? UnityEngine.Random.Range(-cue.pitchJitter, cue.pitchJitter) : 0f);
             voice.Play();
             LastPlayed = sfx;
         }

@@ -5,6 +5,7 @@
         "PotionPals.Runtime",
         "DOTween.Modules",
         "UnityEngine.UI",
+        "Unity.TextMeshPro",
         "UnityEngine.TestRunner",
         "UnityEditor.TestRunner"
     ],

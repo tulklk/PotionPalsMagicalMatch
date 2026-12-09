@@ -78,3 +78,8 @@ google-services.json
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# ---- Documentation: only the root README is published (other notes stay local) ----
+*.md
+!/README.md
+*.md.meta

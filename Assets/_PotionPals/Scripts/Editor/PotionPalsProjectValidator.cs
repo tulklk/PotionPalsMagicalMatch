@@ -162,7 +162,7 @@ namespace PotionPals.EditorTools
 
             // Build list
             var scenes = EditorBuildSettings.scenes;
-            r.Add(C("Build", "SCN_Main is first enabled scene", scenes.Length > 0 && scenes[0].path == PotionPalsPaths.MainScene && scenes[0].enabled, scenes.Length > 0 ? scenes[0].path : "none"));
+            r.Add(C("Build", "SCN_Loading first, SCN_Main second (both enabled)", scenes.Length > 1 && scenes[0].path == PotionPalsPaths.LoadingScene && scenes[0].enabled && scenes[1].path == PotionPalsPaths.MainScene && scenes[1].enabled, string.Join(",", scenes.Take(2).Select(s => System.IO.Path.GetFileNameWithoutExtension(s.path)))));
             r.Add(C("Build", "Every build-list scene exists", scenes.All(s => AssetDatabase.LoadAssetAtPath<SceneAsset>(s.path) != null)));
 
             // DOTween

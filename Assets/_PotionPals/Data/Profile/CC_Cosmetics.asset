@@ -1,0 +1,2236 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fafc7283126f08845bf014eca7aa6cce, type: 3}
+  m_Name: CC_Cosmetics
+  m_EditorClassIdentifier: PotionPals.Runtime::PotionPals.Core.CosmeticCatalog
+  defaultsVersion: 1
+  items:
+  - id: avatar_01
+    type: 0
+    nameKey: cos_avatar_01
+    descriptionKey: cos_avatar_01_desc
+    sprite: {fileID: 21300000, guid: 03294bc4268ce4d4dbe6c4ab53685e2e, type: 3}
+    rarity: 0
+    coinPrice: 0
+    defaultOwned: 1
+    sortOrder: 1
+    contentRect:
+      serializedVersion: 2
+      x: 0.015625
+      y: 0.015625
+      width: 0.96875
+      height: 0.96875
+    animation:
+      animated: 0
+      strength: 1
+      primary: {r: 1, g: 1, b: 1, a: 1}
+      secondary: {r: 1, g: 1, b: 1, a: 1}
+      glow: 0
+      glowAlpha: 0.35
+      glowPeriod: 3.2
+      glowScale: 1.3
+      aura: 0
+      auraSpeed: 18
+      ring: 0
+      ringSpeed: 40
+      shimmer: 0
+      shimmerPeriod: 3.6
+      shimmerAlpha: 0.3
+      sweep: 0
+      sweepPeriod: 4.5
+      travelers: 0
+      travelSpeed: 0.22
+      particle: 0
+      motion: 0
+      particleCount: 0
+      particleSize: {x: 14, y: 26}
+      particleSpeed: 1
+      orbiters: 0
+      orbitSpeed: 30
+      accents: []
+      accentColor: {r: 1, g: 1, b: 1, a: 1}
+      breathe: 0
+      characterMotion: 0
+      motionAmount: 1
+      reveal: 0
+    unlockLevel: 0
+  - id: avatar_02
+    type: 0
+    nameKey: cos_avatar_02
+    descriptionKey: cos_avatar_02_desc
+    sprite: {fileID: 21300000, guid: 6bf80c6f4295c744a8b873b1e710df69, type: 3}
+    rarity: 0
+    coinPrice: 0
+    defaultOwned: 1
+    sortOrder: 2
+    contentRect:
+      serializedVersion: 2
+      x: 0.015625
+      y: 0.015625
+      width: 0.96875
+      height: 0.96875
+    animation:
+      animated: 0
+      strength: 1
+      primary: {r: 1, g: 1, b: 1, a: 1}
+      secondary: {r: 1, g: 1, b: 1, a: 1}
+      glow: 0
+      glowAlpha: 0.35
+      glowPeriod: 3.2
+      glowScale: 1.3
+      aura: 0
+      auraSpeed: 18
+      ring: 0
+      ringSpeed: 40
+      shimmer: 0
+      shimmerPeriod: 3.6
+      shimmerAlpha: 0.3
+      sweep: 0
+      sweepPeriod: 4.5
+      travelers: 0
+      travelSpeed: 0.22
+      particle: 0
+      motion: 0
+      particleCount: 0
+      particleSize: {x: 14, y: 26}
+      particleSpeed: 1
+      orbiters: 0
+      orbitSpeed: 30
+      accents: []
+      accentColor: {r: 1, g: 1, b: 1, a: 1}
+      breathe: 0
+      characterMotion: 0
+      motionAmount: 1
+      reveal: 0
+    unlockLevel: 0
+  - id: avatar_03
+    type: 0
+    nameKey: cos_avatar_03
+    descriptionKey: cos_avatar_03_desc
+    sprite: {fileID: 21300000, guid: 7db8d85f567fb8d4b9fbb8fb3bdd5be4, type: 3}
+    rarity: 0
+    coinPrice: 0
+    defaultOwned: 1
+    sortOrder: 3
+    contentRect:
+      serializedVersion: 2
+      x: 0.015625
+      y: 0.015625
+      width: 0.96875
+      height: 0.96875
+    animation:
+      animated: 0
+      strength: 1
+      primary: {r: 1, g: 1, b: 1, a: 1}
+      secondary: {r: 1, g: 1, b: 1, a: 1}
+      glow: 0
+      glowAlpha: 0.35
+      glowPeriod: 3.2
+      glowScale: 1.3
+      aura: 0
+      auraSpeed: 18
+      ring: 0
+      ringSpeed: 40
+      shimmer: 0
+      shimmerPeriod: 3.6
+      shimmerAlpha: 0.3
+      sweep: 0
+      sweepPeriod: 4.5
+      travelers: 0
+      travelSpeed: 0.22
+      particle: 0
+      motion: 0
+      particleCount: 0
+      particleSize: {x: 14, y: 26}
+      particleSpeed: 1
+      orbiters: 0
+      orbitSpeed: 30
+      accents: []
+      accentColor: {r: 1, g: 1, b: 1, a: 1}
+      breathe: 0
+      characterMotion: 0
+      motionAmount: 1
+      reveal: 0
+    unlockLevel: 0
+  - id: avatar_04
+    type: 0
+    nameKey: cos_avatar_04
+    descriptionKey: cos_avatar_04_desc
+    sprite: {fileID: 21300000, guid: d7e41293ab5e8734bb089fc9e92df418, type: 3}
+    rarity: 0
+    coinPrice: 0
+    defaultOwned: 1
+    sortOrder: 4
+    contentRect:
+      serializedVersion: 2
+      x: 0.015625
+      y: 0.015625
+      width: 0.96875
+      height: 0.96875
+    animation:
+      animated: 0
+      strength: 1
+      primary: {r: 1, g: 1, b: 1, a: 1}
+      secondary: {r: 1, g: 1, b: 1, a: 1}
+      glow: 0
+      glowAlpha: 0.35
+      glowPeriod: 3.2
+      glowScale: 1.3
+      aura: 0
+      auraSpeed: 18
+      ring: 0
+      ringSpeed: 40
+      shimmer: 0
+      shimmerPeriod: 3.6
+      shimmerAlpha: 0.3
+      sweep: 0
+      sweepPeriod: 4.5
+      travelers: 0
+      travelSpeed: 0.22
+      particle: 0
+      motion: 0
+      particleCount: 0
+      particleSize: {x: 14, y: 26}
+      particleSpeed: 1
+      orbiters: 0
+      orbitSpeed: 30
+      accents: []
+      accentColor: {r: 1, g: 1, b: 1, a: 1}
+      breathe: 0
+      characterMotion: 0
+      motionAmount: 1
+      reveal: 0
+    unlockLevel: 0
+  - id: avatar_05
+    type: 0
+    nameKey: cos_avatar_05
+    descriptionKey: cos_avatar_05_desc
+    sprite: {fileID: 21300000, guid: 2cc37f35ba2fa2d4ebcf2e4102e3ed73, type: 3}
+    rarity: 0
+    coinPrice: 0
+    defaultOwned: 1
+    sortOrder: 5
+    contentRect:
+      serializedVersion: 2
+      x: 0.015625
+      y: 0.015625
+      width: 0.96875
+      height: 0.96875
+    animation:
+      animated: 0
+      strength: 1
+      primary: {r: 1, g: 1, b: 1, a: 1}
+      secondary: {r: 1, g: 1, b: 1, a: 1}
+      glow: 0
+      glowAlpha: 0.35
+      glowPeriod: 3.2
+      glowScale: 1.3
+      aura: 0
+      auraSpeed: 18
+      ring: 0
+      ringSpeed: 40
+      shimmer: 0
+      shimmerPeriod: 3.6
+      shimmerAlpha: 0.3
+      sweep: 0
+      sweepPeriod: 4.5
+      travelers: 0
+      travelSpeed: 0.22
+      particle: 0
+      motion: 0
+      particleCount: 0
+      particleSize: {x: 14, y: 26}
+      particleSpeed: 1
+      orbiters: 0
+      orbitSpeed: 30
+      accents: []
+      accentColor: {r: 1, g: 1, b: 1, a: 1}
+      breathe: 0
+      characterMotion: 0
+      motionAmount: 1
+      reveal: 0
+    unlockLevel: 0
+  - id: avatar_06
+    type: 0
+    nameKey: cos_avatar_06
+    descriptionKey: cos_avatar_06_desc
+    sprite: {fileID: 21300000, guid: 98115c8d7fba8ad428512284905e2959, type: 3}
+    rarity: 1
+    coinPrice: 300
+    defaultOwned: 0
+    sortOrder: 6
+    contentRect:
+      serializedVersion: 2
+      x: 0.015625
+      y: 0.015625
+      width: 0.96875
+      height: 0.96875
+    animation:
+      animated: 1
+      strength: 1
+      primary: {r: 1, g: 0.84313726, b: 0.41568628, a: 1}
+      secondary: {r: 1, g: 0.9529412, b: 0.76862746, a: 1}
+      glow: 1
+      glowAlpha: 0.22
+      glowPeriod: 3.2
+      glowScale: 1.3
+      aura: 0
+      auraSpeed: 18
+      ring: 0
+      ringSpeed: 40
+      shimmer: 0
+      shimmerPeriod: 3.6
+      shimmerAlpha: 0.3
+      sweep: 1
+      sweepPeriod: 5.5
+      travelers: 0
+      travelSpeed: 0.22
+      particle: 1
+      motion: 0
+      particleCount: 6
+      particleSize: {x: 16, y: 26}
+      particleSpeed: 1
+      orbiters: 0
+      orbitSpeed: 30
+      accents: []
+      accentColor: {r: 1, g: 1, b: 1, a: 1}
+      breathe: 0
+      characterMotion: 0
+      motionAmount: 1
+      reveal: 1
+    unlockLevel: 0
+    layerPlate: {fileID: 21300000, guid: a151f635442e100932590e4b71aecf30, type: 3}
+    layerCharacter: {fileID: 21300000, guid: c09aeef52b22239e0e0ac1f1059dc415, type: 3}
+    layerRim: {fileID: 21300000, guid: 49174fb619937b034679d619610b1552, type: 3}
+  - id: avatar_07
+    type: 0
+    nameKey: cos_avatar_07
+    descriptionKey: cos_avatar_07_desc
+    sprite: {fileID: 21300000, guid: f85e2c3f966f6fe41be05c0e8c798af1, type: 3}
+    rarity: 1
+    coinPrice: 450
+    defaultOwned: 0
+    sortOrder: 7
+    contentRect:
+      serializedVersion: 2
+      x: 0.015625
+      y: 0.015625
+      width: 0.96875
+      height: 0.96875
+    animation:
+      animated: 1
+      strength: 1
+      primary: {r: 1, g: 0.6039216, b: 0.23529412, a: 1}
+      secondary: {r: 1, g: 0.8235294, b: 0.47843137, a: 1}
+      glow: 1
+      glowAlpha: 0.24
+      glowPeriod: 3.2
+      glowScale: 1.3
+      aura: 0
+      auraSpeed: 18
+      ring: 0
+      ringSpeed: 40
+      shimmer: 0
+      shimmerPeriod: 3.6
+      shimmerAlpha: 0.3
+      sweep: 0
+      sweepPeriod: 4.5
+      travelers: 0
+      travelSpeed: 0.22
+      particle: 7
+      motion: 1
+      particleCount: 7
+      particleSize: {x: 14, y: 24}
+      particleSpeed: 1
+      orbiters: 0
+      orbitSpeed: 30
+      accents: []
+      accentColor: {r: 1, g: 1, b: 1, a: 1}
+      breathe: 0
+      characterMotion: 0
+      motionAmount: 1
+      reveal: 1
+    unlockLevel: 0
+    layerPlate: {fileID: 21300000, guid: eac05d8596fd4dc465174d724dee9052, type: 3}
+    layerCharacter: {fileID: 21300000, guid: 910dfad8a3156530b54bec5ac604f94b, type: 3}
+    layerRim: {fileID: 21300000, guid: 38f3609b9e5606f8b9a675171ae851d1, type: 3}
+  - id: avatar_08
+    type: 0
+    nameKey: cos_avatar_08
+    descriptionKey: cos_avatar_08_desc
+    sprite: {fileID: 21300000, guid: 82a6cdab169509f40b7b4ce0972984c1, type: 3}
+    rarity: 1
+    coinPrice: 600
+    defaultOwned: 0
+    sortOrder: 8
+    contentRect:
+      serializedVersion: 2
+      x: 0.015625
+      y: 0.015625
+      width: 0.96875
+      height: 0.96875
+    animation:
+      animated: 1
+      strength: 1
+      primary: {r: 0.56078434, g: 0.8784314, b: 0.47843137, a: 1}
+      secondary: {r: 0.84705883, g: 1, b: 0.6901961, a: 1}
+      glow: 1
+      glowAlpha: 0.18
+      glowPeriod: 3.2
+      glowScale: 1.3
+      aura: 0
+      auraSpeed: 18
+      ring: 0
+      ringSpeed: 40
+      shimmer: 0
+      shimmerPeriod: 3.6
+      shimmerAlpha: 0.3
+      sweep: 0
+      sweepPeriod: 4.5
+      travelers: 0
+      travelSpeed: 0.22
+      particle: 3
+      motion: 2
+      particleCount: 5
+      particleSize: {x: 22, y: 32}
+      particleSpeed: 1
+      orbiters: 0
+      orbitSpeed: 30
+      accents: []
+      accentColor: {r: 1, g: 1, b: 1, a: 1}
+      breathe: 0
+      characterMotion: 0
+      motionAmount: 1
+      reveal: 1
+    unlockLevel: 0
+    layerPlate: {fileID: 21300000, guid: 552ff2834e8da38f8833028670258083, type: 3}
+    layerCharacter: {fileID: 21300000, guid: f2e0f5cc2379fcfe781ee87c11d5fe91, type: 3}
+    layerRim: {fileID: 21300000, guid: 7ce45bd6fa11d8aa33062ecb5e37e7fe, type: 3}
+  - id: avatar_09
+    type: 0
+    nameKey: cos_avatar_09
+    descriptionKey: cos_avatar_09_desc
+    sprite: {fileID: 21300000, guid: 8b728d57575fe2446af004a181b6d3c0, type: 3}
+    rarity: 1
+    coinPrice: 800
+    defaultOwned: 0
+    sortOrder: 9
+    contentRect:
+      serializedVersion: 2
+      x: 0.015625
+      y: 0.015625
+      width: 0.96875
+      height: 0.96875
+    animation:
+      animated: 1
+      strength: 1
+      primary: {r: 1, g: 0.7019608, b: 0.81960785, a: 1}
+      secondary: {r: 1, g: 0.89411765, b: 0.9411765, a: 1}
+      glow: 1
+      glowAlpha: 0.2
+      glowPeriod: 3.2
+      glowScale: 1.3
+      aura: 0
+      auraSpeed: 18
+      ring: 0
+      ringSpeed: 40
+      shimmer: 0
+      shimmerPeriod: 3.6
+      shimmerAlpha: 0.3
+      sweep: 0
+      sweepPeriod: 4.5
+      travelers: 0
+      travelSpeed: 0.22
+      particle: 4
+      motion: 2
+      particleCount: 6
+      particleSize: {x: 20, y: 30}
+      particleSpeed: 1
+      orbiters: 0
+      orbitSpeed: 30
+      accents: []
+      accentColor: {r: 1, g: 1, b: 1, a: 1}
+      breathe: 0
+      characterMotion: 0
+      motionAmount: 1
+      reveal: 1
+    unlockLevel: 0
+    layerPlate: {fileID: 21300000, guid: c7274c99a86fee41b97a22c273534810, type: 3}
+    layerCharacter: {fileID: 21300000, guid: d0d1568550c15f72af0dad05ab23b1e5, type: 3}
+    layerRim: {fileID: 21300000, guid: 82606df84af6f9894863fff9ed76df02, type: 3}
+  - id: avatar_10
+    type: 0
+    nameKey: cos_avatar_10
+    descriptionKey: cos_avatar_10_desc
+    sprite: {fileID: 21300000, guid: fffc47f2e1e60424985bca481ab97094, type: 3}
+    rarity: 1
+    coinPrice: 1000
+    defaultOwned: 0
+    sortOrder: 10
+    contentRect:
+      serializedVersion: 2
+      x: 0.015625
+      y: 0.015625
+      width: 0.96875
+      height: 0.96875
+    animation:
+      animated: 1
+      strength: 1
+      primary: {r: 0.9098039, g: 0.9647059, b: 1, a: 1}
+      secondary: {r: 0.7254902, g: 0.8862745, b: 1, a: 1}
+      glow: 1
+      glowAlpha: 0.2
+      glowPeriod: 3.2
+      glowScale: 1.3
+      aura: 0
+      auraSpeed: 18
+      ring: 0
+      ringSpeed: 40
+      shimmer: 0
+      shimmerPeriod: 3.6
+      shimmerAlpha: 0.3
+      sweep: 1
+      sweepPeriod: 4.5
+      travelers: 0
+      travelSpeed: 0.22
+      particle: 5
+      motion: 2
+      particleCount: 7
+      particleSize: {x: 14, y: 22}
+      particleSpeed: 1
+      orbiters: 0
+      orbitSpeed: 30
+      accents: []
+      accentColor: {r: 1, g: 1, b: 1, a: 1}
+      breathe: 0
+      characterMotion: 0
+      motionAmount: 1
+      reveal: 1
+    unlockLevel: 0
+    layerPlate: {fileID: 21300000, guid: 94d4a6e92e9d96af7482e478746efe0a, type: 3}
+    layerCharacter: {fileID: 21300000, guid: 2c84e84b04a359707f463907a48c854e, type: 3}
+    layerRim: {fileID: 21300000, guid: ed749cde24e58f1ae07281ee0bb836af, type: 3}
+  - id: avatar_11
+    type: 0
+    nameKey: cos_avatar_11
+    descriptionKey: cos_avatar_11_desc
+    sprite: {fileID: 21300000, guid: a92820d99affee44b9c32dab4240a46f, type: 3}
+    rarity: 2
+    coinPrice: 1300
+    defaultOwned: 0
+    sortOrder: 11
+    contentRect:
+      serializedVersion: 2
+      x: 0.015625
+      y: 0.015625
+      width: 0.96875
+      height: 0.96875
+    animation:
+      animated: 1
+      strength: 1
+      primary: {r: 0.4862745, g: 0.9490196, b: 0.6039216, a: 1}
+      secondary: {r: 0.7764706, g: 1, b: 0.85490197, a: 1}
+      glow: 1
+      glowAlpha: 0.32
+      glowPeriod: 2.6
+      glowScale: 1.3
+      aura: 0
+      auraSpeed: 18
+      ring: 0
+      ringSpeed: 40
+      shimmer: 1
+      shimmerPeriod: 3.6
+      shimmerAlpha: 0.18
+      sweep: 0
+      sweepPeriod: 4.5
+      travelers: 0
+      travelSpeed: 0.22
+      particle: 6
+      motion: 1
+      particleCount: 9
+      particleSize: {x: 18, y: 34}
+      particleSpeed: 1
+      orbiters: 0
+      orbitSpeed: 30
+      accents: []
+      accentColor: {r: 1, g: 1, b: 1, a: 1}
+      breathe: 0
+      characterMotion: 0
+      motionAmount: 1
+      reveal: 2
+    unlockLevel: 0
+    layerPlate: {fileID: 21300000, guid: e8379bb2952ebaf916ba6a0bc452db8e, type: 3}
+    layerCharacter: {fileID: 21300000, guid: 898ab354a8b57ca978d81afe4941c05c, type: 3}
+    layerRim: {fileID: 21300000, guid: 73b1ef0b143bc4a6567e83a6971d14c4, type: 3}
+  - id: avatar_12
+    type: 0
+    nameKey: cos_avatar_12
+    descriptionKey: cos_avatar_12_desc
+    sprite: {fileID: 21300000, guid: 9a297c218cf3ed047a42845b52638d36, type: 3}
+    rarity: 2
+    coinPrice: 1600
+    defaultOwned: 0
+    sortOrder: 12
+    contentRect:
+      serializedVersion: 2
+      x: 0.015625
+      y: 0.015625
+      width: 0.96875
+      height: 0.96875
+    animation:
+      animated: 1
+      strength: 1
+      primary: {r: 1, g: 0.827451, b: 0.36078432, a: 1}
+      secondary: {r: 1, g: 0.94509804, b: 0.72156864, a: 1}
+      glow: 1
+      glowAlpha: 0.28
+      glowPeriod: 3.2
+      glowScale: 1.3
+      aura: 0
+      auraSpeed: 18
+      ring: 0
+      ringSpeed: 40
+      shimmer: 1
+      shimmerPeriod: 3.6
+      shimmerAlpha: 0.2
+      sweep: 1
+      sweepPeriod: 4
+      travelers: 0
+      travelSpeed: 0.22
+      particle: 8
+      motion: 3
+      particleCount: 10
+      particleSize: {x: 14, y: 26}
+      particleSpeed: 1
+      orbiters: 0
+      orbitSpeed: 30
+      accents: []
+      accentColor: {r: 1, g: 1, b: 1, a: 1}
+      breathe: 0
+      characterMotion: 0
+      motionAmount: 1
+      reveal: 2
+    unlockLevel: 0
+    layerPlate: {fileID: 21300000, guid: 2626dc3d63a4ef746eb668bf1c08c37c, type: 3}
+    layerCharacter: {fileID: 21300000, guid: c85a41da132bb7cfc8ea284e93d23deb, type: 3}
+    layerRim: {fileID: 21300000, guid: a5d44401b48c7e4220ad3664e1f2058a, type: 3}
+  - id: avatar_13
+    type: 0
+    nameKey: cos_avatar_13
+    descriptionKey: cos_avatar_13_desc
+    sprite: {fileID: 21300000, guid: e2b96bad3f18d79498f4d811997b2c2d, type: 3}
+    rarity: 2
+    coinPrice: 2000
+    defaultOwned: 0
+    sortOrder: 13
+    contentRect:
+      serializedVersion: 2
+      x: 0.015625
+      y: 0.015625
+      width: 0.96875
+      height: 0.96875
+    animation:
+      animated: 1
+      strength: 1
+      primary: {r: 1, g: 0.7607843, b: 0.9098039, a: 1}
+      secondary: {r: 0.7490196, g: 0.9019608, b: 1, a: 1}
+      glow: 1
+      glowAlpha: 0.3
+      glowPeriod: 3.2
+      glowScale: 1.3
+      aura: 0
+      auraSpeed: 18
+      ring: 0
+      ringSpeed: 40
+      shimmer: 0
+      shimmerPeriod: 3.6
+      shimmerAlpha: 0.3
+      sweep: 0
+      sweepPeriod: 4.5
+      travelers: 0
+      travelSpeed: 0.22
+      particle: 1
+      motion: 0
+      particleCount: 10
+      particleSize: {x: 16, y: 28}
+      particleSpeed: 1
+      orbiters: 2
+      orbitSpeed: 24
+      accents: []
+      accentColor: {r: 1, g: 1, b: 1, a: 1}
+      breathe: 0
+      characterMotion: 0
+      motionAmount: 1
+      reveal: 2
+    unlockLevel: 0
+    layerPlate: {fileID: 21300000, guid: 2cfb1e24037c803709184fb24a859ffe, type: 3}
+    layerCharacter: {fileID: 21300000, guid: ca1be84fe0150dc94c857b8e4502d3c5, type: 3}
+    layerRim: {fileID: 21300000, guid: 1a575a89a16555548f10fbfd894cff63, type: 3}
+  - id: avatar_14
+    type: 0
+    nameKey: cos_avatar_14
+    descriptionKey: cos_avatar_14_desc
+    sprite: {fileID: 21300000, guid: 9de1244c5b99e3a4d84b7bbc7ae46190, type: 3}
+    rarity: 2
+    coinPrice: 2500
+    defaultOwned: 0
+    sortOrder: 14
+    contentRect:
+      serializedVersion: 2
+      x: 0.015625
+      y: 0.015625
+      width: 0.96875
+      height: 0.96875
+    animation:
+      animated: 1
+      strength: 1
+      primary: {r: 0.8784314, g: 0.4862745, b: 1, a: 1}
+      secondary: {r: 1, g: 0.7019608, b: 0.9490196, a: 1}
+      glow: 1
+      glowAlpha: 0.36
+      glowPeriod: 2.2
+      glowScale: 1.3
+      aura: 0
+      auraSpeed: 18
+      ring: 0
+      ringSpeed: 40
+      shimmer: 1
+      shimmerPeriod: 3.6
+      shimmerAlpha: 0.22
+      sweep: 0
+      sweepPeriod: 4.5
+      travelers: 0
+      travelSpeed: 0.22
+      particle: 6
+      motion: 1
+      particleCount: 9
+      particleSize: {x: 16, y: 30}
+      particleSpeed: 1
+      orbiters: 0
+      orbitSpeed: 30
+      accents: []
+      accentColor: {r: 1, g: 1, b: 1, a: 1}
+      breathe: 0
+      characterMotion: 0
+      motionAmount: 1
+      reveal: 2
+    unlockLevel: 0
+    layerPlate: {fileID: 21300000, guid: d76a4195b3692f105cf32b77d3165fae, type: 3}
+    layerCharacter: {fileID: 21300000, guid: 3463b82d6e78fae37695ef6dff45a520, type: 3}
+    layerRim: {fileID: 21300000, guid: f450c500445bf5084a2edddd410d5afb, type: 3}
+  - id: avatar_15
+    type: 0
+    nameKey: cos_avatar_15
+    descriptionKey: cos_avatar_15_desc
+    sprite: {fileID: 21300000, guid: 0b4aaebefe6be5c489bb9aff070ba7c9, type: 3}
+    rarity: 3
+    coinPrice: 3000
+    defaultOwned: 0
+    sortOrder: 15
+    contentRect:
+      serializedVersion: 2
+      x: 0.015625
+      y: 0.015625
+      width: 0.96875
+      height: 0.96875
+    animation:
+      animated: 1
+      strength: 1
+      primary: {r: 0.37254903, g: 0.78431374, b: 1, a: 1}
+      secondary: {r: 0.72156864, g: 0.9254902, b: 1, a: 1}
+      glow: 1
+      glowAlpha: 0.38
+      glowPeriod: 3.2
+      glowScale: 1.3
+      aura: 1
+      auraSpeed: 22
+      ring: 0
+      ringSpeed: 40
+      shimmer: 0
+      shimmerPeriod: 3.6
+      shimmerAlpha: 0.3
+      sweep: 0
+      sweepPeriod: 4.5
+      travelers: 0
+      travelSpeed: 0.22
+      particle: 1
+      motion: 3
+      particleCount: 10
+      particleSize: {x: 16, y: 28}
+      particleSpeed: 1
+      orbiters: 3
+      orbitSpeed: 30
+      accents: []
+      accentColor: {r: 1, g: 1, b: 1, a: 1}
+      breathe: 0
+      characterMotion: 0
+      motionAmount: 1
+      reveal: 3
+    unlockLevel: 0
+    layerPlate: {fileID: 21300000, guid: d919cb9f288d518865b8c07ab17d7c57, type: 3}
+    layerCharacter: {fileID: 21300000, guid: df43029f7b1ca33fa59c23f25f90507e, type: 3}
+    layerRim: {fileID: 21300000, guid: 9b1a9a782afd5a313c4d955d4bd29d25, type: 3}
+  - id: avatar_16
+    type: 0
+    nameKey: cos_avatar_16
+    descriptionKey: cos_avatar_16_desc
+    sprite: {fileID: 21300000, guid: 79dbbb97fecc4184fa21fc1d4de6e817, type: 3}
+    rarity: 3
+    coinPrice: 3800
+    defaultOwned: 0
+    sortOrder: 16
+    contentRect:
+      serializedVersion: 2
+      x: 0.015625
+      y: 0.015625
+      width: 0.96875
+      height: 0.96875
+    animation:
+      animated: 1
+      strength: 1
+      primary: {r: 1, g: 0.47843137, b: 0.18039216, a: 1}
+      secondary: {r: 1, g: 0.81960785, b: 0.36078432, a: 1}
+      glow: 1
+      glowAlpha: 0.44
+      glowPeriod: 1.6
+      glowScale: 1.3
+      aura: 1
+      auraSpeed: 30
+      ring: 0
+      ringSpeed: 40
+      shimmer: 0
+      shimmerPeriod: 3.6
+      shimmerAlpha: 0.3
+      sweep: 0
+      sweepPeriod: 4.5
+      travelers: 0
+      travelSpeed: 0.22
+      particle: 7
+      motion: 1
+      particleCount: 12
+      particleSize: {x: 14, y: 28}
+      particleSpeed: 1
+      orbiters: 0
+      orbitSpeed: 30
+      accents: []
+      accentColor: {r: 1, g: 1, b: 1, a: 1}
+      breathe: 0
+      characterMotion: 0
+      motionAmount: 1
+      reveal: 3
+    unlockLevel: 0
+    layerPlate: {fileID: 21300000, guid: 941a3fa4ebaad9913974b2d7defc96ce, type: 3}
+    layerCharacter: {fileID: 21300000, guid: 92307f64be236e438a328eb66025305e, type: 3}
+    layerRim: {fileID: 21300000, guid: bc80fbff7e9fb7e3d7c81b895630edf3, type: 3}
+  - id: avatar_17
+    type: 0
+    nameKey: cos_avatar_17
+    descriptionKey: cos_avatar_17_desc
+    sprite: {fileID: 21300000, guid: 7cf81872e1ac7b442955cfc35bd529c2, type: 3}
+    rarity: 3
+    coinPrice: 4800
+    defaultOwned: 0
+    sortOrder: 17
+    contentRect:
+      serializedVersion: 2
+      x: 0.015625
+      y: 0.015625
+      width: 0.96875
+      height: 0.96875
+    animation:
+      animated: 1
+      strength: 1
+      primary: {r: 1, g: 0.6039216, b: 0.84705883, a: 1}
+      secondary: {r: 0.56078434, g: 0.8901961, b: 1, a: 1}
+      glow: 1
+      glowAlpha: 0.36
+      glowPeriod: 3.2
+      glowScale: 1.3
+      aura: 1
+      auraSpeed: 18
+      ring: 0
+      ringSpeed: 40
+      shimmer: 0
+      shimmerPeriod: 3.6
+      shimmerAlpha: 0.3
+      sweep: 1
+      sweepPeriod: 4.5
+      travelers: 0
+      travelSpeed: 0.22
+      particle: 2
+      motion: 0
+      particleCount: 10
+      particleSize: {x: 18, y: 30}
+      particleSpeed: 1
+      orbiters: 4
+      orbitSpeed: 30
+      accents: []
+      accentColor: {r: 1, g: 1, b: 1, a: 1}
+      breathe: 0
+      characterMotion: 0
+      motionAmount: 1
+      reveal: 3
+    unlockLevel: 0
+    layerPlate: {fileID: 21300000, guid: 99aa2a1bad31ee8bd376073556752844, type: 3}
+    layerCharacter: {fileID: 21300000, guid: 66c274c55fa431e25bd47082b1c057b3, type: 3}
+    layerRim: {fileID: 21300000, guid: f0a0475cad42caf7aee6fdce882fae1b, type: 3}
+  - id: avatar_18
+    type: 0
+    nameKey: cos_avatar_18
+    descriptionKey: cos_avatar_18_desc
+    sprite: {fileID: 21300000, guid: 920c9de633d3e2e49b7013e5e9618191, type: 3}
+    rarity: 4
+    coinPrice: 6000
+    defaultOwned: 0
+    sortOrder: 18
+    contentRect:
+      serializedVersion: 2
+      x: 0.015625
+      y: 0.015625
+      width: 0.96875
+      height: 0.96875
+    animation:
+      animated: 1
+      strength: 1
+      primary: {r: 0.49411765, g: 0.9098039, b: 1, a: 1}
+      secondary: {r: 0.78039217, g: 0.60784316, b: 1, a: 1}
+      glow: 1
+      glowAlpha: 0.42
+      glowPeriod: 3.2
+      glowScale: 1.3
+      aura: 1
+      auraSpeed: 18
+      ring: 1
+      ringSpeed: 40
+      shimmer: 1
+      shimmerPeriod: 3.6
+      shimmerAlpha: 0.22
+      sweep: 1
+      sweepPeriod: 4.5
+      travelers: 0
+      travelSpeed: 0.22
+      particle: 9
+      motion: 3
+      particleCount: 10
+      particleSize: {x: 18, y: 30}
+      particleSpeed: 1
+      orbiters: 4
+      orbitSpeed: 36
+      accents: []
+      accentColor: {r: 1, g: 1, b: 1, a: 1}
+      breathe: 0
+      characterMotion: 0
+      motionAmount: 1
+      reveal: 3
+    unlockLevel: 0
+    layerPlate: {fileID: 21300000, guid: df4696f9f8fbab28720519f73b3a1ab0, type: 3}
+    layerCharacter: {fileID: 21300000, guid: 260b2053d0ba178a8dd1e535fe789460, type: 3}
+    layerRim: {fileID: 21300000, guid: 626e125b049f71374959798931eda89f, type: 3}
+  - id: avatar_19
+    type: 0
+    nameKey: cos_avatar_19
+    descriptionKey: cos_avatar_19_desc
+    sprite: {fileID: 21300000, guid: 43304de05b56eb1449cc0910345adfc8, type: 3}
+    rarity: 4
+    coinPrice: 8000
+    defaultOwned: 0
+    sortOrder: 19
+    contentRect:
+      serializedVersion: 2
+      x: 0.015625
+      y: 0.015625
+      width: 0.96875
+      height: 0.96875
+    animation:
+      animated: 1
+      strength: 1
+      primary: {r: 1, g: 0.8352941, b: 0.41568628, a: 1}
+      secondary: {r: 0.6039216, g: 0.7058824, b: 1, a: 1}
+      glow: 1
+      glowAlpha: 0.4
+      glowPeriod: 3.2
+      glowScale: 1.3
+      aura: 1
+      auraSpeed: 18
+      ring: 1
+      ringSpeed: 40
+      shimmer: 1
+      shimmerPeriod: 3.6
+      shimmerAlpha: 0.24
+      sweep: 1
+      sweepPeriod: 4.5
+      travelers: 0
+      travelSpeed: 0.22
+      particle: 2
+      motion: 4
+      particleCount: 10
+      particleSize: {x: 14, y: 26}
+      particleSpeed: 1
+      orbiters: 5
+      orbitSpeed: 40
+      accents: []
+      accentColor: {r: 1, g: 1, b: 1, a: 1}
+      breathe: 0
+      characterMotion: 0
+      motionAmount: 1
+      reveal: 3
+    unlockLevel: 0
+    layerPlate: {fileID: 21300000, guid: 8b4ec4f132a426e4a06edfe19764bde9, type: 3}
+    layerCharacter: {fileID: 21300000, guid: c908b8045bf7971c4b6715fc62c18cc5, type: 3}
+    layerRim: {fileID: 21300000, guid: 92b4938422ad69d8b530c75a76562d9b, type: 3}
+  - id: avatar_20
+    type: 0
+    nameKey: cos_avatar_20
+    descriptionKey: cos_avatar_20_desc
+    sprite: {fileID: 21300000, guid: c82fa0f60172c84489c3645a0cc301eb, type: 3}
+    rarity: 5
+    coinPrice: 12000
+    defaultOwned: 0
+    sortOrder: 20
+    contentRect:
+      serializedVersion: 2
+      x: 0.015625
+      y: 0.015625
+      width: 0.96875
+      height: 0.96875
+    animation:
+      animated: 1
+      strength: 1
+      primary: {r: 1, g: 0.7882353, b: 0.3019608, a: 1}
+      secondary: {r: 1, g: 0.3019608, b: 0.36862746, a: 1}
+      glow: 1
+      glowAlpha: 0.5
+      glowPeriod: 4.5
+      glowScale: 1.4
+      aura: 1
+      auraSpeed: 16
+      ring: 1
+      ringSpeed: 32
+      shimmer: 1
+      shimmerPeriod: 3.6
+      shimmerAlpha: 0.28
+      sweep: 1
+      sweepPeriod: 5
+      travelers: 0
+      travelSpeed: 0.22
+      particle: 10
+      motion: 1
+      particleCount: 12
+      particleSize: {x: 18, y: 34}
+      particleSpeed: 1
+      orbiters: 6
+      orbitSpeed: 28
+      accents: []
+      accentColor: {r: 1, g: 1, b: 1, a: 1}
+      breathe: 0.012
+      characterMotion: 0
+      motionAmount: 1
+      reveal: 4
+    unlockLevel: 0
+    layerPlate: {fileID: 21300000, guid: b711e5bbf1cf8b1d86d713bfb90fdcaa, type: 3}
+    layerCharacter: {fileID: 21300000, guid: 0ba50f86c7a7414785d4ffcf41a132d8, type: 3}
+    layerRim: {fileID: 21300000, guid: 3626ccc06a25c286e8ed432f8bd8acf8, type: 3}
+  - id: frame_01
+    type: 1
+    nameKey: cos_frame_01
+    descriptionKey: cos_frame_01_desc
+    sprite: {fileID: 21300000, guid: 376ce422fd6f015479f682e0c3c32a6d, type: 3}
+    rarity: 0
+    coinPrice: 0
+    defaultOwned: 1
+    sortOrder: 1
+    contentRect:
+      serializedVersion: 2
+      x: 0.1796875
+      y: 0.203125
+      width: 0.640625
+      height: 0.578125
+    animation:
+      animated: 0
+      strength: 1
+      primary: {r: 1, g: 1, b: 1, a: 1}
+      secondary: {r: 1, g: 1, b: 1, a: 1}
+      glow: 0
+      glowAlpha: 0.35
+      glowPeriod: 3.2
+      glowScale: 1.3
+      aura: 0
+      auraSpeed: 18
+      ring: 0
+      ringSpeed: 40
+      shimmer: 0
+      shimmerPeriod: 3.6
+      shimmerAlpha: 0.3
+      sweep: 0
+      sweepPeriod: 4.5
+      travelers: 0
+      travelSpeed: 0.22
+      particle: 0
+      motion: 0
+      particleCount: 0
+      particleSize: {x: 14, y: 26}
+      particleSpeed: 1
+      orbiters: 0
+      orbitSpeed: 30
+      accents: []
+      accentColor: {r: 1, g: 1, b: 1, a: 1}
+      breathe: 0
+      characterMotion: 0
+      motionAmount: 1
+      reveal: 0
+    unlockLevel: 0
+  - id: frame_02
+    type: 1
+    nameKey: cos_frame_02
+    descriptionKey: cos_frame_02_desc
+    sprite: {fileID: 21300000, guid: 4894d7fdec31704489782c26fa8907c7, type: 3}
+    rarity: 0
+    coinPrice: 0
+    defaultOwned: 1
+    sortOrder: 2
+    contentRect:
+      serializedVersion: 2
+      x: 0.203125
+      y: 0.171875
+      width: 0.59375
+      height: 0.5625
+    animation:
+      animated: 0
+      strength: 1
+      primary: {r: 1, g: 1, b: 1, a: 1}
+      secondary: {r: 1, g: 1, b: 1, a: 1}
+      glow: 0
+      glowAlpha: 0.35
+      glowPeriod: 3.2
+      glowScale: 1.3
+      aura: 0
+      auraSpeed: 18
+      ring: 0
+      ringSpeed: 40
+      shimmer: 0
+      shimmerPeriod: 3.6
+      shimmerAlpha: 0.3
+      sweep: 0
+      sweepPeriod: 4.5
+      travelers: 0
+      travelSpeed: 0.22
+      particle: 0
+      motion: 0
+      particleCount: 0
+      particleSize: {x: 14, y: 26}
+      particleSpeed: 1
+      orbiters: 0
+      orbitSpeed: 30
+      accents: []
+      accentColor: {r: 1, g: 1, b: 1, a: 1}
+      breathe: 0
+      characterMotion: 0
+      motionAmount: 1
+      reveal: 0
+    unlockLevel: 0
+  - id: frame_03
+    type: 1
+    nameKey: cos_frame_03
+    descriptionKey: cos_frame_03_desc
+    sprite: {fileID: 21300000, guid: 6561ff9be944d694fa8e92550b35f1a1, type: 3}
+    rarity: 0
+    coinPrice: 0
+    defaultOwned: 1
+    sortOrder: 3
+    contentRect:
+      serializedVersion: 2
+      x: 0.1875
+      y: 0.1796875
+      width: 0.6171875
+      height: 0.5625
+    animation:
+      animated: 0
+      strength: 1
+      primary: {r: 1, g: 1, b: 1, a: 1}
+      secondary: {r: 1, g: 1, b: 1, a: 1}
+      glow: 0
+      glowAlpha: 0.35
+      glowPeriod: 3.2
+      glowScale: 1.3
+      aura: 0
+      auraSpeed: 18
+      ring: 0
+      ringSpeed: 40
+      shimmer: 0
+      shimmerPeriod: 3.6
+      shimmerAlpha: 0.3
+      sweep: 0
+      sweepPeriod: 4.5
+      travelers: 0
+      travelSpeed: 0.22
+      particle: 0
+      motion: 0
+      particleCount: 0
+      particleSize: {x: 14, y: 26}
+      particleSpeed: 1
+      orbiters: 0
+      orbitSpeed: 30
+      accents: []
+      accentColor: {r: 1, g: 1, b: 1, a: 1}
+      breathe: 0
+      characterMotion: 0
+      motionAmount: 1
+      reveal: 0
+    unlockLevel: 0
+  - id: frame_04
+    type: 1
+    nameKey: cos_frame_04
+    descriptionKey: cos_frame_04_desc
+    sprite: {fileID: 21300000, guid: 5c341b6b7ce6acf42953da0ff1e2d83c, type: 3}
+    rarity: 0
+    coinPrice: 0
+    defaultOwned: 1
+    sortOrder: 4
+    contentRect:
+      serializedVersion: 2
+      x: 0.203125
+      y: 0.203125
+      width: 0.59375
+      height: 0.5546875
+    animation:
+      animated: 0
+      strength: 1
+      primary: {r: 1, g: 1, b: 1, a: 1}
+      secondary: {r: 1, g: 1, b: 1, a: 1}
+      glow: 0
+      glowAlpha: 0.35
+      glowPeriod: 3.2
+      glowScale: 1.3
+      aura: 0
+      auraSpeed: 18
+      ring: 0
+      ringSpeed: 40
+      shimmer: 0
+      shimmerPeriod: 3.6
+      shimmerAlpha: 0.3
+      sweep: 0
+      sweepPeriod: 4.5
+      travelers: 0
+      travelSpeed: 0.22
+      particle: 0
+      motion: 0
+      particleCount: 0
+      particleSize: {x: 14, y: 26}
+      particleSpeed: 1
+      orbiters: 0
+      orbitSpeed: 30
+      accents: []
+      accentColor: {r: 1, g: 1, b: 1, a: 1}
+      breathe: 0
+      characterMotion: 0
+      motionAmount: 1
+      reveal: 0
+    unlockLevel: 0
+  - id: frame_05
+    type: 1
+    nameKey: cos_frame_05
+    descriptionKey: cos_frame_05_desc
+    sprite: {fileID: 21300000, guid: bcce44a9503eeca47991a3aa3519642c, type: 3}
+    rarity: 0
+    coinPrice: 0
+    defaultOwned: 1
+    sortOrder: 5
+    contentRect:
+      serializedVersion: 2
+      x: 0.1875
+      y: 0.171875
+      width: 0.625
+      height: 0.546875
+    animation:
+      animated: 0
+      strength: 1
+      primary: {r: 1, g: 1, b: 1, a: 1}
+      secondary: {r: 1, g: 1, b: 1, a: 1}
+      glow: 0
+      glowAlpha: 0.35
+      glowPeriod: 3.2
+      glowScale: 1.3
+      aura: 0
+      auraSpeed: 18
+      ring: 0
+      ringSpeed: 40
+      shimmer: 0
+      shimmerPeriod: 3.6
+      shimmerAlpha: 0.3
+      sweep: 0
+      sweepPeriod: 4.5
+      travelers: 0
+      travelSpeed: 0.22
+      particle: 0
+      motion: 0
+      particleCount: 0
+      particleSize: {x: 14, y: 26}
+      particleSpeed: 1
+      orbiters: 0
+      orbitSpeed: 30
+      accents: []
+      accentColor: {r: 1, g: 1, b: 1, a: 1}
+      breathe: 0
+      characterMotion: 0
+      motionAmount: 1
+      reveal: 0
+    unlockLevel: 0
+  - id: frame_06
+    type: 1
+    nameKey: cos_frame_06
+    descriptionKey: cos_frame_06_desc
+    sprite: {fileID: 21300000, guid: 5708eb75472c27f4cb160e818e678f0d, type: 3}
+    rarity: 1
+    coinPrice: 300
+    defaultOwned: 0
+    sortOrder: 6
+    contentRect:
+      serializedVersion: 2
+      x: 0.1875
+      y: 0.171875
+      width: 0.6171875
+      height: 0.546875
+    animation:
+      animated: 1
+      strength: 1
+      primary: {r: 1, g: 0.41568628, b: 0.23529412, a: 1}
+      secondary: {r: 1, g: 0.7764706, b: 0.36078432, a: 1}
+      glow: 0
+      glowAlpha: 0.35
+      glowPeriod: 3.2
+      glowScale: 1.3
+      aura: 0
+      auraSpeed: 18
+      ring: 0
+      ringSpeed: 40
+      shimmer: 1
+      shimmerPeriod: 3.6
+      shimmerAlpha: 0.28
+      sweep: 0
+      sweepPeriod: 4.5
+      travelers: 0
+      travelSpeed: 0.22
+      particle: 7
+      motion: 1
+      particleCount: 6
+      particleSize: {x: 14, y: 22}
+      particleSpeed: 1
+      orbiters: 0
+      orbitSpeed: 30
+      accents: []
+      accentColor: {r: 1, g: 1, b: 1, a: 1}
+      breathe: 0
+      characterMotion: 0
+      motionAmount: 1
+      reveal: 1
+    unlockLevel: 0
+  - id: frame_07
+    type: 1
+    nameKey: cos_frame_07
+    descriptionKey: cos_frame_07_desc
+    sprite: {fileID: 21300000, guid: 8dfe6a3ba48e58247a529fbe9f6045bb, type: 3}
+    rarity: 1
+    coinPrice: 450
+    defaultOwned: 0
+    sortOrder: 7
+    contentRect:
+      serializedVersion: 2
+      x: 0.21875
+      y: 0.1796875
+      width: 0.6015625
+      height: 0.546875
+    animation:
+      animated: 1
+      strength: 1
+      primary: {r: 1, g: 0.7019608, b: 0.81960785, a: 1}
+      secondary: {r: 1, g: 0.89411765, b: 0.9411765, a: 1}
+      glow: 0
+      glowAlpha: 0.35
+      glowPeriod: 3.2
+      glowScale: 1.3
+      aura: 0
+      auraSpeed: 18
+      ring: 0
+      ringSpeed: 40
+      shimmer: 1
+      shimmerPeriod: 3.6
+      shimmerAlpha: 0.24
+      sweep: 0
+      sweepPeriod: 4.5
+      travelers: 0
+      travelSpeed: 0.22
+      particle: 4
+      motion: 2
+      particleCount: 6
+      particleSize: {x: 18, y: 26}
+      particleSpeed: 1
+      orbiters: 0
+      orbitSpeed: 30
+      accents: []
+      accentColor: {r: 1, g: 1, b: 1, a: 1}
+      breathe: 0
+      characterMotion: 0
+      motionAmount: 1
+      reveal: 1
+    unlockLevel: 0
+  - id: frame_08
+    type: 1
+    nameKey: cos_frame_08
+    descriptionKey: cos_frame_08_desc
+    sprite: {fileID: 21300000, guid: 7e9ea788daaba864a9e2421dac29670e, type: 3}
+    rarity: 1
+    coinPrice: 600
+    defaultOwned: 0
+    sortOrder: 8
+    contentRect:
+      serializedVersion: 2
+      x: 0.1953125
+      y: 0.1875
+      width: 0.6015625
+      height: 0.53125
+    animation:
+      animated: 1
+      strength: 1
+      primary: {r: 0.60784316, g: 0.9137255, b: 1, a: 1}
+      secondary: {r: 0.8784314, g: 0.98039216, b: 1, a: 1}
+      glow: 0
+      glowAlpha: 0.35
+      glowPeriod: 3.2
+      glowScale: 1.3
+      aura: 0
+      auraSpeed: 18
+      ring: 0
+      ringSpeed: 40
+      shimmer: 1
+      shimmerPeriod: 3.6
+      shimmerAlpha: 0.24
+      sweep: 0
+      sweepPeriod: 4.5
+      travelers: 0
+      travelSpeed: 0.22
+      particle: 6
+      motion: 1
+      particleCount: 6
+      particleSize: {x: 14, y: 26}
+      particleSpeed: 1
+      orbiters: 0
+      orbitSpeed: 30
+      accents: []
+      accentColor: {r: 1, g: 1, b: 1, a: 1}
+      breathe: 0
+      characterMotion: 0
+      motionAmount: 1
+      reveal: 1
+    unlockLevel: 0
+  - id: frame_09
+    type: 1
+    nameKey: cos_frame_09
+    descriptionKey: cos_frame_09_desc
+    sprite: {fileID: 21300000, guid: a6db501eaa6b000449252d67b84214cb, type: 3}
+    rarity: 1
+    coinPrice: 800
+    defaultOwned: 0
+    sortOrder: 9
+    contentRect:
+      serializedVersion: 2
+      x: 0.1796875
+      y: 0.1796875
+      width: 0.640625
+      height: 0.546875
+    animation:
+      animated: 1
+      strength: 1
+      primary: {r: 0.8392157, g: 0.7607843, b: 1, a: 1}
+      secondary: {r: 1, g: 0.9490196, b: 0.72156864, a: 1}
+      glow: 0
+      glowAlpha: 0.35
+      glowPeriod: 3.2
+      glowScale: 1.3
+      aura: 0
+      auraSpeed: 18
+      ring: 0
+      ringSpeed: 40
+      shimmer: 1
+      shimmerPeriod: 3.6
+      shimmerAlpha: 0.26
+      sweep: 0
+      sweepPeriod: 4.5
+      travelers: 0
+      travelSpeed: 0.22
+      particle: 2
+      motion: 0
+      particleCount: 6
+      particleSize: {x: 16, y: 26}
+      particleSpeed: 1
+      orbiters: 0
+      orbitSpeed: 30
+      accents: []
+      accentColor: {r: 1, g: 1, b: 1, a: 1}
+      breathe: 0
+      characterMotion: 0
+      motionAmount: 1
+      reveal: 1
+    unlockLevel: 0
+  - id: frame_10
+    type: 1
+    nameKey: cos_frame_10
+    descriptionKey: cos_frame_10_desc
+    sprite: {fileID: 21300000, guid: b3eb11931ba9e4c49bcc04a448238e4b, type: 3}
+    rarity: 1
+    coinPrice: 1000
+    defaultOwned: 0
+    sortOrder: 10
+    contentRect:
+      serializedVersion: 2
+      x: 0.1953125
+      y: 0.1640625
+      width: 0.6015625
+      height: 0.5234375
+    animation:
+      animated: 1
+      strength: 1
+      primary: {r: 1, g: 0.8352941, b: 0.41568628, a: 1}
+      secondary: {r: 1, g: 0.9529412, b: 0.76862746, a: 1}
+      glow: 0
+      glowAlpha: 0.35
+      glowPeriod: 3.2
+      glowScale: 1.3
+      aura: 0
+      auraSpeed: 18
+      ring: 0
+      ringSpeed: 40
+      shimmer: 1
+      shimmerPeriod: 3.6
+      shimmerAlpha: 0.3
+      sweep: 0
+      sweepPeriod: 4.5
+      travelers: 0
+      travelSpeed: 0.22
+      particle: 1
+      motion: 0
+      particleCount: 6
+      particleSize: {x: 16, y: 26}
+      particleSpeed: 1
+      orbiters: 0
+      orbitSpeed: 30
+      accents: []
+      accentColor: {r: 1, g: 1, b: 1, a: 1}
+      breathe: 0
+      characterMotion: 0
+      motionAmount: 1
+      reveal: 1
+    unlockLevel: 0
+  - id: frame_11
+    type: 1
+    nameKey: cos_frame_11
+    descriptionKey: cos_frame_11_desc
+    sprite: {fileID: 21300000, guid: e82a283c01a06894fba02b3d42277f5b, type: 3}
+    rarity: 2
+    coinPrice: 1300
+    defaultOwned: 0
+    sortOrder: 11
+    contentRect:
+      serializedVersion: 2
+      x: 0.1875
+      y: 0.1875
+      width: 0.6328125
+      height: 0.5390625
+    animation:
+      animated: 1
+      strength: 1
+      primary: {r: 1, g: 0.78431374, b: 0.41568628, a: 1}
+      secondary: {r: 1, g: 0.94509804, b: 0.76862746, a: 1}
+      glow: 0
+      glowAlpha: 0.35
+      glowPeriod: 3.2
+      glowScale: 1.3
+      aura: 0
+      auraSpeed: 18
+      ring: 0
+      ringSpeed: 40
+      shimmer: 1
+      shimmerPeriod: 3.6
+      shimmerAlpha: 0.2
+      sweep: 1
+      sweepPeriod: 4.5
+      travelers: 1
+      travelSpeed: 0.18
+      particle: 1
+      motion: 0
+      particleCount: 6
+      particleSize: {x: 14, y: 24}
+      particleSpeed: 1
+      orbiters: 0
+      orbitSpeed: 30
+      accents: []
+      accentColor: {r: 1, g: 1, b: 1, a: 1}
+      breathe: 0
+      characterMotion: 0
+      motionAmount: 1
+      reveal: 2
+    unlockLevel: 0
+  - id: frame_12
+    type: 1
+    nameKey: cos_frame_12
+    descriptionKey: cos_frame_12_desc
+    sprite: {fileID: 21300000, guid: e0c81e0b29cd69846b4a841e3878c6cf, type: 3}
+    rarity: 2
+    coinPrice: 1600
+    defaultOwned: 0
+    sortOrder: 12
+    contentRect:
+      serializedVersion: 2
+      x: 0.1796875
+      y: 0.2109375
+      width: 0.625
+      height: 0.53125
+    animation:
+      animated: 1
+      strength: 1
+      primary: {r: 0.84705883, g: 0.72156864, b: 1, a: 1}
+      secondary: {r: 1, g: 0.8784314, b: 0.5411765, a: 1}
+      glow: 0
+      glowAlpha: 0.35
+      glowPeriod: 3.2
+      glowScale: 1.3
+      aura: 0
+      auraSpeed: 18
+      ring: 0
+      ringSpeed: 40
+      shimmer: 0
+      shimmerPeriod: 3.6
+      shimmerAlpha: 0.3
+      sweep: 1
+      sweepPeriod: 4.5
+      travelers: 1
+      travelSpeed: 0.22
+      particle: 1
+      motion: 3
+      particleCount: 8
+      particleSize: {x: 14, y: 24}
+      particleSpeed: 1
+      orbiters: 0
+      orbitSpeed: 30
+      accents: []
+      accentColor: {r: 1, g: 1, b: 1, a: 1}
+      breathe: 0
+      characterMotion: 0
+      motionAmount: 1
+      reveal: 2
+    unlockLevel: 0
+  - id: frame_13
+    type: 1
+    nameKey: cos_frame_13
+    descriptionKey: cos_frame_13_desc
+    sprite: {fileID: 21300000, guid: 688d78fd2bdc69049ab30d12a8caa2b5, type: 3}
+    rarity: 2
+    coinPrice: 2000
+    defaultOwned: 0
+    sortOrder: 13
+    contentRect:
+      serializedVersion: 2
+      x: 0.1875
+      y: 0.1640625
+      width: 0.6171875
+      height: 0.546875
+    animation:
+      animated: 1
+      strength: 1
+      primary: {r: 0.54509807, g: 0.9490196, b: 0.65882355, a: 1}
+      secondary: {r: 1, g: 0.6039216, b: 0.8784314, a: 1}
+      glow: 0
+      glowAlpha: 0.35
+      glowPeriod: 3.2
+      glowScale: 1.3
+      aura: 0
+      auraSpeed: 18
+      ring: 0
+      ringSpeed: 40
+      shimmer: 1
+      shimmerPeriod: 3.6
+      shimmerAlpha: 0.22
+      sweep: 1
+      sweepPeriod: 4.5
+      travelers: 0
+      travelSpeed: 0.22
+      particle: 6
+      motion: 1
+      particleCount: 8
+      particleSize: {x: 14, y: 26}
+      particleSpeed: 1
+      orbiters: 0
+      orbitSpeed: 30
+      accents: []
+      accentColor: {r: 1, g: 1, b: 1, a: 1}
+      breathe: 0
+      characterMotion: 0
+      motionAmount: 1
+      reveal: 2
+    unlockLevel: 0
+  - id: frame_14
+    type: 1
+    nameKey: cos_frame_14
+    descriptionKey: cos_frame_14_desc
+    sprite: {fileID: 21300000, guid: d4f9ad9ee6a7b834da853992ae0b13da, type: 3}
+    rarity: 2
+    coinPrice: 2500
+    defaultOwned: 0
+    sortOrder: 14
+    contentRect:
+      serializedVersion: 2
+      x: 0.1953125
+      y: 0.15625
+      width: 0.609375
+      height: 0.546875
+    animation:
+      animated: 1
+      strength: 1
+      primary: {r: 1, g: 0.5411765, b: 0.18039216, a: 1}
+      secondary: {r: 0.69803923, g: 0.41960785, b: 1, a: 1}
+      glow: 1
+      glowAlpha: 0.22
+      glowPeriod: 3.2
+      glowScale: 1.3
+      aura: 0
+      auraSpeed: 18
+      ring: 0
+      ringSpeed: 40
+      shimmer: 0
+      shimmerPeriod: 3.6
+      shimmerAlpha: 0.3
+      sweep: 1
+      sweepPeriod: 4.5
+      travelers: 0
+      travelSpeed: 0.22
+      particle: 7
+      motion: 1
+      particleCount: 8
+      particleSize: {x: 14, y: 24}
+      particleSpeed: 1
+      orbiters: 0
+      orbitSpeed: 30
+      accents: []
+      accentColor: {r: 1, g: 1, b: 1, a: 1}
+      breathe: 0
+      characterMotion: 0
+      motionAmount: 1
+      reveal: 2
+    unlockLevel: 0
+  - id: frame_15
+    type: 1
+    nameKey: cos_frame_15
+    descriptionKey: cos_frame_15_desc
+    sprite: {fileID: 21300000, guid: 5aa1bd5abe3cc3d45a48d3adf2977b29, type: 3}
+    rarity: 3
+    coinPrice: 3000
+    defaultOwned: 0
+    sortOrder: 15
+    contentRect:
+      serializedVersion: 2
+      x: 0.1953125
+      y: 0.15625
+      width: 0.609375
+      height: 0.5546875
+    animation:
+      animated: 1
+      strength: 1
+      primary: {r: 0.8745098, g: 0.95686275, b: 1, a: 1}
+      secondary: {r: 0.60784316, g: 0.84705883, b: 1, a: 1}
+      glow: 1
+      glowAlpha: 0.22
+      glowPeriod: 3.2
+      glowScale: 1.3
+      aura: 1
+      auraSpeed: 18
+      ring: 0
+      ringSpeed: 40
+      shimmer: 1
+      shimmerPeriod: 3.6
+      shimmerAlpha: 0.26
+      sweep: 0
+      sweepPeriod: 4.5
+      travelers: 1
+      travelSpeed: 0.22
+      particle: 5
+      motion: 2
+      particleCount: 10
+      particleSize: {x: 14, y: 24}
+      particleSpeed: 1
+      orbiters: 0
+      orbitSpeed: 30
+      accents: []
+      accentColor: {r: 1, g: 1, b: 1, a: 1}
+      breathe: 0
+      characterMotion: 0
+      motionAmount: 1
+      reveal: 3
+    unlockLevel: 0
+  - id: frame_16
+    type: 1
+    nameKey: cos_frame_16
+    descriptionKey: cos_frame_16_desc
+    sprite: {fileID: 21300000, guid: 0f227c89593a6be428c752e61b61e19a, type: 3}
+    rarity: 3
+    coinPrice: 3800
+    defaultOwned: 0
+    sortOrder: 16
+    contentRect:
+      serializedVersion: 2
+      x: 0.2109375
+      y: 0.1875
+      width: 0.578125
+      height: 0.5546875
+    animation:
+      animated: 1
+      strength: 1
+      primary: {r: 1, g: 0.6039216, b: 0.84705883, a: 1}
+      secondary: {r: 0.56078434, g: 0.8901961, b: 1, a: 1}
+      glow: 0
+      glowAlpha: 0.35
+      glowPeriod: 3.2
+      glowScale: 1.3
+      aura: 1
+      auraSpeed: 18
+      ring: 0
+      ringSpeed: 40
+      shimmer: 1
+      shimmerPeriod: 3.6
+      shimmerAlpha: 0.24
+      sweep: 0
+      sweepPeriod: 4.5
+      travelers: 2
+      travelSpeed: 0.22
+      particle: 2
+      motion: 0
+      particleCount: 8
+      particleSize: {x: 16, y: 26}
+      particleSpeed: 1
+      orbiters: 0
+      orbitSpeed: 30
+      accents: []
+      accentColor: {r: 1, g: 1, b: 1, a: 1}
+      breathe: 0
+      characterMotion: 0
+      motionAmount: 1
+      reveal: 3
+    unlockLevel: 0
+  - id: frame_17
+    type: 1
+    nameKey: cos_frame_17
+    descriptionKey: cos_frame_17_desc
+    sprite: {fileID: 21300000, guid: a56e39754149c534783d798a8cf296d8, type: 3}
+    rarity: 3
+    coinPrice: 4800
+    defaultOwned: 0
+    sortOrder: 17
+    contentRect:
+      serializedVersion: 2
+      x: 0.2265625
+      y: 0.203125
+      width: 0.5703125
+      height: 0.53125
+    animation:
+      animated: 1
+      strength: 1
+      primary: {r: 1, g: 0.72156864, b: 0.8392157, a: 1}
+      secondary: {r: 1, g: 0.9019608, b: 0.94509804, a: 1}
+      glow: 0
+      glowAlpha: 0.35
+      glowPeriod: 3.2
+      glowScale: 1.3
+      aura: 1
+      auraSpeed: 18
+      ring: 0
+      ringSpeed: 40
+      shimmer: 1
+      shimmerPeriod: 3.6
+      shimmerAlpha: 0.22
+      sweep: 1
+      sweepPeriod: 4.5
+      travelers: 0
+      travelSpeed: 0.22
+      particle: 4
+      motion: 2
+      particleCount: 11
+      particleSize: {x: 18, y: 28}
+      particleSpeed: 1
+      orbiters: 0
+      orbitSpeed: 30
+      accents: []
+      accentColor: {r: 1, g: 1, b: 1, a: 1}
+      breathe: 0
+      characterMotion: 0
+      motionAmount: 1
+      reveal: 3
+    unlockLevel: 0
+  - id: frame_18
+    type: 1
+    nameKey: cos_frame_18
+    descriptionKey: cos_frame_18_desc
+    sprite: {fileID: 21300000, guid: a4af0a5e9cb321c4dae6f53ffe42c212, type: 3}
+    rarity: 3
+    coinPrice: 6000
+    defaultOwned: 0
+    sortOrder: 18
+    contentRect:
+      serializedVersion: 2
+      x: 0.1875
+      y: 0.171875
+      width: 0.625
+      height: 0.546875
+    animation:
+      animated: 1
+      strength: 1
+      primary: {r: 0.7254902, g: 0.54901963, b: 1, a: 1}
+      secondary: {r: 0.9098039, g: 0.8392157, b: 1, a: 1}
+      glow: 0
+      glowAlpha: 0.35
+      glowPeriod: 3.2
+      glowScale: 1.3
+      aura: 1
+      auraSpeed: 18
+      ring: 0
+      ringSpeed: 40
+      shimmer: 1
+      shimmerPeriod: 3.6
+      shimmerAlpha: 0.28
+      sweep: 0
+      sweepPeriod: 4.5
+      travelers: 2
+      travelSpeed: 0.22
+      particle: 9
+      motion: 3
+      particleCount: 9
+      particleSize: {x: 16, y: 28}
+      particleSpeed: 1
+      orbiters: 0
+      orbitSpeed: 30
+      accents: []
+      accentColor: {r: 1, g: 1, b: 1, a: 1}
+      breathe: 0
+      characterMotion: 0
+      motionAmount: 1
+      reveal: 3
+    unlockLevel: 0
+  - id: frame_19
+    type: 1
+    nameKey: cos_frame_19
+    descriptionKey: cos_frame_19_desc
+    sprite: {fileID: 21300000, guid: 82d675c702b832e4b8e7c804d0770e9e, type: 3}
+    rarity: 4
+    coinPrice: 8000
+    defaultOwned: 0
+    sortOrder: 19
+    contentRect:
+      serializedVersion: 2
+      x: 0.1875
+      y: 0.21875
+      width: 0.6171875
+      height: 0.53125
+    animation:
+      animated: 1
+      strength: 1
+      primary: {r: 0.49411765, g: 0.8784314, b: 0.47843137, a: 1}
+      secondary: {r: 1, g: 0.8784314, b: 0.5411765, a: 1}
+      glow: 1
+      glowAlpha: 0.3
+      glowPeriod: 3.2
+      glowScale: 1.3
+      aura: 0
+      auraSpeed: 18
+      ring: 0
+      ringSpeed: 40
+      shimmer: 1
+      shimmerPeriod: 3.6
+      shimmerAlpha: 0.24
+      sweep: 1
+      sweepPeriod: 4.5
+      travelers: 2
+      travelSpeed: 0.22
+      particle: 3
+      motion: 3
+      particleCount: 9
+      particleSize: {x: 18, y: 28}
+      particleSpeed: 1
+      orbiters: 0
+      orbitSpeed: 30
+      accents: []
+      accentColor: {r: 1, g: 1, b: 1, a: 1}
+      breathe: 0
+      characterMotion: 0
+      motionAmount: 1
+      reveal: 3
+    unlockLevel: 0
+  - id: frame_20
+    type: 1
+    nameKey: cos_frame_20
+    descriptionKey: cos_frame_20_desc
+    sprite: {fileID: 21300000, guid: bc308ceec3d522549866e6b09f3fc8ae, type: 3}
+    rarity: 4
+    coinPrice: 12000
+    defaultOwned: 0
+    sortOrder: 20
+    contentRect:
+      serializedVersion: 2
+      x: 0.1796875
+      y: 0.203125
+      width: 0.640625
+      height: 0.578125
+    animation:
+      animated: 1
+      strength: 1
+      primary: {r: 0.49803922, g: 0.9098039, b: 0.8784314, a: 1}
+      secondary: {r: 1, g: 0.6039216, b: 0.72156864, a: 1}
+      glow: 0
+      glowAlpha: 0.35
+      glowPeriod: 3.2
+      glowScale: 1.3
+      aura: 1
+      auraSpeed: 18
+      ring: 0
+      ringSpeed: 40
+      shimmer: 1
+      shimmerPeriod: 3.6
+      shimmerAlpha: 0.22
+      sweep: 1
+      sweepPeriod: 4.5
+      travelers: 2
+      travelSpeed: 0.22
+      particle: 6
+      motion: 1
+      particleCount: 10
+      particleSize: {x: 14, y: 28}
+      particleSpeed: 1
+      orbiters: 0
+      orbitSpeed: 30
+      accents: []
+      accentColor: {r: 1, g: 1, b: 1, a: 1}
+      breathe: 0
+      characterMotion: 0
+      motionAmount: 1
+      reveal: 3
+    unlockLevel: 0
+  - id: frame_21
+    type: 1
+    nameKey: cos_frame_21
+    descriptionKey: cos_frame_21_desc
+    sprite: {fileID: 21300000, guid: ecb135c2698d94e40a708de8e894e927, type: 3}
+    rarity: 4
+    coinPrice: 15000
+    defaultOwned: 0
+    sortOrder: 21
+    contentRect:
+      serializedVersion: 2
+      x: 0.203125
+      y: 0.234375
+      width: 0.5859375
+      height: 0.5078125
+    animation:
+      animated: 1
+      strength: 1
+      primary: {r: 1, g: 0.9647059, b: 0.84705883, a: 1}
+      secondary: {r: 1, g: 0.8352941, b: 0.41568628, a: 1}
+      glow: 1
+      glowAlpha: 0.32
+      glowPeriod: 3.2
+      glowScale: 1.3
+      aura: 1
+      auraSpeed: 18
+      ring: 0
+      ringSpeed: 40
+      shimmer: 1
+      shimmerPeriod: 3.6
+      shimmerAlpha: 0.26
+      sweep: 0
+      sweepPeriod: 4.5
+      travelers: 2
+      travelSpeed: 0.22
+      particle: 1
+      motion: 0
+      particleCount: 10
+      particleSize: {x: 16, y: 28}
+      particleSpeed: 1
+      orbiters: 0
+      orbitSpeed: 30
+      accents: []
+      accentColor: {r: 1, g: 1, b: 1, a: 1}
+      breathe: 0
+      characterMotion: 0
+      motionAmount: 1
+      reveal: 3
+    unlockLevel: 0
+  - id: frame_22
+    type: 1
+    nameKey: cos_frame_22
+    descriptionKey: cos_frame_22_desc
+    sprite: {fileID: 21300000, guid: 879ff7de7d35ff74b9a7c7439ad75c98, type: 3}
+    rarity: 4
+    coinPrice: 18000
+    defaultOwned: 0
+    sortOrder: 22
+    contentRect:
+      serializedVersion: 2
+      x: 0.2109375
+      y: 0.1953125
+      width: 0.578125
+      height: 0.5234375
+    animation:
+      animated: 1
+      strength: 1
+      primary: {r: 1, g: 0.3529412, b: 0.3529412, a: 1}
+      secondary: {r: 1, g: 0.7882353, b: 0.3019608, a: 1}
+      glow: 0
+      glowAlpha: 0.35
+      glowPeriod: 3.2
+      glowScale: 1.3
+      aura: 1
+      auraSpeed: 18
+      ring: 0
+      ringSpeed: 40
+      shimmer: 1
+      shimmerPeriod: 3.6
+      shimmerAlpha: 0.24
+      sweep: 1
+      sweepPeriod: 4.5
+      travelers: 2
+      travelSpeed: 0.22
+      particle: 10
+      motion: 1
+      particleCount: 10
+      particleSize: {x: 16, y: 28}
+      particleSpeed: 1
+      orbiters: 0
+      orbitSpeed: 30
+      accents: []
+      accentColor: {r: 1, g: 1, b: 1, a: 1}
+      breathe: 0
+      characterMotion: 0
+      motionAmount: 1
+      reveal: 3
+    unlockLevel: 0
+  - id: frame_23
+    type: 1
+    nameKey: cos_frame_23
+    descriptionKey: cos_frame_23_desc
+    sprite: {fileID: 21300000, guid: cf78a65e1e5f1e34097eda965aad48c4, type: 3}
+    rarity: 4
+    coinPrice: 22000
+    defaultOwned: 0
+    sortOrder: 23
+    contentRect:
+      serializedVersion: 2
+      x: 0.1875
+      y: 0.1875
+      width: 0.6171875
+      height: 0.5546875
+    animation:
+      animated: 1
+      strength: 1
+      primary: {r: 0.4862745, g: 0.8784314, b: 0.47843137, a: 1}
+      secondary: {r: 1, g: 0.8980392, b: 0.5411765, a: 1}
+      glow: 0
+      glowAlpha: 0.35
+      glowPeriod: 3.2
+      glowScale: 1.3
+      aura: 1
+      auraSpeed: 18
+      ring: 0
+      ringSpeed: 40
+      shimmer: 1
+      shimmerPeriod: 3.6
+      shimmerAlpha: 0.24
+      sweep: 1
+      sweepPeriod: 4.5
+      travelers: 2
+      travelSpeed: 0.22
+      particle: 1
+      motion: 3
+      particleCount: 10
+      particleSize: {x: 16, y: 26}
+      particleSpeed: 1
+      orbiters: 0
+      orbitSpeed: 30
+      accents: []
+      accentColor: {r: 1, g: 1, b: 1, a: 1}
+      breathe: 0
+      characterMotion: 0
+      motionAmount: 1
+      reveal: 3
+    unlockLevel: 0
+  - id: frame_24
+    type: 1
+    nameKey: cos_frame_24
+    descriptionKey: cos_frame_24_desc
+    sprite: {fileID: 21300000, guid: 768aac04db10ada4ea34ddd2e28f7dc7, type: 3}
+    rarity: 5
+    coinPrice: 30000
+    defaultOwned: 0
+    sortOrder: 24
+    contentRect:
+      serializedVersion: 2
+      x: 0.203125
+      y: 0.1875
+      width: 0.5859375
+      height: 0.53125
+    animation:
+      animated: 1
+      strength: 1
+      primary: {r: 1, g: 0.81960785, b: 0.36078432, a: 1}
+      secondary: {r: 1, g: 0.47843137, b: 0.7607843, a: 1}
+      glow: 1
+      glowAlpha: 0.3
+      glowPeriod: 3.2
+      glowScale: 1.35
+      aura: 1
+      auraSpeed: 14
+      ring: 1
+      ringSpeed: 24
+      shimmer: 1
+      shimmerPeriod: 4.2
+      shimmerAlpha: 0.32
+      sweep: 1
+      sweepPeriod: 3.6
+      travelers: 3
+      travelSpeed: 0.2
+      particle: 10
+      motion: 1
+      particleCount: 8
+      particleSize: {x: 16, y: 28}
+      particleSpeed: 1
+      orbiters: 5
+      orbitSpeed: 26
+      accents:
+      - {x: 0.5320939, y: 0.8096469}
+      - {x: 0.46517617, y: 0.7963155}
+      - {x: 0.13756952, y: 0.2762303}
+      - {x: 0.8574357, y: 0.27362263}
+      accentColor: {r: 1, g: 0.43529412, b: 0.7529412, a: 1}
+      breathe: 0.008
+      characterMotion: 0
+      motionAmount: 1
+      reveal: 4
+    unlockLevel: 0
+  fx:
+    glow: {fileID: 21300000, guid: 2516f52fc8d358942b56aed6f6ce6efc, type: 3}
+    star: {fileID: 21300000, guid: 70b969d21d3a8c34c8931442e4e4e9d1, type: 3}
+    sparkle: {fileID: 21300000, guid: 4ec823ace6ee14f44883c5fab6196f1d, type: 3}
+    leaf: {fileID: 21300000, guid: a10c7e956efe79842ae6359f480791ff, type: 3}
+    petal: {fileID: 21300000, guid: 6189f400915b59e438902fccc05a01d6, type: 3}
+    snow: {fileID: 21300000, guid: d04e2f72cf3de734f9607794afe1ca7e, type: 3}
+    bubble: {fileID: 21300000, guid: e87c56287c2dcea46bd5e36bcd5be70a, type: 3}
+    crystal: {fileID: 21300000, guid: 7f8720eed6a4bc844b90ede0bd99d281, type: 3}
+    ring: {fileID: 21300000, guid: f1345a62153e1724b857c6074904701a, type: 3}
+    aura: {fileID: 21300000, guid: 9f095e4f34bca7b41ba3a06430c33dff, type: 3}
+    sweep: {fileID: 21300000, guid: 1e9361e4b06f84b4ba3ec2526871ae7b, type: 3}
+    additive: {fileID: 2100000, guid: 76db2fae731eb5942afa1a2033eccecc, type: 2}
+  avatarCollectionReward: 2000
+  frameCollectionReward: 3000

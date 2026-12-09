@@ -8,6 +8,12 @@ TextureImporter:
   - first:
       213: 7229247466854098292
     second: Wizard_Cat_Pointing_1
+  - first:
+      213: -1368279636675917720
+    second: Wizard_Cat_Pointing_2
+  - first:
+      213: -1008185415936482305
+    second: Wizard_Cat_Pointing_3
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -49,9 +55,9 @@ TextureImporter:
   nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
-  spriteMode: 2
+  spriteMode: 1
   spriteExtrude: 1
-  spriteMeshType: 1
+  spriteMeshType: 0
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
   spritePixelsToUnits: 100
@@ -78,7 +84,7 @@ TextureImporter:
     maxTextureSize: 2048
     resizeAlgorithm: 0
     textureFormat: -1
-    textureCompression: 1
+    textureCompression: 0
     compressionQuality: 50
     crunchedCompression: 0
     allowsAlphaSplitting: 0
@@ -132,10 +138,10 @@ TextureImporter:
       name: Wizard_Cat_Pointing_0
       rect:
         serializedVersion: 2
-        x: 35
-        y: 46
-        width: 653
-        height: 418
+        x: 70
+        y: 25
+        width: 1411
+        height: 936
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -154,10 +160,10 @@ TextureImporter:
       name: Wizard_Cat_Pointing_1
       rect:
         serializedVersion: 2
-        x: 604
-        y: 168
-        width: 130
-        height: 155
+        x: 1122
+        y: 541
+        width: 115
+        height: 126
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -172,11 +178,55 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
+    - serializedVersion: 2
+      name: Wizard_Cat_Pointing_2
+      rect:
+        serializedVersion: 2
+        x: 1186
+        y: 491
+        width: 142
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 868088e7be4e20de0800000000000000
+      internalID: -1368279636675917720
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Wizard_Cat_Pointing_3
+      rect:
+        serializedVersion: 2
+        x: 1225
+        y: 415
+        width: 120
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff3606fa4b43202f0800000000000000
+      internalID: -1008185415936482305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 5e97eb03825dee720800000000000000
     internalID: 0
     vertices: []
     indices: 
@@ -188,6 +238,8 @@ TextureImporter:
     nameFileIdTable:
       Wizard_Cat_Pointing_0: -4564574921052496212
       Wizard_Cat_Pointing_1: 7229247466854098292
+      Wizard_Cat_Pointing_2: -1368279636675917720
+      Wizard_Cat_Pointing_3: -1008185415936482305
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

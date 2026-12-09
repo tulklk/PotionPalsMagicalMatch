@@ -6,6 +6,9 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
+    path: Assets/_PotionPals/Scenes/SCN_Loading.unity
+    guid: c9e137f9d31eec041bee31f4dc6e770d
+  - enabled: 1
     path: Assets/_PotionPals/Scenes/SCN_Main.unity
     guid: d49146d8595410d45a72990a74cd37dd
   - enabled: 0

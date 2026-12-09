@@ -1,0 +1,1337 @@
+{
+  "source": "Assets/ThirdParty/PotionPals_Additional_Assets/PotionPals_Additional_Assets/CatAnimation_WinPanel.png",
+  "output": "Assets/_PotionPals/Art/VictoryCat",
+  "prefix": "VictoryCat",
+  "alphaThreshold": 120,
+  "note": "Win Panel sheet. Component ids come from an 8-connected labelling of alpha > 120 (below that, the soft halos join neighbouring heads). The extractor re-labels and checks every bounding box, so a changed source fails loudly.",
+  "heads": {
+    "canvas": [
+      128,
+      112
+    ],
+    "width": 112,
+    "bottomPad": 4
+  },
+  "parts": [
+    {
+      "name": "VictoryCat_Head_Happy",
+      "dir": "Character/Head",
+      "ids": [
+        8
+      ],
+      "box": [
+        448,
+        53,
+        562,
+        151
+      ],
+      "head": true
+    },
+    {
+      "name": "VictoryCat_Head_Laugh",
+      "dir": "Character/Head",
+      "ids": [
+        9
+      ],
+      "box": [
+        567,
+        53,
+        683,
+        150
+      ],
+      "head": true
+    },
+    {
+      "name": "VictoryCat_Head_Content",
+      "dir": "Character/Head",
+      "ids": [
+        7
+      ],
+      "box": [
+        691,
+        52,
+        807,
+        150
+      ],
+      "head": true
+    },
+    {
+      "name": "VictoryCat_Head_LaughBig",
+      "dir": "Character/Head",
+      "ids": [
+        6
+      ],
+      "box": [
+        813,
+        50,
+        929,
+        150
+      ],
+      "head": true
+    },
+    {
+      "name": "VictoryCat_Head_Smile",
+      "dir": "Character/Head",
+      "ids": [
+        37
+      ],
+      "box": [
+        449,
+        155,
+        562,
+        249
+      ],
+      "head": true
+    },
+    {
+      "name": "VictoryCat_Head_ClosedSmile",
+      "dir": "Character/Head",
+      "ids": [
+        38
+      ],
+      "box": [
+        571,
+        155,
+        683,
+        249
+      ],
+      "head": true
+    },
+    {
+      "name": "VictoryCat_Head_EyesHalf",
+      "dir": "Character/Head",
+      "ids": [
+        39
+      ],
+      "box": [
+        694,
+        155,
+        807,
+        249
+      ],
+      "head": true
+    },
+    {
+      "name": "VictoryCat_Head_StarEyes",
+      "dir": "Character/Head",
+      "ids": [
+        36
+      ],
+      "box": [
+        815,
+        154,
+        928,
+        249
+      ],
+      "head": true
+    },
+    {
+      "name": "VictoryCat_Head_Neutral",
+      "dir": "Character/Head",
+      "ids": [
+        48
+      ],
+      "box": [
+        450,
+        252,
+        563,
+        345
+      ],
+      "head": true
+    },
+    {
+      "name": "VictoryCat_Head_ClosedEyes",
+      "dir": "Character/Head",
+      "ids": [
+        47
+      ],
+      "box": [
+        573,
+        251,
+        684,
+        345
+      ],
+      "head": true
+    },
+    {
+      "name": "VictoryCat_Head_Surprised",
+      "dir": "Character/Head",
+      "ids": [
+        49
+      ],
+      "box": [
+        696,
+        252,
+        808,
+        345
+      ],
+      "head": true
+    },
+    {
+      "name": "VictoryCat_Head_Focused",
+      "dir": "Character/Head",
+      "ids": [
+        50
+      ],
+      "box": [
+        817,
+        252,
+        928,
+        345
+      ],
+      "head": true
+    },
+    {
+      "name": "VictoryCat_Eye_Open_L",
+      "dir": "Character/Eyes",
+      "ids": [
+        14
+      ],
+      "box": [
+        951,
+        55,
+        979,
+        86
+      ]
+    },
+    {
+      "name": "VictoryCat_Eye_Open_R",
+      "dir": "Character/Eyes",
+      "ids": [
+        15
+      ],
+      "box": [
+        989,
+        55,
+        1017,
+        86
+      ]
+    },
+    {
+      "name": "VictoryCat_Eye_Big_L",
+      "dir": "Character/Eyes",
+      "ids": [
+        12
+      ],
+      "box": [
+        1038,
+        54,
+        1065,
+        85
+      ]
+    },
+    {
+      "name": "VictoryCat_Eye_Big_R",
+      "dir": "Character/Eyes",
+      "ids": [
+        13
+      ],
+      "box": [
+        1077,
+        54,
+        1105,
+        84
+      ]
+    },
+    {
+      "name": "VictoryCat_Eye_Small_L",
+      "dir": "Character/Eyes",
+      "ids": [
+        20
+      ],
+      "box": [
+        1042,
+        96,
+        1065,
+        118
+      ]
+    },
+    {
+      "name": "VictoryCat_Eye_Small_R",
+      "dir": "Character/Eyes",
+      "ids": [
+        21
+      ],
+      "box": [
+        1083,
+        96,
+        1104,
+        119
+      ]
+    },
+    {
+      "name": "VictoryCat_Eye_Closed_L",
+      "dir": "Character/Eyes",
+      "ids": [
+        22
+      ],
+      "box": [
+        953,
+        103,
+        979,
+        113
+      ]
+    },
+    {
+      "name": "VictoryCat_Eye_Closed_R",
+      "dir": "Character/Eyes",
+      "ids": [
+        23
+      ],
+      "box": [
+        992,
+        103,
+        1017,
+        112
+      ]
+    },
+    {
+      "name": "VictoryCat_Eye_Happy_L",
+      "dir": "Character/Eyes",
+      "ids": [
+        31
+      ],
+      "box": [
+        955,
+        134,
+        979,
+        149
+      ]
+    },
+    {
+      "name": "VictoryCat_Eye_Happy_R",
+      "dir": "Character/Eyes",
+      "ids": [
+        29
+      ],
+      "box": [
+        994,
+        133,
+        1019,
+        149
+      ]
+    },
+    {
+      "name": "VictoryCat_Eye_Squint_L",
+      "dir": "Character/Eyes",
+      "ids": [
+        32
+      ],
+      "box": [
+        1046,
+        134,
+        1069,
+        149
+      ]
+    },
+    {
+      "name": "VictoryCat_Eye_Squint_R",
+      "dir": "Character/Eyes",
+      "ids": [
+        30
+      ],
+      "box": [
+        1084,
+        133,
+        1107,
+        148
+      ]
+    },
+    {
+      "name": "VictoryCat_Eye_Star_L",
+      "dir": "Character/Eyes",
+      "ids": [
+        43
+      ],
+      "box": [
+        953,
+        162,
+        981,
+        192
+      ]
+    },
+    {
+      "name": "VictoryCat_Eye_Star_R",
+      "dir": "Character/Eyes",
+      "ids": [
+        41
+      ],
+      "box": [
+        993,
+        161,
+        1021,
+        191
+      ]
+    },
+    {
+      "name": "VictoryCat_Eye_Sparkle_L",
+      "dir": "Character/Eyes",
+      "ids": [
+        42
+      ],
+      "box": [
+        1040,
+        161,
+        1071,
+        190
+      ]
+    },
+    {
+      "name": "VictoryCat_Eye_Sparkle_R",
+      "dir": "Character/Eyes",
+      "ids": [
+        40
+      ],
+      "box": [
+        1084,
+        160,
+        1113,
+        190
+      ]
+    },
+    {
+      "name": "VictoryCat_Mouth_Open",
+      "dir": "Character/Mouth",
+      "ids": [
+        16
+      ],
+      "box": [
+        1148,
+        61,
+        1186,
+        92
+      ]
+    },
+    {
+      "name": "VictoryCat_Mouth_Laugh",
+      "dir": "Character/Mouth",
+      "ids": [
+        17
+      ],
+      "box": [
+        1213,
+        62,
+        1250,
+        94
+      ]
+    },
+    {
+      "name": "VictoryCat_Mouth_Smile",
+      "dir": "Character/Mouth",
+      "ids": [
+        18
+      ],
+      "box": [
+        1274,
+        62,
+        1311,
+        89
+      ]
+    },
+    {
+      "name": "VictoryCat_Mouth_Grin",
+      "dir": "Character/Mouth",
+      "ids": [
+        24
+      ],
+      "box": [
+        1276,
+        109,
+        1312,
+        125
+      ]
+    },
+    {
+      "name": "VictoryCat_Mouth_Line",
+      "dir": "Character/Mouth",
+      "ids": [
+        25
+      ],
+      "box": [
+        1150,
+        110,
+        1185,
+        122
+      ]
+    },
+    {
+      "name": "VictoryCat_Mouth_Small",
+      "dir": "Character/Mouth",
+      "ids": [
+        26
+      ],
+      "box": [
+        1217,
+        111,
+        1250,
+        123
+      ]
+    },
+    {
+      "name": "VictoryCat_Mouth_Tongue",
+      "dir": "Character/Mouth",
+      "ids": [
+        33
+      ],
+      "box": [
+        1149,
+        142,
+        1186,
+        175
+      ]
+    },
+    {
+      "name": "VictoryCat_Mouth_O",
+      "dir": "Character/Mouth",
+      "ids": [
+        34
+      ],
+      "box": [
+        1222,
+        143,
+        1245,
+        173
+      ]
+    },
+    {
+      "name": "VictoryCat_Mouth_Cat",
+      "dir": "Character/Mouth",
+      "ids": [
+        35
+      ],
+      "box": [
+        1280,
+        146,
+        1309,
+        162
+      ]
+    },
+    {
+      "name": "VictoryCat_Ear_L",
+      "dir": "Character/Ears",
+      "ids": [
+        10
+      ],
+      "box": [
+        1364,
+        53,
+        1427,
+        112
+      ]
+    },
+    {
+      "name": "VictoryCat_Ear_R",
+      "dir": "Character/Ears",
+      "ids": [
+        11
+      ],
+      "box": [
+        1444,
+        53,
+        1507,
+        112
+      ]
+    },
+    {
+      "name": "VictoryCat_Ear_Fluff_L",
+      "dir": "Character/Ears",
+      "ids": [
+        28
+      ],
+      "box": [
+        1363,
+        125,
+        1428,
+        176
+      ]
+    },
+    {
+      "name": "VictoryCat_Ear_Fluff_R",
+      "dir": "Character/Ears",
+      "ids": [
+        27
+      ],
+      "box": [
+        1444,
+        124,
+        1509,
+        177
+      ]
+    },
+    {
+      "name": "VictoryCat_Hat_Main",
+      "dir": "Character/Hat",
+      "ids": [
+        46
+      ],
+      "box": [
+        949,
+        244,
+        1127,
+        358
+      ]
+    },
+    {
+      "name": "VictoryCat_Hat_Cone",
+      "dir": "Character/Hat",
+      "ids": [
+        45
+      ],
+      "box": [
+        1135,
+        218,
+        1279,
+        310
+      ]
+    },
+    {
+      "name": "VictoryCat_Hat_Brim",
+      "dir": "Character/Hat",
+      "ids": [
+        51
+      ],
+      "box": [
+        1280,
+        264,
+        1427,
+        321
+      ]
+    },
+    {
+      "name": "VictoryCat_Hat_BrimUnder",
+      "dir": "Character/Hat",
+      "ids": [
+        53
+      ],
+      "box": [
+        1136,
+        316,
+        1279,
+        357
+      ]
+    },
+    {
+      "name": "VictoryCat_Hat_Band",
+      "dir": "Character/Hat",
+      "ids": [
+        54
+      ],
+      "box": [
+        1302,
+        330,
+        1430,
+        357
+      ]
+    },
+    {
+      "name": "VictoryCat_Hat_Star",
+      "dir": "Character/Hat",
+      "ids": [
+        52
+      ],
+      "box": [
+        1440,
+        266,
+        1497,
+        319
+      ]
+    },
+    {
+      "name": "VictoryCat_Body",
+      "dir": "Character/Body",
+      "ids": [
+        64
+      ],
+      "box": [
+        437,
+        423,
+        577,
+        523
+      ],
+      "cutRight": 0.68
+    },
+    {
+      "name": "VictoryCat_Body_WithTailStub",
+      "dir": "Character/Body",
+      "ids": [
+        64
+      ],
+      "box": [
+        437,
+        423,
+        577,
+        523
+      ]
+    },
+    {
+      "name": "VictoryCat_Cape_Front",
+      "dir": "Character/Cape",
+      "ids": [
+        58
+      ],
+      "box": [
+        579,
+        404,
+        820,
+        524
+      ],
+      "clip": [
+        579,
+        404,
+        701,
+        524
+      ]
+    },
+    {
+      "name": "VictoryCat_Cape_Robe",
+      "dir": "Character/Cape",
+      "ids": [
+        58
+      ],
+      "box": [
+        579,
+        404,
+        820,
+        524
+      ],
+      "clip": [
+        702,
+        404,
+        820,
+        524
+      ]
+    },
+    {
+      "name": "VictoryCat_Arm_Raised",
+      "dir": "Character/Arms",
+      "ids": [
+        63
+      ],
+      "box": [
+        831,
+        415,
+        896,
+        490
+      ]
+    },
+    {
+      "name": "VictoryCat_Arm_Reach",
+      "dir": "Character/Arms",
+      "ids": [
+        60
+      ],
+      "box": [
+        912,
+        414,
+        997,
+        489
+      ]
+    },
+    {
+      "name": "VictoryCat_Arm_Diagonal",
+      "dir": "Character/Arms",
+      "ids": [
+        61
+      ],
+      "box": [
+        1010,
+        414,
+        1085,
+        487
+      ]
+    },
+    {
+      "name": "VictoryCat_Arm_Curl",
+      "dir": "Character/Arms",
+      "ids": [
+        62
+      ],
+      "box": [
+        1096,
+        414,
+        1167,
+        494
+      ]
+    },
+    {
+      "name": "VictoryCat_Paw_Fur_A",
+      "dir": "Character/Paws",
+      "ids": [
+        70
+      ],
+      "box": [
+        853,
+        491,
+        902,
+        536
+      ]
+    },
+    {
+      "name": "VictoryCat_Paw_Fur_B",
+      "dir": "Character/Paws",
+      "ids": [
+        71
+      ],
+      "box": [
+        912,
+        495,
+        960,
+        541
+      ]
+    },
+    {
+      "name": "VictoryCat_Paw_Open_L",
+      "dir": "Character/Paws",
+      "ids": [
+        69
+      ],
+      "box": [
+        991,
+        487,
+        1045,
+        537
+      ]
+    },
+    {
+      "name": "VictoryCat_Paw_Open_R",
+      "dir": "Character/Paws",
+      "ids": [
+        68
+      ],
+      "box": [
+        1065,
+        485,
+        1119,
+        536
+      ]
+    },
+    {
+      "name": "VictoryCat_Tail_A",
+      "dir": "Character/Tail",
+      "ids": [
+        67
+      ],
+      "box": [
+        1191,
+        436,
+        1274,
+        523
+      ]
+    },
+    {
+      "name": "VictoryCat_Tail_B",
+      "dir": "Character/Tail",
+      "ids": [
+        65
+      ],
+      "box": [
+        1259,
+        431,
+        1346,
+        525
+      ]
+    },
+    {
+      "name": "VictoryCat_Tail_C",
+      "dir": "Character/Tail",
+      "ids": [
+        66
+      ],
+      "box": [
+        1353,
+        434,
+        1429,
+        531
+      ]
+    },
+    {
+      "name": "VictoryCat_Tail_S",
+      "dir": "Character/Tail",
+      "ids": [
+        59
+      ],
+      "box": [
+        1424,
+        412,
+        1518,
+        543
+      ]
+    },
+    {
+      "name": "Victory_Banner_Main",
+      "dir": "Banner",
+      "ids": [
+        75
+      ],
+      "box": [
+        321,
+        572,
+        526,
+        669
+      ]
+    },
+    {
+      "name": "Victory_Banner_Arch",
+      "dir": "Banner",
+      "ids": [
+        81
+      ],
+      "box": [
+        345,
+        665,
+        500,
+        711
+      ]
+    },
+    {
+      "name": "Victory_Banner_Lower",
+      "dir": "Banner",
+      "ids": [
+        90
+      ],
+      "box": [
+        79,
+        720,
+        254,
+        766
+      ]
+    },
+    {
+      "name": "Victory_Ribbon_L",
+      "dir": "Banner",
+      "ids": [
+        88
+      ],
+      "box": [
+        318,
+        717,
+        414,
+        766
+      ]
+    },
+    {
+      "name": "Victory_Ribbon_R",
+      "dir": "Banner",
+      "ids": [
+        89
+      ],
+      "box": [
+        433,
+        717,
+        529,
+        766
+      ]
+    },
+    {
+      "name": "Victory_Laurel_L",
+      "dir": "Laurels",
+      "ids": [
+        77
+      ],
+      "box": [
+        558,
+        585,
+        670,
+        750
+      ]
+    },
+    {
+      "name": "Victory_Laurel_R",
+      "dir": "Laurels",
+      "ids": [
+        78
+      ],
+      "box": [
+        739,
+        585,
+        851,
+        750
+      ]
+    },
+    {
+      "name": "Victory_Deco_Star",
+      "dir": "Decorations",
+      "ids": [
+        80
+      ],
+      "box": [
+        674,
+        653,
+        734,
+        709
+      ]
+    },
+    {
+      "name": "Victory_Deco_Diamond",
+      "dir": "Decorations",
+      "ids": [
+        91
+      ],
+      "box": [
+        678,
+        722,
+        732,
+        773
+      ]
+    },
+    {
+      "name": "FX_GoldenRays",
+      "dir": "VFX",
+      "ids": [
+        105
+      ],
+      "box": [
+        25,
+        847,
+        215,
+        1001
+      ],
+      "fx": true,
+      "rim": 14
+    },
+    {
+      "name": "FX_GoldenRays_Narrow",
+      "dir": "VFX",
+      "ids": [
+        103
+      ],
+      "box": [
+        246,
+        846,
+        382,
+        969
+      ],
+      "fx": true,
+      "rim": 14
+    },
+    {
+      "name": "FX_GoldenHalo",
+      "dir": "VFX",
+      "ids": [
+        108
+      ],
+      "box": [
+        412,
+        863,
+        551,
+        916
+      ],
+      "fx": true,
+      "rim": 14
+    },
+    {
+      "name": "FX_LightPillar",
+      "dir": "VFX",
+      "ids": [
+        93
+      ],
+      "box": [
+        571,
+        813,
+        654,
+        926
+      ],
+      "fx": true,
+      "rim": 14
+    },
+    {
+      "name": "FX_MagicRing_Gold",
+      "dir": "VFX",
+      "ids": [
+        124
+      ],
+      "box": [
+        401,
+        949,
+        605,
+        1009
+      ],
+      "fx": true,
+      "rim": 14
+    },
+    {
+      "name": "FX_MagicRing_Purple",
+      "dir": "VFX",
+      "ids": [
+        123
+      ],
+      "box": [
+        620,
+        943,
+        820,
+        1009
+      ],
+      "fx": true,
+      "rim": 14
+    },
+    {
+      "name": "FX_PurpleSwirl",
+      "dir": "VFX",
+      "ids": [
+        94
+      ],
+      "box": [
+        957,
+        813,
+        1119,
+        895
+      ],
+      "fx": true,
+      "rim": 14
+    },
+    {
+      "name": "FX_GoldSwirl",
+      "dir": "VFX",
+      "ids": [
+        115
+      ],
+      "box": [
+        1000,
+        902,
+        1155,
+        988
+      ],
+      "fx": true,
+      "rim": 14
+    },
+    {
+      "name": "FX_RibbonSwirl",
+      "dir": "VFX",
+      "ids": [
+        96
+      ],
+      "box": [
+        1201,
+        815,
+        1354,
+        892
+      ],
+      "fx": true,
+      "rim": 14
+    },
+    {
+      "name": "FX_MagicDust",
+      "dir": "VFX",
+      "ids": [
+        116
+      ],
+      "box": [
+        1361,
+        910,
+        1516,
+        983
+      ],
+      "fx": true,
+      "rim": 14
+    },
+    {
+      "name": "FX_GoldenStar_A",
+      "dir": "VFX",
+      "ids": [
+        95
+      ],
+      "box": [
+        791,
+        814,
+        843,
+        867
+      ],
+      "fx": true,
+      "rim": 7
+    },
+    {
+      "name": "FX_GoldenStar_B",
+      "dir": "VFX",
+      "ids": [
+        97
+      ],
+      "box": [
+        689,
+        825,
+        735,
+        873
+      ],
+      "fx": true,
+      "rim": 7
+    },
+    {
+      "name": "FX_GoldenStar_C",
+      "dir": "VFX",
+      "ids": [
+        126
+      ],
+      "box": [
+        943,
+        961,
+        984,
+        999
+      ],
+      "fx": true,
+      "rim": 7
+    },
+    {
+      "name": "FX_GoldenStar_D",
+      "dir": "VFX",
+      "ids": [
+        104
+      ],
+      "box": [
+        1135,
+        846,
+        1168,
+        880
+      ],
+      "fx": true,
+      "rim": 7
+    },
+    {
+      "name": "FX_GoldenStar_Small",
+      "dir": "VFX",
+      "ids": [
+        111
+      ],
+      "box": [
+        727,
+        878,
+        762,
+        912
+      ],
+      "fx": true,
+      "rim": 7
+    },
+    {
+      "name": "FX_Confetti_Gold_A",
+      "dir": "VFX",
+      "ids": [
+        109
+      ],
+      "box": [
+        1182,
+        870,
+        1249,
+        907
+      ],
+      "fx": true,
+      "rim": 7
+    },
+    {
+      "name": "FX_Confetti_Gold_B",
+      "dir": "VFX",
+      "ids": [
+        120
+      ],
+      "box": [
+        1226,
+        929,
+        1254,
+        961
+      ],
+      "fx": true,
+      "rim": 7
+    },
+    {
+      "name": "FX_Confetti_Gold_C",
+      "dir": "VFX",
+      "ids": [
+        130
+      ],
+      "box": [
+        1200,
+        978,
+        1229,
+        1002
+      ],
+      "fx": true,
+      "rim": 7
+    },
+    {
+      "name": "FX_Confetti_Purple_A",
+      "dir": "VFX",
+      "ids": [
+        119
+      ],
+      "box": [
+        1279,
+        927,
+        1321,
+        965
+      ],
+      "fx": true,
+      "rim": 7
+    },
+    {
+      "name": "FX_Confetti_Purple_B",
+      "dir": "VFX",
+      "ids": [
+        122
+      ],
+      "box": [
+        1184,
+        936,
+        1210,
+        957
+      ],
+      "fx": true,
+      "rim": 7
+    },
+    {
+      "name": "FX_Confetti_Purple_C",
+      "dir": "VFX",
+      "ids": [
+        127
+      ],
+      "box": [
+        1254,
+        965,
+        1279,
+        990
+      ],
+      "fx": true,
+      "rim": 7
+    },
+    {
+      "name": "FX_Confetti_Lilac",
+      "dir": "VFX",
+      "ids": [
+        131
+      ],
+      "box": [
+        1307,
+        978,
+        1331,
+        1000
+      ],
+      "fx": true,
+      "rim": 7
+    },
+    {
+      "name": "Victory_Reference_Assembled",
+      "dir": "References",
+      "ids": [
+        4
+      ],
+      "box": [
+        16,
+        21,
+        436,
+        485
+      ],
+      "reference": true,
+      "rim": 6
+    },
+    {
+      "name": "Victory_Reference_BannerWithText",
+      "dir": "References",
+      "ids": [
+        72
+      ],
+      "box": [
+        3,
+        540,
+        321,
+        737
+      ],
+      "reference": true
+    }
+  ]
+}

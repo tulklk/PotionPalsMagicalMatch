@@ -118,7 +118,8 @@ namespace PotionPals.EditorTools
         public const string Ring = VFX + "Shockwave_Ring.png", Smoke = VFX + "Smoke_Particle.png", Star = VFX + "Star_Particle.png";
         public static readonly string[] VfxTextures = { Confetti, Glow, Trail, Ring, Smoke, Star };
 
-        public static readonly string[] AtlasTiles = { TileBase, TileBlocked, TileHighlight, TileShadow, TraySlot };
+        // Tile_Shadow is no longer used (tiles have no shadow plate) → not packed; the asset itself is kept
+        public static readonly string[] AtlasTiles = { TileBase, TileBlocked, TileHighlight, TraySlot };
         public static readonly string[] AtlasUI = { BtnPrimary, BtnSecondary, BtnDisabled, PopupHeader, PopupPanel, BarBG, BarFill, ToggleOn, ToggleOff,
                                                     IconClose, IconHome, IconMusic, IconReplay, IconSettings, IconSound, TrayFrame };
         public static readonly string[] AtlasCharacters = { CauldronBase, CauldronLiquid, CauldronGlow };

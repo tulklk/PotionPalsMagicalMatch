@@ -1,0 +1,2145 @@
+fileFormatVersion: 2
+guid: 5090bdd778a00c84c92e7522c04e4e1c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -9129761472889333043
+    second: DailyRewardIcon_0
+  - first:
+      213: 8544073179046995611
+    second: DailyRewardIcon_1
+  - first:
+      213: 69294592688261308
+    second: DailyRewardIcon_2
+  - first:
+      213: -986328552198744928
+    second: DailyRewardIcon_3
+  - first:
+      213: -2673864717770683724
+    second: DailyRewardIcon_4
+  - first:
+      213: -4566450145882375468
+    second: DailyRewardIcon_5
+  - first:
+      213: -2063543595634157708
+    second: DailyRewardIcon_6
+  - first:
+      213: -3468525119374855378
+    second: DailyRewardIcon_7
+  - first:
+      213: 2360553342101809300
+    second: DailyRewardIcon_8
+  - first:
+      213: 7476116927045525619
+    second: DailyRewardIcon_9
+  - first:
+      213: 8733759483684960438
+    second: DailyRewardIcon_10
+  - first:
+      213: -6385351571411445884
+    second: DailyRewardIcon_11
+  - first:
+      213: -3509064685993356517
+    second: DailyRewardIcon_12
+  - first:
+      213: -4105498176599918331
+    second: DailyRewardIcon_13
+  - first:
+      213: -3361235361315145979
+    second: DailyRewardIcon_14
+  - first:
+      213: 4474745463869015213
+    second: DailyRewardIcon_15
+  - first:
+      213: 2347098546330193288
+    second: DailyRewardIcon_16
+  - first:
+      213: -2593048717767886844
+    second: DailyRewardIcon_17
+  - first:
+      213: 6610375916294168800
+    second: DailyRewardIcon_18
+  - first:
+      213: -1274487192934209262
+    second: DailyRewardIcon_19
+  - first:
+      213: 4471687707889675107
+    second: DailyRewardIcon_20
+  - first:
+      213: 5766461148482718902
+    second: DailyRewardIcon_21
+  - first:
+      213: -6053438940385281200
+    second: DailyRewardIcon_22
+  - first:
+      213: 5999201768742080671
+    second: DailyRewardIcon_23
+  - first:
+      213: -480035873247633540
+    second: DailyRewardIcon_24
+  - first:
+      213: 342385996853413537
+    second: DailyRewardIcon_25
+  - first:
+      213: -6235797761168569963
+    second: DailyRewardIcon_26
+  - first:
+      213: 3109374715084217763
+    second: DailyRewardIcon_27
+  - first:
+      213: 4304358312453742489
+    second: DailyRewardIcon_28
+  - first:
+      213: -8282881759694424986
+    second: DailyRewardIcon_29
+  - first:
+      213: 4361829494451894958
+    second: DailyRewardIcon_30
+  - first:
+      213: 7183021237698840326
+    second: DailyRewardIcon_31
+  - first:
+      213: 3604797117656118332
+    second: DailyRewardIcon_32
+  - first:
+      213: -7198497910525842105
+    second: DailyRewardIcon_33
+  - first:
+      213: -2049678945570811128
+    second: DailyRewardIcon_34
+  - first:
+      213: 2491603859750029953
+    second: DailyRewardIcon_35
+  - first:
+      213: -1061487585938534029
+    second: DailyRewardIcon_36
+  - first:
+      213: -7796448566616640826
+    second: DailyRewardIcon_37
+  - first:
+      213: -3663893504235492118
+    second: DailyRewardIcon_38
+  - first:
+      213: 6597812762883433415
+    second: DailyRewardIcon_39
+  - first:
+      213: 7954119914350931599
+    second: DailyRewardIcon_40
+  - first:
+      213: 6060136815927877729
+    second: DailyRewardIcon_41
+  - first:
+      213: -19126844924340789
+    second: DailyRewardIcon_42
+  - first:
+      213: 7209694435396556050
+    second: DailyRewardIcon_43
+  - first:
+      213: 2286990064115393795
+    second: DailyRewardIcon_44
+  - first:
+      213: -1067462525843443268
+    second: DailyRewardIcon_45
+  - first:
+      213: -8354965669148673746
+    second: DailyRewardIcon_46
+  - first:
+      213: -7211548706975445834
+    second: DailyRewardIcon_47
+  - first:
+      213: -1442981481844497629
+    second: DailyRewardIcon_48
+  - first:
+      213: -5972922294349281817
+    second: DailyRewardIcon_49
+  - first:
+      213: 2457215404673914719
+    second: DailyRewardIcon_50
+  - first:
+      213: -120585300212355387
+    second: DailyRewardIcon_51
+  - first:
+      213: -4947889663306112249
+    second: DailyRewardIcon_52
+  - first:
+      213: -8907400313516386119
+    second: DailyRewardIcon_53
+  - first:
+      213: 591599560811673655
+    second: DailyRewardIcon_54
+  - first:
+      213: 5679202887552847376
+    second: DailyRewardIcon_55
+  - first:
+      213: 1736484820289748094
+    second: DailyRewardIcon_56
+  - first:
+      213: 7715008279638208279
+    second: DailyRewardIcon_57
+  - first:
+      213: -31114107025378903
+    second: DailyRewardIcon_58
+  - first:
+      213: -6117140553630032886
+    second: DailyRewardIcon_59
+  - first:
+      213: 7585113042097893975
+    second: DailyRewardIcon_60
+  - first:
+      213: 6539035516013551750
+    second: DailyRewardIcon_61
+  - first:
+      213: 5959815963177854157
+    second: DailyRewardIcon_62
+  - first:
+      213: -5728983040894469515
+    second: DailyRewardIcon_63
+  - first:
+      213: 4710873650958956911
+    second: DailyRewardIcon_64
+  - first:
+      213: -6590432624083128510
+    second: DailyRewardIcon_65
+  - first:
+      213: -5069859227030301558
+    second: DailyRewardIcon_66
+  - first:
+      213: 6414362498972095567
+    second: DailyRewardIcon_67
+  - first:
+      213: 3511733027886397415
+    second: DailyRewardIcon_68
+  - first:
+      213: -198103411549613111
+    second: DailyRewardIcon_69
+  - first:
+      213: -1568659747653075074
+    second: DailyRewardIcon_70
+  - first:
+      213: 7252477256308650916
+    second: DailyRewardIcon_71
+  - first:
+      213: 2051821611933369968
+    second: DailyRewardIcon_72
+  - first:
+      213: -38720100671678343
+    second: DailyRewardIcon_73
+  - first:
+      213: 2028977883486838032
+    second: DailyRewardIcon_74
+  - first:
+      213: -7443791575062033988
+    second: DailyRewardIcon_75
+  - first:
+      213: -578389386057682167
+    second: DailyRewardIcon_76
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: 48
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 1
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: DailyRewardIcon_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1086
+        height: 1247
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dca526cdf429c4180800000000000000
+      internalID: -9129761472889333043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DailyRewardIcon_1
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 1229
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b96e904b945a29670800000000000000
+      internalID: 8544073179046995611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DailyRewardIcon_2
+      rect:
+        serializedVersion: 2
+        x: 1097
+        y: 1173
+        width: 140
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb80a0e901f26f000800000000000000
+      internalID: 69294592688261308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DailyRewardIcon_3
+      rect:
+        serializedVersion: 2
+        x: 971
+        y: 1191
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a45e56586bdf42f0800000000000000
+      internalID: -986328552198744928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DailyRewardIcon_4
+      rect:
+        serializedVersion: 2
+        x: 1131
+        y: 1197
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ba04d7b43684ead0800000000000000
+      internalID: -2673864717770683724
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DailyRewardIcon_5
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 1098
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4da762259c5b0a0c0800000000000000
+      internalID: -4566450145882375468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DailyRewardIcon_6
+      rect:
+        serializedVersion: 2
+        x: 1027
+        y: 1156
+        width: 37
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47791bb6802dc53e0800000000000000
+      internalID: -2063543595634157708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DailyRewardIcon_7
+      rect:
+        serializedVersion: 2
+        x: 1109
+        y: 1078
+        width: 62
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e23742de7c25ddfc0800000000000000
+      internalID: -3468525119374855378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DailyRewardIcon_8
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 1028
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 498e65502ce52c020800000000000000
+      internalID: 2360553342101809300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DailyRewardIcon_9
+      rect:
+        serializedVersion: 2
+        x: 1093
+        y: 39
+        width: 150
+        height: 1006
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37065d72cb080c760800000000000000
+      internalID: 7476116927045525619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DailyRewardIcon_10
+      rect:
+        serializedVersion: 2
+        x: 1146
+        y: 979
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b8bdba1afb843970800000000000000
+      internalID: 8733759483684960438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DailyRewardIcon_11
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 913
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 487d90ca39ca267a0800000000000000
+      internalID: -6385351571411445884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DailyRewardIcon_12
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 931
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b139f79824c4d4fc0800000000000000
+      internalID: -3509064685993356517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DailyRewardIcon_13
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 933
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5097fb509275607c0800000000000000
+      internalID: -4105498176599918331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DailyRewardIcon_14
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 906
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 507345a5f3e7a51d0800000000000000
+      internalID: -3361235361315145979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DailyRewardIcon_15
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 899
+        width: 10
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da4043a8a4d791e30800000000000000
+      internalID: 4474745463869015213
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DailyRewardIcon_16
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 867
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88dc8d241b1929020800000000000000
+      internalID: 2347098546330193288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DailyRewardIcon_17
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 865
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 408b9240ee3a30cd0800000000000000
+      internalID: -2593048717767886844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DailyRewardIcon_18
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 859
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e0e2826fd5ccbb50800000000000000
+      internalID: 6610375916294168800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DailyRewardIcon_19
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 839
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2192f5a86ac105ee0800000000000000
+      internalID: -1274487192934209262
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DailyRewardIcon_20
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 755
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36bae3f3740ae0e30800000000000000
+      internalID: 4471687707889675107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DailyRewardIcon_21
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 759
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bc476eccd5960050800000000000000
+      internalID: 5766461148482718902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DailyRewardIcon_22
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 750
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05b71d03b5dddfba0800000000000000
+      internalID: -6053438940385281200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DailyRewardIcon_23
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 740
+        width: 19
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9054c93932714350800000000000000
+      internalID: 5999201768742080671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DailyRewardIcon_24
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 704
+        width: 15
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7f51a7aae19659f0800000000000000
+      internalID: -480035873247633540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DailyRewardIcon_25
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 662
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a60486004660c400800000000000000
+      internalID: 342385996853413537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DailyRewardIcon_26
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 666
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5990f5299fef579a0800000000000000
+      internalID: -6235797761168569963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DailyRewardIcon_27
+      rect:
+        serializedVersion: 2
+        x: 1222
+        y: 280
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ad1d2644d7b62b20800000000000000
+      internalID: 3109374715084217763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DailyRewardIcon_28
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 239
+        width: 19
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99f1ec764172cbb30800000000000000
+      internalID: 4304358312453742489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DailyRewardIcon_29
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 207
+        width: 25
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 664f9d49cea4d0d80800000000000000
+      internalID: -8282881759694424986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DailyRewardIcon_30
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 208
+        width: 19
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eaa70a3b0d4588c30800000000000000
+      internalID: 4361829494451894958
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DailyRewardIcon_31
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 220
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 607402722c73fa360800000000000000
+      internalID: 7183021237698840326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DailyRewardIcon_32
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 142
+        width: 48
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c34be3521efc60230800000000000000
+      internalID: 3604797117656118332
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DailyRewardIcon_33
+      rect:
+        serializedVersion: 2
+        x: 1141
+        y: 216
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74d27b62a4cc91c90800000000000000
+      internalID: -7198497910525842105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DailyRewardIcon_34
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 174
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80397a1dbd31e83e0800000000000000
+      internalID: -2049678945570811128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DailyRewardIcon_35
+      rect:
+        serializedVersion: 2
+        x: 1077
+        y: 144
+        width: 27
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18a84656284f39220800000000000000
+      internalID: 2491603859750029953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DailyRewardIcon_36
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 107
+        width: 75
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37195a22aa6d441f0800000000000000
+      internalID: -1061487585938534029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DailyRewardIcon_37
+      rect:
+        serializedVersion: 2
+        x: 934
+        y: 147
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c2363506537dc390800000000000000
+      internalID: -7796448566616640826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DailyRewardIcon_38
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 126
+        width: 36
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aecae21254c372dc0800000000000000
+      internalID: -3663893504235492118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DailyRewardIcon_39
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 111
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c3a43a40c3209b50800000000000000
+      internalID: 6597812762883433415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DailyRewardIcon_40
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 86
+        width: 39
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8e6fbb5be5b26e60800000000000000
+      internalID: 7954119914350931599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DailyRewardIcon_41
+      rect:
+        serializedVersion: 2
+        x: 1007
+        y: 105
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 160e5ab735ee91450800000000000000
+      internalID: 6060136815927877729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DailyRewardIcon_42
+      rect:
+        serializedVersion: 2
+        x: 1011
+        y: 101
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc55c926c3c0cbff0800000000000000
+      internalID: -19126844924340789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DailyRewardIcon_43
+      rect:
+        serializedVersion: 2
+        x: 1222
+        y: 111
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2151ce0f3eafd0460800000000000000
+      internalID: 7209694435396556050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DailyRewardIcon_44
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 87
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3052278a8550dbf10800000000000000
+      internalID: 2286990064115393795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DailyRewardIcon_45
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 97
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb17f080d7c9f21f0800000000000000
+      internalID: -1067462525843443268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DailyRewardIcon_46
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 87
+        width: 21
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e293fcb8df23d0c80800000000000000
+      internalID: -8354965669148673746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DailyRewardIcon_47
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 86
+        width: 16
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bc0d40d8ae6beb90800000000000000
+      internalID: -7211548706975445834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DailyRewardIcon_48
+      rect:
+        serializedVersion: 2
+        x: 1037
+        y: 87
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 323213dccff79fbe0800000000000000
+      internalID: -1442981481844497629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DailyRewardIcon_49
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 63
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e5cc46b1daeb1da0800000000000000
+      internalID: -5972922294349281817
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DailyRewardIcon_50
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 50
+        width: 40
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f57d4344468c91220800000000000000
+      internalID: 2457215404673914719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DailyRewardIcon_51
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 43
+        width: 41
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ce65bfee48935ef0800000000000000
+      internalID: -120585300212355387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DailyRewardIcon_52
+      rect:
+        serializedVersion: 2
+        x: 360
+        y: 69
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 703efc6f090955bb0800000000000000
+      internalID: -4947889663306112249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DailyRewardIcon_53
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 31
+        width: 37
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b817a8bb9e826480800000000000000
+      internalID: -8907400313516386119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DailyRewardIcon_54
+      rect:
+        serializedVersion: 2
+        x: 707
+        y: 59
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 738f4778aa8c53800800000000000000
+      internalID: 591599560811673655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DailyRewardIcon_55
+      rect:
+        serializedVersion: 2
+        x: 737
+        y: 62
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01ec5ffbfe490de40800000000000000
+      internalID: 5679202887552847376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DailyRewardIcon_56
+      rect:
+        serializedVersion: 2
+        x: 981
+        y: 63
+        width: 15
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7c7a376ebb391810800000000000000
+      internalID: 1736484820289748094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DailyRewardIcon_57
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 46
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71f680b8727311b60800000000000000
+      internalID: 7715008279638208279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DailyRewardIcon_58
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 42
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a1bf3f62e5719ff0800000000000000
+      internalID: -31114107025378903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DailyRewardIcon_59
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 53
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0cdeb3931d8b1ba0800000000000000
+      internalID: -6117140553630032886
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DailyRewardIcon_60
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 19
+        width: 43
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7527d67cf1cb34960800000000000000
+      internalID: 7585113042097893975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DailyRewardIcon_61
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 53
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 680a6a118225fba50800000000000000
+      internalID: 6539035516013551750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DailyRewardIcon_62
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 51
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc42be3ca0585b250800000000000000
+      internalID: 5959815963177854157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DailyRewardIcon_63
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 49
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57a7f3b17409e70b0800000000000000
+      internalID: -5728983040894469515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DailyRewardIcon_64
+      rect:
+        serializedVersion: 2
+        x: 713
+        y: 49
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f69f72350a2606140800000000000000
+      internalID: 4710873650958956911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DailyRewardIcon_65
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 29
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24f216d22741a84a0800000000000000
+      internalID: -6590432624083128510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DailyRewardIcon_66
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 31
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a845f9fe4ed34a9b0800000000000000
+      internalID: -5069859227030301558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DailyRewardIcon_67
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 33
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4491d345b4640950800000000000000
+      internalID: 6414362498972095567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DailyRewardIcon_68
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 25
+        width: 17
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e7fc29359e2cb030800000000000000
+      internalID: 3511733027886397415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DailyRewardIcon_69
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 25
+        width: 24
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c3dacd2ff1304df0800000000000000
+      internalID: -198103411549613111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DailyRewardIcon_70
+      rect:
+        serializedVersion: 2
+        x: 743
+        y: 18
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7f3fa745400b3ae0800000000000000
+      internalID: -1568659747653075074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DailyRewardIcon_71
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 9
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a370eba3a9f5a460800000000000000
+      internalID: 7252477256308650916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DailyRewardIcon_72
+      rect:
+        serializedVersion: 2
+        x: 649
+        y: 7
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07602c192e8897c10800000000000000
+      internalID: 2051821611933369968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DailyRewardIcon_73
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 17
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9781cc90640767ff0800000000000000
+      internalID: -38720100671678343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DailyRewardIcon_74
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 7
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01d5b5292a0682c10800000000000000
+      internalID: 2028977883486838032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DailyRewardIcon_75
+      rect:
+        serializedVersion: 2
+        x: 707
+        y: 9
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb9c16a500752b890800000000000000
+      internalID: -7443791575062033988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: DailyRewardIcon_76
+      rect:
+        serializedVersion: 2
+        x: 637
+        y: 0
+        width: 49
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 903fc26fae529f7f0800000000000000
+      internalID: -578389386057682167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      DailyRewardIcon_0: -9129761472889333043
+      DailyRewardIcon_1: 8544073179046995611
+      DailyRewardIcon_10: 8733759483684960438
+      DailyRewardIcon_11: -6385351571411445884
+      DailyRewardIcon_12: -3509064685993356517
+      DailyRewardIcon_13: -4105498176599918331
+      DailyRewardIcon_14: -3361235361315145979
+      DailyRewardIcon_15: 4474745463869015213
+      DailyRewardIcon_16: 2347098546330193288
+      DailyRewardIcon_17: -2593048717767886844
+      DailyRewardIcon_18: 6610375916294168800
+      DailyRewardIcon_19: -1274487192934209262
+      DailyRewardIcon_2: 69294592688261308
+      DailyRewardIcon_20: 4471687707889675107
+      DailyRewardIcon_21: 5766461148482718902
+      DailyRewardIcon_22: -6053438940385281200
+      DailyRewardIcon_23: 5999201768742080671
+      DailyRewardIcon_24: -480035873247633540
+      DailyRewardIcon_25: 342385996853413537
+      DailyRewardIcon_26: -6235797761168569963
+      DailyRewardIcon_27: 3109374715084217763
+      DailyRewardIcon_28: 4304358312453742489
+      DailyRewardIcon_29: -8282881759694424986
+      DailyRewardIcon_3: -986328552198744928
+      DailyRewardIcon_30: 4361829494451894958
+      DailyRewardIcon_31: 7183021237698840326
+      DailyRewardIcon_32: 3604797117656118332
+      DailyRewardIcon_33: -7198497910525842105
+      DailyRewardIcon_34: -2049678945570811128
+      DailyRewardIcon_35: 2491603859750029953
+      DailyRewardIcon_36: -1061487585938534029
+      DailyRewardIcon_37: -7796448566616640826
+      DailyRewardIcon_38: -3663893504235492118
+      DailyRewardIcon_39: 6597812762883433415
+      DailyRewardIcon_4: -2673864717770683724
+      DailyRewardIcon_40: 7954119914350931599
+      DailyRewardIcon_41: 6060136815927877729
+      DailyRewardIcon_42: -19126844924340789
+      DailyRewardIcon_43: 7209694435396556050
+      DailyRewardIcon_44: 2286990064115393795
+      DailyRewardIcon_45: -1067462525843443268
+      DailyRewardIcon_46: -8354965669148673746
+      DailyRewardIcon_47: -7211548706975445834
+      DailyRewardIcon_48: -1442981481844497629
+      DailyRewardIcon_49: -5972922294349281817
+      DailyRewardIcon_5: -4566450145882375468
+      DailyRewardIcon_50: 2457215404673914719
+      DailyRewardIcon_51: -120585300212355387
+      DailyRewardIcon_52: -4947889663306112249
+      DailyRewardIcon_53: -8907400313516386119
+      DailyRewardIcon_54: 591599560811673655
+      DailyRewardIcon_55: 5679202887552847376
+      DailyRewardIcon_56: 1736484820289748094
+      DailyRewardIcon_57: 7715008279638208279
+      DailyRewardIcon_58: -31114107025378903
+      DailyRewardIcon_59: -6117140553630032886
+      DailyRewardIcon_6: -2063543595634157708
+      DailyRewardIcon_60: 7585113042097893975
+      DailyRewardIcon_61: 6539035516013551750
+      DailyRewardIcon_62: 5959815963177854157
+      DailyRewardIcon_63: -5728983040894469515
+      DailyRewardIcon_64: 4710873650958956911
+      DailyRewardIcon_65: -6590432624083128510
+      DailyRewardIcon_66: -5069859227030301558
+      DailyRewardIcon_67: 6414362498972095567
+      DailyRewardIcon_68: 3511733027886397415
+      DailyRewardIcon_69: -198103411549613111
+      DailyRewardIcon_7: -3468525119374855378
+      DailyRewardIcon_70: -1568659747653075074
+      DailyRewardIcon_71: 7252477256308650916
+      DailyRewardIcon_72: 2051821611933369968
+      DailyRewardIcon_73: -38720100671678343
+      DailyRewardIcon_74: 2028977883486838032
+      DailyRewardIcon_75: -7443791575062033988
+      DailyRewardIcon_76: -578389386057682167
+      DailyRewardIcon_8: 2360553342101809300
+      DailyRewardIcon_9: 7476116927045525619
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

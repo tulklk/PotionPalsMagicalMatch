@@ -8,6 +8,7 @@ namespace PotionPals.EditorTools
         public const string Renderer2DAsset = "Assets/Settings/Renderer2D.asset";
         public const string SampleScene = "Assets/Scenes/SampleScene.unity";
         public const string MainScene = Root + "/Scenes/SCN_Main.unity";
+        public const string LoadingScene = Root + "/Scenes/SCN_Loading.unity";
         public const string VolumeProfile = Root + "/Settings/Volumes/VP_PotionPals_Global.asset";
 
         public const string ProductName = "Potion Pals - Magical Match";
