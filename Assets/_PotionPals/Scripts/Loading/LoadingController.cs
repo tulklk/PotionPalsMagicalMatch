@@ -18,6 +18,8 @@ namespace PotionPals.Loading
 
         [SerializeField] private string targetScene = "SCN_Main";
         [SerializeField] private bool autoStart = true;
+        [Tooltip("Log a warning when loading fails. Tests that provoke a failure on purpose turn this off.")]
+        [SerializeField] private bool logFailures = true;
         [SerializeField] private LoadingScreenView view;
         [SerializeField] private LoadingAudio loadingAudio;
         [Tooltip("Displayed progress catch-up speed (fraction per second). Never decreases.")]
@@ -139,7 +141,7 @@ namespace PotionPals.Loading
             LastError = message;
             CurrentPhase = Phase.Failed;
             _run = null;
-            Debug.LogWarning("[PotionPals] Loading failed: " + message);
+            if (logFailures) Debug.LogWarning("[PotionPals] Loading failed: " + message);
             view?.ShowError("The magic fizzled out. Please try again.");
             Failed?.Invoke(message);
         }

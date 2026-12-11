@@ -78,6 +78,8 @@ namespace PotionPals.Tests
             go.SetActive(false);
             var c = go.AddComponent<LoadingController>();
             typeof(LoadingController).GetField("autoStart", BindingFlags.NonPublic | BindingFlags.Instance).SetValue(c, false);
+            // the failure is provoked on purpose: keep the Console clean (LastError and Phase still report it)
+            typeof(LoadingController).GetField("logFailures", BindingFlags.NonPublic | BindingFlags.Instance).SetValue(c, false);
             go.SetActive(true);
             yield return null;
             c.Begin("SCN_DoesNotExist");
@@ -90,6 +92,7 @@ namespace PotionPals.Tests
             t = 0f;
             while (c.CurrentPhase != LoadingController.Phase.Failed && t < 3f) { t += Time.unscaledDeltaTime; yield return null; }
             Assert.AreEqual(LoadingController.Phase.Failed, c.CurrentPhase, "retry ran again and failed cleanly (no hang)");
+            LogAssert.NoUnexpectedReceived();
             Object.Destroy(go);
         }
     }
