@@ -57,6 +57,7 @@ crashlytics-build.properties
 *.aab
 *.ipa
 *.unitypackage
+*.unitypackage.meta
 *.app
 *_BurstDebugInformation_DoNotShip/
 *_BackUpThisFolder_ButDontShipItWithYourGame/

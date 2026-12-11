@@ -121,10 +121,18 @@ Run them from **Tools → Potion Pals → Run EditMode / PlayMode Tests** or fro
 
 ## 🚀 Getting started
 
-1. Install **Unity 6000.3.21f1** with **Android Build Support** through Unity Hub.
-2. Clone the repository, then in Unity Hub choose **Add → Add project from disk**.
-3. Open `Assets/_PotionPals/Scenes/SCN_Main.unity` and press **Play**. `SCN_Loading` is the boot scene of a build.
+**Requirements:** Unity Hub, **Unity 6000.3.21f1** (Unity 6.3 LTS) and Git. Git LFS is not needed. **Android Build Support** is only needed to build the APK.
+
+```bash
+git clone https://github.com/tulklk/PotionPalsMagicalMatch.git
+```
+
+1. In Unity Hub choose **Add → Add project from disk** and select the cloned folder.
+2. Open it with **Unity 6000.3.21f1** and let Unity resolve the packages and import the assets (the first import takes a few minutes). DOTween is already included and configured, so no DOTween Setup step is needed.
+3. Open `Assets/_PotionPals/Scenes/SCN_Loading.unity` (the boot scene of the build) and press **Play**. To jump straight to the Home screen, open `Assets/_PotionPals/Scenes/SCN_Main.unity` instead.
 4. In the Game view, select a portrait resolution such as **1080 × 1920** or **1080 × 2400**.
+
+The project opens on the Standalone platform by default. Switching to Android (**File → Build Profiles**) is only required to build the APK.
 
 The **Tools → Potion Pals** menu contains the project setup, the validator, the scene and prefab builders, the test runners and the preview tools.
 

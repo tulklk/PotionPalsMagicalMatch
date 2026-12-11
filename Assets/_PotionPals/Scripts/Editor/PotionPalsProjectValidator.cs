@@ -172,6 +172,10 @@ namespace PotionPals.EditorTools
             var settings = Resources.Load<ScriptableObject>("DOTweenSettings");
             r.Add(C("DOTween", "DOTweenSettings found", settings != null));
             if (settings != null) r.Add(C("DOTween", "Safe Mode on", new SerializedObject(settings).FindProperty("useSafeMode").boolValue));
+            // DOTween's editor re-applies this flag whenever its folder is (re)imported, e.g. on a fresh clone: with it off it
+            // deletes DOTween.Modules.asmdef, and every asmdef referencing "DOTween.Modules" stops compiling.
+            if (settings != null) r.Add(C("DOTween", "createASMDEF on (keeps DOTween.Modules.asmdef on a clean clone)",
+                new SerializedObject(settings).FindProperty("createASMDEF").boolValue && AssetDatabase.LoadAssetAtPath<UnityEditorInternal.AssemblyDefinitionAsset>("Assets/Plugins/Demigiant/DOTween/Modules/DOTween.Modules.asmdef") != null));
             // Referencing the module types makes this a compile-time check; the assembly name proves they live in the DOTween.Modules asmdef.
             var moduleAssemblies = new[] { typeof(DOTweenModuleUI), typeof(DOTweenModuleSprite), typeof(DOTweenModuleAudio), typeof(DOTweenModulePhysics), typeof(DOTweenModulePhysics2D) }
                 .Select(t => t.Assembly.GetName().Name).Distinct().ToArray();
