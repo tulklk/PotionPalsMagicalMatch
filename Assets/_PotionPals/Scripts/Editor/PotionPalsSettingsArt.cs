@@ -25,6 +25,9 @@ namespace PotionPals.EditorTools
         public static readonly string BtnPrimary = P("Buttons", "Settings_Button_Primary"), BtnSecondary = P("Buttons", "Settings_Button_Secondary"),
                                       BtnDisabled = P("Buttons", "Settings_Button_Disabled"), CircleBase = P("Buttons", "Settings_Circle_Button_Base"),
                                       Close = P("Buttons", "Settings_Close_Button");
+        /// <summary>Secondary button with tighter corners (r 36) and 9-slice borders that contain the whole corner + lip.</summary>
+        public static readonly string BtnSecondarySquare = P("Buttons", "Settings_Button_Secondary_Square");
+        public static readonly Vector4 SquareBorders = new Vector4(58, 72, 58, 58);
         public static readonly string IconMusic = P("Icons", "Settings_Icon_Music"), IconSound = P("Icons", "Settings_Icon_Sound"),
                                       IconHaptics = P("Icons", "Settings_Icon_Haptics"), IconAlerts = P("Icons", "Settings_Icon_Alerts"),
                                       IconLanguage = P("Icons", "Settings_Icon_Language"), IconFeedback = P("Icons", "Settings_Icon_Feedback"),
@@ -34,7 +37,7 @@ namespace PotionPals.EditorTools
 
         public static string[] All => new[]
         {
-            PanelBG, Header, SectionBG, Divider, Star, BtnPrimary, BtnSecondary, BtnDisabled, CircleBase, Close,
+            PanelBG, Header, SectionBG, Divider, Star, BtnPrimary, BtnSecondary, BtnSecondarySquare, BtnDisabled, CircleBase, Close,
             IconMusic, IconSound, IconHaptics, IconAlerts, IconLanguage, IconFeedback, IconHome, IconCheck, IconCross, IconArrow,
             BadgeOn, BadgeOff,
         };
@@ -65,6 +68,7 @@ namespace PotionPals.EditorTools
             // ---------------- buttons
             Write(BtnPrimary, Pill(512, 192, Gold, GoldLight, GoldDark, GoldEdge, H("#B8711F")), 0, log, new Vector4(90, 40, 90, 60));
             Write(BtnSecondary, Pill(512, 192, H("#7C44B8"), H("#A46BDD"), H("#5B2C93"), H("#E9C46A"), H("#3E1F6A")), 0, log, new Vector4(90, 40, 90, 60));
+            WriteSquareSecondary(log);
             Write(BtnDisabled, Pill(512, 192, H("#6E687D"), H("#8C8699"), H("#575265"), H("#A9A2B6"), H("#3F3B4A")), 0, log, new Vector4(90, 40, 90, 60));
             Write(CircleBase, CircleButton(256, H("#9A5BD6"), H("#6B34A8"), H("#3E1F6A")), 0, log);
             Write(Close, CloseArt(256), 0, log);
@@ -252,10 +256,13 @@ namespace PotionPals.EditorTools
 
         // ==================================================================== buttons
         /// <summary>Rounded pill button with a darker lip underneath (3D), outline, gradient face and a top gloss band.</summary>
-        static Canvas Pill(int w, int h, Color face, Color faceTop, Color faceBottom, Color outline, Color lip)
+        /// <summary>Only the squarer secondary button (no other art is regenerated).</summary>
+        public static void WriteSquareSecondary(List<string> log) =>
+            Write(BtnSecondarySquare, Pill(512, 192, H("#7C44B8"), H("#A46BDD"), H("#5B2C93"), H("#E9C46A"), H("#3E1F6A"), 36f), 0, log, SquareBorders);
+
+        static Canvas Pill(int w, int h, Color face, Color faceTop, Color faceBottom, Color outline, Color lip, float r = 70f)
         {
             var c = new Canvas(w, h);
-            float r = 70f;
             Sdf body = (x, y) => RBox(x, y, w / 2f, h / 2f + 8, w / 2f - 10, h / 2f - 22, r);
             Sdf lipShape = Shift(body, 0, -12);
             c.Fill(Shift(lipShape, 0, -4), A(Ink, 0.35f), 4f);

@@ -22,6 +22,8 @@ namespace PotionPals.UI
         [SerializeField] private RectTransform cauldron;
         [SerializeField] private CanvasGroup tagline;
         [SerializeField] private RectTransform playButtonRoot;
+        /// <summary>The LEVEL (play) button: rewards fly into it.</summary>
+        public RectTransform PlayButtonRoot => playButtonRoot;
         [SerializeField] private RectTransform settingsButtonRoot;
 
         [Header("Interaction")]

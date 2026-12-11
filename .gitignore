@@ -83,3 +83,6 @@ desktop.ini
 *.md
 !/README.md
 *.md.meta
+
+# ---- Android native build intermediates (CMake/Gradle temp from Unity Android builds) ----
+/.utmp/

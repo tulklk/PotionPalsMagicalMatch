@@ -4,6 +4,7 @@ using NUnit.Framework;
 using PotionPals.Audio;
 using PotionPals.Core;
 using PotionPals.Gameplay;
+using PotionPals.LastChance;
 using PotionPals.Presentation;
 using PotionPals.UI;
 using UnityEngine;
@@ -88,11 +89,15 @@ namespace PotionPals.Tests
         {
             yield return StartLevel();
             yield return Play(Win());
-            yield return WaitFor(() => Find<ResultController>().IsVisible);
+            // a campaign win opens the celebration screen (rigged cat, dark backdrop) in result mode: REPLAY + Home
+            var victory = Find<VictoryScreenController>();
+            yield return WaitFor(() => victory.IsVisible);
+            Assert.IsTrue(victory.Current.ResultMode);
+            Assert.IsFalse(Find<ResultController>().IsVisible, "the old result popup stays for defeats only");
             Assert.AreEqual(FlowState.Victory, _flow.State);
             Assert.AreEqual(1, _flow.VictoryCount);
             Assert.AreEqual(0, _flow.DefeatCount);
-            Assert.IsTrue(Find<ResultController>().LastWasVictory);
+            Assert.IsTrue(victory.GetComponentsInChildren<Button>(true).Any(b => b.name == "HomeCTA" && b.gameObject.activeInHierarchy), "a big HOME button next to REPLAY");
             Assert.AreEqual(8, _flow.Session.MatchesCompleted);
             Assert.AreEqual(0, _flow.Tray.Count);
             Assert.AreEqual(0, _flow.Board.Views.Count);
@@ -103,11 +108,13 @@ namespace PotionPals.Tests
         {
             yield return StartLevel();
             yield return Play(Lose());
-            yield return WaitFor(() => Find<ResultController>().IsVisible);
+            var lc = Find<LastChanceController>();
+            yield return WaitFor(() => lc.State == LastChanceState.CountingDown);
+            Assert.IsFalse(Find<ResultController>().IsVisible, "the Last Chance panel replaces the old defeat popup");
             Assert.AreEqual(FlowState.Defeat, _flow.State);
             Assert.AreEqual(1, _flow.DefeatCount);
             Assert.AreEqual(7, _flow.Tray.Count);
-            Assert.IsFalse(Find<ResultController>().LastWasVictory);
+            Assert.AreEqual(1, lc.PresentCount);
             var any = _flow.Board.Views.Values.First(v => !v.IsBlocked);
             any.OnPointerClick(null);
             yield return null;
@@ -192,19 +199,22 @@ namespace PotionPals.Tests
         }
 
         [UnityTest]
-        public IEnumerator Result_Replay_And_Home_Buttons_Work()
+        public IEnumerator LastChance_Timeout_RestartsTheLevel_And_Home_Works()
         {
             yield return StartLevel();
+            var lc = Find<LastChanceController>();
+            lc.Settings.countdownSeconds = 1f; // short decision window for the suite
             yield return Play(Lose());
-            var result = Find<ResultController>();
-            yield return WaitFor(() => result.IsVisible);
-            result.transform.Find("Panel/Content/ReplayButton").GetComponent<Button>().onClick.Invoke();
-            yield return WaitFor(() => _flow.State == FlowState.Playing && !result.IsVisible);
+            yield return WaitFor(() => lc.State == LastChanceState.CountingDown);
+            yield return WaitFor(() => _flow.State == FlowState.Playing && !lc.IsOpen, 10f); // no tap: the same level restarts
+            Assert.AreEqual(1, lc.RestartCount);
             Assert.AreEqual(24, _flow.Board.Views.Count);
+            Assert.AreEqual(0, _flow.Tray.Count);
+            Assert.IsFalse(Find<ResultController>().IsVisible);
 
             yield return Play(Lose());
-            yield return WaitFor(() => result.IsVisible);
-            result.transform.Find("Panel/Content/HomeButton").GetComponent<Button>().onClick.Invoke();
+            yield return WaitFor(() => lc.State == LastChanceState.CountingDown);
+            lc.View.HomeButton.onClick.Invoke();
             yield return WaitFor(() => _flow.State == FlowState.Home);
             Assert.IsFalse(Find<HomeScreenController>() == null);
             Assert.IsTrue(Find<HomeScreenController>().gameObject.activeInHierarchy);

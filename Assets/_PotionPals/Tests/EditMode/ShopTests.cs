@@ -224,13 +224,14 @@ namespace PotionPals.Tests
         [Test]
         public void Prices_FormatPerLanguage_MockShowsDemoLabels()
         {
-            Assert.AreEqual("₫149,000", ShopFormat.Vnd(149000));
+            Assert.AreEqual("149.000 " + ShopFormat.DongSign, ShopFormat.Vnd(149000), "store-style VND price in every language");
             Assert.AreEqual("15,000", ShopFormat.Group(15000));
             Loc.SetLanguage(Loc.Vietnamese);
-            Assert.AreEqual("149.000₫", ShopFormat.Vnd(149000));
+            Assert.AreEqual("149.000 " + ShopFormat.DongSign, ShopFormat.Vnd(149000));
+            Assert.AreEqual("15.000", ShopFormat.Group(15000));
             Loc.SetLanguage(Loc.English);
             var d = Catalog().Find("bundle_apprentice");
-            Assert.AreEqual("₫149,000", ShopService.PriceLabel(d, out bool demo)); Assert.IsTrue(demo, "no store: demo price");
+            Assert.AreEqual("149.000 " + ShopFormat.DongSign, ShopService.PriceLabel(d, out bool demo)); Assert.IsTrue(demo, "no store: demo price");
             Mock();
             ShopService.PriceLabel(d, out demo); Assert.IsTrue(demo, "mock store: still labelled demo");
         }

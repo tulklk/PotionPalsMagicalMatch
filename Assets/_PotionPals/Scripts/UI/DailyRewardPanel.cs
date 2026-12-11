@@ -15,7 +15,9 @@ namespace PotionPals.UI
     /// <summary>
     /// Daily Magic Rewards popup (one prefab-like object, one small state machine):
     /// Available (three mystery gifts) → Committing (input locked, claim saved) → Opening (selected gift opens) →
-    /// RewardRevealed / GrandRewardRevealed (real committed reward; won coins pop at the screen centre after the panel closes and fly to the Home coin bar) → Claimed (countdown).
+    /// RewardRevealed / GrandRewardRevealed (real committed reward; two buttons: Collect and Collect x2 — the x2 is an ad, raised as
+    /// <see cref="DoubleRequested"/>) → Collect closes the panel, the rewards pop at the screen centre (icon + amount), then coins
+    /// fly to the Home coin bar and boosters into the Home LEVEL button → Claimed (countdown).
     /// Every reward shown comes from the committed transaction; animations never grant anything.
     /// </summary>
     [DisallowMultipleComponent]
@@ -74,6 +76,10 @@ namespace PotionPals.UI
         [SerializeField] private Sprite shuffleIcon;
         [SerializeField] private Sprite magicIcon;
 
+        [Header("Collect")]
+        [Tooltip("Where won boosters fly (the Home LEVEL button). Found on the Home screen when empty.")]
+        [SerializeField] private RectTransform boosterTarget;
+
         [Header("Coin fly")]
         [SerializeField] private RectTransform flyLayer;
         [SerializeField] private Image[] flyCoins = new Image[0];
@@ -89,10 +95,25 @@ namespace PotionPals.UI
         public int ClaimRequests { get; private set; }
         /// <summary>Coins won in this opening wait for the panel to close, then fly from the screen centre to the coin bar.</summary>
         public bool CoinFlightPending => _coinFlightPending;
-        public bool CoinsFlying => _flights.Count > 0;
+        public bool CoinsFlying { get { foreach (var t in _flights) if (t != null && t.IsActive()) return true; return false; } }
         /// <summary>Coin bar target of the flight (the Home coin HUD).</summary>
         public CoinHudView CoinHud => coinHud;
         public event Action<DailyRewardPanelState> StateChanged;
+        /// <summary>"Collect x2" (watch an ad): the committed reward on screen. Hook the rewarded ad here; nothing is granted by the panel.</summary>
+        public event Action<RewardBundle> DoubleRequested;
+        /// <summary>The "Collect x2" button (created next to Collect in the reveal).</summary>
+        public Button DoubleButton => _double;
+        /// <summary>Rewards shown at the screen centre after Collect, before they fly.</summary>
+        public int CentrePopsShown { get; private set; }
+
+        private RewardBundle _centreReward;
+        private Button _double;
+        private TextMeshProUGUI _contLabel, _doubleLabel;
+        private bool _layoutCaptured;
+        private Vector2 _contPos, _contSize;
+        private readonly List<RectTransform> _pops = new List<RectTransform>();
+        private readonly List<Image> _popIcons = new List<Image>();
+        private readonly List<TextMeshProUGUI> _popAmounts = new List<TextMeshProUGUI>();
 
         private DailyRewardOffer _offer;
         private Sequence _seq;
@@ -123,7 +144,7 @@ namespace PotionPals.UI
 
         private void OnFlowState(FlowState s)
         {
-            if (s != FlowState.Home) _coinFlightPending = false; // no flight over the level: the bar syncs when the panel closes
+            if (s != FlowState.Home) { _coinFlightPending = false; _centreReward = null; } // no flight over the level: the bar syncs when the panel closes
             if (s != FlowState.Home && popup != null && popup.IsOpen) Close(); // committed rewards are safe; only the view goes away
             if (s != FlowState.Home && _flights.Count > 0) SettleCoins(); // leaving Home mid-flight: the bar just shows the saved balance
         }
@@ -153,7 +174,8 @@ namespace PotionPals.UI
         {
             KillAll();
             if (coinHud != null) coinHud.SetRaised(false, null);
-            if (_coinFlightPending) { _coinFlightPending = false; FlyCoinsFromCentre(); return; }
+            if (_centreReward != null) { var r = _centreReward; _centreReward = null; _coinFlightPending = false; ShowCentreRewards(r); return; }
+            if (_coinFlightPending) { _coinFlightPending = false; FlyCoinsFrom(CentreOfScreen()); return; }
             if (coinHud != null) coinHud.SyncNow(); // the HUD always ends on the real balance
             _deferredHud = false;
         }
@@ -402,14 +424,15 @@ namespace PotionPals.UI
             // won coins: the bar keeps the old value until they land (they fly when the panel closes)
             if (coinCard >= 0 && animate && _deferredHud) _coinFlightPending = true;
             else if (_deferredHud && coinHud != null) { coinHud.Release(0.3f); _deferredHud = false; }
-            SetContinue(true, 0.35f);
+            _centreReward = animate ? reward : null; // shown at the screen centre (then flown) once the panel closes
+            SetContinue(true, 0.35f, pair: true);    // Collect + Collect x2
             SetState(grand ? DailyRewardPanelState.GrandRewardRevealed : DailyRewardPanelState.RewardRevealed);
             UpdateTrack(PlayerProgressService.Load());
         }
 
         private void Celebrate()
         {
-            Spawn(confettiFx, openPoint.position, new Color(1f, 0.85f, 0.45f));
+            ConfettiCannons.Fire(this, confettiFx); // confetti fired from both screen sides (not a rain from the top)
             Play(config.grandCelebration);
             Haptics.Play(Haptics.Strength.Medium);
             if (cat != null) cat.DOPunchScale(Vector3.one * 0.16f, 0.5f, 5, 0.6f).SetUpdate(true).SetLink(gameObject);
@@ -421,18 +444,19 @@ namespace PotionPals.UI
         /// After the panel closes: a small group of coins (never one per unit) pops out at the centre of the screen, hangs there a
         /// moment, then flies to the Home coin bar, which counts up when the first coin lands. The balance was saved long before.
         /// </summary>
-        private void FlyCoinsFromCentre()
+        private Vector3 CentreOfScreen() => flyLayer != null ? flyLayer.TransformPoint(flyLayer.rect.center) : transform.position;
+
+        private void FlyCoinsFrom(Vector3 centre, bool fresh = true)
         {
             if (coinHud == null || !coinHud.isActiveAndEnabled || flyLayer == null || !flyLayer.gameObject.activeInHierarchy || flyCoins.Length == 0)
             {
                 SettleCoins();
                 return;
             }
-            KillFlights();
+            if (fresh) KillFlights();
             flyLayer.SetAsLastSibling();
             int n = Mathf.Clamp(config.flyingCoins, 1, flyCoins.Length);
             var target = coinHud.Icon.position;
-            var centre = flyLayer.TransformPoint(flyLayer.rect.center);
             float unit = flyLayer.lossyScale.x; // UI units → world
             var rng = new System.Random(n * 7919 + Environment.TickCount);
             float R(float a, float b) => a + (float)rng.NextDouble() * (b - a);
@@ -470,9 +494,111 @@ namespace PotionPals.UI
                         if (first && coinHud != null) { coinHud.Release(config.coinFlight * 0.9f); _deferredHud = false; }
                         if (coinHud != null) coinHud.Punch();
                         if (first || final) Play(config.coinCollect);
-                        if (--_coinsInFlight <= 0) _flights.Clear();
+                        --_coinsInFlight;
                     });
                 _flights.Add(s);
+            }
+        }
+
+        // ================================================================== Collect → rewards at the centre → fly
+        /// <summary>
+        /// After Collect (the panel has closed): each won reward pops at the centre of the screen (big icon + "×amount"), holds a
+        /// moment, then coins burst out and fly to the Home coin bar while boosters fly into the Home LEVEL button. Everything was
+        /// saved before the panel even opened the gift: this only shows it.
+        /// </summary>
+        private void ShowCentreRewards(RewardBundle reward)
+        {
+            if (flyLayer == null || !flyLayer.gameObject.activeInHierarchy || reward == null || reward.items.Count == 0) { SettleCoins(); return; }
+            if (boosterTarget == null)
+            {
+                var home = FindFirstObjectByType<HomeScreenController>(FindObjectsInactive.Include);
+                if (home != null) boosterTarget = home.PlayButtonRoot;
+            }
+            KillFlights();
+            flyLayer.SetAsLastSibling();
+            int n = Mathf.Min(reward.items.Count, 4);
+            EnsurePops(n);
+            var centre = CentreOfScreen();
+            float unit = flyLayer.lossyScale.x;
+            float spacing = (n <= 2 ? 300f : 230f) * unit;
+            CentrePopsShown = n;
+            Play(config.magicReveal);
+            for (int i = 0; i < n; i++)
+            {
+                var item = reward.items[i];
+                var pop = _pops[i]; var icon = _popIcons[i]; var amount = _popAmounts[i];
+                pop.gameObject.SetActive(true);
+                pop.position = centre + new Vector3((i - (n - 1) * 0.5f) * spacing, 40f * unit, 0f);
+                pop.localScale = Vector3.zero;
+                icon.sprite = IconFor(item.kind);
+                icon.rectTransform.localPosition = Vector3.zero; icon.rectTransform.localScale = Vector3.one;
+                var ic = icon.color; ic.a = 1f; icon.color = ic;
+                if (amount != null) { amount.text = "×" + item.amount; amount.alpha = 1f; }
+                bool coins = item.kind == RewardKind.Coins;
+                float hold = 0.75f + i * 0.12f;
+                var s = DOTween.Sequence().SetUpdate(true).SetLink(flyLayer.gameObject)
+                    .Append(pop.DOScale(1.12f, 0.3f).SetEase(Ease.OutBack, 2.2f))
+                    .Append(pop.DOScale(1f, 0.12f))
+                    .AppendInterval(hold);
+                if (coins)
+                {
+                    // the coin bursts into a few coins that fly up to the coin bar
+                    s.AppendCallback(() => { FlyCoinsFrom(pop.position, fresh: false); });
+                    s.Append(pop.DOScale(0f, 0.18f).SetEase(Ease.InBack));
+                }
+                else
+                {
+                    var target = boosterTarget != null && boosterTarget.gameObject.activeInHierarchy ? boosterTarget : null;
+                    if (amount != null) s.Join(DOTween.To(() => amount.alpha, a => amount.alpha = a, 0f, 0.2f).SetDelay(0.6f));
+                    if (target != null)
+                    {
+                        var from = pop.position; var to = target.position;
+                        var dist = Vector3.Distance(from, to);
+                        var c1 = from + new Vector3(0f, dist * 0.25f, 0f); var c2 = to + new Vector3((from.x - to.x) * 0.3f, dist * 0.3f, 0f);
+                        float dur = config.coinFlight * 1.1f;
+                        s.Append(Bezier.WorldPath(pop, from, c1, c2, to, dur).SetEase(Ease.InCubic))
+                         .Join(pop.DOScale(0.45f, dur).SetEase(Ease.InQuad))
+                         .AppendCallback(() =>
+                         {
+                             Play(config.boosterReward);
+                             target.DOKill(true);
+                             target.DOPunchScale(Vector3.one * 0.12f, 0.35f, 6, 0.6f).SetUpdate(true).SetLink(target.gameObject);
+                         });
+                    }
+                    else s.Append(pop.DOScale(0f, 0.2f).SetEase(Ease.InBack));
+                }
+                s.AppendCallback(() => pop.gameObject.SetActive(false));
+                _flights.Add(s);
+            }
+            if (reward.items.FindIndex(x => x.kind == RewardKind.Coins) < 0 && coinHud != null) { coinHud.SyncNow(); _deferredHud = false; }
+        }
+
+        /// <summary>Centre reward pops (icon + amount), built once in the fly layer from the panel's own card art.</summary>
+        private void EnsurePops(int n)
+        {
+            while (_pops.Count < n)
+            {
+                var go = new GameObject("RewardPop" + _pops.Count, typeof(RectTransform)) { layer = flyLayer.gameObject.layer };
+                var rt = (RectTransform)go.transform;
+                rt.SetParent(flyLayer, false);
+                rt.sizeDelta = new Vector2(200f, 240f);
+                var iconGo = new GameObject("Icon", typeof(RectTransform)) { layer = go.layer };
+                var irt = (RectTransform)iconGo.transform; irt.SetParent(rt, false); irt.sizeDelta = new Vector2(170f, 170f); irt.anchoredPosition = new Vector2(0f, 20f);
+                var img = iconGo.AddComponent<Image>(); img.preserveAspect = true; img.raycastTarget = false;
+                TextMeshProUGUI amount = null;
+                var src = cards.Length > 0 && cards[0] != null ? cards[0].Amount : null;
+                if (src != null)
+                {
+                    amount = Instantiate(src, rt);
+                    amount.name = "Amount"; amount.raycastTarget = false;
+                    var art = amount.rectTransform;
+                    art.anchorMin = art.anchorMax = new Vector2(0.5f, 0.5f); art.pivot = new Vector2(0.5f, 0.5f);
+                    art.anchoredPosition = new Vector2(0f, -95f); art.sizeDelta = new Vector2(260f, 70f); art.localScale = Vector3.one;
+                    amount.alignment = TextAlignmentOptions.Center;
+                    amount.enableAutoSizing = false; amount.fontSize = 58f;
+                }
+                go.SetActive(false);
+                _pops.Add(rt); _popIcons.Add(img); _popAmounts.Add(amount);
             }
         }
 
@@ -490,6 +616,8 @@ namespace PotionPals.UI
             foreach (var f in _flights) f?.Kill();
             _flights.Clear();
             foreach (var c in flyCoins) if (c != null) c.gameObject.SetActive(false);
+            foreach (var p in _pops) if (p != null) p.gameObject.SetActive(false);
+            CentrePopsShown = 0;
         }
 
         // ================================================================== footer / countdown
@@ -500,16 +628,67 @@ namespace PotionPals.UI
             Close();
         }
 
-        private void SetContinue(bool on, float delay = 0f)
+        /// <param name="pair">The reveal: "Collect" + "Collect x2" side by side; otherwise one centred "Continue".</param>
+        private void SetContinue(bool on, float delay = 0f, bool pair = false)
         {
             if (continueButton == null) return;
+            EnsureDouble();
             var rt = (RectTransform)continueButton.transform;
             rt.DOKill();
+            float w = Mathf.Min(_contSize.x, 330f), half = w * 0.5f + 18f;
+            rt.sizeDelta = pair ? new Vector2(w, _contSize.y) : _contSize;
+            rt.anchoredPosition = pair ? _contPos + new Vector2(-half, 0f) : _contPos;
+            if (_contLabel != null) _contLabel.text = Loc.T(pair ? "daily_collect" : "daily_continue");
             continueButton.gameObject.SetActive(on);
             continueButton.interactable = on;
+            if (_double != null)
+            {
+                var drt = (RectTransform)_double.transform;
+                drt.DOKill();
+                bool show = on && pair;
+                _double.gameObject.SetActive(show);
+                _double.interactable = show;
+                if (show)
+                {
+                    drt.sizeDelta = new Vector2(w, _contSize.y);
+                    drt.anchoredPosition = _contPos + new Vector2(half, 0f);
+                    if (_doubleLabel != null) _doubleLabel.text = Loc.T("daily_collect_x2");
+                    drt.localScale = Vector3.zero;
+                    drt.DOScale(1f, 0.3f).SetEase(Ease.OutBack, 2f).SetDelay(delay + 0.08f).SetUpdate(true).SetLink(gameObject);
+                }
+            }
             if (!on) return;
             rt.localScale = Vector3.zero;
             rt.DOScale(1f, 0.3f).SetEase(Ease.OutBack, 2f).SetDelay(delay).SetUpdate(true).SetLink(gameObject);
+        }
+
+        /// <summary>"Collect x2" is a copy of the Continue button (same art, green tint), made once next to it.</summary>
+        private void EnsureDouble()
+        {
+            if (_layoutCaptured) return;
+            _layoutCaptured = true;
+            var rt = (RectTransform)continueButton.transform;
+            _contPos = rt.anchoredPosition; _contSize = rt.sizeDelta;
+            _contLabel = continueButton.GetComponentInChildren<TextMeshProUGUI>(true);
+            _double = Instantiate(continueButton, rt.parent);
+            _double.name = "DoubleButton";
+            _double.onClick.RemoveAllListeners();
+            _double.onClick.AddListener(OnDouble);
+            if (_double.targetGraphic is Image di) di.color = new Color(0.55f, 1f, 0.5f, 1f); // green: the "watch an ad" offer
+            _doubleLabel = _double.GetComponentInChildren<TextMeshProUGUI>(true);
+            _double.gameObject.SetActive(false);
+        }
+
+        private void OnDouble()
+        {
+            if (State != DailyRewardPanelState.RewardRevealed && State != DailyRewardPanelState.GrandRewardRevealed) return;
+            if (DoubleRequested != null)
+            {
+                var p = PlayerProgressService.Load();
+                DoubleRequested(p.dailyRewards.lastReward); // the rewarded ad + the extra grant are handled by the listener
+                return;
+            }
+            SetMessage(Loc.T("daily_ad_soon"));             // ads are not wired yet
         }
 
         private void SetMessage(string text)

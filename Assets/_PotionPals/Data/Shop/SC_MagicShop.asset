@@ -170,7 +170,7 @@ MonoBehaviour:
     nameKey: shop_bundle_legendary
     descriptionKey: 
     artwork: {fileID: 21300000, guid: 5e9708171a177ee46a154131b1829f6a, type: 3}
-    artworkScale: 1.08
+    artworkScale: 0.82
     rewards:
     - kind: 0
       amount: 15000

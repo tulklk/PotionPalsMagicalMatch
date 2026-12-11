@@ -174,6 +174,7 @@ namespace PotionPals.EditorTools
             R("settingsPopup", settingsPopup); R("resultPopup", result.GetComponent<UIPopup>());
             R("tileSelect", Fx("VFX_TileSelect")); R("tileTrail", Fx("VFX_TileTrail")); R("tileLanding", Fx("VFX_TileLanding"));
             R("tileUnlock", Fx("VFX_TileUnlock")); R("matchBurst", Fx("VFX_MatchBurst")); R("energyTransfer", Fx("VFX_EnergyTransfer"));
+            R("comboSpell", Fx("VFX_ComboSpell")); R("comboPillar", Fx("VFX_ComboPillar")); R("ingredientBurst", Fx("VFX_IngredientBurst"));
             R("victoryBurst", Fx("VFX_VictoryBurst")); R("defeatSmoke", Fx("VFX_DefeatSmoke"));
             so.ApplyModifiedPropertiesWithoutUndo();
 
@@ -214,13 +215,28 @@ namespace PotionPals.EditorTools
         {
             var vp = AssetDatabase.LoadAssetAtPath<VolumeProfile>(PotionPalsPaths.VolumeProfile);
             if (vp == null || !vp.TryGet(out Bloom b)) return;
-            if (Mathf.Approximately(b.threshold.value, 1.3f) && Mathf.Approximately(b.intensity.value, 0.7f)) return;
-            b.threshold.Override(1.3f);
-            b.intensity.Override(0.7f);
-            b.scatter.Override(0.68f);
-            b.tint.Override(new Color(1f, 0.93f, 0.85f));
-            EditorUtility.SetDirty(vp);
-            log.Add("Bloom tuned: threshold 1.3, intensity 0.7, scatter 0.68, warm tint");
+            if (!Mathf.Approximately(b.threshold.value, 1.3f) || !Mathf.Approximately(b.intensity.value, 0.7f))
+            {
+                b.threshold.Override(1.3f);
+                b.intensity.Override(0.7f);
+                b.scatter.Override(0.68f);
+                b.tint.Override(new Color(1f, 0.93f, 0.85f));
+                EditorUtility.SetDirty(vp);
+                log.Add("Bloom tuned: threshold 1.3, intensity 0.7, scatter 0.68, warm tint");
+            }
+            if (OptimizeBloom(b)) { EditorUtility.SetDirty(vp); log.Add("Bloom: quarter-resolution pyramid (mobile GPU)"); }
+        }
+
+        /// <summary>
+        /// Mobile cost: bloom only lifts soft HDR VFX glows, so a quarter-resolution pyramid looks the same while the
+        /// prefilter and blur passes touch ~4x fewer pixels at 1080x2400 (bandwidth-bound on Mali/Adreno).
+        /// </summary>
+        public static bool OptimizeBloom(Bloom b)
+        {
+            if (b.downscale.overrideState && b.downscale.value == BloomDownscaleMode.Quarter && b.highQualityFiltering.overrideState && !b.highQualityFiltering.value) return false;
+            b.downscale.Override(BloomDownscaleMode.Quarter);
+            b.highQualityFiltering.Override(false);
+            return true;
         }
     }
 }

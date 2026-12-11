@@ -110,6 +110,7 @@ namespace PotionPals.EditorTools
             // Language row
             var lang = RowButton(content, "LanguageButton", A.BtnSecondary, A.IconLanguage, "language", T, new Vector2(840, 140));
             B.Place(lang, new Vector2(0.5f, 1f), new Vector2(0, -516), new Vector2(840, 140));
+            Squarer(lang); // corners like the Home LEVEL button
             var value = B.Text(B.Child("ST_Value", lang), "English", T.titleFont, null, 40, Cream, FontStyles.Normal, TextAlignmentOptions.MidlineRight);
             B.Place(value.rectTransform, new Vector2(1f, 0.5f), new Vector2(-250, 6), new Vector2(330, 80));
             value.rectTransform.pivot = new Vector2(0.5f, 0.5f);
@@ -208,6 +209,7 @@ namespace PotionPals.EditorTools
             var star = B.Img(B.Child("Star", header), B.Sp(A.Star), Color.white, preserve: true);
             B.Place(star.rectTransform, new Vector2(0.5f, 1f), new Vector2(0, 4), new Vector2(104, 104));
             B.Idle(star.gameObject, UIIdleMotion.Motion.Sway, 6f, 2.6f);
+            if (titleKey == "settings_title" || titleKey == "language_title") star.gameObject.SetActive(false); // no big star over these headers
             var title = B.Text(B.Child("ST_Title", header), "SETTINGS", T.titleFont, null, 70, Cream, FontStyles.Normal);
             B.Stretch(title.rectTransform, 70, 30, 70, 24);
             SetKey(title.gameObject.AddComponent<LocalizedText>(), titleKey);
@@ -228,7 +230,20 @@ namespace PotionPals.EditorTools
             var root = PopupShell(layer, "Popup_Language", new Vector2(780, 560), "language_title", T, out _, out _, out var content, out _);
             en = LanguageOption(content, "Option_English", Loc.NativeName(Loc.English), -250, T, out enCheck);
             vi = LanguageOption(content, "Option_Vietnamese", Loc.NativeName(Loc.Vietnamese), -410, T, out viCheck);
+            Squarer((RectTransform)en.transform); Squarer((RectTransform)vi.transform);
             return root;
+        }
+
+        /// <summary>Less rounded secondary button (tighter 9-slice corners, close to the Home LEVEL button).</summary>
+        static void Squarer(RectTransform button)
+        {
+            var body = button.Find("Body");
+            var img = body != null ? body.GetComponent<Image>() : button.GetComponent<Image>();
+            if (img == null) return;
+            var square = AssetDatabase.LoadAssetAtPath<Sprite>(PotionPalsSettingsArt.BtnSecondarySquare);
+            if (square != null) img.sprite = square; // own art: the pill art distorts when its corners are squeezed
+            img.type = Image.Type.Sliced;
+            img.pixelsPerUnitMultiplier = 1.4f;
         }
 
         static Button LanguageOption(RectTransform parent, string name, string label, float y, UITheme T, out Image check)

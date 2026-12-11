@@ -90,6 +90,14 @@ namespace PotionPals.EditorTools
             (Sfx.ComboAmazing, CH + "magical-transformation.ogg", AudioBus.Magic, 0.85f, 0f, 0.25f),
             (Sfx.ComboMagical, WI + "success_04_moon_blessing.ogg", AudioBus.Magic, 0.9f, 0f, 0.3f),
             (Sfx.FinalMatch, CH + "holy-light-spell.ogg", AudioBus.Result, 0.85f, 0f, 1f),
+            // Last Chance – Magic Revival (no cat-sob clip exists in the project: none is faked)
+            (Sfx.LastChanceAppear, WI + "cancel_01_music_box_fall.ogg", AudioBus.Result, 0.6f, 0f, 1f),
+            (Sfx.CountdownTick, WI + "hover_01_music_box_tick.ogg", AudioBus.UI, 0.5f, 0f, 0.3f),
+            (Sfx.ReviveConfirm, WI + "confirm_04_moon_chime.ogg", AudioBus.UI, 0.8f, 0f, 0.5f),
+            (Sfx.HopeChime, WI + "confirm_01_music_box_rise.ogg", AudioBus.Magic, 0.55f, 0f, 0.5f),
+            (Sfx.ReviveCast, WC + "charm_blessing_cast.ogg", AudioBus.Magic, 0.75f, 0f, 0.5f),
+            (Sfx.ReviveSuccess, WC + "page_glow_reveal.ogg", AudioBus.Result, 0.75f, 0f, 0.5f),
+            (Sfx.CatHappy, WC + "black_cat_familiar_purr.ogg", AudioBus.Magic, 0.35f, 0f, 1f),
         };
 
         public static float ToDb(float linear) => linear <= 0.0001f ? -80f : 20f * Mathf.Log10(linear);

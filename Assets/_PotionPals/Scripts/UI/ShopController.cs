@@ -172,13 +172,15 @@ namespace PotionPals.UI
         {
             if (page == null) return;
             int shown = 0;
-            for (int i = 0; i < page.childCount && shown < 5; i++) // cards beyond the first screen are left alone
+            // every card of the page takes part, in order: a card left out would sit there at full opacity while the ones
+            // above it are still fading in (the 6th coin pack popped in first). The delay is capped so a long page never waits.
+            for (int i = 0; i < page.childCount; i++)
             {
                 var c = page.GetChild(i);
                 if (!c.gameObject.activeSelf || !c.TryGetComponent<CanvasGroup>(out var g)) continue;
                 c.DOKill(true); g.DOKill(true);
                 g.alpha = 0f; c.localScale = Vector3.one * 0.94f;
-                float d = 0.06f + shown * 0.045f;
+                float d = 0.06f + Mathf.Min(shown, 7) * 0.05f;
                 g.DOFade(1f, 0.2f).SetDelay(d).SetUpdate(true).SetLink(c.gameObject);
                 c.DOScale(1f, 0.26f).SetDelay(d).SetEase(Ease.OutBack, 1.6f).SetUpdate(true).SetLink(c.gameObject);
                 shown++;
@@ -422,11 +424,8 @@ namespace PotionPals.UI
         // ================================================================== out of booster (gameplay)
         private void OnOutOfCharges(BoosterType t)
         {
-            if (message == null || IsOpen) return;
-            _messagePausedGame = flow != null && flow.PauseForOverlay(); // the prompt is modal: no tile input behind it
-            string name = Loc.T(t == BoosterType.Undo ? "booster_undo" : t == BoosterType.Shuffle ? "booster_shuffle" : "booster_magic");
-            var icon = t == BoosterType.Undo ? undoIcon : t == BoosterType.Shuffle ? shuffleIcon : magicIcon;
-            message.Show(Loc.T("shop_out_of", name), Loc.T("shop_out_of_body"), icon, Loc.T("shop_open"), () => Open(ShopCategory.Boosters));
+            if (IsOpen) return;
+            Open(ShopCategory.Boosters); // the "+" on an empty booster opens the Boosters tab right away (the level waits under it)
         }
 
         private void OnMessageClosed()

@@ -16,7 +16,7 @@ namespace PotionPals.EditorTools
 {
     /// <summary>
     /// Game-feel assets (idempotent, deterministic):
-    /// Voronoi tile fracture templates (Low 8 / Medium 16 / High 16 shards) + matching crack texture, PF_TileShatter,
+    /// Voronoi tile fracture templates (Low 4 / Medium 6 / High 8 cells; the combo tier adds small chips up to its piece count) + matching crack texture, PF_TileShatter,
     /// the Crack layer on PF_Tile, Magic Combo profile + per-tier Baloo 2 ExtraBold outline presets, and the small FTUE teaching
     /// boards (LD_Tutorial01 = 3 tiles, LD_Tutorial02 = 9 tiles). Campaign boards are never overwritten here.
     /// </summary>
@@ -29,7 +29,7 @@ namespace PotionPals.EditorTools
         public const string ShatterPrefab = PotionPalsPaths.Root + "/Prefabs/VFX/PF_TileShatter.prefab";
         public const string Tutorial01 = PotionPalsPaths.Root + "/Data/Levels/LD_Tutorial01.asset";
         public const string Tutorial02 = PotionPalsPaths.Root + "/Data/Levels/LD_Tutorial02.asset";
-        public const int MaxShards = 18;
+        public const int MaxShards = 48; // 25 cells (High) + chips, growing with the combo power
         public const string TrayFramePath = PotionPalsPaths.Root + "/Art/UI/Frames/T_TrayFrame.png";
         public const string TraySlotPath = PotionPalsPaths.Root + "/Art/UI/Frames/T_TraySlot.png";
         /// <summary>Chunky tile base (Tools/TileArt/make_thick_tile.js, derived from Tile_Base): same canvas and opaque bounds, a
@@ -146,19 +146,32 @@ namespace PotionPals.EditorTools
         }
 
         // ================================================================== fracture templates
+        /// <summary>Re-applies only the shatter + combo data (profiles), nothing else of the game-feel build.</summary>
+        public static List<string> ApplyShatterAndComboData()
+        {
+            var log = new List<string>();
+            EnsureShatterProfile(log);
+            EnsureComboProfile(log);
+            AssetDatabase.SaveAssets();
+            log.Add("Shatter + combo profiles applied");
+            return log;
+        }
+
         private static ShatterProfile EnsureShatterProfile(List<string> log)
         {
             var p = AssetDatabase.LoadAssetAtPath<ShatterProfile>(ShatterPath);
             bool created = p == null;
             if (created) { p = ScriptableObject.CreateInstance<ShatterProfile>(); AssetDatabase.CreateAsset(p, ShatterPath); }
-            p.low = Fracture(4, 2, 11, p.iconRect);
-            p.medium = Fracture(4, 4, 23, p.iconRect);  // 16 shards: a fuller shower of debris
-            p.high = Fracture(4, 4, 37, p.iconRect);
-            // a shower of small shards (16 per tile, −20 % size): a short outward pop, then they rain down past the tray
-            // (strong gravity, random spin), shrinking a little and fading only near the end so the fall stays visible
-            p.speed = new Vector2(130f, 300f); p.upwardBias = 120f; p.gravity = 2600f; p.spin = 620f;
-            p.lifetime = new Vector2(0.8f, 1.15f); p.endScale = new Vector2(0.55f, 0.8f);
-            p.shardScale = 0.8f; p.fadeStart = 0.7f;
+            p.low = Fracture(2, 2, 11, p.iconRect);     // 4 cells
+            p.medium = Fracture(3, 2, 23, p.iconRect);  // 6 cells = a plain match
+            p.high = Fracture(4, 2, 37, p.iconRect);    // 8 cells
+            // the combo tier asks for 6 / 8 / 10 / 12 / 15 pieces: cells first, then small chips (35–55 % of a cell)
+            p.lowPieces = 0.7f; p.highPieces = 1.25f; p.chipScale = new Vector2(0.35f, 0.55f); p.chipSpeedBoost = 1.2f;
+            p.iconOnShards = false; // plain ceramic debris; the ingredient bursts into its own particles (VFX_IngredientBurst)
+            // a short pop and a short fall: gone in 0.5–0.8 s, fading from half-way, so the debris never lingers over the board
+            p.speed = new Vector2(90f, 200f); p.upwardBias = 50f; p.gravity = 1800f; p.spin = 520f;
+            p.lifetime = new Vector2(0.5f, 0.8f); p.endScale = new Vector2(0.5f, 0.75f);
+            p.shardScale = 0.8f; p.fadeStart = 0.5f;
             EditorUtility.SetDirty(p);
             if (created) log.Add($"Shatter profile {ShatterPath}: {p.low.fragments.Length}/{p.medium.fragments.Length}/{p.high.fragments.Length} shards (Low/Medium/High)");
             return p;
@@ -299,6 +312,7 @@ namespace PotionPals.EditorTools
         // ================================================================== PF_TileShatter
         private static void EnsureShatterPrefab(List<string> log)
         {
+            if (AssetDatabase.LoadAssetAtPath<GameObject>(ShatterPrefab) != null) { GrowShatterPrefab(log); return; }
             var root = B.NewRect("PF_TileShatter", null);
             root.sizeDelta = Vector2.zero;
             var fx = root.gameObject.AddComponent<TileShatterEffect>();
@@ -329,6 +343,70 @@ namespace PotionPals.EditorTools
             if (!existed) log.Add("Prefab " + ShatterPrefab + " (" + MaxShards + " pooled shards)");
         }
 
+        /// <summary>
+        /// Screen_Gameplay/ComboVfxArea (+ ComboAnchor): the gameplay VFX area from just under the tray to just above the booster bar,
+        /// stretched with fixed offsets (the tray is pinned to the top, the booster bar to the bottom, so the area follows every aspect
+        /// ratio). The anchor sits under the combo text, pinned to the area's top. Idempotent.
+        /// </summary>
+        public static ComboPresentationArea EnsureComboArea(RectTransform screen, RectTransform tray, RectTransform boosterBar, RectTransform comboText, List<string> log)
+        {
+            const float margin = 8f, anchorBelowTop = 150f;
+            var t = screen.Find("ComboVfxArea") as RectTransform;
+            if (t == null) { t = B.Child("ComboVfxArea", screen); log.Add("ComboVfxArea created"); }
+            t.anchorMin = Vector2.zero; t.anchorMax = Vector2.one; t.pivot = new Vector2(0.5f, 0.5f);
+            var w = new Vector3[4];
+            float LocalY(RectTransform r, int corner) { r.GetWorldCorners(w); return screen.InverseTransformPoint(w[corner]).y; }
+            var sr = screen.rect;
+            float top = LocalY(tray, 0) - margin, bottom = LocalY(boosterBar, 1) + margin;
+            t.offsetMin = new Vector2(0f, bottom - sr.yMin);
+            t.offsetMax = new Vector2(0f, top - sr.yMax);
+            t.SetSiblingIndex(0); // drawing nothing itself; keeps it out of the way of the UI order
+            var area = t.GetComponent<ComboPresentationArea>();
+            if (area == null) area = t.gameObject.AddComponent<ComboPresentationArea>();
+            var a = t.Find("ComboAnchor") as RectTransform;
+            if (a == null) a = B.Child("ComboAnchor", t);
+            a.anchorMin = a.anchorMax = new Vector2(0.5f, 1f); a.pivot = new Vector2(0.5f, 0.5f); a.sizeDelta = Vector2.zero;
+            // centred in the gap between the tray and the board (the combo text sits over its upper half)
+            a.anchoredPosition = new Vector2(0f, -anchorBelowTop);
+            var so = new SerializedObject(area);
+            so.FindProperty("anchor").objectReferenceValue = a;
+            so.FindProperty("feather").floatValue = 70f;
+            so.ApplyModifiedPropertiesWithoutUndo();
+            log.Add($"ComboVfxArea y {bottom:0}..{top:0}, anchor {anchorBelowTop:0} below its top (screen-local)");
+            return area;
+        }
+
+        /// <summary>Adds pooled shards to the existing PF_TileShatter in place (keeps its GUID and every serialized reference).</summary>
+        public static void GrowShatterPrefab(List<string> log)
+        {
+            var root = PrefabUtility.LoadPrefabContents(ShatterPrefab);
+            try
+            {
+                var fx = root.GetComponent<TileShatterEffect>();
+                var so = new SerializedObject(fx);
+                var sp = so.FindProperty("shards"); var bp = so.FindProperty("baseGraphics"); var ip = so.FindProperty("iconGraphics");
+                int have = sp.arraySize;
+                if (have >= MaxShards) return;
+                for (int i = have; i < MaxShards; i++)
+                {
+                    var s = B.Child("Shard_" + i.ToString("00"), root.transform);
+                    s.sizeDelta = Vector2.zero;
+                    var b = s.gameObject.AddComponent<TileFragmentGraphic>(); b.raycastTarget = false;
+                    var ic = B.Child("Icon", s); ic.sizeDelta = Vector2.zero;
+                    var g = ic.gameObject.AddComponent<TileFragmentGraphic>(); g.raycastTarget = false;
+                    ic.gameObject.SetActive(false); s.gameObject.SetActive(false);
+                    sp.arraySize = bp.arraySize = ip.arraySize = i + 1;
+                    sp.GetArrayElementAtIndex(i).objectReferenceValue = s;
+                    bp.GetArrayElementAtIndex(i).objectReferenceValue = b;
+                    ip.GetArrayElementAtIndex(i).objectReferenceValue = g;
+                }
+                so.ApplyModifiedPropertiesWithoutUndo();
+                PrefabUtility.SaveAsPrefabAsset(root, ShatterPrefab);
+                log.Add("PF_TileShatter: " + have + " → " + MaxShards + " pooled shards");
+            }
+            finally { PrefabUtility.UnloadPrefabContents(root); }
+        }
+
         // ================================================================== Magic Combo profile
         private static Color Hex(string h) { ColorUtility.TryParseHtmlString(h, out var c); return c; }
 
@@ -354,20 +432,43 @@ namespace PotionPals.EditorTools
             var p = AssetDatabase.LoadAssetAtPath<ComboProfile>(ComboPath);
             bool created = p == null;
             if (created) { p = ScriptableObject.CreateInstance<ComboProfile>(); AssetDatabase.CreateAsset(p, ComboPath); }
+            const ComboLayers Nice = ComboLayers.Glow | ComboLayers.Sparkles | ComboLayers.InnerRune | ComboLayers.RisingSparks | ComboLayers.Shockwave;
+            const ComboLayers Great = Nice | ComboLayers.OuterRune;
+            const ComboLayers Amazing = Great | ComboLayers.Shockwave2 | ComboLayers.Orb | ComboLayers.StarBurst | ComboLayers.Rays;
+            const ComboLayers Magical = Amazing | ComboLayers.Symbols | ComboLayers.OrbitStars | ComboLayers.Swirl | ComboLayers.Dust;
             p.tiers = new[]
             {
-                new ComboProfile.Tier { label = "", face = Color.white, outline = Hex("#321C49"), vfxColor = Hex("#FFD56E"), shatterPower = 1f, burstScale = 1f, sparkles = 8,
+                // plain match: light shatter + a small sparkle burst in the tray (no circle), 0.25 s
+                new ComboProfile.Tier { label = "", face = Color.white, outline = Hex("#321C49"), vfxColor = Hex("#FFD56E"), shatterPower = 1f, shatterPieces = 6,
+                                        burstScale = 1f, sparkles = 5, spellScale = 0f, layers = ComboLayers.Glow | ComboLayers.Sparkles, duration = 0.25f, glowAlpha = 0.16f,
                                         sfx = Sfx.MatchSparkle, playSfx = false, textPunch = 1.1f },
+                // NICE!: small inner circle, a light shockwave, sparks drifting up, 0.4 s
                 new ComboProfile.Tier { label = "NICE!", face = Hex("#91EF9D"), outline = Hex("#286C43"), textMaterial = ComboMaterial("Nice", Hex("#286C43")),
-                                        vfxColor = Hex("#91EF9D"), shatterPower = 1.08f, burstScale = 1f, sparkles = 12, sfx = Sfx.ComboNice, pitch = 0.04f, textPunch = 1.12f },
+                                        vfxColor = Hex("#91EF9D"), shatterPower = 1.08f, shatterPieces = 8, burstScale = 1f, sparkles = 8, shockwave = true,
+                                        spellScale = 0.7f, layers = Nice, duration = 0.4f, glowAlpha = 0.2f, sfx = Sfx.ComboNice, pitch = 0.04f, textPunch = 1.12f },
+                // GREAT!: dual rune circles turning against each other + shockwave, blue accents on the purple theme, 0.5 s
                 new ComboProfile.Tier { label = "GREAT!", face = Hex("#8FE7FF"), outline = Hex("#245993"), textMaterial = ComboMaterial("Great", Hex("#245993")),
-                                        vfxColor = Hex("#8FE7FF"), shatterPower = 1.16f, burstScale = 1.1f, sparkles = 14, shockwave = true, sfx = Sfx.ComboGreat, pitch = 0.08f, textPunch = 1.15f },
+                                        vfxColor = Hex("#8FE7FF"), shatterPower = 1.16f, shatterPieces = 10, burstScale = 1.1f, sparkles = 12, shockwave = true,
+                                        spellScale = 0.9f, layers = Great, duration = 0.5f, glowAlpha = 0.24f, sfx = Sfx.ComboGreat, pitch = 0.08f, textPunch = 1.15f },
+                // AMAZING!: + energy orb, star burst, soft rays, double shockwave, 0.65 s
                 new ComboProfile.Tier { label = "AMAZING!", face = Hex("#DEA8FF"), outline = Hex("#7132A3"), textMaterial = ComboMaterial("Amazing", Hex("#7132A3")),
-                                        vfxColor = Hex("#DEA8FF"), shatterPower = 1.25f, burstScale = 1.3f, sparkles = 16, shockwave = true, extraTrails = true, mascotExcited = true,
+                                        vfxColor = Hex("#DEA8FF"), shatterPower = 1.25f, shatterPieces = 12, burstScale = 1.3f, sparkles = 18, shockwave = true, extraTrails = true,
+                                        mascotExcited = true, spellScale = 1.1f, layers = Amazing, duration = 0.65f, glowAlpha = 0.28f,
                                         sfx = Sfx.ComboAmazing, pitch = 0.12f, textPunch = 1.18f },
+                // MAGICAL!: premium seal — symbols, orbiting stars, purple swirl, magic dust + a soft golden light pillar, 0.85 s
                 new ComboProfile.Tier { label = "MAGICAL!", face = Hex("#FFE078"), outline = Hex("#A45D2C"), textMaterial = ComboMaterial("Magical", Hex("#A45D2C")),
-                                        vfxColor = Hex("#FFE078"), shatterPower = 1.35f, burstScale = 1.5f, sparkles = 18, shockwave = true, extraTrails = true, confetti = true,
-                                        mascotExcited = true, sfx = Sfx.ComboMagical, pitch = 0.16f, textPunch = 1.22f },
+                                        vfxColor = Hex("#FFE078"), shatterPower = 1.35f, shatterPieces = 15, burstScale = 1.5f, sparkles = 25, shockwave = true, extraTrails = true,
+                                        confetti = false, mascotExcited = true, spellScale = 1.3f, layers = Magical, duration = 0.85f, glowAlpha = 0.3f, lightPillar = true,
+                                        sfx = Sfx.ComboMagical, pitch = 0.16f, textPunch = 1.22f },
+            };
+            // one shared spell, recoloured per chapter. Phases 2–5 are not released yet (fromLevel 0): set their first level to enable.
+            p.themes = new[]
+            {
+                new ComboProfile.PhaseTheme { name = "Phase 1 – Magical Workshop", fromLevel = 1, primary = Hex("#B87BFF"), secondary = Hex("#FFD673"), highlight = Hex("#FFF4DC") },
+                new ComboProfile.PhaseTheme { name = "Phase 2 – Enchanted Forest", fromLevel = 0, primary = Hex("#74E08A"), secondary = Hex("#FFD673"), highlight = Hex("#F1FFE6") },
+                new ComboProfile.PhaseTheme { name = "Phase 3 – Frozen Kingdom", fromLevel = 0, primary = Hex("#8FD8FF"), secondary = Hex("#DCE6F2"), highlight = Hex("#F2FAFF") },
+                new ComboProfile.PhaseTheme { name = "Phase 4 – Ember Valley", fromLevel = 0, primary = Hex("#FF7A45"), secondary = Hex("#FFC94D"), highlight = Hex("#FFF0D6") },
+                new ComboProfile.PhaseTheme { name = "Phase 5 – Celestial Realm", fromLevel = 0, primary = Hex("#B07BFF"), secondary = Hex("#FFE08A"), highlight = Hex("#FFD3EC") },
             };
             EditorUtility.SetDirty(p);
             if (created) log.Add("Combo profile " + ComboPath + " (x1 basic, NICE!, GREAT!, AMAZING!, MAGICAL!)");

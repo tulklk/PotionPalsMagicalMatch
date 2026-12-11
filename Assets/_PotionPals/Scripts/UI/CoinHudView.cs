@@ -68,6 +68,25 @@ namespace PotionPals.UI
             body.DOPunchScale(Vector3.one * 0.14f, 0.28f, 6, 0.6f).SetUpdate(true).SetLink(gameObject);
         }
 
+        private CanvasGroup _hideGroup;
+        /// <summary>Hidden while a full-screen panel is open (e.g. the Daily Magic Streak).</summary>
+        public bool Hidden { get; private set; }
+
+        /// <summary>Fades the whole coin bar out / back in (no layout change, no balance change).</summary>
+        public void SetHidden(bool hidden)
+        {
+            if (_hideGroup == null)
+            {
+                _hideGroup = GetComponent<CanvasGroup>();
+                if (_hideGroup == null) _hideGroup = gameObject.AddComponent<CanvasGroup>();
+            }
+            Hidden = hidden;
+            _hideGroup.DOKill();
+            _hideGroup.blocksRaycasts = !hidden;
+            if (!isActiveAndEnabled) { _hideGroup.alpha = hidden ? 0f : 1f; return; }
+            _hideGroup.DOFade(hidden ? 0f : 1f, 0.2f).SetUpdate(true).SetLink(gameObject);
+        }
+
         /// <summary>Draw the HUD above <paramref name="above"/> (e.g. the popup layer) so coins visibly land in it.</summary>
         public void SetRaised(bool on, Canvas above)
         {

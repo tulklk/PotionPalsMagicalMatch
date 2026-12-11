@@ -48,6 +48,16 @@ namespace PotionPals.EditorTools
 
         public static DailyStreakConfig LoadConfig() => AssetDatabase.LoadAssetAtPath<DailyStreakConfig>(ConfigPath);
 
+        // ==================================================================== debug (testing the streak again)
+        [MenuItem("Tools/Potion Pals/Daily Streak/Debug: Reset Streak (this device, outside Play mode)", priority = 171)]
+        public static void ResetStreakMenu()
+        {
+            // only the streak record: coins, levels, boosters and every other save field stay as they are
+            var p = PlayerProgressService.Load();
+            p.streak = new DailyStreakSaveData { unlocked = p.streak != null && p.streak.unlocked };
+            Debug.Log("[PotionPals] Streak reset: " + (PlayerProgressService.TrySave(p) ? "saved (day 0, nothing claimed)" : "save failed"));
+        }
+
         // ==================================================================== debug (testing the claim again)
         [MenuItem("Tools/Potion Pals/Daily Streak/Debug: Re-open Last Claimed Chest (test, outside Play mode)", priority = 170)]
         public static void ReopenLastChestMenu() => Debug.Log("[PotionPals] " + ReopenLastClaimedChest());
@@ -351,6 +361,7 @@ namespace PotionPals.EditorTools
             var root = S.PopupShell(layer, PopupName, new Vector2(980, 1640), "streak_title", T, out var panel, out var header, out var content, out var close);
             panel.anchoredPosition = new Vector2(0, -40);
             header.sizeDelta = new Vector2(820, header.sizeDelta.y);                     // the Vietnamese title is long
+            var headerStar = header.Find("Star"); if (headerStar != null) headerStar.gameObject.SetActive(false); // no big star over the title
             B.SetRef(root.GetComponent<UIPopup>(), "content", null);                    // the popup stages its own animations
             ctrl = root.gameObject.AddComponent<DailyStreakPopupController>();
             B.SetRef(ctrl, "config", cfg);
@@ -536,7 +547,109 @@ namespace PotionPals.EditorTools
             B.SetRef(view, "button", btn); B.SetRef(view, "visual", vg); B.SetRef(view, "icon", icon); B.SetRef(view, "glow", glow);
             B.SetRef(view, "badge", badge.gameObject); B.SetRef(view, "counter", count);
             B.SetRef(view, "timerTag", timer.gameObject); B.SetRef(view, "timerLabel", timerLabel);
+            UpgradeHomeFlame(root, T);
             return root;
+        }
+
+        // ================================================================== animated flame (Home button)
+        static string FlameArt(string name) => A.StreakRoot + "/" + name + ".png";
+
+        [MenuItem("Tools/Potion Pals/Daily Streak/Upgrade Home Flame (animated fire, count plate) in SCN_Main", priority = 152)]
+        public static void UpgradeHomeFlameMenu() => Debug.Log("[PotionPals] " + UpgradeHomeFlameInMainScene());
+
+        public static string UpgradeHomeFlameInMainScene()
+        {
+            var active = EditorSceneManager.GetActiveScene();
+            string previous = active.path;
+            if (previous != PotionPalsPaths.MainScene)
+            {
+                if (active.isDirty) return "Not upgraded: save " + previous + " first (it has unsaved changes).";
+                EditorSceneManager.OpenScene(PotionPalsPaths.MainScene, OpenSceneMode.Single);
+            }
+            var scene = EditorSceneManager.GetActiveScene();
+            var view = scene.GetRootGameObjects().SelectMany(g => g.GetComponentsInChildren<DailyStreakHomeButton>(true)).FirstOrDefault();
+            if (view == null) return "DailyStreakButton not found";
+            string log = UpgradeHomeFlame((RectTransform)view.transform, PotionPalsArtPipeline.CreateTheme());
+            EditorSceneManager.MarkSceneDirty(scene);
+            EditorSceneManager.SaveScene(scene);
+            if (previous != PotionPalsPaths.MainScene && !string.IsNullOrEmpty(previous)) EditorSceneManager.OpenScene(previous, OpenSceneMode.Single);
+            return log;
+        }
+
+        /// <summary>
+        /// Replaces the static flame of the Home button with a living fire (Tools/ShopArt/draw_streak_flame.ps1 layers driven by
+        /// FlameFlicker: outer body, middle tongue, white-hot core, heat glow, rising embers) and puts the streak number on a
+        /// deep-purple, gold-rimmed plate at the flame's base so it reads at a glance. The old flame is kept, inactive.
+        /// </summary>
+        public static string UpgradeHomeFlame(RectTransform buttonRoot, UITheme T)
+        {
+            var names = new[] { "Streak_Flame_Outer", "Streak_Flame_Mid", "Streak_Flame_Core", "Streak_Count_Plate", "Streak_Ember" };
+            var reference = AssetImporter.GetAtPath(A.StreakFlame) as TextureImporter;
+            foreach (var n in names)
+            {
+                var imp = AssetImporter.GetAtPath(FlameArt(n)) as TextureImporter;
+                if (imp == null) return "missing " + FlameArt(n) + " (run Tools/ShopArt/draw_streak_flame.ps1)";
+                if (imp.textureType == TextureImporterType.Sprite && imp.spriteImportMode == SpriteImportMode.Single) continue;
+                if (reference != null) { var ts = new TextureImporterSettings(); reference.ReadTextureSettings(ts); imp.SetTextureSettings(ts); }
+                imp.textureType = TextureImporterType.Sprite; imp.spriteImportMode = SpriteImportMode.Single;
+                imp.mipmapEnabled = false; imp.alphaIsTransparency = true;
+                imp.SaveAndReimport();
+            }
+            var visual = buttonRoot.Find("Visual") as RectTransform;
+            var icon = visual != null ? visual.Find("Icon") as RectTransform : null;
+            if (icon == null) return "Icon not found under " + buttonRoot.name;
+            var oldFlame = icon.Find("Flame"); if (oldFlame != null) oldFlame.gameObject.SetActive(false);
+            var old = icon.Find("FireFx"); if (old != null) Object.DestroyImmediate(old.gameObject);
+
+            var fx = B.Child("FireFx", icon); B.Stretch(fx);
+            var glowMat = AssetDatabase.LoadAssetAtPath<Material>(V.MatGlow);
+            var glow = B.Img(B.Child("HeatGlow", fx), B.Sp(PA.Glow), new Color(1f, 0.55f, 0.2f, 0.55f), preserve: true);
+            B.Place(glow.rectTransform, new Vector2(0.5f, 0.5f), new Vector2(0, -2), new Vector2(236, 236)); glow.material = glowMat; glow.raycastTarget = false;
+            var layers = new List<RectTransform>();
+            foreach (var n in new[] { "Streak_Flame_Outer", "Streak_Flame_Mid", "Streak_Flame_Core" })
+            {
+                var img = B.Img(B.Child(n.Replace("Streak_", ""), fx), B.Sp(FlameArt(n)), Color.white, preserve: true);
+                var rt = img.rectTransform; img.raycastTarget = false;
+                rt.anchorMin = rt.anchorMax = new Vector2(0.5f, 0f); rt.pivot = new Vector2(0.5f, 0.12f); // sways and stretches from its base
+                rt.sizeDelta = new Vector2(170, 170); rt.anchoredPosition = new Vector2(0, 170 * 0.12f); // tall enough to rise above the count plate
+                layers.Add(rt);
+            }
+            var embers = B.Child("Embers", fx); B.Stretch(embers);
+            var flicker = fx.gameObject.AddComponent<FlameFlicker>();
+            var so = new SerializedObject(flicker);
+            var lp = so.FindProperty("layers"); lp.arraySize = layers.Count;
+            for (int i = 0; i < layers.Count; i++) lp.GetArrayElementAtIndex(i).objectReferenceValue = layers[i];
+            so.FindProperty("glow").objectReferenceValue = glow;
+            so.FindProperty("emberRoot").objectReferenceValue = embers;
+            so.FindProperty("emberSprite").objectReferenceValue = B.Sp(FlameArt("Streak_Ember"));
+            so.FindProperty("emberMaterial").objectReferenceValue = glowMat;
+            so.FindProperty("emberOrigin").vector2Value = new Vector2(4f, 62f); // around the tip
+            so.ApplyModifiedPropertiesWithoutUndo();
+
+            // the streak number on a deep purple plate at the flame's base (readable over the bright fire)
+            var tag = visual.Find("CounterTag") as RectTransform;
+            if (tag != null)
+            {
+                B.Place(tag, new Vector2(0.5f, 0.5f), new Vector2(0, -12), new Vector2(80, 80));
+                tag.SetAsLastSibling();
+                var badge = visual.Find("Badge"); if (badge != null) badge.SetAsLastSibling(); // the red dot stays on top
+                var plate = tag.Find("Plate");
+                if (plate == null)
+                {
+                    var p = B.Img(B.Child("Plate", tag), B.Sp(FlameArt("Streak_Count_Plate")), Color.white, preserve: true);
+                    B.Stretch(p.rectTransform); p.raycastTarget = false; p.transform.SetAsFirstSibling();
+                }
+                var count = tag.GetComponentInChildren<TextMeshProUGUI>(true);
+                if (count != null)
+                {
+                    B.Stretch(count.rectTransform, 10, 12, 10, 8);
+                    var typo = count.GetComponent<UITypography>();
+                    if (typo != null) { var tso = new SerializedObject(typo); tso.FindProperty("manualOverride").boolValue = true; tso.ApplyModifiedPropertiesWithoutUndo(); }
+                    count.enableAutoSizing = true; count.fontSizeMax = 50; count.fontSizeMin = 28; count.fontSize = 50;
+                    count.color = Color.white; count.alignment = TextAlignmentOptions.Center;
+                }
+            }
+            return "Home flame upgraded: animated fire + count plate";
         }
 
         static void SetArray(Object target, string field, Object[] values)

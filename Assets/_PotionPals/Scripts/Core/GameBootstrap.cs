@@ -27,6 +27,19 @@ namespace PotionPals.Core
             Screen.sleepTimeout = SleepTimeout.NeverSleep;
 
             InitialiseDOTween();
+            Application.lowMemory += OnLowMemory;
+        }
+
+        private void OnDestroy() => Application.lowMemory -= OnLowMemory;
+
+        // Android trims background-killable apps first when RAM runs short; dropping assets nothing references any more
+        // (closed popups' art, the loading scene's leftovers) keeps the game off the low-memory-killer list on 3–4 GB phones.
+        private static float s_LastTrim = -999f;
+        private static void OnLowMemory()
+        {
+            if (Time.unscaledTime - s_LastTrim < 10f) return; // the OS can fire this repeatedly; one sweep is enough
+            s_LastTrim = Time.unscaledTime;
+            Resources.UnloadUnusedAssets();
         }
 
         private void InitialiseDOTween()

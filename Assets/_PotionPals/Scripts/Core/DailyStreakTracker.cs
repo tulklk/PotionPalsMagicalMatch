@@ -37,6 +37,7 @@ namespace PotionPals.Core
 
         private void OnVictory()
         {
+            LastResult = default; // never re-use the previous win's result
             if (config == null || flow.Level == null) return;
             var p = PlayerProgressService.Load();
             int n = flow.Level.levelNumber;

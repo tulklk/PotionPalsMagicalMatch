@@ -140,7 +140,7 @@ namespace PotionPals.EditorTools
             var art = new Dictionary<string, (string path, float scale)>
             {
                 ["offer_starter"] = (MS.GiftPremium, 1f), ["offer_daily_gift"] = (MS.GiftBox, 0.95f), ["offer_remove_ads"] = (A.IconRemoveAds, 0.9f), ["offer_restore"] = (A.IconRestore, 0.85f),
-                ["bundle_apprentice"] = (MS.CoinPouch, 0.9f), ["bundle_alchemist"] = (MS.CoinBag, 0.95f), ["bundle_grand_wizard"] = (MS.ChestGold, 1.02f), ["bundle_legendary"] = (MS.ChestLegendary, 1.08f),
+                ["bundle_apprentice"] = (MS.CoinPouch, 0.9f), ["bundle_alchemist"] = (MS.CoinBag, 0.95f), ["bundle_grand_wizard"] = (MS.ChestGold, 1.02f), ["bundle_legendary"] = (MS.ChestLegendary, 0.82f) /* clear of the BEST VALUE tag */,
                 ["coin_small"] = (MS.Coin, 0.62f), ["coin_medium"] = (MS.CoinPouch, 0.74f), ["coin_large"] = (MS.CoinBag, 0.84f), ["coin_extra_large"] = (MS.CoinTreasure, 0.92f),
                 ["coin_mega"] = (MS.ChestGold, 1f), ["coin_legendary"] = (MS.ChestLegendary, 1.08f),
                 ["booster_undo"] = (F.IconUndo, 1f), ["booster_shuffle"] = (F.IconShuffle, 1f), ["booster_magic"] = (F.IconMagic, 1f), ["booster_bundle"] = (A.BoosterBundleArt, 1f),
@@ -374,9 +374,10 @@ namespace PotionPals.EditorTools
             var v = CardBase(root, MS.PanelPurple, buttonPrefab, new Vector2(0.5f, 0.5f), new Vector2(310, -6));
             B.SetRef(v, "premiumFx", PremiumFx(root, new Vector2(-370, 0)));
             B.SetRef(v, "artwork", Pic(root, "Artwork", A.CoinBag, new Vector2(-370, 0), new Vector2(180, 180)));
-            B.SetRef(v, "nameLabel", Txt(root, "SH_Name", "Offer", true, 46, Cream, new Vector2(0.5f, 0.5f), new Vector2(-70, 62), new Vector2(420, 70), TextAlignmentOptions.MidlineLeft));
-            B.SetRef(v, "descriptionLabel", Txt(root, "SH_OfferDesc", "", false, 32, Cream, new Vector2(0.5f, 0.5f), new Vector2(-70, -16), new Vector2(420, 92), TextAlignmentOptions.TopLeft, true));
-            B.SetRef(v, "statusLabel", Txt(root, "SH_Status", "", false, 28, Cream, new Vector2(0.5f, 0.5f), new Vector2(310, -86), new Vector2(300, 40)));
+            // text block: 24 px clear of the artwork, centred on the card's height
+            B.SetRef(v, "nameLabel", Txt(root, "SH_Name", "Offer", true, 46, Cream, new Vector2(0.5f, 0.5f), new Vector2(-58, 50), new Vector2(396, 70), TextAlignmentOptions.MidlineLeft));
+            B.SetRef(v, "descriptionLabel", Txt(root, "SH_OfferDesc", "", false, 32, Cream, new Vector2(0.5f, 0.5f), new Vector2(-58, -28), new Vector2(396, 92), TextAlignmentOptions.TopLeft, true));
+            B.SetRef(v, "statusLabel", Txt(root, "SH_Status", "", false, 28, Cream, new Vector2(0.5f, 0.5f), new Vector2(310, 72), new Vector2(300, 40)) /* above the button: "Next reward in" → timer */);
             Badge(root, v);
             return root;
         }
@@ -596,19 +597,22 @@ namespace PotionPals.EditorTools
 
         static ShopConfirmPopup BuildConfirm(RectTransform layer)
         {
-            var root = S.PopupShell(layer, ConfirmName, new Vector2(860, 1060), "shop_confirm_title", T, out var panel, out var header, out var content, out var close);
+            // compact and without repeats: title plate (no big star) → product name → its reward card(s) → price → Cancel / Buy
+            var root = S.PopupShell(layer, ConfirmName, new Vector2(860, 880), "shop_confirm_title", T, out var panel, out var header, out var content, out var close);
             Dim(root, 0.7f);
             B.SetRef(root.GetComponent<UIPopup>(), "content", null);
+            var headerStar = header.Find("Star"); if (headerStar != null) headerStar.gameObject.SetActive(false);
             var art = Pic(content, "Artwork", A.CoinPouch, Vector2.zero, new Vector2(220, 220)); B.Place(art.rectTransform, new Vector2(0.5f, 1f), new Vector2(0, -260), new Vector2(220, 220));
-            var name = Txt(content, "SH_Name", "Pack", true, 48, Cream, new Vector2(0.5f, 1f), new Vector2(0, -410), new Vector2(780, 70));
-            var row = Row(content, "RewardRow", new Vector2(0, -560), new Vector2(780, 200), 8);
+            art.gameObject.SetActive(false); // the reward card already shows the item: no duplicate picture
+            var name = Txt(content, "SH_Name", "Pack", true, 48, Cream, new Vector2(0.5f, 1f), new Vector2(0, -215), new Vector2(780, 70));
+            var row = Row(content, "RewardRow", new Vector2(0, -400), new Vector2(780, 220), 8);
             var cards = new Object[4];
             for (int i = 0; i < 4; i++) cards[i] = RewardCard(row, i, new Vector2(170, 200));
-            var priceBox = B.Child("Price", content); B.Place(priceBox, new Vector2(0.5f, 1f), new Vector2(0, -712), new Vector2(560, 84));
+            var priceBox = B.Child("Price", content); B.Place(priceBox, new Vector2(0.5f, 1f), new Vector2(0, -590), new Vector2(560, 84));
             var coin = Pic(priceBox, "CoinIcon", MS.Coin, Vector2.zero, new Vector2(70, 70));
             B.Place(coin.rectTransform, new Vector2(0f, 0.5f), new Vector2(150, 2), new Vector2(70, 70));
             var price = B.Text(B.Child("SH_PriceLine", priceBox), "150", T.titleFont, null, 56, Cream, FontStyles.Normal); B.Stretch(price.rectTransform);
-            var notice = Txt(content, "SH_Notice", "Demo Purchase — No real payment", false, 32, new Color(1f, 0.86f, 0.55f), new Vector2(0.5f, 1f), new Vector2(0, -786), new Vector2(780, 52));
+            var notice = Txt(content, "SH_Notice", "Demo Purchase — No real payment", false, 32, new Color(1f, 0.86f, 0.55f), new Vector2(0.5f, 1f), new Vector2(0, -650), new Vector2(780, 52));
             var ok = S.ButtonShell(content, "ConfirmButton", A.BtnPrimary, new Vector2(340, 140));
             B.Place(ok, new Vector2(0.5f, 0f), new Vector2(180, 104), new Vector2(340, 140)); Press(ok.GetComponent<UIButtonFeedback>());
             var okLabel = B.Text(B.Child("ST_Primary", ok.Find("Body") as RectTransform), "Buy", T.titleFont, null, 56, new Color(0.42f, 0.22f, 0.08f), FontStyles.Normal);
@@ -751,6 +755,9 @@ namespace PotionPals.EditorTools
             if (hud == null) hud = (RectTransform)PotionPalsDailyRewardBuilder.BuildCoinHud(gameplay, PotionPalsArtPipeline.CreateTheme()).transform;
             hud.anchorMin = hud.anchorMax = new Vector2(1f, 1f); hud.anchoredPosition = new Vector2(-228, -84); hud.sizeDelta = new Vector2(276, 96); // clear of the centred plate; the amount auto-sizes
             if (shopBtn != null) hud.SetSiblingIndex(shopBtn.GetSiblingIndex()); // the Shop circle draws over the bar's end
+            // no coin bar (nor its Shop circle) during a level: boosters show a "+" when empty, which opens the Boosters tab
+            hud.gameObject.SetActive(false);
+            if (shopBtn != null) shopBtn.gameObject.SetActive(false);
             // the freed band: the tray moves up, the board (rect-fitted tiles) and its shade grow upwards
             var tray = gameplay.Find("Tray") as RectTransform;
             if (tray != null) tray.anchoredPosition = new Vector2(0f, -240f);

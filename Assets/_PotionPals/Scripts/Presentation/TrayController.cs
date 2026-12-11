@@ -117,8 +117,22 @@ namespace PotionPals.Presentation
         /// (duration scales with distance, ≈ 0.2–0.35 s) → squash / stretch touchdown exactly on the slot.
         /// The flight steers to the tile's <i>current</i> slot every frame, so later taps can reshuffle the tray mid-flight.
         /// </summary>
-        public Sequence AnimateInsert(TileView view, int[] orderAfterInsert, MotionSettings m)
+        /// <summary>Magic Booster flight: the tile levitates (no press), then flies a wide curve fanned out to one side.</summary>
+        public sealed class MagicFlight
         {
+            [Tooltip("-1 left curve, 0 middle, +1 right curve.")]
+            public float side;
+            [Tooltip("Levitation lift as a fraction of the tile height.")]
+            public float lift = 0.12f;
+            public float levitate = 0.15f;
+            public float fly = 0.45f;
+            [Tooltip("Lean while levitating / flying (degrees), settling to 0 on touchdown.")]
+            public float tilt = 5f;
+        }
+
+        public Sequence AnimateInsert(TileView view, int[] orderAfterInsert, MotionSettings m, MagicFlight magic = null)
+        {
+            bool mg = magic != null;
             int id = view.TileId;
             _reorderDuration = m.trayReorder; _reorderEase = m.trayReorderEase;
             _tiles[id] = view;
@@ -132,33 +146,43 @@ namespace PotionPals.Presentation
             float scale = trayTileSize / rt.sizeDelta.x;
 
             Vector2 start = rt.anchoredPosition;
-            Vector2 lifted = start + new Vector2(0f, m.selectLift);
+            Vector2 lifted = start + new Vector2(0f, mg ? magic.lift * rt.rect.height : m.selectLift);
             Vector2 target = SlotPosition(SlotIndexOf(id));
             float dx = target.x - lifted.x, dy = target.y - lifted.y;
             float dist = Mathf.Sqrt(dx * dx + dy * dy);
             // tray above the board: a modest hop over the slot; tray below: the classic high arc
             float arc = dy > 0f ? Mathf.Min(m.flyArc * 0.55f, 60f + dist * 0.12f) : m.flyArc;
             Vector2 c1 = lifted + new Vector2(dx * 0.15f, dy > 0f ? dy * 0.45f + arc : arc);
+            Vector2 c2off = new Vector2(-dx * 0.1f, arc);
+            if (mg) { c1 += new Vector2(magic.side * 190f, 60f); c2off += new Vector2(magic.side * 130f, 30f); } // three distinct magic curves
             // a lively but readable lean: 8–15° toward the slot, settling back to exactly 0° on touchdown
             float tilt = -Mathf.Sign(dx) * Mathf.Lerp(8f, Mathf.Clamp(m.flyTilt, 8f, 15f), Mathf.Clamp01(Mathf.Abs(dx) / 500f));
-            float fly = Mathf.Clamp(0.24f + dist / 4000f, 0.25f, 0.35f);                          // 0.25–0.35 s: snappy, played hundreds of times
+            float fly = mg ? magic.fly : Mathf.Clamp(0.24f + dist / 4000f, 0.25f, 0.35f);        // 0.25–0.35 s: snappy, played hundreds of times
+            if (mg) tilt = (magic.side != 0f ? -Mathf.Sign(magic.side) : 1f) * magic.tilt;     // a gentle lean outwards
             const float press = 0.06f;                                                            // tap feedback 0.05–0.08 s
 
             var seq = DOTween.Sequence();
-            seq.Append(view.Body.DOScale(0.95f, press).SetEase(Ease.OutQuad));                     // press
-            seq.Append(rt.DOAnchorPos(lifted, m.selectDuration).SetEase(Ease.OutQuad));             // lift
-            seq.Join(view.Body.DOScale(1.12f, m.selectDuration).SetEase(Ease.OutBack, 2f));       // pop 1.0 → 1.12
-            float flightStart = press + m.selectDuration;
+            float liftDur = mg ? magic.levitate : m.selectDuration;
+            if (!mg) seq.Append(view.Body.DOScale(0.95f, press).SetEase(Ease.OutQuad));            // press (a magic pick is not pressed)
+            seq.Append(rt.DOAnchorPos(lifted, liftDur).SetEase(mg ? Ease.OutSine : Ease.OutQuad));  // lift / levitate
+            seq.Join(view.Body.DOScale(mg ? 1.05f : 1.12f, liftDur).SetEase(mg ? Ease.OutSine : Ease.OutBack, 2f)); // pop
+            if (mg) seq.Join(rt.DOLocalRotate(new Vector3(0f, 0f, tilt * 0.6f), liftDur).SetEase(Ease.OutSine));
+            float flightStart = (mg ? 0f : press) + liftDur;
             seq.InsertCallback(flightStart, Relayout);                                             // make room while the tile flies
             float p = 0f;
             seq.Insert(flightStart, DOTween.To(() => p, x =>
             {
                 p = x;
                 var to = SlotPosition(SlotIndexOf(id));                                            // live target
-                rt.anchoredPosition = Bezier.Cubic(lifted, c1, to + new Vector2(-dx * 0.1f, arc), to, x);
-            }, 1f, fly).SetEase(m.flyEase).SetTarget(rt));
+                rt.anchoredPosition = Bezier.Cubic(lifted, c1, to + c2off, to, x);
+            }, 1f, fly).SetEase(mg ? Ease.InOutSine : m.flyEase).SetTarget(rt));
             float tr = 0f;
-            seq.Insert(flightStart, DOTween.To(() => tr, x => { tr = x; rt.localRotation = Quaternion.Euler(0, 0, tilt * Mathf.Sin(x * Mathf.PI)); }, 1f, fly));
+            seq.Insert(flightStart, DOTween.To(() => tr, x =>
+            {
+                tr = x;
+                float z = mg ? tilt * 0.6f * (1f - x) + tilt * 0.4f * Mathf.Sin(x * Mathf.PI) : tilt * Mathf.Sin(x * Mathf.PI);
+                rt.localRotation = Quaternion.Euler(0, 0, z);
+            }, 1f, fly));
             seq.Insert(flightStart, rt.DOScale(scale, fly).SetEase(Ease.InOutQuad));
             seq.Insert(flightStart, view.Body.DOScale(1f, fly));
             if (view.Shadow != null) seq.Insert(flightStart, view.Shadow.DOFade(0.25f, fly));
@@ -227,7 +251,12 @@ namespace PotionPals.Presentation
                 var body = v.Body;
                 float t0 = offset + i * matchStagger;
                 // stop the landing squash / wobble when this tile bursts (it breaks at its resting size)
-                seq.InsertCallback(t0, () => { if (body == null) return; body.DOKill(false); body.localRotation = Quaternion.identity; body.localScale = Vector3.one; });
+                seq.InsertCallback(t0, () =>
+                {
+                    if (body == null) return;
+                    body.DOKill(false); body.localRotation = Quaternion.identity; body.localScale = Vector3.one;
+                    body.DOScale(1.06f, crack).SetEase(Ease.OutQuad); // light anticipation punch while the cracks flash, then it bursts
+                });
                 seq.Insert(t0, v.ShowCrack(crack));
                 float burst = t0 + burstAt;
                 lastBurst = Mathf.Max(lastBurst, burst);
@@ -258,7 +287,9 @@ namespace PotionPals.Presentation
         /// Undo: the tile leaves the tray (bookkeeping) and flies back along a reversed arc to <paramref name="boardWorld"/>,
         /// regaining its board size. It stays in the tray tile layer during the flight (drawn above the tray frame).
         /// </summary>
-        public Sequence AnimateReturn(int tileId, Vector3 boardWorld, float boardTileSize, MotionSettings m)
+        /// <param name="magic">Last Chance revive: a lift, a wide arc with smooth acceleration / deceleration and a gentle tilt
+        /// (no full spin). Undo keeps the default flight.</param>
+        public Sequence AnimateReturn(int tileId, Vector3 boardWorld, float boardTileSize, MotionSettings m, bool magic = false)
         {
             var seq = DOTween.Sequence();
             if (!_tiles.TryGetValue(tileId, out var view)) return seq;
@@ -278,6 +309,21 @@ namespace PotionPals.Presentation
             Vector2 c2 = target + new Vector2(-dx * 0.1f, m.flyArc * 0.8f);
             float scale = boardTileSize / rt.sizeDelta.x;
             float dur = m.flyDuration * 1.25f;
+            if (magic)
+            {
+                dur = m.flyDuration * 1.35f;
+                float side = dx >= 0f ? 1f : -1f;
+                var a1 = start + new Vector2(-side * 40f, m.flyArc * 0.55f);
+                var a2 = target + new Vector2(side * 55f, m.flyArc * 0.8f); // a soft arc that stays on screen
+                seq.Append(view.Body.DOScale(1.12f, 0.1f).SetEase(Ease.OutQuad));          // lifted by the spell
+                seq.Append(Bezier.AnchoredPath(rt, start, a1, a2, target, dur).SetEase(Ease.InOutCubic));
+                seq.Join(rt.DOScale(scale, dur).SetEase(Ease.InOutQuad));
+                seq.Join(view.Body.DOScale(1f, dur).SetEase(Ease.InQuad));
+                float tt = 0f;
+                seq.Join(DOTween.To(() => tt, x => { tt = x; rt.localRotation = Quaternion.Euler(0, 0, side * 9f * Mathf.Sin(Mathf.PI * x)); }, 1f, dur).SetEase(Ease.Linear));
+                if (view.Shadow != null) seq.Join(view.Shadow.DOFade(1f, dur));
+                return seq;
+            }
             seq.Append(view.Body.DOScale(1.15f, 0.08f).SetEase(Ease.OutQuad));
             seq.Append(Bezier.AnchoredPath(rt, start, c1, c2, target, dur).SetEase(Ease.InOutSine));
             seq.Join(rt.DOScale(scale, dur).SetEase(Ease.InOutQuad));

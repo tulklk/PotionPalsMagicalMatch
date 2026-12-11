@@ -84,41 +84,35 @@ namespace PotionPals.Gameplay
     }
 
     /// <summary>
-    /// Magic Combo – clean-match streak. A <b>clean match</b> is a triple completed by <c>matchSize</c> consecutive picks of the
-    /// same ingredient. Each clean match raises the streak (x1, x2, x3 …). Switching to another ingredient before the current
-    /// run completes resets the streak to 0. Non-clean matches still count for the level but never raise the streak.
-    /// No timer: thinking time never breaks a combo. Undo / Shuffle / Magic Match call <see cref="Break"/>.
+    /// Magic Combo – match streak (forgiving). <b>Every</b> match raises the streak (x1, x2, x3 …) — also one finished from tiles
+    /// already waiting in the tray — as long as it comes within <see cref="MaxPicksBetween"/> picks of the previous match
+    /// (a clean triple needs 3, so a few "wrong" picks in between are fine). Taking longer resets the streak; the late match then
+    /// starts again at x1. No timer: thinking time never breaks a combo. Undo / Magic Match call <see cref="Break"/>.
     /// Counted once per confirmed pick transaction (the rules call it), never per tap, flight, fragment or animation callback.
     /// </summary>
     public sealed class ComboTracker
     {
-        private readonly int _matchSize;
-        private int _runType = -1;
-        private int _runLength;
+        private int _sinceMatch;
 
-        /// <summary>Current clean-match streak (0 = none).</summary>
+        /// <summary>Most picks (the matching one included) allowed from one match to the next without losing the streak.</summary>
+        public int MaxPicksBetween { get; }
+        /// <summary>Current streak (0 = none).</summary>
         public int Combo { get; private set; }
         public int Best { get; private set; }
 
-        public ComboTracker(int matchSize = 3) { _matchSize = matchSize; }
+        public ComboTracker(int matchSize = 3) { MaxPicksBetween = matchSize + 3; }
 
-        public void Reset() { Combo = 0; Best = 0; _runType = -1; _runLength = 0; }
-        public void Break() { Combo = 0; _runType = -1; _runLength = 0; }
+        public void Reset() { Combo = 0; Best = 0; _sinceMatch = 0; }
+        public void Break() { Combo = 0; _sinceMatch = 0; }
 
-        /// <summary>Call once per accepted pick. Returns the streak when this pick completed a CLEAN match, else 0.</summary>
+        /// <summary>Call once per accepted pick. Returns the streak when this pick completed a match, else 0.</summary>
         public int OnPick(int type, bool matched)
         {
-            if (type == _runType) _runLength++;
-            else
-            {
-                if (_runType >= 0) Combo = 0; // switched ingredient before the run finished
-                _runType = type;
-                _runLength = 1;
-            }
+            _sinceMatch++;
+            bool late = _sinceMatch > MaxPicksBetween;
+            if (late) Combo = 0;                 // too many picks without a match: the streak is over
             if (!matched) return 0;
-            bool clean = _runLength >= _matchSize;
-            _runType = -1; _runLength = 0;   // the next pick starts a fresh run without breaking the streak
-            if (!clean) return 0;             // valid match, counts for progress, no streak bonus
+            _sinceMatch = 0;
             Combo++;
             if (Combo > Best) Best = Combo;
             return Combo;

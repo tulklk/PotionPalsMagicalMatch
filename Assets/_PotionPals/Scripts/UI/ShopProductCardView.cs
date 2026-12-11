@@ -95,8 +95,8 @@ namespace PotionPals.UI
                     if (status == PurchaseStatus.LimitReached) { buy.Set(Loc.T("shop_purchased"), false, false, false); if (statusLabel != null) statusLabel.text = Loc.T("shop_purchased"); }
                     else
                     {
-                        var label = ShopService.PriceLabel(d, out bool demo); // store metadata when a real store answers, else the demo price
-                        buy.Set(label, false, true, true, demo ? Loc.T("shop_demo") : null);
+                        var label = ShopService.PriceLabel(d, out _); // store metadata when a real store answers, else the catalog price
+                        buy.Set(label, false, true, true);            // the price alone: no DEMO tag
                     }
                     break;
                 case ShopCurrency.Free:

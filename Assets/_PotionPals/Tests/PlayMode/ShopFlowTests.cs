@@ -104,12 +104,13 @@ namespace PotionPals.Tests
             yield return null;
 
             var price = Card("bundle_apprentice").BuyButton;
-            Assert.IsTrue(price.DemoVisible, "mock store prices are labelled DEMO");
+            Assert.IsFalse(price.DemoVisible, "prices are shown on their own (no DEMO tag)");
+            StringAssert.EndsWith(" " + ShopFormat.DongSign, price.Text, "store-style VND price (underlined đ, the label's own font)");
             int coins = EconomyService.Balance;
             price.Button.onClick.Invoke();
             yield return WaitFor(() => _shop.Confirm.IsOpen);
             Assert.AreEqual(ShopPurchaseState.Confirming, _shop.PurchaseState);
-            Assert.IsTrue(_shop.Confirm.DemoVisible, "Demo Purchase — No real payment");
+            Assert.IsFalse(_shop.Confirm.DemoVisible, "no demo wording on the confirmation");
             _shop.Confirm.CancelButton.onClick.Invoke();
             yield return WaitFor(() => !_shop.Confirm.IsOpen);
             Assert.AreEqual(ShopPurchaseState.Idle, _shop.PurchaseState);
@@ -154,13 +155,15 @@ namespace PotionPals.Tests
         {
             GameSettings.SoundEnabled = false; GameSettings.HapticsEnabled = false;
             Find<AudioManager>().ApplySettings();
+            var p0 = PlayerProgressService.Load(); p0.undoCharges = 0; PlayerProgressService.Save(p0); // the "+" is the in-level way into the shop
             _flow.StartLevel();
             yield return WaitFor(() => _flow.State == FlowState.Playing && _flow.PendingMoves == 0, 8f);
             _flow.Board.Views[_flow.Session.SelectableTiles().First()].OnPointerClick(null);
             yield return WaitFor(() => _flow.PendingMoves == 0);
             int tray = _flow.Session.Tray.Count, board = _flow.Board.Views.Count, picks = _flow.Session.Picks;
 
-            GameObject.Find("UIRoot").transform.Find("SafeArea/Screen_Gameplay/ShopButton").GetComponent<Button>().onClick.Invoke();
+            Assert.IsFalse(GameObject.Find("UIRoot").transform.Find("SafeArea/Screen_Gameplay/CoinHud").gameObject.activeSelf, "no coin bar during a level");
+            Find<BoosterBarController>().Button(BoosterType.Undo).Button.onClick.Invoke();   // empty booster: its "+" opens the shop
             yield return WaitFor(() => _shop.IsOpen);
             Assert.AreEqual(FlowState.Paused, _flow.State, "gameplay paused under the shop");
             Assert.AreEqual(ShopCategory.Boosters, _shop.Current);
@@ -196,12 +199,12 @@ namespace PotionPals.Tests
             _flow.Board.Views[_flow.Session.SelectableTiles().First()].OnPointerClick(null);
             yield return WaitFor(() => _flow.PendingMoves == 0);
 
-            Find<BoosterBarController>().Button(BoosterType.Undo).Button.onClick.Invoke(); // no charges left
-            yield return WaitFor(() => _shop.Message.IsOpen, 3f, "out-of-booster prompt");
-            Assert.AreEqual(FlowState.Paused, _flow.State, "the prompt is modal");
-            StringAssert.StartsWith("Out of", _shop.Message.Title);
-            MessageAction();
-            yield return WaitFor(() => _shop.IsOpen);
+            var undoButton = Find<BoosterBarController>().Button(BoosterType.Undo);
+            Assert.IsTrue(undoButton.PlusVisible, "an empty booster shows a + badge");
+            undoButton.Button.onClick.Invoke();                                              // no charges left: tap the +
+            yield return WaitFor(() => _shop.IsOpen, 3f, "+ opens the Magic Shop directly");
+            Assert.IsFalse(_shop.Message.IsOpen, "no extra prompt in between");
+            Assert.AreEqual(FlowState.Paused, _flow.State, "the level waits under the shop");
             Assert.AreEqual(ShopCategory.Boosters, _shop.Current);
 
             Card("booster_undo").BuyButton.Button.onClick.Invoke();

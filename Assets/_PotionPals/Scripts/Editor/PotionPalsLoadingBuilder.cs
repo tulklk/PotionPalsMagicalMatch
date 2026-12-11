@@ -28,7 +28,7 @@ namespace PotionPals.EditorTools
         public const string L = "Assets/ThirdParty/PotionPals_Additional_Assets/PotionPals_Additional_Assets/Loading/";
         public const string BG = L + "BG_Loading.png", Cat = L + "Wizard_Cat_Flying_Broom.png", Moon = L + "Moon.png";
         public const string Cloud1 = L + "Cloud_Foreground_01.png", Cloud2 = L + "Cloud_Foreground_02.png";
-        private const string AmbienceClip = "Assets/ThirdParty/puzzle-loops-vol1/puzzle-loops-vol1/01_tide_clock_puzzle_loop.ogg";
+        public const string AmbienceClip = "Assets/ThirdParty/puzzle-loops-vol1/puzzle-loops-vol1/01_tide_clock_puzzle_loop.ogg";
         private const string ChimeClip = "Assets/ThirdParty/chisper-magic-sound-effects/Chisper Magic Sound Effects/OGG/twinkle-star-sparkle.ogg";
         private const string WhooshClip = "Assets/ThirdParty/softpop-ui-sounds-free-1.0.0/softpop-free/ogg/whoosh/whoosh_01.ogg";
 
@@ -283,6 +283,25 @@ namespace PotionPals.EditorTools
             PotionPalsProductionArt.Configure(Cloud1, PotionPalsProductionArt.Kind.Standalone, 1024, TextureImporterFormat.ASTC_5x5);
             PotionPalsProductionArt.Configure(Cloud2, PotionPalsProductionArt.Kind.Standalone, 1024, TextureImporterFormat.ASTC_5x5);
             log.AddRange(PotionPalsProductionArt.s_Log);
+            ConfigureAmbienceImport(log);
+        }
+
+        /// <summary>
+        /// The 2-minute ambience loop streams: Decompress On Load (without preload) made AudioSource.Play() decode ~22 MB
+        /// of PCM on the main thread right as the loading animation starts. Streaming keeps a small buffer instead.
+        /// </summary>
+        public static void ConfigureAmbienceImport(List<string> log)
+        {
+            if (!(AssetImporter.GetAtPath(AmbienceClip) is AudioImporter imp)) return;
+            var s = imp.defaultSampleSettings;
+            if (s.loadType == AudioClipLoadType.Streaming && s.compressionFormat == AudioCompressionFormat.Vorbis
+                && !imp.ContainsSampleSettingsOverride("Android")) return;
+            s.loadType = AudioClipLoadType.Streaming;
+            s.compressionFormat = AudioCompressionFormat.Vorbis;
+            imp.defaultSampleSettings = s;
+            imp.ClearSampleSettingOverride("Android");
+            imp.SaveAndReimport();
+            log?.Add("Loading ambience: Streaming (Vorbis q" + s.quality.ToString("0.0") + ")");
         }
 
         // ------------------------------------------------------------------ particles (canvas pixels, Hierarchy scaling)

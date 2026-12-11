@@ -27,6 +27,8 @@ namespace PotionPals.VictoryCat
         [SerializeField] private Sprite[] stars = new Sprite[0];
         [SerializeField] private Sprite[] confettiGold = new Sprite[0];
         [SerializeField] private Sprite[] confettiPurple = new Sprite[0];
+        [Tooltip("Throw the gold / purple confetti pieces (off: no coloured dots, the stars / rings / dust still play).")]
+        [SerializeField] private bool throwConfetti;
         [SerializeField] private Sprite dust;
         [SerializeField] private Material additive;
         [Header("One-shots")]
@@ -117,6 +119,7 @@ namespace PotionPals.VictoryCat
         /// <summary>Gold and purple confetti thrown up and out, falling with gravity, angular velocity and a flutter.</summary>
         public void Confetti(Vector2 at, int n, float spread = 1f)
         {
+            if (!throwConfetti) return;
             n = Count(n);
             for (int i = 0; i < n; i++)
             {

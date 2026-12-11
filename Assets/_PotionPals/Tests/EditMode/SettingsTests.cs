@@ -10,13 +10,13 @@ using UnityEngine.UI;
 
 namespace PotionPals.Tests
 {
-    /// <summary>Settings redesign: 22 new sprites, localization tables, preference persistence, popup wiring (new art only).</summary>
+    /// <summary>Settings redesign: 23 new sprites (incl. the squarer secondary button), localization tables, preference persistence, popup wiring (new art only).</summary>
     public class SettingsTests
     {
         [Test]
-        public void SettingsArt_22NewSprites_WithMobileImportSettings()
+        public void SettingsArt_23NewSprites_WithMobileImportSettings()
         {
-            Assert.AreEqual(22, PotionPalsSettingsArt.All.Length);
+            Assert.AreEqual(23, PotionPalsSettingsArt.All.Length);
             foreach (var path in PotionPalsSettingsArt.All)
             {
                 StringAssert.StartsWith(PotionPalsSettingsArt.Root + "/", path);
@@ -30,7 +30,7 @@ namespace PotionPals.Tests
                 Assert.LessOrEqual(imp.maxTextureSize, 1024, path + ": no oversized textures");
                 Assert.NotNull(AssetDatabase.LoadAssetAtPath<Sprite>(path), path);
             }
-            foreach (var nine in new[] { PotionPalsSettingsArt.PanelBG, PotionPalsSettingsArt.SectionBG, PotionPalsSettingsArt.BtnPrimary, PotionPalsSettingsArt.BtnSecondary })
+            foreach (var nine in new[] { PotionPalsSettingsArt.PanelBG, PotionPalsSettingsArt.SectionBG, PotionPalsSettingsArt.BtnPrimary, PotionPalsSettingsArt.BtnSecondary, PotionPalsSettingsArt.BtnSecondarySquare })
                 Assert.AreNotEqual(Vector4.zero, ((TextureImporter)AssetImporter.GetAtPath(nine)).spriteBorder, nine + " is 9-sliced");
         }
 

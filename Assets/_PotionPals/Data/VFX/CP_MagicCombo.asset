@@ -19,11 +19,17 @@ MonoBehaviour:
     textMaterial: {fileID: 0}
     vfxColor: {r: 1, g: 0.8352941, b: 0.43137255, a: 1}
     shatterPower: 1
+    shatterPieces: 6
     burstScale: 1
-    sparkles: 8
+    sparkles: 5
     shockwave: 0
     extraTrails: 0
     confetti: 0
+    spellScale: 0
+    layers: 3
+    duration: 0.25
+    glowAlpha: 0.16
+    lightPillar: 0
     mascotExcited: 0
     playSfx: 0
     sfx: 10
@@ -35,11 +41,17 @@ MonoBehaviour:
     textMaterial: {fileID: 2100000, guid: 6af0d73edcadade44a4515546e5fef6d, type: 2}
     vfxColor: {r: 0.5686275, g: 0.9372549, b: 0.6156863, a: 1}
     shatterPower: 1.08
+    shatterPieces: 8
     burstScale: 1
-    sparkles: 12
-    shockwave: 0
+    sparkles: 8
+    shockwave: 1
     extraTrails: 0
     confetti: 0
+    spellScale: 0.7
+    layers: 143
+    duration: 0.4
+    glowAlpha: 0.2
+    lightPillar: 0
     mascotExcited: 0
     playSfx: 1
     sfx: 33
@@ -51,11 +63,17 @@ MonoBehaviour:
     textMaterial: {fileID: 2100000, guid: 57c14e2d849689048b1c1cf03a7fce12, type: 2}
     vfxColor: {r: 0.56078434, g: 0.90588236, b: 1, a: 1}
     shatterPower: 1.16
+    shatterPieces: 10
     burstScale: 1.1
-    sparkles: 14
+    sparkles: 12
     shockwave: 1
     extraTrails: 0
     confetti: 0
+    spellScale: 0.9
+    layers: 159
+    duration: 0.5
+    glowAlpha: 0.24
+    lightPillar: 0
     mascotExcited: 0
     playSfx: 1
     sfx: 34
@@ -67,11 +85,17 @@ MonoBehaviour:
     textMaterial: {fileID: 2100000, guid: 04cca3f5ea7a6c546bfe05d0c6f37607, type: 2}
     vfxColor: {r: 0.87058824, g: 0.65882355, b: 1, a: 1}
     shatterPower: 1.25
+    shatterPieces: 12
     burstScale: 1.3
-    sparkles: 16
+    sparkles: 18
     shockwave: 1
     extraTrails: 1
     confetti: 0
+    spellScale: 1.1
+    layers: 3999
+    duration: 0.65
+    glowAlpha: 0.28
+    lightPillar: 0
     mascotExcited: 1
     playSfx: 1
     sfx: 35
@@ -83,14 +107,51 @@ MonoBehaviour:
     textMaterial: {fileID: 2100000, guid: eaa41ec0400a30849b12713d52007639, type: 2}
     vfxColor: {r: 1, g: 0.8784314, b: 0.47058824, a: 1}
     shatterPower: 1.35
+    shatterPieces: 15
     burstScale: 1.5
-    sparkles: 18
+    sparkles: 25
     shockwave: 1
     extraTrails: 1
-    confetti: 1
+    confetti: 0
+    spellScale: 1.3
+    layers: 16383
+    duration: 0.85
+    glowAlpha: 0.3
+    lightPillar: 1
     mascotExcited: 1
     playSfx: 1
     sfx: 36
     pitch: 0.16
     textPunch: 1.22
   finalMatchPower: 1.45
+  themes:
+  - name: "Phase 1 \u2013 Magical Workshop"
+    fromLevel: 1
+    primary: {r: 0.72156864, g: 0.48235294, b: 1, a: 1}
+    secondary: {r: 1, g: 0.8392157, b: 0.4509804, a: 1}
+    highlight: {r: 1, g: 0.95686275, b: 0.8627451, a: 1}
+    starMaterial: {fileID: 0}
+  - name: "Phase 2 \u2013 Enchanted Forest"
+    fromLevel: 0
+    primary: {r: 0.45490196, g: 0.8784314, b: 0.5411765, a: 1}
+    secondary: {r: 1, g: 0.8392157, b: 0.4509804, a: 1}
+    highlight: {r: 0.94509804, g: 1, b: 0.9019608, a: 1}
+    starMaterial: {fileID: 0}
+  - name: "Phase 3 \u2013 Frozen Kingdom"
+    fromLevel: 0
+    primary: {r: 0.56078434, g: 0.84705883, b: 1, a: 1}
+    secondary: {r: 0.8627451, g: 0.9019608, b: 0.9490196, a: 1}
+    highlight: {r: 0.9490196, g: 0.98039216, b: 1, a: 1}
+    starMaterial: {fileID: 0}
+  - name: "Phase 4 \u2013 Ember Valley"
+    fromLevel: 0
+    primary: {r: 1, g: 0.47843137, b: 0.27058825, a: 1}
+    secondary: {r: 1, g: 0.7882353, b: 0.3019608, a: 1}
+    highlight: {r: 1, g: 0.9411765, b: 0.8392157, a: 1}
+    starMaterial: {fileID: 0}
+  - name: "Phase 5 \u2013 Celestial Realm"
+    fromLevel: 0
+    primary: {r: 0.6901961, g: 0.48235294, b: 1, a: 1}
+    secondary: {r: 1, g: 0.8784314, b: 0.5411765, a: 1}
+    highlight: {r: 1, g: 0.827451, b: 0.9254902, a: 1}
+    starMaterial: {fileID: 0}

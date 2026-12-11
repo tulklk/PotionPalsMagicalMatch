@@ -744,8 +744,62 @@ namespace PotionPals.EditorTools
             R("skipCatcher", skip); R("confetti", confetti.GetComponent<ParticleSystem>()); R("audioManager", audio);
             so.ApplyModifiedPropertiesWithoutUndo();
             PotionPalsPhaseRewardBuilder.Upgrade(root, audio); // premium phase reward layout, reward flight, cards
+            UpgradeVictoryScreen(ctrl, new List<string>());
             root.gameObject.SetActive(false);
             return ctrl;
+        }
+
+        /// <summary>
+        /// Screen_Victory additions (idempotent): a big HOME button in the CTA style (shown next to REPLAY on Level 5+ wins) and a
+        /// living backdrop over the dimmed art — breathing zoom, a pulsing glow on the floor's magic circle, twinkling sparkles and
+        /// rising motes (BackdropMotion).
+        /// </summary>
+        public static void UpgradeVictoryScreen(VictoryScreenController ctrl, List<string> log)
+        {
+            var root = (RectTransform)ctrl.transform;
+            var safe = root.Find("SafeArea") as RectTransform;
+            var cta = safe.Find("PrimaryCTA") as RectTransform;
+            var home = safe.Find("HomeCTA") as RectTransform;
+            if (home == null) { home = B.Instantiate(B.BtnPrimary, safe, "HomeCTA"); log.Add("Screen_Victory: HomeCTA added"); }
+            home.anchorMin = cta.anchorMin; home.anchorMax = cta.anchorMax; home.pivot = cta.pivot;
+            home.sizeDelta = cta.sizeDelta; home.anchoredPosition = cta.anchoredPosition;
+            home.SetSiblingIndex(cta.GetSiblingIndex() + 1);
+            var label = home.GetComponentInChildren<TextMeshProUGUI>(true);
+            if (label != null) label.text = "HOME";
+            home.gameObject.SetActive(false);
+
+            var glowMat = AssetDatabase.LoadAssetAtPath<Material>(V.MatGlow);
+            var bg = root.Find("Background") as RectTransform;
+            var dim = root.Find("DimOverlay");
+            var fx = root.Find("BackdropFx") as RectTransform;
+            if (fx == null) { fx = B.Child("BackdropFx", root); log.Add("Screen_Victory: BackdropFx added"); }
+            B.Stretch(fx);
+            fx.SetSiblingIndex(dim != null ? dim.GetSiblingIndex() + 1 : 1); // over the dim, under the content
+            var glowT = fx.Find("FloorGlow");
+            var glow = glowT != null ? glowT.GetComponent<Image>() : B.Img(B.Child("FloorGlow", fx), B.Sp(PA.Glow), Color.white, preserve: false);
+            glow.sprite = B.Sp(PA.Glow); glow.raycastTarget = false; glow.material = glowMat;
+            glow.color = new Color(1f, 0.78f, 0.45f, 0.3f);
+            B.Place(glow.rectTransform, new Vector2(0.5f, 0.17f), Vector2.zero, new Vector2(1150f, 520f));
+            var motion = bg.GetComponent<BackdropMotion>();
+            if (motion == null) motion = bg.gameObject.AddComponent<BackdropMotion>();
+            var so = new SerializedObject(motion);
+            so.FindProperty("art").objectReferenceValue = bg.Find("Image");
+            so.FindProperty("floorGlow").objectReferenceValue = glow;
+            so.FindProperty("fxRoot").objectReferenceValue = fx;
+            so.FindProperty("sparkleSprite").objectReferenceValue = B.Sp(PA.Star);
+            so.FindProperty("moteSprite").objectReferenceValue = B.Sp(PA.Glow);
+            so.FindProperty("glowMaterial").objectReferenceValue = glowMat;
+            so.FindProperty("breathe").floatValue = 0f;  // the background stays still
+            so.FindProperty("moteCount").intValue = 0;   // no coloured dots
+            so.ApplyModifiedPropertiesWithoutUndo();
+            var art = bg.Find("Image"); if (art != null) art.localScale = Vector3.one;
+
+            var cso = new SerializedObject(ctrl);
+            cso.FindProperty("homeCtaRoot").objectReferenceValue = home;
+            cso.FindProperty("homeCtaButton").objectReferenceValue = home.GetComponent<Button>();
+            cso.FindProperty("homeCtaLabel").objectReferenceValue = label;
+            cso.ApplyModifiedPropertiesWithoutUndo();
+            log.Add("Screen_Victory: HOME CTA + living backdrop wired");
         }
 
         private static ApprenticeChestController BuildChest(RectTransform popupLayer, AudioManager audio, System.Func<string, GameObject> pf)

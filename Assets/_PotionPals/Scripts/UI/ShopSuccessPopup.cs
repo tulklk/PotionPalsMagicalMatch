@@ -98,7 +98,7 @@ namespace PotionPals.UI
             {
                 Play(Sfx.RewardReveal);
                 if (pool != null && sparkleFx != null) pool.Spawn(sparkleFx, chest.position, new Color(1f, 0.86f, 0.5f));
-                if (pool != null && confettiFx != null) pool.Spawn(confettiFx, chest.position, new Color(1f, 0.85f, 0.45f));
+                ConfettiCannons.Fire(this, confettiFx); // confetti fired from both screen sides
                 Haptics.Play(Haptics.Strength.Medium);
             });
             _seq.Insert(fx, cat.DOPunchScale(Vector3.one * 0.15f, 0.45f, 5, 0.6f));

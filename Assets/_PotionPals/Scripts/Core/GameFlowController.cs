@@ -15,7 +15,7 @@ using UnityEngine.UI;
 namespace PotionPals.Core
 {
     // BoosterActivating is appended so existing values keep their numbers
-    public enum FlowState { Home, Transitioning, Playing, ResolvingMove, Paused, Victory, Defeat, BoosterActivating }
+    public enum FlowState { Home, Transitioning, Playing, ResolvingMove, Paused, Victory, Defeat, BoosterActivating, Reviving }
 
     /// <summary>Logic-level input filter (tutorial). Overlay raycasts are only a visual aid; this is the real gate.</summary>
     public interface IGameplayInputGate
@@ -28,6 +28,16 @@ namespace PotionPals.Core
     public interface IVictoryPresenter
     {
         bool TryPresentVictory();
+    }
+
+    /// <summary>
+    /// Replaces the default defeat popup (Last Chance – Magic Revival). Return false to fall back to the default popup.
+    /// The presenter owns what happens next: <see cref="GameFlowController.TryRevive"/>, <see cref="GameFlowController.RestartCurrentLevel"/>
+    /// or <see cref="GameFlowController.GoHome"/>.
+    /// </summary>
+    public interface IDefeatPresenter
+    {
+        bool TryPresentDefeat();
     }
 
     /// <summary>
@@ -104,6 +114,8 @@ namespace PotionPals.Core
         public event Action LevelStarted;
         public event Action Victory;
         public event Action Defeat;
+        /// <summary>A Last Chance revive was committed (tiles are about to fly back to the board).</summary>
+        public event Action Revived;
 
         public FlowState State { get; private set; } = FlowState.Home;
         public GameSession Session { get; private set; }
@@ -122,6 +134,22 @@ namespace PotionPals.Core
 
         public IGameplayInputGate InputGate { get; set; }
         public IVictoryPresenter VictoryPresenter { get; set; }
+        /// <summary>Last Chance panel (replaces the defeat popup). Null = the default defeat popup.</summary>
+        public IDefeatPresenter DefeatPresenter { get; set; }
+        /// <summary>True once the current level attempt was revived (one revive per attempt; reset by Replay / a new level).</summary>
+        public bool ReviveUsed { get; private set; }
+        /// <summary>Tiles matched and cleared in the current attempt (real session data, never an estimate).</summary>
+        public int TilesCleared => Session != null ? Session.MatchesCompleted * Session.Layout.MatchSize : 0;
+        public int TotalTiles => Session != null ? Session.Layout.TileCount : 0;
+        /// <summary>
+        /// Shuffle presentation (Magical Wind Shuffle): given the board views and each tile's new, already applied ingredient,
+        /// returns the sequence that shows the re-deal. Null = the simple built-in retype. Presentation only.
+        /// </summary>
+        public Func<IReadOnlyDictionary<int, TileView>, Func<int, TileDefinition>, Sequence> ShufflePresenter { get; set; }
+        /// <summary>Seconds of booster charge-up shown while the re-deal is verified (also the minimum before it starts).</summary>
+        public float ShuffleChargeTime { get; set; } = 0.45f;
+        /// <summary>Magic Booster presentation (Magic Wand – Triple Summoning Spell). Null = the simple built-in sparkle + flights.</summary>
+        public IMagicBoosterPresenter MagicPresenter { get; set; }
         /// <summary>Which level the Home PLAY button starts (FTUE / campaign). Null = the serialized level.</summary>
         public Func<LevelDefinition> PlayLevelProvider { get; set; }
 
@@ -366,6 +394,7 @@ namespace PotionPals.Core
             Combo.Reset();
             VictoryCount = DefeatCount = 0;
             _resultTriggered = false;
+            ReviveUsed = false;
             board.Build(level, Session, motion, animate);
             UpdateProgress(0, false);
         }
@@ -409,7 +438,7 @@ namespace PotionPals.Core
         }
 
         /// <summary>Presentation of one accepted pick (shared by taps and Magic Match).</summary>
-        private void AppendMove(Sequence seq, TileView view, MoveResult r, int combo, int token, bool immediateStart)
+        private void AppendMove(Sequence seq, TileView view, MoveResult r, int combo, int token, bool immediateStart, TrayController.MagicFlight magic = null)
         {
             void Begin()
             {
@@ -425,7 +454,7 @@ namespace PotionPals.Core
                 TileSelected?.Invoke(view);
             }
             if (immediateStart) Begin(); else seq.AppendCallback(Begin);
-            seq.Append(tray.AnimateInsert(view, r.TrayAfterInsert, motion));
+            seq.Append(tray.AnimateInsert(view, r.TrayAfterInsert, motion, magic));
             seq.AppendCallback(() => { if (token == _token) TileLanded?.Invoke(view); });
             if (r.IsMatch)
             {
@@ -473,9 +502,72 @@ namespace PotionPals.Core
                 {
                     if (VictoryPresenter == null || !VictoryPresenter.TryPresentVictory()) result.ShowVictory();
                 }
-                else result.ShowDefeat();
+                else if (DefeatPresenter == null || !DefeatPresenter.TryPresentDefeat()) result.ShowDefeat();
             }).SetLink(gameObject);
         }
+
+        // ================================================================== Last Chance (revive / restart)
+        /// <summary>
+        /// Tiles a revive would return right now (most recent unmatched picks first), or null when no revive is possible:
+        /// not in the Defeat state, already revived this attempt, or nothing to return. Never changes anything.
+        /// </summary>
+        public int[] PlanRevive(int maxTiles)
+        {
+            if (State != FlowState.Defeat || ReviveUsed || Session == null) return null;
+            return Session.PlanRevive(maxTiles);
+        }
+
+        /// <summary>
+        /// Commits a revive (the rules first, then the presentation): the planned tray tiles fly back to their board slots
+        /// (staggered curves), the tray closes up and the level resumes. <paramref name="onLaunch"/> fires as each tile
+        /// takes off (VFX), <paramref name="done"/> once play resumed. Returns false (nothing changed) for a stale plan.
+        /// </summary>
+        public bool TryRevive(int[] plan, float stagger, Action<TileView, int> onLaunch = null, Action done = null)
+        {
+            if (State != FlowState.Defeat || ReviveUsed || plan == null) return false;
+            var res = Session.Revive(plan);
+            if (res == null) return false;
+            ReviveUsed = true;
+            _resultTriggered = false; // the attempt goes on: a later defeat opens the Last Chance panel again (without revive)
+            _pendingOutcome = MoveOutcome.Continue;
+            Combo.Break();
+            SetState(FlowState.Reviving);
+            Revived?.Invoke();
+            int token = _token;
+            var seq = DOTween.Sequence().SetLink(gameObject);
+            for (int i = 0; i < res.Returned.Length; i++)
+            {
+                var u = res.Returned[i];
+                var view = tray.Peek(u.TileId);
+                int index = i;
+                float at = i * Mathf.Max(0f, stagger);
+                var fly = tray.AnimateReturn(u.TileId, board.HomeWorldPosition(u.TileId), board.TileSize, motion, magic: true);
+                seq.InsertCallback(at, () => { if (token == _token) onLaunch?.Invoke(view, index); });
+                seq.Insert(at, fly);
+                seq.InsertCallback(at + fly.Duration(), () =>
+                {
+                    if (token != _token) return;
+                    board.Reattach(view, Session);
+                    board.RefreshBlocked(Session, u.Reblocked, motion.unblockDuration);
+                    TileReturned?.Invoke(view);
+                });
+            }
+            seq.Insert(0f, tray.Reorder(res.TrayAfter, motion)); // after the returns left the tray bookkeeping (as Undo)
+            seq.OnComplete(() =>
+            {
+                if (token != _token) return;
+                _moveSeq = null;
+                board.RefreshAllBlocked(Session, motion.unblockDuration);
+                SetState(FlowState.Playing);
+                TrayCountChanged?.Invoke(Session.Tray.Count);
+                done?.Invoke();
+            });
+            _moveSeq = seq;
+            return true;
+        }
+
+        /// <summary>Last Chance timeout: a fresh attempt of the same level (same layout, no Home, no extra popup).</summary>
+        public void RestartCurrentLevel() => Replay();
 
         private void OnLanguageChanged()
         {
@@ -566,17 +658,47 @@ namespace PotionPals.Core
             int token = _token;
             var seq = DOTween.Sequence().SetLink(gameObject);
             MoveOutcome outcome = MoveOutcome.Continue;
-            seq.AppendInterval(0.25f); // wand sparkle
-            for (int i = 0; i < ids.Length; i++)
+            var mp = MagicPresenter;
+            if (mp != null && !mp.Available) mp = null;
+            if (mp == null)
             {
-                var r = Session.Select(ids[i]);
-                if (!r.Accepted) { Debug.LogWarning("[PotionPals] Magic Match plan rejected by rules at tile " + ids[i]); break; }
-                const int combo = 0; // boosters never feed the clean-match streak
-                var v = views[i];
-                seq.AppendCallback(() => { if (token == _token) MagicTargeted?.Invoke(v); });
-                seq.AppendInterval(0.12f);
-                AppendMove(seq, v, r, combo, token, immediateStart: false);
-                outcome = r.Outcome;
+                seq.AppendInterval(0.25f); // wand sparkle
+                for (int i = 0; i < ids.Length; i++)
+                {
+                    var r = Session.Select(ids[i]);
+                    if (!r.Accepted) { Debug.LogWarning("[PotionPals] Magic Match plan rejected by rules at tile " + ids[i]); break; }
+                    const int combo = 0; // boosters never feed the clean-match streak
+                    var v = views[i];
+                    seq.AppendCallback(() => { if (token == _token) MagicTargeted?.Invoke(v); });
+                    seq.AppendInterval(0.12f);
+                    AppendMove(seq, v, r, combo, token, immediateStart: false);
+                    outcome = r.Outcome;
+                }
+            }
+            else
+            {
+                // the rules commit every pick now (same plan, same order); the wand only presents it: summon → swing → one
+                // spell bolt per tile → each tile levitates and flies its own curve into the tray (overlapping, staggered)
+                float lockAt = mp.Begin(views);
+                float end = 0f;
+                for (int i = 0; i < ids.Length; i++)
+                {
+                    var r = Session.Select(ids[i]);
+                    if (!r.Accepted) { Debug.LogWarning("[PotionPals] Magic Match plan rejected by rules at tile " + ids[i]); break; }
+                    const int combo = 0; // boosters never feed the clean-match streak
+                    var v = views[i];
+                    int index = i;
+                    float tLock = lockAt + i * mp.TargetStagger;
+                    seq.InsertCallback(tLock, () => { if (token != _token) return; mp.Lock(v, index); MagicTargeted?.Invoke(v); });
+                    var move = DOTween.Sequence();
+                    var flight = mp.FlightFor(i, ids.Length);
+                    AppendMove(move, v, r, combo, token, immediateStart: false, flight);
+                    float tFly = tLock + mp.LockToFlight;
+                    seq.Insert(tFly, move);
+                    end = Mathf.Max(end, tFly + flight.levitate + flight.fly);
+                    outcome = r.Outcome;
+                }
+                seq.InsertCallback(end, () => { if (token == _token) mp.End(); }); // the wand bows out as the last tile lands
             }
             seq.OnComplete(() =>
             {
@@ -612,7 +734,7 @@ namespace PotionPals.Core
             var ct = cts.Token;
             var task = Task.Run(() => BoosterLogic.PlanShuffle(layout, onBoard, seed, ct: ct), ct);
             float t = 0f;
-            const float minSwirl = 0.45f; // the charge-up reads even when the search is instant
+            float minSwirl = Mathf.Max(0.05f, ShuffleChargeTime); // the charge-up reads even when the search is instant
             while ((!task.IsCompleted || t < minSwirl) && t < shuffleSearchTimeout) { t += Time.unscaledDeltaTime; yield return null; }
             if (!task.IsCompleted) cts.Cancel();
             int[] plan = task.Status == TaskStatus.RanToCompletion ? task.Result : null;
@@ -626,16 +748,24 @@ namespace PotionPals.Core
                 done?.Invoke(false);
                 yield break;
             }
-            var seq = DOTween.Sequence().SetLink(gameObject);
-            int k = 0;
-            foreach (var kv in board.Views)
-                seq.Insert(0f, kv.Value.PlayRetype(level.tileTypes[Session.Layout.Types[kv.Key]], 0.5f, (k++ % 12) * 0.025f));
+            // the re-deal is already applied (all tiles at once, never half): the sequence only presents it
+            Sequence seq;
+            if (ShufflePresenter != null)
+                seq = ShufflePresenter(board.Views, id => level.tileTypes[Session.Layout.Types[id]]) ?? DOTween.Sequence();
+            else
+            {
+                seq = DOTween.Sequence();
+                int k = 0;
+                foreach (var kv in board.Views)
+                    seq.Insert(0f, kv.Value.PlayRetype(level.tileTypes[Session.Layout.Types[kv.Key]], 0.5f, (k++ % 12) * 0.025f));
+            }
+            seq.SetLink(gameObject);
             seq.OnComplete(() =>
             {
                 if (token != _token) return;
                 _moveSeq = null;
                 board.RebindTypes(level, Session);
-                Combo.Break();
+                // Shuffle keeps the combo streak (it never makes a match by itself)
                 SetState(FlowState.Playing);
                 BoosterUsed?.Invoke(BoosterType.Shuffle);
                 done?.Invoke(true);

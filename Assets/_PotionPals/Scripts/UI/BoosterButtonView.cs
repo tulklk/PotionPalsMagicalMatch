@@ -40,6 +40,13 @@ namespace PotionPals.UI
         public bool HasState { get; private set; }
         public bool CountBadgeVisible => countBadge != null && countBadge.gameObject.activeSelf;
         public bool LockVisible => lockBadge != null && lockBadge.gameObject.activeSelf;
+        /// <summary>Out of charges: the count badge turns into a green "+" (tap → Magic Shop, Boosters tab).</summary>
+        public bool PlusVisible => State == BoosterVisualState.OutOfCharges && CountBadgeVisible;
+        [Tooltip("Badge colour of the \"+\" shown when the booster is out of charges.")]
+        [SerializeField] private Color plusBadgeTint = new Color(0.3f, 0.82f, 0.38f, 1f);
+        private Image _badgeImage;
+        private Color _badgeColor;
+        private bool _badgeCaptured;
         public RectTransform Visual => visual;
         public Button Button => button;
 
@@ -72,8 +79,14 @@ namespace PotionPals.UI
             HasState = true;
             Count = count;
             bool locked = s == BoosterVisualState.Locked;
-            if (countText != null) countText.text = count.ToString();
-            if (countBadge != null) countBadge.gameObject.SetActive(!locked);
+            bool plus = s == BoosterVisualState.OutOfCharges;
+            if (countText != null) countText.text = plus ? "+" : count.ToString();
+            if (countBadge != null)
+            {
+                countBadge.gameObject.SetActive(!locked);
+                if (!_badgeCaptured) { _badgeCaptured = true; _badgeImage = countBadge.GetComponent<Image>(); if (_badgeImage != null) _badgeColor = _badgeImage.color; }
+                if (_badgeImage != null) _badgeImage.color = plus ? plusBadgeTint : _badgeColor; // green "+": buy more in the shop
+            }
             if (lockBadge != null) lockBadge.gameObject.SetActive(locked);
             if (unlockTag != null) unlockTag.gameObject.SetActive(locked);
             if (nameText != null) nameText.gameObject.SetActive(!locked);
@@ -163,6 +176,27 @@ namespace PotionPals.UI
             {
                 if (visual != null) visual.localScale = Vector3.one;
                 StopAttention();
+            }
+        }
+
+        /// <summary>Booster charge (Shuffle): punch, the icon turns once, a golden glow flares and fades.</summary>
+        public void PlayCharge(float duration)
+        {
+            if (visual != null) { visual.DOKill(true); visual.DOPunchScale(Vector3.one * 0.14f, Mathf.Max(0.2f, duration + 0.1f), 6, 0.6f).SetUpdate(true).SetLink(gameObject); }
+            if (icon != null)
+            {
+                var irt = icon.rectTransform;
+                irt.DOKill(true);
+                irt.localRotation = Quaternion.identity;
+                irt.DOLocalRotate(new Vector3(0f, 0f, -360f), Mathf.Max(0.3f, duration * 2.2f), RotateMode.FastBeyond360).SetEase(Ease.OutCubic).SetUpdate(true).SetLink(gameObject);
+            }
+            if (highlight != null)
+            {
+                highlight.DOKill();
+                var c = highlight.color; c.a = 0f; highlight.color = c;
+                DOTween.Sequence().SetUpdate(true).SetLink(gameObject)
+                    .Append(highlight.DOFade(0.9f, duration * 0.6f))
+                    .Append(highlight.DOFade(0f, 0.45f));
             }
         }
 

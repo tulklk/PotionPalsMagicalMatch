@@ -4,6 +4,7 @@ using System.Linq;
 using NUnit.Framework;
 using PotionPals.Core;
 using PotionPals.Gameplay;
+using PotionPals.Tutorial;
 using PotionPals.UI;
 using TMPro;
 using UnityEngine;
@@ -163,6 +164,56 @@ namespace PotionPals.Tests
             Assert.AreEqual("Great work! Return tomorrow to continue your streak.", _popup.SpeechText);
             _popup.Close();
             yield return WaitFor(() => !_popup.IsOpen);
+        }
+
+        // ------------------------------------------------------------------ Level 5+: a counted win opens the streak screen first
+        [UnityTest]
+        public IEnumerator Level5Win_StreakScreenOpensFirst_ChestOpensItself_ContinueShowsVictory()
+        {
+            var ftue = Find<FTUEController>();
+            Assume.That(ftue.Levels.Count >= 5 && ftue.Levels[4] != null, "Level 5 is in the campaign");
+            _flow.PlayLevelProvider = () => ftue.Levels[4];
+            DailyStreakHomeButton.AutoOpenEnabled = true;               // the after-win streak screen follows the same switch
+            var victory = Find<VictoryScreenController>();
+
+            // Level 5 is big (72 tiles): play it with the board solver one tap at a time
+            yield return new WaitForSecondsRealtime(0.2f);
+            _flow.StartLevel();
+            yield return WaitFor(() => _flow.State == FlowState.Playing && _flow.PendingMoves == 0, 10f, "level started");
+            for (int guard = 0; guard < 200 && _flow.State != FlowState.Victory; guard++)
+            {
+                yield return WaitFor(() => (_flow.State == FlowState.Playing && _flow.PendingMoves == 0) || _flow.State == FlowState.Victory, 10f, "ready to tap");
+                if (_flow.State == FlowState.Victory) break;
+                var s = _flow.Session;
+                var plan = BoardSolver.Solve(s.Layout.WithTypes(s.Layout.Types), s.OnBoardSnapshot(), 300000);
+                Assert.IsTrue(plan.IsSolved, "Level 5 stays solvable: " + plan);
+                _flow.Board.Views[plan.Sequence[0]].OnPointerClick(null);
+                yield return null;
+            }
+            yield return WaitFor(() => _flow.State == FlowState.Victory, 15f, "victory");
+            Assert.AreEqual(5, _flow.Level.levelNumber);
+            Assert.IsTrue(_tracker.LastResult.Counted, _tracker.LastResult.ToString());
+            yield return WaitFor(() => _popup.IsOpen && _popup.AfterVictory, 10f, "the streak screen opens right after the win");
+            Assert.IsFalse(victory.IsVisible, "the Victory screen waits for the streak screen");
+            Assert.IsTrue(_hud.Hidden, "no coin bar on the streak screen");
+            Assert.AreEqual(FlowState.Victory, _flow.State, "still on the level's result (not Home)");
+
+            // (a default StreakClaimResult already reads Ok: wait for the committed reward itself)
+            yield return WaitFor(() => _popup.LastClaim.Ok && _popup.LastClaim.Reward != null, 8f, "the chest opens by itself");
+            int coins = _popup.LastClaim.Reward.reward.Amount(RewardKind.Coins);
+            Assert.AreEqual(coins, PlayerProgressService.Load().coins, "granted once, saved before the animation");
+            Assert.AreEqual(1, PlayerProgressService.Load().streak.totalClaims);
+            yield return WaitFor(() => _popup.RewardPanelShown, 8f, "rewards shown");
+            _popup.CollectButton.onClick.Invoke();                       // tap to continue
+            yield return WaitFor(() => !_popup.IsOpen, 3f, "the streak screen closes");
+            yield return WaitFor(() => victory.IsVisible && victory.Current.ResultMode, 5f, "then the Victory screen");
+            Assert.IsFalse(_popup.RewardFlying, "no flight to the hidden Home coin bar");
+            Assert.AreEqual(coins, PlayerProgressService.Load().coins, "never granted twice");
+            Assert.IsFalse(PlayerProgressService.Load().streak.pendingReveal);
+            yield return Home();
+            yield return new WaitForSecondsRealtime(2.5f);
+            Assert.IsFalse(_popup.IsOpen, "already celebrated: Home does not open it again");
+            Assert.IsFalse(_hud.Hidden, "the coin bar is back on Home");
         }
 
         [UnityTest]

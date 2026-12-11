@@ -114,6 +114,40 @@ namespace PotionPals.Presentation
                 .AppendCallback(() => body.localRotation = Quaternion.identity);
         }
 
+        /// <summary>
+        /// Magical Wind Shuffle: when the wind front reaches this tile it lifts a little and tilts (anticipation), turns edge-on
+        /// (scale X → 0, Y kept), swaps to the precomputed ingredient while edge-on (never visible as a pop), turns back
+        /// (never mirrored), then settles with a small overshoot. Only the tile's own body moves: layer / sorting / place untouched.
+        /// </summary>
+        /// <param name="lift">Anticipation lift in the body's local units.</param>
+        /// <param name="flip">Anticipation + flip out + flip in, seconds.</param>
+        /// <param name="onFlipped">Raised when the new face is fully shown (sparkle).</param>
+        public Sequence PlayWindFlip(TileDefinition def, float delay, float flip, float lift, float tilt, float settle, float overshoot, Action onFlipped = null)
+        {
+            body.DOKill(true);
+            var home = body.anchoredPosition;
+            float up = flip * 0.22f, half = flip * 0.39f;
+            return DOTween.Sequence().SetLink(gameObject).SetTarget(this)
+                .AppendInterval(delay)
+                // A – anticipation: lift, grow a hair, lean into the wind
+                .Append(body.DOAnchorPos(home + new Vector2(0f, lift), up).SetEase(Ease.OutQuad))
+                .Join(body.DOScale(new Vector3(1.04f, 1.04f, 1f), up).SetEase(Ease.OutQuad))
+                .Join(body.DOLocalRotate(new Vector3(0f, 0f, -tilt), up).SetEase(Ease.OutQuad))
+                // B – flip out: edge-on
+                .Append(body.DOScaleX(0.02f, half).SetEase(Ease.InSine))
+                // C – the precomputed ingredient appears while the tile is edge-on
+                .AppendCallback(() => SetDefinition(def))
+                // D – flip in: the new face, right way round
+                .Append(body.DOScaleX(1.04f, half).SetEase(Ease.OutSine))
+                .Join(body.DOLocalRotate(Vector3.zero, half).SetEase(Ease.OutQuad))
+                .AppendCallback(() => onFlipped?.Invoke())
+                // E – settle: back down with a small overshoot
+                .Append(body.DOAnchorPos(home, settle).SetEase(Ease.OutBack, 2f))
+                .Join(body.DOScale(new Vector3(overshoot, overshoot, 1f), settle * 0.5f).SetEase(Ease.OutQuad))
+                .Append(body.DOScale(Vector3.one, settle * 0.5f).SetEase(Ease.InOutSine))
+                .AppendCallback(() => { body.anchoredPosition = home; body.localScale = Vector3.one; body.localRotation = Quaternion.identity; });
+        }
+
         public void Bind(int tileId, TileDefinition def)
         {
             TileId = tileId;

@@ -188,11 +188,12 @@ namespace PotionPals.Tests
         }
 
         [Test]
-        public void Combo_CleanMatchStreak_CountsGroups_ResetsOnlyWhenARunIsBroken()
+        public void Combo_EveryMatchInsideTheWindow_RaisesTheStreak()
         {
             var c = new ComboTracker();
+            Assert.AreEqual(6, c.MaxPicksBetween, "a clean triple (3) + three spare picks");
             int Clean(int type) { c.OnPick(type, false); c.OnPick(type, false); return c.OnPick(type, true); }
-            Assert.AreEqual(1, Clean(0), "first clean match = x1");
+            Assert.AreEqual(1, Clean(0), "first match = x1");
             Assert.AreEqual(2, Clean(1), "x2"); Assert.AreEqual("NICE!", ComboTracker.Label(ComboTracker.Tier(2)));
             Assert.AreEqual(3, Clean(2), "x3"); Assert.AreEqual("GREAT!", ComboTracker.Label(ComboTracker.Tier(3)));
             Assert.AreEqual(4, Clean(3)); Assert.AreEqual("AMAZING!", ComboTracker.Label(ComboTracker.Tier(4)));
@@ -200,15 +201,17 @@ namespace PotionPals.Tests
             Assert.AreEqual(6, Clean(5), "keeps counting after x5; VFX tier stays capped");
             Assert.AreEqual(4, ComboTracker.Tier(6));
 
-            // switching ingredient before the run completes resets the streak; a later non-clean match does not raise it
-            c.OnPick(6, false); c.OnPick(6, false);
-            c.OnPick(7, false);                                   // switch → streak 0
-            Assert.AreEqual(0, c.Combo);
-            Assert.AreEqual(0, c.OnPick(6, true), "valid match from tray leftovers: counts for the level, not a clean combo");
-            Assert.AreEqual(0, c.Combo);
-            Assert.AreEqual(1, Clean(0), "next clean match starts at x1 again");
+            // mixing ingredients no longer breaks it: a match finished with tray leftovers inside the window still counts
+            c.OnPick(6, false); c.OnPick(7, false); c.OnPick(6, false);
+            Assert.AreEqual(6, c.Combo, "a few other picks in between keep the streak");
+            Assert.AreEqual(7, c.OnPick(6, true), "a match from leftovers raises it");
 
-            // thinking time never matters (no timer exists); boosters break the chain
+            // more than MaxPicksBetween picks without a match ends the streak; the late match starts again at x1
+            for (int i = 0; i < c.MaxPicksBetween; i++) c.OnPick(i % 2, false);
+            Assert.AreEqual(7, c.Combo, "exactly at the window: still alive");
+            Assert.AreEqual(1, c.OnPick(0, true), "the 7th pick is past the window: back to x1");
+
+            // thinking time never matters (no timer exists); Undo / Magic Match break the chain
             c.Break();
             Assert.AreEqual(0, c.Combo);
             Assert.AreEqual(1, Clean(1));

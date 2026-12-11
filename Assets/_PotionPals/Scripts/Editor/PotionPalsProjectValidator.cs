@@ -155,6 +155,7 @@ namespace PotionPals.EditorTools
             if (vp != null)
             {
                 r.Add(C("Volume", "Bloom present & active", vp.TryGet(out Bloom b) && b.active && b.intensity.overrideState));
+                r.Add(C("Volume", "Bloom quarter-res, HQ filtering off (mobile GPU)", b != null && b.downscale.overrideState && b.downscale.value == BloomDownscaleMode.Quarter && !b.highQualityFiltering.value));
                 r.Add(C("Volume", "Color Adjustments present", vp.Has<ColorAdjustments>()));
                 r.Add(C("Volume", "Vignette disabled", !vp.TryGet(out Vignette v) || !v.active));
                 r.Add(C("Volume", "No gameplay-hostile effects", !vp.Has<MotionBlur>() && !vp.Has<DepthOfField>() && !vp.Has<FilmGrain>() && !vp.Has<LensDistortion>() && !vp.Has<ChromaticAberration>()));
@@ -164,6 +165,8 @@ namespace PotionPals.EditorTools
             var scenes = EditorBuildSettings.scenes;
             r.Add(C("Build", "SCN_Loading first, SCN_Main second (both enabled)", scenes.Length > 1 && scenes[0].path == PotionPalsPaths.LoadingScene && scenes[0].enabled && scenes[1].path == PotionPalsPaths.MainScene && scenes[1].enabled, string.Join(",", scenes.Take(2).Select(s => System.IO.Path.GetFileNameWithoutExtension(s.path)))));
             r.Add(C("Build", "Every build-list scene exists", scenes.All(s => AssetDatabase.LoadAssetAtPath<SceneAsset>(s.path) != null)));
+            var amb = AssetImporter.GetAtPath(PotionPalsLoadingBuilder.AmbienceClip) as AudioImporter;
+            r.Add(C("Audio", "Loading ambience loop streams (no main-thread decode on Play)", amb != null && amb.defaultSampleSettings.loadType == AudioClipLoadType.Streaming && !amb.ContainsSampleSettingsOverride("Android")));
 
             // DOTween
             var settings = Resources.Load<ScriptableObject>("DOTweenSettings");

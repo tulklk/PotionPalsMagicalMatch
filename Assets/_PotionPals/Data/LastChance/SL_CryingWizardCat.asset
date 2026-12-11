@@ -1,0 +1,164 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5bf7c34a0dc4e6348bea04faa70406ee, type: 3}
+  m_Name: SL_CryingWizardCat
+  m_EditorClassIdentifier: Unity.2D.Animation.Runtime::UnityEngine.U2D.Animation.SpriteLibraryAsset
+  m_Labels:
+  - m_Name: Eyes
+    m_Hash: 120101800
+    m_CategoryList:
+    - m_Name: Eyes_Open
+      m_Hash: 175009772
+      m_Sprite: {fileID: 21300000, guid: e66ba62baa360654d98f554ba7492e45, type: 3}
+    - m_Name: Eyes_Open_Alt
+      m_Hash: 433810235
+      m_Sprite: {fileID: 21300000, guid: 3be5d929aa9f3984c8c8c725c8388e2c, type: 3}
+    - m_Name: Eyes_Sad
+      m_Hash: 273281620
+      m_Sprite: {fileID: 21300000, guid: a5fdf747293bcef459bb935c9b0f824b, type: 3}
+    - m_Name: Eyes_Crying
+      m_Hash: 339019731
+      m_Sprite: {fileID: 21300000, guid: 0a45b56f5c962e845ac1c48f20280b67, type: 3}
+    - m_Name: Eyes_Closed_Crying
+      m_Hash: 235544112
+      m_Sprite: {fileID: 21300000, guid: 43bf15896a4adb44f9164d21cc43cd1f, type: 3}
+    - m_Name: Eyes_Squeezed
+      m_Hash: 459525880
+      m_Sprite: {fileID: 21300000, guid: 5a2afe2330fb42a489cc5b20d3ba5e1e, type: 3}
+    - m_Name: Eyes_Watery_Closed
+      m_Hash: 764274055
+      m_Sprite: {fileID: 21300000, guid: 20ffae223c268674c9afa3da3b78b631, type: 3}
+    - m_Name: Eyes_Closed_Soft
+      m_Hash: 574486878
+      m_Sprite: {fileID: 21300000, guid: e112521bb9391b548b2403cfad8cb64e, type: 3}
+  - m_Name: Eyebrows
+    m_Hash: 766187361
+    m_CategoryList:
+    - m_Name: Brows_Sad
+      m_Hash: 639517202
+      m_Sprite: {fileID: 21300000, guid: 9db899ff1ca525a40a66c4cc0b62437b, type: 3}
+    - m_Name: Brows_Soft
+      m_Hash: 245201450
+      m_Sprite: {fileID: 21300000, guid: 83b088031c12f454a89558fcb70474c4, type: 3}
+  - m_Name: Muzzle
+    m_Hash: 440585132
+    m_CategoryList:
+    - m_Name: Muzzle_Neutral
+      m_Hash: 890212469
+      m_Sprite: {fileID: 21300000, guid: ec70701d4aa31444f8383858f4ac1425, type: 3}
+    - m_Name: Muzzle_Smile
+      m_Hash: 955344216
+      m_Sprite: {fileID: 21300000, guid: f203335a1e3e3434192d248b296496b2, type: 3}
+    - m_Name: Neutral
+      m_Hash: 731503724
+      m_Sprite: {fileID: 21300000, guid: ec70701d4aa31444f8383858f4ac1425, type: 3}
+    - m_Name: Smile
+      m_Hash: 55258123
+      m_Sprite: {fileID: 21300000, guid: f203335a1e3e3434192d248b296496b2, type: 3}
+    - m_Name: Surprised
+      m_Hash: 946724262
+      m_Sprite: {fileID: 21300000, guid: 843f95512f72ef040a405144044f11d8, type: 3}
+    - m_Name: Sad
+      m_Hash: 662877788
+      m_Sprite: {fileID: 21300000, guid: a6d3a0aaf7e0fe243a5b25c001c95888, type: 3}
+    - m_Name: Trembling
+      m_Hash: 931840788
+      m_Sprite: {fileID: 21300000, guid: d9b58c5e504c0ac40aa15dbef0e18068, type: 3}
+    - m_Name: Worried
+      m_Hash: 365667452
+      m_Sprite: {fileID: 21300000, guid: e522abcf4ba7c3c4ba813365cf0d2f9f, type: 3}
+    - m_Name: Sobbing
+      m_Hash: 729860099
+      m_Sprite: {fileID: 21300000, guid: 6dcfa5e1976c3144f9784d5331d01d59, type: 3}
+    - m_Name: Crying
+      m_Hash: 42321829
+      m_Sprite: {fileID: 21300000, guid: 58b44fcd5e4bf494088c2d0dbdf16c25, type: 3}
+    - m_Name: Happy
+      m_Hash: 1059892429
+      m_Sprite: {fileID: 21300000, guid: cbed07a9265fd9e4cbfd13be7c7fe6f7, type: 3}
+  - m_Name: Mouth
+    m_Hash: 520385427
+    m_CategoryList:
+    - m_Name: Mouth_O
+      m_Hash: 167356734
+      m_Sprite: {fileID: 21300000, guid: 09aa067b0f85cd54e80091698d9cd062, type: 3}
+    - m_Name: Mouth_Sad
+      m_Hash: 202620548
+      m_Sprite: {fileID: 21300000, guid: 27c849ddf2dd2f34b830d527688e6045, type: 3}
+    - m_Name: Mouth_Tremble
+      m_Hash: 39077140
+      m_Sprite: {fileID: 21300000, guid: 2a23b9870eb51ba4db1ae39b9d6c7b11, type: 3}
+    - m_Name: Mouth_Sob
+      m_Hash: 1005794879
+      m_Sprite: {fileID: 21300000, guid: 6ef496078531e0147881cbf418971191, type: 3}
+    - m_Name: Mouth_Crying
+      m_Hash: 248416988
+      m_Sprite: {fileID: 21300000, guid: 20bd30674351a6e40be5c29b91bf55de, type: 3}
+    - m_Name: Mouth_Wavy
+      m_Hash: 638883094
+      m_Sprite: {fileID: 21300000, guid: 63bc341a1def271418d198ec18983ed8, type: 3}
+  - m_Name: Arm_Left
+    m_Hash: 249171916
+    m_CategoryList:
+    - m_Name: Rest
+      m_Hash: 489066222
+      m_Sprite: {fileID: 21300000, guid: d5f7f7c56f0187f4c9fe697d2031049c, type: 3}
+    - m_Name: Hug
+      m_Hash: 5667874
+      m_Sprite: {fileID: 21300000, guid: b14cf386be75190449a45976bd527031, type: 3}
+    - m_Name: Raise
+      m_Hash: 967292061
+      m_Sprite: {fileID: 21300000, guid: 92d3920c81b71bb48ae8d3cd51a00952, type: 3}
+    - m_Name: Wipe
+      m_Hash: 578811017
+      m_Sprite: {fileID: 21300000, guid: bb8778b9959482a4fabc1a31e3bc7b21, type: 3}
+    - m_Name: Reach
+      m_Hash: 212147358
+      m_Sprite: {fileID: 21300000, guid: 6f786b6080cbc2346af9b0d99e93f117, type: 3}
+  - m_Name: Arm_Right
+    m_Hash: 621129485
+    m_CategoryList:
+    - m_Name: Rest
+      m_Hash: 489066222
+      m_Sprite: {fileID: 21300000, guid: d5f7f7c56f0187f4c9fe697d2031049c, type: 3}
+    - m_Name: Hug
+      m_Hash: 5667874
+      m_Sprite: {fileID: 21300000, guid: b14cf386be75190449a45976bd527031, type: 3}
+    - m_Name: Raise
+      m_Hash: 967292061
+      m_Sprite: {fileID: 21300000, guid: 92d3920c81b71bb48ae8d3cd51a00952, type: 3}
+    - m_Name: Wipe
+      m_Hash: 578811017
+      m_Sprite: {fileID: 21300000, guid: bb8778b9959482a4fabc1a31e3bc7b21, type: 3}
+    - m_Name: Reach
+      m_Hash: 212147358
+      m_Sprite: {fileID: 21300000, guid: 6f786b6080cbc2346af9b0d99e93f117, type: 3}
+  - m_Name: Brow_Left
+    m_Hash: 311650279
+    m_CategoryList:
+    - m_Name: Worried
+      m_Hash: 365667452
+      m_Sprite: {fileID: 21300000, guid: 1d5cdbeb17ebf134192e8c18ec377c1b, type: 3}
+    - m_Name: Soft
+      m_Hash: 532187721
+      m_Sprite: {fileID: 21300000, guid: 08c0fb73a2c5b0840a22af757b940dfe, type: 3}
+  - m_Name: Brow_Right
+    m_Hash: 157622053
+    m_CategoryList:
+    - m_Name: Worried
+      m_Hash: 365667452
+      m_Sprite: {fileID: 21300000, guid: 39443ca6868546a4a9261044e635666b, type: 3}
+    - m_Name: Soft
+      m_Hash: 532187721
+      m_Sprite: {fileID: 21300000, guid: 39cac769b266f5b48ab035622f99fea8, type: 3}
+  m_ModificationHash: 0
+  m_Version: 1

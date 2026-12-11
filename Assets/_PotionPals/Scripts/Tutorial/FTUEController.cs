@@ -28,6 +28,9 @@ namespace PotionPals.Tutorial
         [SerializeField] private LevelDefinition[] levels = new LevelDefinition[0];
         [Tooltip("Guided tutorials for levels 1..4 (index 0 = Level 1).")]
         [SerializeField] private TutorialDefinition[] tutorials = new TutorialDefinition[0];
+        [Tooltip("Daily Magic Streak: a win that counts for today (Level 5+) opens it first, then the Victory screen. Found in the scene when empty.")]
+        [SerializeField] private DailyStreakPopupController streakPopup;
+        [SerializeField] private DailyStreakTracker streakTracker;
 
         public int LastWonLevel { get; private set; }
         public bool LastWinWasTutorial { get; private set; }
@@ -42,6 +45,8 @@ namespace PotionPals.Tutorial
 
         private void Awake()
         {
+            if (streakPopup == null) streakPopup = FindFirstObjectByType<DailyStreakPopupController>(FindObjectsInactive.Include);
+            if (streakTracker == null) streakTracker = FindFirstObjectByType<DailyStreakTracker>(FindObjectsInactive.Include);
             flow.PlayLevelProvider = () => PlayableLevel(ProgressRules.LevelToPlay(PlayerProgressService.Load()));
             flow.VictoryPresenter = this;
             flow.LevelStarted += OnLevelStarted;
@@ -140,8 +145,15 @@ namespace PotionPals.Tutorial
 
         public bool TryPresentVictory()
         {
-            if (!LastWinWasTutorial) return false; // campaign / replay wins keep the regular result popup
             int n = LastWonLevel;
+            if (!LastWinWasTutorial)
+            {
+                // the win counted for today's Daily Magic Streak: the streak screen opens first (the chest opens by itself),
+                // its Continue leads on to the Victory screen
+                if (ShouldOpenStreak() && streakPopup.TryOpenAfterVictory(ShowResultVictory)) return true;
+                ShowResultVictory();
+                return true;
+            }
             victory.Show(new VictoryScreenController.Info
             {
                 Level = n,
@@ -155,9 +167,26 @@ namespace PotionPals.Tutorial
             return true;
         }
 
+        private bool ShouldOpenStreak() =>
+            streakPopup != null && streakTracker != null && streakTracker.LastResult.Counted && LastWonLevel >= 5
+            && DailyStreakHomeButton.AutoOpenEnabled && (streakPopup.Config == null || streakPopup.Config.autoOpen);
+
+        /// <summary>Campaign / replay wins: the same celebration screen (rigged cat, dark backdrop), with REPLAY + Home.</summary>
+        private void ShowResultVictory()
+        {
+            if (flow.State != FlowState.Victory) return; // left the result meanwhile (Home / Replay)
+            int n = LastWonLevel;
+            victory.Show(new VictoryScreenController.Info
+            {
+                Level = n, Subtitle = "Potion Complete!", CtaLabel = "REPLAY", ShowRewardProgress = false, ResultMode = true,
+                PreviousRewardProgress = RewardProgressAfter, RewardProgress = RewardProgressAfter,
+            });
+        }
+
         private void OnCta()
         {
             victory.Hide();
+            if (victory.Current.ResultMode) { flow.Replay(); return; } // Level 5+: the CTA is REPLAY
             if (LastWonLevel < ProgressRules.TutorialLevelCount) flow.GoToLevel(PlayableLevel(LastWonLevel + 1));
             else chest.Show(alreadyClaimed: PlayerProgressService.Load().HasClaimed(ProgressRules.ApprenticeRewardId));
         }

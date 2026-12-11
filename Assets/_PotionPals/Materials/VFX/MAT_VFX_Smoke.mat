@@ -32,6 +32,7 @@ Material:
     - _DstBlend: 10
     - _Intensity: 1
     - _SrcBlend: 1
+    - _VfxClipOn: 0
     m_Colors: []
   m_BuildTextureStacks: []
   m_AllowLocking: 1

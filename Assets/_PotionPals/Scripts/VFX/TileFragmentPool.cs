@@ -26,7 +26,7 @@ namespace PotionPals.VFX
         public ShatterProfile Profile => profile;
 
         /// <summary>Breaks one tile. <paramref name="tileTransform"/> gives position / rotation / scale (the view is destroyed right after).</summary>
-        public TileShatterEffect Shatter(RectTransform tileTransform, Sprite baseSprite, Sprite iconSprite, float power, Color rimTint)
+        public TileShatterEffect Shatter(RectTransform tileTransform, Sprite baseSprite, Sprite iconSprite, float power, Color rimTint, int pieces = 0)
         {
             if (prefab == null || profile == null || tileTransform == null) return null;
             if (_active.Count >= maxActive) _active[0].Release(); // cap: recycle the oldest
@@ -45,7 +45,7 @@ namespace PotionPals.VFX
             rt.SetAsLastSibling();
             _active.Add(e);
             SpawnCount++;
-            e.Play(profile, baseSprite, iconSprite, tileTransform.rect.width, power, rimTint);
+            e.Play(profile, baseSprite, iconSprite, tileTransform.rect.width, power, rimTint, pieces);
             return e;
         }
 

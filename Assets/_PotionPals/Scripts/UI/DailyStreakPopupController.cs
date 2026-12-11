@@ -39,6 +39,10 @@ namespace PotionPals.UI
         [SerializeField] private RectTransform boosterTarget;
         [Tooltip("The popup belongs to Home: it closes itself if a level starts.")]
         [SerializeField] private GameFlowController flow;
+        [Tooltip("Full-screen backdrop behind the popup (near black, like a focused reward screen).")]
+        [SerializeField] private Color backdrop = new Color(0.01f, 0.005f, 0.02f, 0.94f);
+        [Tooltip("After a counted level win: seconds before a ready chest opens by itself.")]
+        [SerializeField] private float autoClaimDelay = 1.1f;
 
         [Header("Dialogue & diorama")]
         [SerializeField] private RectTransform speechBubble;
@@ -110,6 +114,11 @@ namespace PotionPals.UI
         /// <summary>The popup panel's opacity (0 while the chest reveal is on screen).</summary>
         public float PanelAlpha => _panelGroup != null ? _panelGroup.alpha : 1f;
         public Image RevealChest => _revealChest;
+        /// <summary>Opened right after a counted level win (over the gameplay screen); closing it shows the Victory screen.</summary>
+        public bool AfterVictory => _afterVictory;
+
+        private bool _afterVictory;
+        private Action _afterVictoryDone;
 
         private Sequence _seq;
         private readonly List<Tween> _flights = new List<Tween>();
@@ -122,7 +131,7 @@ namespace PotionPals.UI
         private void Awake()
         {
             if (actionButton != null) actionButton.onClick.AddListener(OnAction);
-            if (popup != null) { popup.Hiding += OnHiding; popup.Closed += OnClosed; }
+            if (popup != null) { popup.Hiding += OnHiding; popup.Closed += OnClosed; popup.SetDimmerColor(backdrop); }
             foreach (var s in slots) if (s != null) s.Tapped += OnSlotTapped;
             Loc.Changed += OnLanguage;
             if (flow != null) flow.StateChanged += OnFlowState;
@@ -153,7 +162,7 @@ namespace PotionPals.UI
             foreach (var c in flyBoosters) if (c != null) c.gameObject.SetActive(false);
         }
 
-        private void OnFlowState(FlowState s) { if (s != FlowState.Home && IsOpen) Close(); }
+        private void OnFlowState(FlowState s) { if (s != FlowState.Home && IsOpen && !_afterVictory) Close(); }
 
         // ================================================================== open / close
         public void Open()
@@ -164,8 +173,37 @@ namespace PotionPals.UI
             DailyStreakService.Sync(config);
             popup.Show();
             Play(config.popupOpen);
-            if (coinHud != null) coinHud.SetRaised(true, GetComponentInParent<Canvas>());
+            if (coinHud != null) coinHud.SetHidden(true); // a focused, dark streak screen: no coin bar while it is open
             Refresh(animate: true);
+        }
+
+        /// <summary>
+        /// Right after a level win that counted for today's streak (Level 5+): the popup opens over the gameplay screen on the dark
+        /// backdrop, the streak counts up and a ready chest opens by itself; Continue / tap closes it and <paramref name="onDone"/>
+        /// shows the Victory screen. Rewards were saved by the rules before anything here; nothing flies to the (hidden) Home bar.
+        /// </summary>
+        public bool TryOpenAfterVictory(Action onDone)
+        {
+            if (popup == null || config == null || popup.IsOpen) return false;
+            _afterVictory = true;
+            _afterVictoryDone = onDone;
+            Open();
+            if (!IsOpen) { _afterVictory = false; _afterVictoryDone = null; return false; }
+            if (View == StreakViewState.RewardAvailable)
+                _flights.Add(DOVirtual.DelayedCall(autoClaimDelay, () =>
+                {
+                    if (IsOpen && Phase == StreakPopupPhase.Showing && View == StreakViewState.RewardAvailable) DoClaim(); // the gift opens by itself
+                }, true).SetLink(gameObject));
+            return true;
+        }
+
+        private void FinishAfterVictory()
+        {
+            if (!_afterVictory) return;
+            _afterVictory = false;
+            var done = _afterVictoryDone;
+            _afterVictoryDone = null;
+            done?.Invoke();
         }
 
         public void Close() { if (popup != null && popup.IsOpen) popup.Hide(); }
@@ -181,10 +219,11 @@ namespace PotionPals.UI
         private void OnClosed()
         {
             KillAll();
-            if (coinHud != null) coinHud.SetRaised(false, null);
+            if (coinHud != null) { coinHud.SetRaised(false, null); coinHud.SetHidden(false); }
             // coins still flying to the main menu release the bar when they land; otherwise the HUD ends on the saved balance
             if (!RewardFlying) { if (coinHud != null) coinHud.SyncNow(); _deferredHud = false; }
             SetPhase(StreakPopupPhase.Closed);
+            FinishAfterVictory(); // after a level win: on to the Victory screen
         }
 
         private void SetPhase(StreakPopupPhase p)
@@ -347,6 +386,76 @@ namespace PotionPals.UI
                 nextIcon.gameObject.SetActive(def != null && def.chestSprite != null);
                 if (def != null) { nextIcon.sprite = def.chestSprite; nextIcon.color = def.chestTint; }
             }
+            CenterNextRow();
+        }
+
+        /// <summary>
+        /// The "Next Reward" row (chest icon + two left-aligned lines) is centred as one group under the track, whatever the
+        /// text length (day / chest name / language): icon, a small gap, then the text block as wide as its longer line.
+        /// </summary>
+        private void CenterNextRow()
+        {
+            if (nextReward == null) return;
+            const float gap = 20f;
+            var textRt = nextReward.rectTransform;
+            float maxW = textRt.rect.width;
+            float textW = Mathf.Min(maxW, Mathf.Max(nextReward.GetPreferredValues(nextReward.text).x,
+                nextRewardLabel != null ? nextRewardLabel.GetPreferredValues(nextRewardLabel.text).x : 0f));
+            bool icon = nextIcon != null && nextIcon.gameObject.activeSelf;
+            float iconW = icon ? nextIcon.rectTransform.rect.width : 0f;
+            float left = -(iconW + (icon ? gap : 0f) + textW) * 0.5f;
+            if (icon) { var ip = nextIcon.rectTransform.anchoredPosition; ip.x = left + iconW * 0.5f; nextIcon.rectTransform.anchoredPosition = ip; }
+            float textLeft = left + iconW + (icon ? gap : 0f);
+            foreach (var t in new[] { nextRewardLabel, nextReward })
+            {
+                if (t == null) continue;
+                t.alignment = TextAlignmentOptions.MidlineLeft;
+                var rt = t.rectTransform;
+                var p = rt.anchoredPosition;
+                p.x = textLeft + rt.rect.width * rt.pivot.x; // the rect's left edge sits at textLeft
+                rt.anchoredPosition = p;
+            }
+            CenterNextRowVertically();
+        }
+
+        private readonly Vector3[] _corners = new Vector3[4];
+
+        /// <summary>
+        /// Vertically: the Next Reward row (plus the countdown line when it shows) sits in the middle of the free space
+        /// between the day track and the action button, measured from their real rects.
+        /// </summary>
+        private void CenterNextRowVertically()
+        {
+            var content = nextReward.rectTransform.parent as RectTransform;
+            var track = content != null ? content.Find("Track") as RectTransform : null;
+            var action = content != null && content.parent != null ? content.parent.Find("ActionButton") as RectTransform : null;
+            if (track == null || action == null) return;
+            track.GetWorldCorners(_corners);
+            float top = content.InverseTransformPoint(_corners[0]).y;    // bottom edge of the track (day labels included)
+            action.GetWorldCorners(_corners);
+            float bottom = content.InverseTransformPoint(_corners[1]).y; // top edge of the button
+            const float lineGap = 2f, timerGap = 18f;
+            float labelH = nextRewardLabel != null ? nextRewardLabel.rectTransform.rect.height : 0f;
+            float nameH = nextReward.rectTransform.rect.height;
+            float rowH = Mathf.Max(labelH + lineGap + nameH, nextIcon != null && nextIcon.gameObject.activeSelf ? nextIcon.rectTransform.rect.height : 0f);
+            bool timer = countdown != null && countdown.gameObject.activeSelf;
+            float timerH = timer ? countdown.rectTransform.rect.height : 0f;
+            float total = rowH + (timer ? timerGap + timerH : 0f);
+            float blockTop = (top + bottom) * 0.5f + total * 0.5f;
+            float textTop = blockTop - (rowH - (labelH + lineGap + nameH)) * 0.5f;
+            Place(nextRewardLabel, content, textTop - labelH * 0.5f);
+            Place(nextReward, content, textTop - labelH - lineGap - nameH * 0.5f);
+            if (nextIcon != null) PlaceY(nextIcon.rectTransform, content, blockTop - rowH * 0.5f);
+            if (timer) Place(countdown, content, blockTop - rowH - timerGap - timerH * 0.5f);
+        }
+
+        private static void Place(TextMeshProUGUI t, RectTransform content, float centerY) { if (t != null) PlaceY(t.rectTransform, content, centerY); }
+
+        /// <summary>Moves a child so its rect centre lands at <paramref name="centerY"/> (content-local), keeping x.</summary>
+        private static void PlaceY(RectTransform rt, RectTransform content, float centerY)
+        {
+            float current = content.InverseTransformPoint(rt.TransformPoint(rt.rect.center)).y;
+            var p = rt.anchoredPosition; p.y += centerY - current; rt.anchoredPosition = p;
         }
 
         // ================================================================== counter / speech
@@ -511,7 +620,7 @@ namespace PotionPals.UI
             _seq.InsertCallback(t + 0.35f, () => Fireworks(_revealPanel.position, legendary, second: true));
         }
 
-        /// <summary>Fireworks around a point: a central burst + confetti, then colourful bursts around it (pooled VFX).</summary>
+        /// <summary>Fireworks around a point: a central burst, colourful bursts around it (pooled VFX) and confetti fired from both screen sides.</summary>
         private void Fireworks(Vector3 at, bool legendary, bool second = false)
         {
             var space = _revealPanel != null ? (RectTransform)_revealPanel.parent : (RectTransform)transform;
@@ -520,9 +629,9 @@ namespace PotionPals.UI
             if (!second)
             {
                 Spawn(burstFx, at, legendary ? colours[0] : colours[1]);
-                Spawn(confettiFx, at, colours[0]);
                 Play(config.legendary);
             }
+            ConfettiCannons.Fire(this, confettiFx, second ? 0.55f : 1f); // side cannons, not a rain from the top
             var offsets = second
                 ? new[] { new Vector2(-300f, 260f), new Vector2(310f, 300f), new Vector2(0f, 420f) }
                 : new[] { new Vector2(-260f, 120f), new Vector2(270f, 160f), new Vector2(-180f, 380f), new Vector2(200f, 420f) };
@@ -531,7 +640,7 @@ namespace PotionPals.UI
                 var p = at + (Vector3)(offsets[i] * unit);
                 var c = colours[(i + (second ? 2 : 0)) % colours.Length];
                 bool spark = i % 2 == 1;
-                var tw = DOVirtual.DelayedCall(0.08f + i * 0.14f, () => { Spawn(spark ? sparkleFx : burstFx, p, c); Spawn(confettiFx, p, c); }).SetUpdate(true).SetLink(gameObject);
+                var tw = DOVirtual.DelayedCall(0.08f + i * 0.14f, () => Spawn(spark ? sparkleFx : burstFx, p, c)).SetUpdate(true).SetLink(gameObject);
                 _flights.Add(tw);
             }
         }
@@ -548,7 +657,17 @@ namespace PotionPals.UI
             Play(config.coinCollect);
             if (_tapHint != null) { _tapHint.DOKill(); _tapHint.alpha = 0f; }
             DailyStreakService.AcknowledgeReveal();   // seen: never replayed
-            if (coinHud != null) coinHud.SetRaised(false, null); // the Home coin bar (under the closing popup's fly layer)
+            if (_afterVictory)
+            {
+                // over the gameplay screen: the Home bar is not on screen, so no flight — the saved balance just shows
+                if (coinHud != null) coinHud.SyncNow();
+                _deferredHud = false;
+                if (_revealPanel != null) _revealPanel.gameObject.SetActive(false);
+                _claiming = null;
+                Close();
+                return;
+            }
+            if (coinHud != null) { coinHud.SetRaised(false, null); coinHud.SetHidden(false); } // the Home coin bar comes back for the landing coins
             RaiseFlights(flyCoins); RaiseFlights(flyBoosters);
             int before = _flights.Count;
             Fly(reward.reward);                       // flights start from the rewards where they are now (the middle)
@@ -729,7 +848,7 @@ namespace PotionPals.UI
         private void Celebrate(bool light)
         {
             if (!light) { Play(config.legendary); Haptics.Play(Haptics.Strength.Medium); }
-            if (diorama != null) { diorama.Celebrate(); Spawn(confettiFx, diorama.ChestRect.position, new Color(1f, 0.85f, 0.45f)); }
+            if (diorama != null) { diorama.Celebrate(); ConfettiCannons.Fire(this, confettiFx, 0.8f); }
             for (int i = 0; i < slots.Length; i++) if (slots[i] != null && slots[i].gameObject.activeSelf) slots[i].Celebrate(0.1f + i * 0.06f);
         }
 
@@ -857,7 +976,7 @@ namespace PotionPals.UI
             var p = PlayerProgressService.Load();
             bool done = DailyStreakRules.TodayDone(p, config, now);
             if (done != _shownTodayDone && Phase == StreakPopupPhase.Showing) { Refresh(animate: false); return; } // midnight passed while open
-            countdown.gameObject.SetActive(done);
+            if (countdown.gameObject.activeSelf != done) { countdown.gameObject.SetActive(done); CenterNextRow(); }
             if (done) countdown.text = Loc.T("streak_next_day_in") + " " + DailyRewardRules.FormatCountdown(DailyStreakRules.TimeUntilReset(now, config));
         }
 

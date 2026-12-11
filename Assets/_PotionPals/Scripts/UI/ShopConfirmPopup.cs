@@ -60,7 +60,7 @@ namespace PotionPals.UI
         {
             popup.Show();
             _onConfirm = onConfirm; _onCancel = onCancel; _confirmed = false;
-            artwork.sprite = d.artwork; artwork.enabled = d.artwork != null;
+            artwork.sprite = d.artwork; artwork.enabled = d.artwork != null; // (its object stays hidden: the reward cards show the item)
             productName.text = Loc.T(d.nameKey);
             int n = d.rewards.Count;
             for (int i = 0; i < rewards.Length; i++)
@@ -73,7 +73,7 @@ namespace PotionPals.UI
             price.text = priceText;
             if (priceCoin != null) priceCoin.gameObject.SetActive(coinPrice);
             price.margin = coinPrice ? new Vector4(70f, 0f, 0f, 0f) : Vector4.zero;
-            demoNotice.gameObject.SetActive(demo);
+            demoNotice.gameObject.SetActive(false); // no "demo" wording on the confirmation
             demoNotice.text = Loc.T("shop_demo_notice");
             confirmLabel.text = Loc.T("shop_confirm");
             SetProcessing(false, null);

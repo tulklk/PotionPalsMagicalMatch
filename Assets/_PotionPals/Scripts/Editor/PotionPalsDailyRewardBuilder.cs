@@ -120,12 +120,13 @@ namespace PotionPals.EditorTools
             B.Place(root, new Vector2(1f, 1f), new Vector2(-256, -96), new Vector2(330, 100)); // its right end tucks under the header Shop circle (drawn on top)
             var canvas = root.gameObject.AddComponent<Canvas>(); // raised above the popup layer while coins fly in
             var body = B.Child("Body", root); B.Stretch(body);
-            var bg = B.Img(B.Child("Background", body), B.Sp(A.BtnSecondary), Color.white);
-            B.Stretch(bg.rectTransform, 30, -6, 0, -6); bg.type = Image.Type.Sliced; bg.pixelsPerUnitMultiplier = 2.2f;
+            // tidy squared plate: the tray's rounded-rectangle frame (gold rim, deep purple), small corners
+            var bg = B.Img(B.Child("Background", body), AssetDatabase.LoadAssetAtPath<Sprite>(PotionPalsGameFeelBuilder.TrayFramePath), Color.white);
+            B.Stretch(bg.rectTransform, 30, -6, 0, -6); bg.type = Image.Type.Sliced; bg.pixelsPerUnitMultiplier = 2.4f;
             var icon = B.Img(B.Child("Icon", body), B.Sp(A.Coin), Color.white, preserve: true);
-            B.Place(icon.rectTransform, new Vector2(0f, 0.5f), new Vector2(46, 4), new Vector2(104, 104));
+            B.Place(icon.rectTransform, new Vector2(0f, 0.5f), new Vector2(40, 2), new Vector2(136, 136)); // a big coin over the plate's left end
             var amount = B.Text(B.Child("DR_Coins", body), "0", T.titleFont, null, 44, Cream, FontStyles.Normal, TextAlignmentOptions.Center);
-            B.Stretch(amount.rectTransform, 104, 10, 86, 8); // right inset clears the overlapping Shop circle
+            B.Stretch(amount.rectTransform, 118, 10, 86, 8); // clears the big coin; right inset clears the overlapping Shop circle
             var view = root.gameObject.AddComponent<CoinHudView>();
             B.SetRef(view, "amountText", amount); B.SetRef(view, "icon", icon.rectTransform); B.SetRef(view, "body", body); B.SetRef(view, "raiseCanvas", canvas);
             return view;

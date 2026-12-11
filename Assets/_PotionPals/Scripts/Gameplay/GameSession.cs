@@ -40,6 +40,17 @@ namespace PotionPals.Gameplay
     }
 
     /// <summary>
+    /// Last Chance revive: the most recent unmatched tray tiles went back to their authored board slots (most recent first,
+    /// i.e. a multi-step Undo), the level is playable again. Matched tiles, progress and the remaining tiles are untouched.
+    /// </summary>
+    public sealed class ReviveResult
+    {
+        /// <summary>One entry per returned tile, in return order (most recent pick first).</summary>
+        public UndoResult[] Returned = Array.Empty<UndoResult>();
+        public int[] TrayAfter = Array.Empty<int>();
+    }
+
+    /// <summary>
     /// Pure game rules (no Unity). Board + tray + match + win/lose.
     /// A move is resolved atomically: insert → group → match → lose check, so a 7th tile that completes a match never loses.
     /// Boosters: <see cref="Undo"/> returns the most recent unmatched pick; <see cref="ApplyBoardTypes"/> re-deals the
@@ -96,6 +107,40 @@ namespace PotionPals.Gameplay
         public UndoResult Undo()
         {
             if (!CanUndo) return null;
+            return PopHistory();
+        }
+
+        /// <summary>
+        /// Which tray tiles a revive would send back to the board (most recent unmatched pick first), or null when the level
+        /// is not lost or nothing can return. Pure query: validates a revive BEFORE anything is charged.
+        /// </summary>
+        public int[] PlanRevive(int maxTiles)
+        {
+            if (State != SessionStatus.Lost || maxTiles <= 0 || _history.Count == 0) return null;
+            int n = Math.Min(maxTiles, _history.Count);
+            var ids = new int[n];
+            for (int i = 0; i < n; i++) ids[i] = _history[_history.Count - 1 - i];
+            return ids;
+        }
+
+        /// <summary>
+        /// Commits a revive planned by <see cref="PlanRevive"/>: the planned tiles return to their own board slots (never
+        /// destroyed or duplicated, ingredient counts stay exact), the tray keeps the rest and the session is playable again.
+        /// Returns null (nothing changed) when the plan no longer matches the session.
+        /// </summary>
+        public ReviveResult Revive(int[] plan)
+        {
+            var expected = plan != null ? PlanRevive(plan.Length) : null;
+            if (expected == null) return null;
+            for (int i = 0; i < plan.Length; i++) if (plan[i] != expected[i]) return null;
+            State = SessionStatus.Playing;
+            var returned = new UndoResult[plan.Length];
+            for (int i = 0; i < plan.Length; i++) returned[i] = PopHistory();
+            return new ReviveResult { Returned = returned, TrayAfter = _tray.ToArray() };
+        }
+
+        private UndoResult PopHistory()
+        {
             int id = _history[_history.Count - 1];
             _history.RemoveAt(_history.Count - 1);
             _tray.Remove(id);

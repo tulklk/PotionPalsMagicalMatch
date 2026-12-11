@@ -93,6 +93,15 @@ namespace PotionPals.UI
                 });
         }
 
+        /// <summary>Recolours the full-screen dimmer (its alpha becomes the shown opacity).</summary>
+        public void SetDimmerColor(Color c)
+        {
+            if (dimmer == null) return;
+            Awake();
+            _dimmerAlpha = c.a;
+            dimmer.color = IsOpen ? c : WithAlpha(c, dimmer.color.a);
+        }
+
         private static Color WithAlpha(Color c, float a) { c.a = a; return c; }
     }
 }

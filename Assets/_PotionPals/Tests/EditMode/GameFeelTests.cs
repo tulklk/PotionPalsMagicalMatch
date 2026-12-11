@@ -94,7 +94,7 @@ namespace PotionPals.Tests
         {
             var p = AssetDatabase.LoadAssetAtPath<ShatterProfile>(PotionPalsGameFeelBuilder.ShatterPath);
             Assert.NotNull(p);
-            foreach (var (set, min, max) in new[] { (p.low, 6, 8), (p.medium, 14, 16), (p.high, 14, 18) })
+            foreach (var (set, min, max) in new[] { (p.low, 3, 4), (p.medium, 5, 6), (p.high, 7, 8) })
             {
                 Assert.That(set.fragments.Length, Is.InRange(min, max));
                 float area = 0f;
@@ -109,15 +109,18 @@ namespace PotionPals.Tests
                 Assert.AreEqual(1f, area, 0.01f, "the shards rebuild the full tile (irregular Voronoi cells, no gaps / overlaps)");
                 Assert.IsTrue(set.fragments.Count(f => f.iconPoly.Length >= 3) >= set.fragments.Length / 2, "many shards carry icon pixels");
             }
-            // debris rain: many small shards that fall down past the tray, seen falling, gone within ~1.2 s
-            Assert.GreaterOrEqual(p.lifetime.x, 0.6f); Assert.LessOrEqual(p.lifetime.y, 1.2f);
+            // short debris: a pop and a short fall, gone within ~0.8 s so it never lingers over the remaining tiles
+            Assert.GreaterOrEqual(p.lifetime.x, 0.4f); Assert.LessOrEqual(p.lifetime.y, 0.85f);
             Assert.Greater(p.gravity, p.upwardBias * 10f, "shards rain down (no high upward fountain)");
             Assert.That(p.shardScale, Is.InRange(0.75f, 0.85f), "shards 15–25 % smaller than their fracture cell");
-            Assert.That(1f - p.fadeStart, Is.InRange(0.25f, 0.35f), "fade only near the end so the fall stays visible");
-            Assert.GreaterOrEqual(p.medium.fragments.Length, 14, "a full shower of shards per tile on the default quality");
-            Assert.LessOrEqual(p.medium.fragments.Length, PotionPalsGameFeelBuilder.MaxShards);
+            Assert.That(1f - p.fadeStart, Is.InRange(0.3f, 0.55f), "fades over the second half of its life");
+            Assert.IsFalse(p.iconOnShards, "plain ceramic debris: the ingredient bursts into its own particles");
+            Assert.That(p.chipScale.y, Is.LessThan(p.shardScale), "chips are smaller than the main shards");
+            Assert.AreEqual(p.medium.fragments.Length, p.PiecesFor(VfxQuality.Medium, 6), "a plain match = the medium fracture cells");
+            Assert.Less(p.PiecesFor(VfxQuality.Low, 15), p.PiecesFor(VfxQuality.Medium, 15)); Assert.Greater(p.PiecesFor(VfxQuality.High, 15), p.PiecesFor(VfxQuality.Medium, 15));
             var prefab = AssetDatabase.LoadAssetAtPath<GameObject>(PotionPalsGameFeelBuilder.ShatterPrefab).GetComponent<TileShatterEffect>();
-            Assert.GreaterOrEqual(prefab.Capacity, p.high.fragments.Length);
+            Assert.AreEqual(PotionPalsGameFeelBuilder.MaxShards, prefab.Capacity);
+            Assert.GreaterOrEqual(prefab.Capacity, p.PiecesFor(VfxQuality.High, 15), "the biggest burst on High still fits the pool");
             Assert.IsNull(prefab.GetComponentInChildren<Rigidbody2D>(true)); Assert.IsNull(prefab.GetComponentInChildren<Collider2D>(true));
             Assert.IsTrue(prefab.GetComponentsInChildren<UnityEngine.UI.Graphic>(true).All(g => !g.raycastTarget), "shards never block UI");
         }
@@ -137,9 +140,8 @@ namespace PotionPals.Tests
             CollectionAssert.AreEqual(new[] { "", "NICE!", "GREAT!", "AMAZING!", "MAGICAL!" }, cp.tiers.Select(t => t.label).ToArray());
             for (int i = 2; i < cp.tiers.Length; i++)
                 Assert.Greater(cp.tiers[i].pitch, cp.tiers[i - 1].pitch, "combo audio climbs in pitch tier after tier");
-            Assert.IsFalse(cp.tiers[0].shockwave || cp.tiers[1].shockwave, "plain match / NICE! stay light: the shockwave starts at GREAT!");
-            Assert.IsTrue(cp.tiers[2].shockwave && cp.tiers[3].burstScale > 1.2f && cp.tiers[4].confetti && cp.tiers[4].extraTrails,
-                          "GREAT! shockwave, AMAZING! magic burst, MAGICAL! golden burst + stronger trail");
+            Assert.IsFalse(cp.tiers[0].shockwave, "a plain match stays light: no shockwave");
+            Assert.IsTrue(cp.tiers[2].shockwave && cp.tiers[3].burstScale > 1.2f && cp.tiers[4].extraTrails, "GREAT! shockwave, AMAZING! burst, MAGICAL! trail");
             Assert.AreEqual("#91EF9D", "#" + ColorUtility.ToHtmlStringRGB(cp.tiers[1].face));
             Assert.AreEqual("#8FE7FF", "#" + ColorUtility.ToHtmlStringRGB(cp.tiers[2].face));
             Assert.AreEqual("#DEA8FF", "#" + ColorUtility.ToHtmlStringRGB(cp.tiers[3].face));
@@ -148,8 +150,59 @@ namespace PotionPals.Tests
             for (int i = 1; i < 5; i++)
                 Assert.AreSame(baloo.atlasTexture, cp.tiers[i].textMaterial.GetTexture(TMPro.ShaderUtilities.ID_MainTex), "tier " + i + " material on the Baloo 2 ExtraBold atlas");
             for (int i = 1; i < 5; i++) Assert.GreaterOrEqual(cp.tiers[i].shatterPower, cp.tiers[i - 1].shatterPower, "intensity grows with the tier");
-            Assert.IsTrue(cp.tiers[4].confetti && !cp.tiers[1].confetti);
+            Assert.AreEqual(0f, cp.tiers[0].spellScale, "a plain match keeps no spell circle");
+            Assert.AreEqual(ComboLayers.None, cp.tiers[0].layers & (ComboLayers.InnerRune | ComboLayers.OuterRune), "no rune circle on a plain match");
+            CollectionAssert.AreEqual(new[] { 6, 8, 10, 12, 15 }, cp.tiers.Select(t => t.shatterPieces).ToArray(), "shatter pieces per tier");
+            CollectionAssert.AreEqual(new[] { 5, 8, 12, 18, 25 }, cp.tiers.Select(t => t.sparkles).ToArray(), "spark particles per tier");
+            CollectionAssert.AreEqual(new[] { 0.25f, 0.4f, 0.5f, 0.65f, 0.85f }, cp.tiers.Select(t => t.duration).ToArray(), "spell duration per tier");
+            for (int i = 1; i < 5; i++)
+            {
+                Assert.AreEqual(cp.tiers[i - 1].layers, cp.tiers[i].layers & cp.tiers[i - 1].layers, "tier " + i + " keeps the layers below it");
+                Assert.AreNotEqual(cp.tiers[i - 1].layers, cp.tiers[i].layers, "tier " + i + " adds its own layers (not just a bigger copy)");
+                Assert.That(cp.tiers[i].glowAlpha, Is.InRange(0.1f, 0.35f), "soft glow, never a white core");
+            }
+            Assert.IsTrue((cp.tiers[3].layers & ComboLayers.Shockwave2) != 0 && (cp.tiers[2].layers & ComboLayers.Shockwave2) == 0, "double shockwave from AMAZING!");
+            Assert.IsTrue((cp.tiers[2].layers & ComboLayers.OuterRune) != 0 && (cp.tiers[1].layers & ComboLayers.OuterRune) == 0, "the dual rune circle starts at GREAT!");
+            for (int i = 2; i < 5; i++) Assert.Greater(cp.tiers[i].spellScale, cp.tiers[i - 1].spellScale, "the spell circle grows tier after tier");
+            Assert.IsTrue(cp.tiers[4].lightPillar && !cp.tiers[3].lightPillar, "the light pillar is the MAGICAL! signature");
             Assert.AreSame(cp.For(9), cp.For(5), "x5+ capped at the top tier");
+        }
+
+        [Test]
+        public void ComboProfile_PhaseThemes_OneSharedSpell()
+        {
+            var cp = AssetDatabase.LoadAssetAtPath<ComboProfile>(PotionPalsGameFeelBuilder.ComboPath);
+            Assert.AreEqual(5, cp.themes.Length, "a theme for each of the five phases");
+            Assert.AreEqual(1, cp.themes[0].fromLevel);
+            Assert.AreSame(cp.themes[0], cp.ThemeForLevel(1)); Assert.AreSame(cp.themes[0], cp.ThemeForLevel(40), "unreleased phases are never picked");
+            var probe = ScriptableObject.CreateInstance<ComboProfile>();
+            probe.themes = new[] { new ComboProfile.PhaseTheme { fromLevel = 1 }, new ComboProfile.PhaseTheme { fromLevel = 5 }, new ComboProfile.PhaseTheme { fromLevel = 25 } };
+            Assert.AreSame(probe.themes[0], probe.ThemeForLevel(4)); Assert.AreSame(probe.themes[1], probe.ThemeForLevel(5)); Assert.AreSame(probe.themes[2], probe.ThemeForLevel(30));
+            Object.DestroyImmediate(probe);
+            // one spell prefab with every layer wired, one pillar, one ingredient burst
+            var spell = AssetDatabase.LoadAssetAtPath<GameObject>(PotionPalsVfxBuilder.PrefabPath("VFX_ComboSpell")).GetComponent<ComboSpellVfx>();
+            Assert.NotNull(spell); Assert.GreaterOrEqual(spell.LayerCount, 14);
+            Assert.NotNull(AssetDatabase.LoadAssetAtPath<GameObject>(PotionPalsVfxBuilder.PrefabPath("VFX_ComboPillar")).GetComponent<ComboSpellVfx>());
+            Assert.NotNull(AssetDatabase.LoadAssetAtPath<GameObject>(PotionPalsVfxBuilder.PrefabPath("VFX_IngredientBurst")).GetComponent<IngredientBurstVfx>());
+            foreach (var ps in spell.GetComponentsInChildren<ParticleSystem>(true).Where(p => p.transform != spell.transform)) // the root only drives its layers
+                Assert.LessOrEqual(ps.main.maxParticles, 40, ps.name + ": particle count capped");
+        }
+
+        [Test]
+        public void TileDefinitions_HaveIngredientBurstStyles()
+        {
+            var defs = AssetDatabase.FindAssets("t:TileDefinition", new[] { PotionPalsPaths.Root + "/Data/Tiles" })
+                .Select(g => AssetDatabase.LoadAssetAtPath<TileDefinition>(AssetDatabase.GUIDToAssetPath(g))).ToArray();
+            Assert.AreEqual(8, defs.Length);
+            IngredientFx Style(string id) => defs.First(d => d.name.Contains(id)).burstStyle;
+            Assert.AreEqual(IngredientFx.Embers, Style("FireEssence"));
+            Assert.AreEqual(IngredientFx.Crystals, Style("FrostCrystal"));
+            Assert.AreEqual(IngredientFx.Crystals, Style("Amethyst"));
+            Assert.AreEqual(IngredientFx.Leaves, Style("MagicLeaf"));
+            Assert.AreEqual(IngredientFx.Stars, Style("SunStar"));
+            Assert.AreEqual(IngredientFx.Droplets, Style("HealthPotion"));
+            Assert.AreEqual(IngredientFx.Droplets, Style("ManaPotion"));
+            Assert.AreEqual(IngredientFx.Dust, Style("MagicMushroom"));
         }
 
         [Test]

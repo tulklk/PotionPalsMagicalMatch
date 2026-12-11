@@ -29,6 +29,7 @@ namespace PotionPals.VFX
             var p = worldPosition;
             if (container != null) p.z = container.position.z;
             e.transform.position = p;
+            e.transform.localScale = Vector3.one; // a previous user may have scaled this instance (combo spell, fireworks)
             e.gameObject.SetActive(true);
             _active.Add(e);
             e.Play(tint);

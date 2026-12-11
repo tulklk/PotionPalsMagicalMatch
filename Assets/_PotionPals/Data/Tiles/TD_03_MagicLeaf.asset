@@ -17,3 +17,5 @@ MonoBehaviour:
   icon: {fileID: 21300000, guid: df895c3d1d62aeb4c8ebb30504c18cc2, type: 3}
   themeColor: {r: 0.36862746, g: 0.81960785, b: 0.41568628, a: 1}
   vfxColor: {r: 0.81098044, g: 1.8031373, b: 0.91450983, a: 1}
+  burstStyle: 8
+  burstColorB: {r: 0.86, g: 1, b: 0.62, a: 1}

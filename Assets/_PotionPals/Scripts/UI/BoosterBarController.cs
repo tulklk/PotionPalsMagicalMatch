@@ -197,8 +197,9 @@ namespace PotionPals.UI
             if (!p.IsBoosterUnlocked(t) || _held.Contains(t)) { Deny(b); return; }
             if (p.Charges(t) <= 0)
             {
-                Deny(b);
-                if (flow.InputGate == null) OutOfCharges?.Invoke(t); // outside guided steps: offer the Magic Shop
+                // the "+" badge: straight into the Magic Shop's Boosters tab (outside guided steps)
+                if (flow.InputGate == null && OutOfCharges != null) { b.Pulse(); OutOfCharges(t); }
+                else Deny(b);
                 return;
             }
             if (_presentingUnlock.Remove(t)) b.CompleteUnlock(); // a tap during the reveal fast-forwards it instead of being lost

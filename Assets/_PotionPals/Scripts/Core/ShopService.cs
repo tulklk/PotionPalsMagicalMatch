@@ -270,12 +270,13 @@ namespace PotionPals.Core
 #endif
     }
 
-    /// <summary>Culture-independent number / price formatting for the shop (English "₫149,000", Vietnamese "149.000₫").</summary>
+    /// <summary>Culture-independent number / price formatting for the shop (counts "1,200" / "1.200"; prices "149.000 ₫").</summary>
     public static class ShopFormat
     {
-        public static string Group(long value)
+        public static string Group(long value) => Group(value, Loc.Language == Loc.Vietnamese ? '.' : ',');
+
+        public static string Group(long value, char sep)
         {
-            char sep = Loc.Language == Loc.Vietnamese ? '.' : ',';
             var s = Math.Abs(value).ToString(System.Globalization.CultureInfo.InvariantCulture);
             var sb = new System.Text.StringBuilder();
             for (int i = 0; i < s.Length; i++)
@@ -286,6 +287,13 @@ namespace PotionPals.Core
             return (value < 0 ? "-" : "") + sb;
         }
 
-        public static string Vnd(long value) => Loc.Language == Loc.Vietnamese ? Group(value) + "₫" : "₫" + Group(value);
+        /// <summary>
+        /// The đồng sign as TMP rich text: an underlined "đ" drawn by the label's own font. The game fonts are static atlases
+        /// with "đ" but without U+20AB "₫", which otherwise falls back to LiberationSans (smaller, raised, off-style).
+        /// </summary>
+        public const string DongSign = "<u>đ</u>";
+
+        /// <summary>Vietnamese đồng as players read it on the store: "199.000 ₫" (dot thousands, the sign after a space), in every language.</summary>
+        public static string Vnd(long value) => Group(value, '.') + " " + DongSign;
     }
 }

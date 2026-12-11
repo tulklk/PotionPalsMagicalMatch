@@ -44,6 +44,16 @@ namespace PotionPals.VFX
         [Tooltip("Normalised lifetime where the fade / shrink-out starts (0.68 = the last third).")]
         [Range(0.3f, 0.95f)] public float fadeStart = 0.55f;
 
+        [Header("Pieces (the combo tier asks for a count: fracture cells first, then small chips)")]
+        [Tooltip("Piece count multiplier on Low / High quality (Medium = the tier's count).")]
+        public float lowPieces = 0.7f, highPieces = 1.25f;
+        [Tooltip("Chip size relative to its fracture cell.")]
+        public Vector2 chipScale = new Vector2(0.35f, 0.55f);
+        [Tooltip("Chips fly a little faster than the big shards (light pieces).")]
+        public float chipSpeedBoost = 1.2f;
+        [Tooltip("Draw the ingredient picture on the shards. Off: the shards are plain ceramic and the ingredient bursts into its own particles.")]
+        public bool iconOnShards = false;
+
         [Header("Ceramic look")]
         public Color rimColor = new Color(0.55f, 0.36f, 0.2f, 1f);
         public float rimScale = 1.07f;
@@ -53,5 +63,12 @@ namespace PotionPals.VFX
         public static VfxQuality Quality = VfxQuality.Medium;
 
         public FragmentSet For(VfxQuality q) => q == VfxQuality.Low ? low : q == VfxQuality.High ? high : medium;
+
+        /// <summary>Pieces per tile for a combo tier's count on this quality (never fewer than 3).</summary>
+        public int PiecesFor(VfxQuality q, int tierPieces)
+        {
+            float k = q == VfxQuality.Low ? lowPieces : q == VfxQuality.High ? highPieces : 1f;
+            return Mathf.Max(3, Mathf.RoundToInt(tierPieces * k));
+        }
     }
 }

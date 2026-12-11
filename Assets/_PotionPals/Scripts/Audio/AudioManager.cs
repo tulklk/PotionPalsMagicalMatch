@@ -15,6 +15,8 @@ namespace PotionPals.Audio
         BoosterUnlock, Rewind, ShuffleSwirl, MagicWand, Combo, ChestCharge, ChestOpen, RewardReveal, DialoguePop, WarningSoft, BoosterDenied,
         // Game-feel phase (shatter / combo tiers)
         TilePress, TileCrack, TileShatter, TileUnblock, ComboNice, ComboGreat, ComboAmazing, ComboMagical, FinalMatch,
+        // Last Chance – Magic Revival
+        LastChanceAppear, CountdownTick, ReviveConfirm, HopeChime, ReviveCast, ReviveSuccess, CatHappy,
     }
 
     public enum AudioBus { UI, Gameplay, Magic, Ambient, Result }

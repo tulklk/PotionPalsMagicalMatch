@@ -1,4 +1,5 @@
 using System.Collections.Generic;
+using System.IO;
 using UnityEditor;
 using UnityEngine;
 
@@ -56,9 +57,12 @@ namespace PotionPals.EditorTools
             Write(BadgeStarter, Ribbon(320, 96, Mint, H("#9AF2C8"), MintDark), 0, log, new Vector4(60, 30, 60, 30));
             Write(IconShop, ShopIcon(256), 0, log);
             Write(IconBack, RoundIcon(256, (x, y) => Mathf.Min(Capsule(x, y, 150, 70, 96, 128, 17), Capsule(x, y, 96, 128, 150, 186, 17))), 0, log);
-            Write(IconRestore, RoundIcon(256, (x, y) => Mathf.Min(Arc(x, y, 128, 128, 200f, 2.3f, 62, 14),
-                                                                   Poly(x, y, new[] { V(46, 150), V(100, 150), V(72, 104) }) - 6f)), 0, log);
-            Write(IconRemoveAds, RemoveAdsArt(256), 0, log);
+            // Remove Ads / Restore Purchases: hand-tuned art drawn by Tools/ShopArt/draw_offer_icons.ps1 (booster-style badges).
+            // Only generated here as a fallback when the files are missing, never overwritten.
+            if (!File.Exists(IconRestore))
+                Write(IconRestore, RoundIcon(256, (x, y) => Mathf.Min(Arc(x, y, 128, 128, 200f, 2.3f, 62, 14),
+                                                                       Poly(x, y, new[] { V(46, 150), V(100, 150), V(72, 104) }) - 6f)), 0, log);
+            if (!File.Exists(IconRemoveAds)) Write(IconRemoveAds, RemoveAdsArt(256), 0, log);
             Write(IconPlus, PlusArt(128), 0, log);
             Write(CoinStack, CoinArtwork(0), 0, log);
             Write(CoinPile, CoinArtwork(1), 0, log);

@@ -1,0 +1,3148 @@
+[
+  {
+    "file": "00_Reference/CryingCat_Assembled.png",
+    "sheet": 1,
+    "crop_xyxy": [
+      0,
+      0,
+      403,
+      493
+    ],
+    "trimmed_xyxy": [
+      9,
+      6,
+      403,
+      493
+    ],
+    "size": [
+      410,
+      503
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "00_Reference/CryingCat_Assembled_Alternate.png",
+    "sheet": 2,
+    "crop_xyxy": [
+      0,
+      0,
+      360,
+      471
+    ],
+    "trimmed_xyxy": [
+      0,
+      8,
+      360,
+      468
+    ],
+    "size": [
+      376,
+      476
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "01_Head/Head_Base_Front.png",
+    "sheet": 1,
+    "crop_xyxy": [
+      399,
+      11,
+      664,
+      256
+    ],
+    "trimmed_xyxy": [
+      400,
+      23,
+      664,
+      252
+    ],
+    "size": [
+      280,
+      245
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "01_Head/Head_Base_Back.png",
+    "sheet": 1,
+    "crop_xyxy": [
+      672,
+      13,
+      933,
+      253
+    ],
+    "trimmed_xyxy": [
+      675,
+      24,
+      931,
+      251
+    ],
+    "size": [
+      272,
+      243
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "01_Head/Ear_Left.png",
+    "sheet": 1,
+    "crop_xyxy": [
+      944,
+      8,
+      1039,
+      101
+    ],
+    "trimmed_xyxy": [
+      947,
+      13,
+      1038,
+      97
+    ],
+    "size": [
+      107,
+      100
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "01_Head/Ear_Right.png",
+    "sheet": 1,
+    "crop_xyxy": [
+      1044,
+      8,
+      1117,
+      101
+    ],
+    "trimmed_xyxy": [
+      1045,
+      14,
+      1111,
+      95
+    ],
+    "size": [
+      82,
+      97
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "01_Head/Ear_Droop_Left.png",
+    "sheet": 1,
+    "crop_xyxy": [
+      941,
+      107,
+      1036,
+      181
+    ],
+    "trimmed_xyxy": [
+      945,
+      111,
+      1030,
+      181
+    ],
+    "size": [
+      101,
+      86
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "01_Head/Ear_Droop_Right.png",
+    "sheet": 1,
+    "crop_xyxy": [
+      1044,
+      107,
+      1119,
+      184
+    ],
+    "trimmed_xyxy": [
+      1045,
+      112,
+      1109,
+      183
+    ],
+    "size": [
+      80,
+      87
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "01_Head/Tuft_Left.png",
+    "sheet": 1,
+    "crop_xyxy": [
+      939,
+      193,
+      1027,
+      261
+    ],
+    "trimmed_xyxy": [
+      939,
+      194,
+      1023,
+      258
+    ],
+    "size": [
+      100,
+      80
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "01_Head/Tuft_Right.png",
+    "sheet": 1,
+    "crop_xyxy": [
+      1036,
+      193,
+      1115,
+      261
+    ],
+    "trimmed_xyxy": [
+      1037,
+      200,
+      1107,
+      259
+    ],
+    "size": [
+      86,
+      75
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "01_Head/Tuft_Small_01.png",
+    "sheet": 1,
+    "crop_xyxy": [
+      765,
+      264,
+      849,
+      327
+    ],
+    "trimmed_xyxy": [
+      769,
+      273,
+      846,
+      323
+    ],
+    "size": [
+      93,
+      66
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "01_Head/Tuft_Small_02.png",
+    "sheet": 1,
+    "crop_xyxy": [
+      851,
+      265,
+      929,
+      327
+    ],
+    "trimmed_xyxy": [
+      857,
+      270,
+      918,
+      323
+    ],
+    "size": [
+      77,
+      69
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "01_Head/Tuft_Small_03.png",
+    "sheet": 1,
+    "crop_xyxy": [
+      935,
+      263,
+      1027,
+      324
+    ],
+    "trimmed_xyxy": [
+      935,
+      265,
+      1024,
+      318
+    ],
+    "size": [
+      105,
+      69
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "01_Head/Tuft_Small_04.png",
+    "sheet": 1,
+    "crop_xyxy": [
+      1036,
+      264,
+      1104,
+      325
+    ],
+    "trimmed_xyxy": [
+      1040,
+      269,
+      1096,
+      320
+    ],
+    "size": [
+      72,
+      67
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "02_Face/Eyes_Open.png",
+    "sheet": 1,
+    "crop_xyxy": [
+      1127,
+      13,
+      1288,
+      89
+    ],
+    "trimmed_xyxy": [
+      1128,
+      24,
+      1285,
+      84
+    ],
+    "size": [
+      173,
+      76
+    ],
+    "padding": 8,
+    "notes": "variant; align before swapping"
+  },
+  {
+    "file": "02_Face/Eyes_Open_Alt.png",
+    "sheet": 1,
+    "crop_xyxy": [
+      1127,
+      92,
+      1289,
+      163
+    ],
+    "trimmed_xyxy": [
+      1128,
+      96,
+      1286,
+      155
+    ],
+    "size": [
+      174,
+      75
+    ],
+    "padding": 8,
+    "notes": "variant; align before swapping"
+  },
+  {
+    "file": "02_Face/Eyes_Watery_Closed.png",
+    "sheet": 1,
+    "crop_xyxy": [
+      1125,
+      168,
+      1289,
+      221
+    ],
+    "trimmed_xyxy": [
+      1130,
+      178,
+      1284,
+      213
+    ],
+    "size": [
+      170,
+      51
+    ],
+    "padding": 8,
+    "notes": "variant; align before swapping"
+  },
+  {
+    "file": "02_Face/Eyes_Crying.png",
+    "sheet": 1,
+    "crop_xyxy": [
+      1124,
+      232,
+      1292,
+      291
+    ],
+    "trimmed_xyxy": [
+      1130,
+      240,
+      1284,
+      278
+    ],
+    "size": [
+      170,
+      54
+    ],
+    "padding": 8,
+    "notes": "variant; align before swapping"
+  },
+  {
+    "file": "02_Face/Eyes_Closed_Down.png",
+    "sheet": 1,
+    "crop_xyxy": [
+      1125,
+      292,
+      1288,
+      337
+    ],
+    "trimmed_xyxy": [
+      1134,
+      304,
+      1281,
+      332
+    ],
+    "size": [
+      163,
+      44
+    ],
+    "padding": 8,
+    "notes": "variant; align before swapping"
+  },
+  {
+    "file": "02_Face/Eyes_Sad.png",
+    "sheet": 1,
+    "crop_xyxy": [
+      1313,
+      16,
+      1485,
+      89
+    ],
+    "trimmed_xyxy": [
+      1320,
+      27,
+      1483,
+      80
+    ],
+    "size": [
+      179,
+      69
+    ],
+    "padding": 8,
+    "notes": "variant; align before swapping"
+  },
+  {
+    "file": "02_Face/Eyes_Closed_Soft.png",
+    "sheet": 1,
+    "crop_xyxy": [
+      1312,
+      96,
+      1491,
+      153
+    ],
+    "trimmed_xyxy": [
+      1317,
+      113,
+      1488,
+      137
+    ],
+    "size": [
+      187,
+      40
+    ],
+    "padding": 8,
+    "notes": "variant; align before swapping"
+  },
+  {
+    "file": "02_Face/Eyes_Squeezed.png",
+    "sheet": 1,
+    "crop_xyxy": [
+      1313,
+      167,
+      1492,
+      219
+    ],
+    "trimmed_xyxy": [
+      1324,
+      179,
+      1480,
+      205
+    ],
+    "size": [
+      172,
+      42
+    ],
+    "padding": 8,
+    "notes": "variant; align before swapping"
+  },
+  {
+    "file": "02_Face/Eyes_Closed_Crying.png",
+    "sheet": 1,
+    "crop_xyxy": [
+      1312,
+      231,
+      1492,
+      287
+    ],
+    "trimmed_xyxy": [
+      1317,
+      255,
+      1486,
+      281
+    ],
+    "size": [
+      185,
+      42
+    ],
+    "padding": 8,
+    "notes": "variant; align before swapping"
+  },
+  {
+    "file": "02_Face/Eyes_Closed_Angled.png",
+    "sheet": 1,
+    "crop_xyxy": [
+      1313,
+      292,
+      1492,
+      340
+    ],
+    "trimmed_xyxy": [
+      1324,
+      312,
+      1475,
+      340
+    ],
+    "size": [
+      167,
+      44
+    ],
+    "padding": 8,
+    "notes": "variant; align before swapping"
+  },
+  {
+    "file": "02_Face/Brows_Sad.png",
+    "sheet": 1,
+    "crop_xyxy": [
+      409,
+      268,
+      564,
+      308
+    ],
+    "trimmed_xyxy": [
+      414,
+      274,
+      557,
+      297
+    ],
+    "size": [
+      159,
+      39
+    ],
+    "padding": 8,
+    "notes": "variant; align before swapping"
+  },
+  {
+    "file": "02_Face/Brows_Worried.png",
+    "sheet": 1,
+    "crop_xyxy": [
+      581,
+      267,
+      671,
+      307
+    ],
+    "trimmed_xyxy": [
+      582,
+      272,
+      665,
+      297
+    ],
+    "size": [
+      99,
+      41
+    ],
+    "padding": 8,
+    "notes": "variant; align before swapping"
+  },
+  {
+    "file": "02_Face/Brows_Soft.png",
+    "sheet": 1,
+    "crop_xyxy": [
+      413,
+      313,
+      564,
+      352
+    ],
+    "trimmed_xyxy": [
+      416,
+      322,
+      554,
+      342
+    ],
+    "size": [
+      154,
+      36
+    ],
+    "padding": 8,
+    "notes": "variant; align before swapping"
+  },
+  {
+    "file": "02_Face/Brows_Relieved.png",
+    "sheet": 1,
+    "crop_xyxy": [
+      581,
+      315,
+      675,
+      352
+    ],
+    "trimmed_xyxy": [
+      584,
+      322,
+      665,
+      342
+    ],
+    "size": [
+      97,
+      36
+    ],
+    "padding": 8,
+    "notes": "variant; align before swapping"
+  },
+  {
+    "file": "02_Face/Whiskers_Pair.png",
+    "sheet": 1,
+    "crop_xyxy": [
+      677,
+      341,
+      821,
+      387
+    ],
+    "trimmed_xyxy": [
+      683,
+      345,
+      821,
+      384
+    ],
+    "size": [
+      154,
+      55
+    ],
+    "padding": 8,
+    "notes": "variant; align before swapping"
+  },
+  {
+    "file": "02_Face/Blush_Pair.png",
+    "sheet": 1,
+    "crop_xyxy": [
+      856,
+      341,
+      976,
+      381
+    ],
+    "trimmed_xyxy": [
+      862,
+      349,
+      973,
+      375
+    ],
+    "size": [
+      127,
+      42
+    ],
+    "padding": 8,
+    "notes": "variant; align before swapping"
+  },
+  {
+    "file": "02_Face/Muzzle_Neutral.png",
+    "sheet": 1,
+    "crop_xyxy": [
+      833,
+      407,
+      935,
+      472
+    ],
+    "trimmed_xyxy": [
+      837,
+      408,
+      934,
+      472
+    ],
+    "size": [
+      113,
+      80
+    ],
+    "padding": 8,
+    "notes": "variant; align before swapping"
+  },
+  {
+    "file": "02_Face/Muzzle_Smile.png",
+    "sheet": 1,
+    "crop_xyxy": [
+      944,
+      405,
+      1039,
+      472
+    ],
+    "trimmed_xyxy": [
+      946,
+      409,
+      1035,
+      467
+    ],
+    "size": [
+      105,
+      74
+    ],
+    "padding": 8,
+    "notes": "variant; align before swapping"
+  },
+  {
+    "file": "02_Face/Mouth_O.png",
+    "sheet": 1,
+    "crop_xyxy": [
+      1061,
+      413,
+      1103,
+      460
+    ],
+    "trimmed_xyxy": [
+      1067,
+      417,
+      1100,
+      455
+    ],
+    "size": [
+      49,
+      54
+    ],
+    "padding": 8,
+    "notes": "variant; align before swapping"
+  },
+  {
+    "file": "02_Face/Mouth_Sad.png",
+    "sheet": 1,
+    "crop_xyxy": [
+      1128,
+      404,
+      1191,
+      460
+    ],
+    "trimmed_xyxy": [
+      1129,
+      414,
+      1188,
+      456
+    ],
+    "size": [
+      75,
+      58
+    ],
+    "padding": 8,
+    "notes": "variant; align before swapping"
+  },
+  {
+    "file": "02_Face/Mouth_Crying.png",
+    "sheet": 1,
+    "crop_xyxy": [
+      1208,
+      393,
+      1299,
+      464
+    ],
+    "trimmed_xyxy": [
+      1211,
+      400,
+      1297,
+      460
+    ],
+    "size": [
+      102,
+      76
+    ],
+    "padding": 8,
+    "notes": "variant; align before swapping"
+  },
+  {
+    "file": "02_Face/Mouth_Sob.png",
+    "sheet": 1,
+    "crop_xyxy": [
+      1320,
+      415,
+      1383,
+      460
+    ],
+    "trimmed_xyxy": [
+      1321,
+      424,
+      1376,
+      454
+    ],
+    "size": [
+      71,
+      46
+    ],
+    "padding": 8,
+    "notes": "variant; align before swapping"
+  },
+  {
+    "file": "02_Face/Mouth_Tremble.png",
+    "sheet": 1,
+    "crop_xyxy": [
+      1392,
+      407,
+      1461,
+      464
+    ],
+    "trimmed_xyxy": [
+      1398,
+      415,
+      1456,
+      456
+    ],
+    "size": [
+      74,
+      57
+    ],
+    "padding": 8,
+    "notes": "variant; align before swapping"
+  },
+  {
+    "file": "02_Face/Mouth_Wavy.png",
+    "sheet": 1,
+    "crop_xyxy": [
+      1473,
+      415,
+      1536,
+      457
+    ],
+    "trimmed_xyxy": [
+      1478,
+      426,
+      1529,
+      439
+    ],
+    "size": [
+      67,
+      29
+    ],
+    "padding": 8,
+    "notes": "variant; align before swapping"
+  },
+  {
+    "file": "03_Outfit/Hat_Complete.png",
+    "sheet": 1,
+    "crop_xyxy": [
+      359,
+      375,
+      636,
+      580
+    ],
+    "trimmed_xyxy": [
+      363,
+      376,
+      634,
+      576
+    ],
+    "size": [
+      287,
+      216
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "03_Outfit/Hat_Brim_Alternate.png",
+    "sheet": 1,
+    "crop_xyxy": [
+      640,
+      404,
+      825,
+      501
+    ],
+    "trimmed_xyxy": [
+      643,
+      405,
+      823,
+      501
+    ],
+    "size": [
+      196,
+      112
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "03_Outfit/Cape_Back.png",
+    "sheet": 1,
+    "crop_xyxy": [
+      173,
+      497,
+      355,
+      675
+    ],
+    "trimmed_xyxy": [
+      174,
+      497,
+      355,
+      671
+    ],
+    "size": [
+      197,
+      190
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "03_Outfit/Cape_Front_Bow.png",
+    "sheet": 1,
+    "crop_xyxy": [
+      612,
+      504,
+      815,
+      627
+    ],
+    "trimmed_xyxy": [
+      612,
+      513,
+      814,
+      625
+    ],
+    "size": [
+      218,
+      128
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "03_Outfit/Cape_Front_Star.png",
+    "sheet": 1,
+    "crop_xyxy": [
+      812,
+      499,
+      992,
+      635
+    ],
+    "trimmed_xyxy": [
+      812,
+      502,
+      990,
+      632
+    ],
+    "size": [
+      194,
+      146
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "03_Outfit/Cape_Sway_01.png",
+    "sheet": 1,
+    "crop_xyxy": [
+      357,
+      584,
+      497,
+      676
+    ],
+    "trimmed_xyxy": [
+      359,
+      585,
+      497,
+      672
+    ],
+    "size": [
+      154,
+      103
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "03_Outfit/Cape_Sway_02.png",
+    "sheet": 1,
+    "crop_xyxy": [
+      497,
+      584,
+      653,
+      680
+    ],
+    "trimmed_xyxy": [
+      497,
+      588,
+      648,
+      674
+    ],
+    "size": [
+      167,
+      102
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "03_Outfit/Body_Fluffy.png",
+    "sheet": 1,
+    "crop_xyxy": [
+      989,
+      483,
+      1137,
+      633
+    ],
+    "trimmed_xyxy": [
+      991,
+      485,
+      1136,
+      633
+    ],
+    "size": [
+      161,
+      164
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "03_Outfit/Body_Clean.png",
+    "sheet": 1,
+    "crop_xyxy": [
+      1137,
+      481,
+      1283,
+      635
+    ],
+    "trimmed_xyxy": [
+      1138,
+      482,
+      1277,
+      632
+    ],
+    "size": [
+      155,
+      166
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "06_Magic/Wand_Star.png",
+    "sheet": 1,
+    "crop_xyxy": [
+      12,
+      507,
+      175,
+      797
+    ],
+    "trimmed_xyxy": [
+      32,
+      509,
+      151,
+      792
+    ],
+    "size": [
+      135,
+      299
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "04_Limbs/Tail_Curl_01.png",
+    "sheet": 1,
+    "crop_xyxy": [
+      165,
+      687,
+      321,
+      827
+    ],
+    "trimmed_xyxy": [
+      168,
+      690,
+      319,
+      825
+    ],
+    "size": [
+      167,
+      151
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "04_Limbs/Tail_Curl_02.png",
+    "sheet": 1,
+    "crop_xyxy": [
+      335,
+      676,
+      484,
+      825
+    ],
+    "trimmed_xyxy": [
+      337,
+      681,
+      481,
+      825
+    ],
+    "size": [
+      160,
+      160
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "04_Limbs/Tail_Curl_03.png",
+    "sheet": 1,
+    "crop_xyxy": [
+      479,
+      681,
+      619,
+      825
+    ],
+    "trimmed_xyxy": [
+      479,
+      682,
+      617,
+      825
+    ],
+    "size": [
+      154,
+      159
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "04_Limbs/Tail_Curl_04.png",
+    "sheet": 1,
+    "crop_xyxy": [
+      612,
+      716,
+      704,
+      827
+    ],
+    "trimmed_xyxy": [
+      612,
+      719,
+      702,
+      827
+    ],
+    "size": [
+      106,
+      124
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "04_Limbs/Arm_Bent_01.png",
+    "sheet": 1,
+    "crop_xyxy": [
+      685,
+      635,
+      772,
+      747
+    ],
+    "trimmed_xyxy": [
+      689,
+      639,
+      771,
+      743
+    ],
+    "size": [
+      98,
+      120
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "04_Limbs/Arm_Bent_02.png",
+    "sheet": 1,
+    "crop_xyxy": [
+      772,
+      640,
+      863,
+      753
+    ],
+    "trimmed_xyxy": [
+      772,
+      644,
+      860,
+      749
+    ],
+    "size": [
+      104,
+      121
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "04_Limbs/Arm_Bent_03.png",
+    "sheet": 1,
+    "crop_xyxy": [
+      872,
+      651,
+      960,
+      740
+    ],
+    "trimmed_xyxy": [
+      877,
+      655,
+      958,
+      735
+    ],
+    "size": [
+      97,
+      96
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "04_Limbs/Arm_Bent_04.png",
+    "sheet": 1,
+    "crop_xyxy": [
+      964,
+      657,
+      1063,
+      739
+    ],
+    "trimmed_xyxy": [
+      964,
+      658,
+      1061,
+      736
+    ],
+    "size": [
+      113,
+      94
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "04_Limbs/Arm_Bent_05.png",
+    "sheet": 1,
+    "crop_xyxy": [
+      1076,
+      644,
+      1139,
+      744
+    ],
+    "trimmed_xyxy": [
+      1076,
+      653,
+      1135,
+      739
+    ],
+    "size": [
+      75,
+      102
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "04_Limbs/Arm_Bent_06.png",
+    "sheet": 1,
+    "crop_xyxy": [
+      1147,
+      640,
+      1212,
+      743
+    ],
+    "trimmed_xyxy": [
+      1149,
+      642,
+      1209,
+      736
+    ],
+    "size": [
+      76,
+      110
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "04_Limbs/Arm_Bent_07.png",
+    "sheet": 1,
+    "crop_xyxy": [
+      1221,
+      641,
+      1284,
+      744
+    ],
+    "trimmed_xyxy": [
+      1221,
+      643,
+      1280,
+      735
+    ],
+    "size": [
+      75,
+      108
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "04_Limbs/Arm_Raised_01.png",
+    "sheet": 1,
+    "crop_xyxy": [
+      1272,
+      481,
+      1348,
+      575
+    ],
+    "trimmed_xyxy": [
+      1277,
+      487,
+      1348,
+      573
+    ],
+    "size": [
+      87,
+      102
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "04_Limbs/Arm_Raised_02.png",
+    "sheet": 1,
+    "crop_xyxy": [
+      1349,
+      481,
+      1435,
+      575
+    ],
+    "trimmed_xyxy": [
+      1358,
+      487,
+      1430,
+      575
+    ],
+    "size": [
+      88,
+      104
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "04_Limbs/Arm_Raised_03.png",
+    "sheet": 1,
+    "crop_xyxy": [
+      1431,
+      484,
+      1527,
+      577
+    ],
+    "trimmed_xyxy": [
+      1431,
+      490,
+      1521,
+      574
+    ],
+    "size": [
+      106,
+      100
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "04_Limbs/Paw_Pad_01.png",
+    "sheet": 1,
+    "crop_xyxy": [
+      1299,
+      587,
+      1357,
+      653
+    ],
+    "trimmed_xyxy": [
+      1299,
+      592,
+      1357,
+      653
+    ],
+    "size": [
+      74,
+      77
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "04_Limbs/Paw_Pad_02.png",
+    "sheet": 1,
+    "crop_xyxy": [
+      1367,
+      587,
+      1428,
+      653
+    ],
+    "trimmed_xyxy": [
+      1367,
+      591,
+      1425,
+      653
+    ],
+    "size": [
+      74,
+      78
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "04_Limbs/Paw_Pad_03.png",
+    "sheet": 1,
+    "crop_xyxy": [
+      1433,
+      587,
+      1499,
+      653
+    ],
+    "trimmed_xyxy": [
+      1435,
+      592,
+      1493,
+      653
+    ],
+    "size": [
+      74,
+      77
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "04_Limbs/Paw_Pad_04.png",
+    "sheet": 1,
+    "crop_xyxy": [
+      1296,
+      655,
+      1360,
+      727
+    ],
+    "trimmed_xyxy": [
+      1297,
+      659,
+      1360,
+      727
+    ],
+    "size": [
+      79,
+      84
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "04_Limbs/Paw_Pad_05.png",
+    "sheet": 1,
+    "crop_xyxy": [
+      1365,
+      655,
+      1432,
+      727
+    ],
+    "trimmed_xyxy": [
+      1369,
+      657,
+      1430,
+      725
+    ],
+    "size": [
+      77,
+      84
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "04_Limbs/Paw_Pad_06.png",
+    "sheet": 1,
+    "crop_xyxy": [
+      1437,
+      655,
+      1504,
+      727
+    ],
+    "trimmed_xyxy": [
+      1441,
+      657,
+      1503,
+      724
+    ],
+    "size": [
+      78,
+      83
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "04_Limbs/Arm_Wipe_01.png",
+    "sheet": 1,
+    "crop_xyxy": [
+      711,
+      747,
+      780,
+      843
+    ],
+    "trimmed_xyxy": [
+      712,
+      748,
+      780,
+      835
+    ],
+    "size": [
+      84,
+      103
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "04_Limbs/Arm_Wipe_02.png",
+    "sheet": 1,
+    "crop_xyxy": [
+      791,
+      777,
+      869,
+      843
+    ],
+    "trimmed_xyxy": [
+      791,
+      781,
+      866,
+      834
+    ],
+    "size": [
+      91,
+      69
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "04_Limbs/Arm_Wipe_03.png",
+    "sheet": 1,
+    "crop_xyxy": [
+      879,
+      747,
+      951,
+      843
+    ],
+    "trimmed_xyxy": [
+      881,
+      749,
+      945,
+      839
+    ],
+    "size": [
+      80,
+      106
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "04_Limbs/Arm_Wipe_04.png",
+    "sheet": 1,
+    "crop_xyxy": [
+      952,
+      753,
+      1013,
+      847
+    ],
+    "trimmed_xyxy": [
+      953,
+      753,
+      1011,
+      837
+    ],
+    "size": [
+      74,
+      100
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "04_Limbs/Arm_Wipe_05.png",
+    "sheet": 1,
+    "crop_xyxy": [
+      1016,
+      753,
+      1081,
+      843
+    ],
+    "trimmed_xyxy": [
+      1018,
+      753,
+      1081,
+      835
+    ],
+    "size": [
+      79,
+      98
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "04_Limbs/Arm_Wipe_06.png",
+    "sheet": 1,
+    "crop_xyxy": [
+      1087,
+      745,
+      1144,
+      843
+    ],
+    "trimmed_xyxy": [
+      1087,
+      751,
+      1144,
+      834
+    ],
+    "size": [
+      73,
+      99
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "04_Limbs/Arm_Wipe_07.png",
+    "sheet": 1,
+    "crop_xyxy": [
+      1155,
+      748,
+      1227,
+      840
+    ],
+    "trimmed_xyxy": [
+      1157,
+      754,
+      1227,
+      832
+    ],
+    "size": [
+      86,
+      94
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "04_Limbs/Arm_Wipe_08.png",
+    "sheet": 1,
+    "crop_xyxy": [
+      1235,
+      749,
+      1301,
+      843
+    ],
+    "trimmed_xyxy": [
+      1236,
+      753,
+      1298,
+      834
+    ],
+    "size": [
+      78,
+      97
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "04_Limbs/Foot_01.png",
+    "sheet": 1,
+    "crop_xyxy": [
+      1309,
+      771,
+      1403,
+      828
+    ],
+    "trimmed_xyxy": [
+      1312,
+      776,
+      1403,
+      828
+    ],
+    "size": [
+      107,
+      68
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "04_Limbs/Foot_02.png",
+    "sheet": 1,
+    "crop_xyxy": [
+      1411,
+      767,
+      1507,
+      829
+    ],
+    "trimmed_xyxy": [
+      1411,
+      770,
+      1503,
+      826
+    ],
+    "size": [
+      108,
+      72
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "05_Tears/Tear_Stream_Left_WithSplash.png",
+    "sheet": 1,
+    "crop_xyxy": [
+      3,
+      824,
+      159,
+      1020
+    ],
+    "trimmed_xyxy": [
+      3,
+      826,
+      154,
+      1020
+    ],
+    "size": [
+      167,
+      210
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "05_Tears/Tear_Stream_Right_WithSplash.png",
+    "sheet": 1,
+    "crop_xyxy": [
+      172,
+      823,
+      300,
+      1020
+    ],
+    "trimmed_xyxy": [
+      175,
+      826,
+      300,
+      1020
+    ],
+    "size": [
+      141,
+      210
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "05_Tears/Tear_Stream_Slim_01.png",
+    "sheet": 1,
+    "crop_xyxy": [
+      293,
+      844,
+      359,
+      1000
+    ],
+    "trimmed_xyxy": [
+      293,
+      846,
+      352,
+      996
+    ],
+    "size": [
+      75,
+      166
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "05_Tears/Tear_Stream_Slim_02.png",
+    "sheet": 1,
+    "crop_xyxy": [
+      360,
+      859,
+      412,
+      1000
+    ],
+    "trimmed_xyxy": [
+      361,
+      859,
+      410,
+      994
+    ],
+    "size": [
+      65,
+      151
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "05_Tears/Tear_Drop_Large.png",
+    "sheet": 1,
+    "crop_xyxy": [
+      424,
+      869,
+      467,
+      937
+    ],
+    "trimmed_xyxy": [
+      428,
+      876,
+      462,
+      932
+    ],
+    "size": [
+      50,
+      72
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "05_Tears/Tear_Drop_Medium.png",
+    "sheet": 1,
+    "crop_xyxy": [
+      476,
+      869,
+      511,
+      929
+    ],
+    "trimmed_xyxy": [
+      479,
+      877,
+      511,
+      924
+    ],
+    "size": [
+      48,
+      63
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "05_Tears/Tear_Drop_Small.png",
+    "sheet": 1,
+    "crop_xyxy": [
+      513,
+      869,
+      544,
+      929
+    ],
+    "trimmed_xyxy": [
+      513,
+      873,
+      542,
+      912
+    ],
+    "size": [
+      45,
+      55
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "05_Tears/Tear_Drops_Micro.png",
+    "sheet": 1,
+    "crop_xyxy": [
+      441,
+      949,
+      535,
+      991
+    ],
+    "trimmed_xyxy": [
+      444,
+      949,
+      531,
+      987
+    ],
+    "size": [
+      103,
+      54
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "05_Tears/Tear_Splash_01.png",
+    "sheet": 1,
+    "crop_xyxy": [
+      555,
+      905,
+      680,
+      985
+    ],
+    "trimmed_xyxy": [
+      560,
+      908,
+      674,
+      976
+    ],
+    "size": [
+      130,
+      84
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "05_Tears/Tear_Splash_02.png",
+    "sheet": 1,
+    "crop_xyxy": [
+      688,
+      925,
+      785,
+      980
+    ],
+    "trimmed_xyxy": [
+      690,
+      929,
+      783,
+      975
+    ],
+    "size": [
+      109,
+      62
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "05_Tears/Tear_Splash_03.png",
+    "sheet": 1,
+    "crop_xyxy": [
+      800,
+      899,
+      943,
+      980
+    ],
+    "trimmed_xyxy": [
+      801,
+      899,
+      934,
+      975
+    ],
+    "size": [
+      149,
+      92
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "05_Tears/Tear_Puddle.png",
+    "sheet": 1,
+    "crop_xyxy": [
+      945,
+      924,
+      1096,
+      975
+    ],
+    "trimmed_xyxy": [
+      945,
+      926,
+      1096,
+      975
+    ],
+    "size": [
+      167,
+      65
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "05_Tears/Tear_Ripple.png",
+    "sheet": 1,
+    "crop_xyxy": [
+      1101,
+      929,
+      1208,
+      976
+    ],
+    "trimmed_xyxy": [
+      1101,
+      936,
+      1208,
+      974
+    ],
+    "size": [
+      123,
+      54
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "06_Magic/FX_Star_Gold.png",
+    "sheet": 1,
+    "crop_xyxy": [
+      1081,
+      853,
+      1144,
+      927
+    ],
+    "trimmed_xyxy": [
+      1088,
+      861,
+      1142,
+      927
+    ],
+    "size": [
+      70,
+      82
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "06_Magic/FX_Star_Gold_02.png",
+    "sheet": 1,
+    "crop_xyxy": [
+      1185,
+      855,
+      1245,
+      927
+    ],
+    "trimmed_xyxy": [
+      1185,
+      857,
+      1245,
+      927
+    ],
+    "size": [
+      76,
+      86
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "06_Magic/FX_Star_Purple.png",
+    "sheet": 1,
+    "crop_xyxy": [
+      1275,
+      853,
+      1337,
+      927
+    ],
+    "trimmed_xyxy": [
+      1275,
+      854,
+      1337,
+      927
+    ],
+    "size": [
+      78,
+      89
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "06_Magic/FX_Magic_Ring.png",
+    "sheet": 1,
+    "crop_xyxy": [
+      1339,
+      857,
+      1535,
+      1023
+    ],
+    "trimmed_xyxy": [
+      1339,
+      857,
+      1535,
+      1007
+    ],
+    "size": [
+      212,
+      166
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "07_Alternate_Head/Head_Front_Alt.png",
+    "sheet": 2,
+    "crop_xyxy": [
+      361,
+      21,
+      585,
+      204
+    ],
+    "trimmed_xyxy": [
+      366,
+      27,
+      579,
+      202
+    ],
+    "size": [
+      229,
+      191
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "07_Alternate_Head/Head_Profile_01.png",
+    "sheet": 2,
+    "crop_xyxy": [
+      585,
+      16,
+      761,
+      204
+    ],
+    "trimmed_xyxy": [
+      590,
+      30,
+      749,
+      199
+    ],
+    "size": [
+      175,
+      185
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "07_Alternate_Head/Head_Profile_02.png",
+    "sheet": 2,
+    "crop_xyxy": [
+      760,
+      16,
+      939,
+      204
+    ],
+    "trimmed_xyxy": [
+      760,
+      31,
+      932,
+      198
+    ],
+    "size": [
+      188,
+      183
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "07_Alternate_Head/Head_Back_Alt.png",
+    "sheet": 2,
+    "crop_xyxy": [
+      940,
+      13,
+      1133,
+      204
+    ],
+    "trimmed_xyxy": [
+      942,
+      28,
+      1127,
+      196
+    ],
+    "size": [
+      201,
+      184
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "07_Alternate_Head/Ear_Upright_L.png",
+    "sheet": 2,
+    "crop_xyxy": [
+      1144,
+      9,
+      1227,
+      117
+    ],
+    "trimmed_xyxy": [
+      1145,
+      18,
+      1223,
+      110
+    ],
+    "size": [
+      94,
+      108
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "07_Alternate_Head/Ear_Upright_R.png",
+    "sheet": 2,
+    "crop_xyxy": [
+      1227,
+      9,
+      1313,
+      116
+    ],
+    "trimmed_xyxy": [
+      1231,
+      17,
+      1311,
+      110
+    ],
+    "size": [
+      96,
+      109
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "07_Alternate_Head/Ear_Folded_L.png",
+    "sheet": 2,
+    "crop_xyxy": [
+      1312,
+      9,
+      1408,
+      105
+    ],
+    "trimmed_xyxy": [
+      1315,
+      16,
+      1405,
+      97
+    ],
+    "size": [
+      106,
+      97
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "07_Alternate_Head/Ear_Folded_R.png",
+    "sheet": 2,
+    "crop_xyxy": [
+      1408,
+      9,
+      1504,
+      105
+    ],
+    "trimmed_xyxy": [
+      1414,
+      16,
+      1502,
+      96
+    ],
+    "size": [
+      104,
+      96
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "08_Alternate_Face/Eyes_Open_Alt.png",
+    "sheet": 2,
+    "crop_xyxy": [
+      375,
+      220,
+      560,
+      292
+    ],
+    "trimmed_xyxy": [
+      382,
+      226,
+      549,
+      287
+    ],
+    "size": [
+      183,
+      77
+    ],
+    "padding": 8,
+    "notes": "variant; align before swapping"
+  },
+  {
+    "file": "08_Alternate_Face/Eyes_Sad_Watery.png",
+    "sheet": 2,
+    "crop_xyxy": [
+      761,
+      225,
+      940,
+      292
+    ],
+    "trimmed_xyxy": [
+      764,
+      234,
+      937,
+      287
+    ],
+    "size": [
+      189,
+      69
+    ],
+    "padding": 8,
+    "notes": "variant; align before swapping"
+  },
+  {
+    "file": "08_Alternate_Face/Eyes_Sleepy.png",
+    "sheet": 2,
+    "crop_xyxy": [
+      952,
+      227,
+      1125,
+      287
+    ],
+    "trimmed_xyxy": [
+      954,
+      228,
+      1120,
+      283
+    ],
+    "size": [
+      182,
+      71
+    ],
+    "padding": 8,
+    "notes": "variant; align before swapping"
+  },
+  {
+    "file": "08_Alternate_Face/Eyes_Closed.png",
+    "sheet": 2,
+    "crop_xyxy": [
+      1133,
+      227,
+      1307,
+      291
+    ],
+    "trimmed_xyxy": [
+      1144,
+      233,
+      1301,
+      277
+    ],
+    "size": [
+      173,
+      60
+    ],
+    "padding": 8,
+    "notes": "variant; align before swapping"
+  },
+  {
+    "file": "08_Alternate_Face/Eyes_Watery_Open.png",
+    "sheet": 2,
+    "crop_xyxy": [
+      373,
+      292,
+      560,
+      360
+    ],
+    "trimmed_xyxy": [
+      382,
+      298,
+      550,
+      354
+    ],
+    "size": [
+      184,
+      72
+    ],
+    "padding": 8,
+    "notes": "variant; align before swapping"
+  },
+  {
+    "file": "08_Alternate_Face/Eyes_Closed_Watery.png",
+    "sheet": 2,
+    "crop_xyxy": [
+      765,
+      300,
+      943,
+      360
+    ],
+    "trimmed_xyxy": [
+      772,
+      308,
+      934,
+      345
+    ],
+    "size": [
+      178,
+      53
+    ],
+    "padding": 8,
+    "notes": "variant; align before swapping"
+  },
+  {
+    "file": "08_Alternate_Face/Eyes_Closed_Flat.png",
+    "sheet": 2,
+    "crop_xyxy": [
+      953,
+      301,
+      1123,
+      352
+    ],
+    "trimmed_xyxy": [
+      963,
+      318,
+      1112,
+      335
+    ],
+    "size": [
+      165,
+      33
+    ],
+    "padding": 8,
+    "notes": "variant; align before swapping"
+  },
+  {
+    "file": "08_Alternate_Face/Muzzle_Sad.png",
+    "sheet": 2,
+    "crop_xyxy": [
+      371,
+      408,
+      465,
+      475
+    ],
+    "trimmed_xyxy": [
+      376,
+      416,
+      461,
+      470
+    ],
+    "size": [
+      101,
+      70
+    ],
+    "padding": 8,
+    "notes": "variant; align before swapping"
+  },
+  {
+    "file": "08_Alternate_Face/Muzzle_Neutral.png",
+    "sheet": 2,
+    "crop_xyxy": [
+      467,
+      408,
+      560,
+      475
+    ],
+    "trimmed_xyxy": [
+      469,
+      415,
+      556,
+      466
+    ],
+    "size": [
+      103,
+      67
+    ],
+    "padding": 8,
+    "notes": "variant; align before swapping"
+  },
+  {
+    "file": "08_Alternate_Face/Muzzle_Surprised.png",
+    "sheet": 2,
+    "crop_xyxy": [
+      561,
+      407,
+      657,
+      476
+    ],
+    "trimmed_xyxy": [
+      561,
+      415,
+      648,
+      476
+    ],
+    "size": [
+      103,
+      77
+    ],
+    "padding": 8,
+    "notes": "variant; align before swapping"
+  },
+  {
+    "file": "08_Alternate_Face/Muzzle_Crying.png",
+    "sheet": 2,
+    "crop_xyxy": [
+      657,
+      407,
+      755,
+      476
+    ],
+    "trimmed_xyxy": [
+      659,
+      415,
+      752,
+      476
+    ],
+    "size": [
+      109,
+      77
+    ],
+    "padding": 8,
+    "notes": "variant; align before swapping"
+  },
+  {
+    "file": "08_Alternate_Face/Muzzle_Happy.png",
+    "sheet": 2,
+    "crop_xyxy": [
+      756,
+      407,
+      851,
+      477
+    ],
+    "trimmed_xyxy": [
+      759,
+      415,
+      848,
+      476
+    ],
+    "size": [
+      105,
+      77
+    ],
+    "padding": 8,
+    "notes": "variant; align before swapping"
+  },
+  {
+    "file": "08_Alternate_Face/Muzzle_Sobbing.png",
+    "sheet": 2,
+    "crop_xyxy": [
+      851,
+      407,
+      947,
+      477
+    ],
+    "trimmed_xyxy": [
+      853,
+      415,
+      940,
+      476
+    ],
+    "size": [
+      103,
+      77
+    ],
+    "padding": 8,
+    "notes": "variant; align before swapping"
+  },
+  {
+    "file": "08_Alternate_Face/Muzzle_Trembling.png",
+    "sheet": 2,
+    "crop_xyxy": [
+      947,
+      408,
+      1039,
+      476
+    ],
+    "trimmed_xyxy": [
+      947,
+      420,
+      1024,
+      475
+    ],
+    "size": [
+      93,
+      71
+    ],
+    "padding": 8,
+    "notes": "variant; align before swapping"
+  },
+  {
+    "file": "08_Alternate_Face/Muzzle_Worried.png",
+    "sheet": 2,
+    "crop_xyxy": [
+      1039,
+      408,
+      1133,
+      476
+    ],
+    "trimmed_xyxy": [
+      1039,
+      419,
+      1111,
+      473
+    ],
+    "size": [
+      88,
+      70
+    ],
+    "padding": 8,
+    "notes": "variant; align before swapping"
+  },
+  {
+    "file": "08_Alternate_Face/Muzzle_Smile.png",
+    "sheet": 2,
+    "crop_xyxy": [
+      1133,
+      407,
+      1229,
+      476
+    ],
+    "trimmed_xyxy": [
+      1133,
+      416,
+      1203,
+      474
+    ],
+    "size": [
+      86,
+      74
+    ],
+    "padding": 8,
+    "notes": "variant; align before swapping"
+  },
+  {
+    "file": "08_Alternate_Face/Muzzle_Sad_Alt.png",
+    "sheet": 2,
+    "crop_xyxy": [
+      1315,
+      408,
+      1413,
+      476
+    ],
+    "trimmed_xyxy": [
+      1317,
+      419,
+      1406,
+      476
+    ],
+    "size": [
+      105,
+      73
+    ],
+    "padding": 8,
+    "notes": "variant; align before swapping"
+  },
+  {
+    "file": "09_Alternate_Body/Hat_Main_Alt.png",
+    "sheet": 2,
+    "crop_xyxy": [
+      0,
+      473,
+      316,
+      695
+    ],
+    "trimmed_xyxy": [
+      8,
+      474,
+      315,
+      695
+    ],
+    "size": [
+      323,
+      237
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "09_Alternate_Body/Hat_Crown.png",
+    "sheet": 2,
+    "crop_xyxy": [
+      328,
+      493,
+      508,
+      595
+    ],
+    "trimmed_xyxy": [
+      334,
+      495,
+      503,
+      592
+    ],
+    "size": [
+      185,
+      113
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "09_Alternate_Body/Hat_Brim.png",
+    "sheet": 2,
+    "crop_xyxy": [
+      321,
+      589,
+      536,
+      659
+    ],
+    "trimmed_xyxy": [
+      323,
+      589,
+      532,
+      659
+    ],
+    "size": [
+      225,
+      86
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "09_Alternate_Body/Bow_Star.png",
+    "sheet": 2,
+    "crop_xyxy": [
+      521,
+      519,
+      657,
+      640
+    ],
+    "trimmed_xyxy": [
+      523,
+      520,
+      657,
+      638
+    ],
+    "size": [
+      150,
+      134
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "09_Alternate_Body/Hat_Star.png",
+    "sheet": 2,
+    "crop_xyxy": [
+      660,
+      523,
+      724,
+      595
+    ],
+    "trimmed_xyxy": [
+      662,
+      531,
+      723,
+      592
+    ],
+    "size": [
+      77,
+      77
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "09_Alternate_Body/Cape_Left.png",
+    "sheet": 2,
+    "crop_xyxy": [
+      809,
+      588,
+      928,
+      695
+    ],
+    "trimmed_xyxy": [
+      809,
+      594,
+      919,
+      691
+    ],
+    "size": [
+      126,
+      113
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "09_Alternate_Body/Cape_Right.png",
+    "sheet": 2,
+    "crop_xyxy": [
+      936,
+      588,
+      1037,
+      695
+    ],
+    "trimmed_xyxy": [
+      941,
+      594,
+      1032,
+      688
+    ],
+    "size": [
+      107,
+      110
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "09_Alternate_Body/Body_Seated.png",
+    "sheet": 2,
+    "crop_xyxy": [
+      20,
+      687,
+      269,
+      857
+    ],
+    "trimmed_xyxy": [
+      27,
+      687,
+      269,
+      857
+    ],
+    "size": [
+      258,
+      186
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "09_Alternate_Body/Body_Profile.png",
+    "sheet": 2,
+    "crop_xyxy": [
+      269,
+      684,
+      419,
+      852
+    ],
+    "trimmed_xyxy": [
+      269,
+      685,
+      414,
+      845
+    ],
+    "size": [
+      161,
+      176
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "09_Alternate_Body/Body_Clean_Alt.png",
+    "sheet": 2,
+    "crop_xyxy": [
+      421,
+      684,
+      555,
+      855
+    ],
+    "trimmed_xyxy": [
+      422,
+      685,
+      552,
+      849
+    ],
+    "size": [
+      146,
+      180
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "09_Alternate_Body/Tail_Alt.png",
+    "sheet": 2,
+    "crop_xyxy": [
+      696,
+      836,
+      853,
+      1004
+    ],
+    "trimmed_xyxy": [
+      704,
+      836,
+      845,
+      998
+    ],
+    "size": [
+      157,
+      178
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "09_Alternate_Body/Tail_Alt_Long.png",
+    "sheet": 2,
+    "crop_xyxy": [
+      835,
+      803,
+      971,
+      1004
+    ],
+    "trimmed_xyxy": [
+      836,
+      810,
+      960,
+      998
+    ],
+    "size": [
+      140,
+      204
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "05_Tears/Tear_Stream_Wide.png",
+    "sheet": 2,
+    "crop_xyxy": [
+      1037,
+      495,
+      1124,
+      733
+    ],
+    "trimmed_xyxy": [
+      1039,
+      499,
+      1123,
+      733
+    ],
+    "size": [
+      100,
+      250
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "05_Tears/Tear_Stream_Curved.png",
+    "sheet": 2,
+    "crop_xyxy": [
+      1129,
+      497,
+      1209,
+      716
+    ],
+    "trimmed_xyxy": [
+      1129,
+      503,
+      1200,
+      716
+    ],
+    "size": [
+      87,
+      229
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "05_Tears/Tear_Drop_Alt.png",
+    "sheet": 2,
+    "crop_xyxy": [
+      1221,
+      507,
+      1277,
+      576
+    ],
+    "trimmed_xyxy": [
+      1229,
+      511,
+      1275,
+      575
+    ],
+    "size": [
+      62,
+      80
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "05_Tears/Tear_Drops_Alt.png",
+    "sheet": 2,
+    "crop_xyxy": [
+      1209,
+      577,
+      1279,
+      697
+    ],
+    "trimmed_xyxy": [
+      1212,
+      582,
+      1271,
+      695
+    ],
+    "size": [
+      75,
+      129
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "05_Tears/Splash_Alt_01.png",
+    "sheet": 2,
+    "crop_xyxy": [
+      1112,
+      720,
+      1215,
+      793
+    ],
+    "trimmed_xyxy": [
+      1112,
+      720,
+      1215,
+      793
+    ],
+    "size": [
+      119,
+      89
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "05_Tears/Splash_Alt_02.png",
+    "sheet": 2,
+    "crop_xyxy": [
+      1259,
+      716,
+      1375,
+      784
+    ],
+    "trimmed_xyxy": [
+      1262,
+      716,
+      1375,
+      783
+    ],
+    "size": [
+      129,
+      83
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "05_Tears/Splash_Alt_03.png",
+    "sheet": 2,
+    "crop_xyxy": [
+      1379,
+      716,
+      1460,
+      787
+    ],
+    "trimmed_xyxy": [
+      1379,
+      716,
+      1456,
+      786
+    ],
+    "size": [
+      93,
+      86
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "05_Tears/Puddle_Alt_01.png",
+    "sheet": 2,
+    "crop_xyxy": [
+      1031,
+      792,
+      1187,
+      843
+    ],
+    "trimmed_xyxy": [
+      1032,
+      792,
+      1183,
+      843
+    ],
+    "size": [
+      167,
+      67
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "05_Tears/Puddle_Alt_02.png",
+    "sheet": 2,
+    "crop_xyxy": [
+      1203,
+      789,
+      1320,
+      836
+    ],
+    "trimmed_xyxy": [
+      1203,
+      789,
+      1319,
+      836
+    ],
+    "size": [
+      132,
+      63
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "05_Tears/Ripple_Alt_01.png",
+    "sheet": 2,
+    "crop_xyxy": [
+      1336,
+      797,
+      1428,
+      837
+    ],
+    "trimmed_xyxy": [
+      1341,
+      798,
+      1426,
+      837
+    ],
+    "size": [
+      101,
+      55
+    ],
+    "padding": 8,
+    "notes": ""
+  },
+  {
+    "file": "05_Tears/Ripple_Alt_02.png",
+    "sheet": 2,
+    "crop_xyxy": [
+      1452,
+      801,
+      1523,
+      837
+    ],
+    "trimmed_xyxy": [
+      1453,
+      804,
+      1509,
+      834
+    ],
+    "size": [
+      72,
+      46
+    ],
+    "padding": 8,
+    "notes": ""
+  }
+]

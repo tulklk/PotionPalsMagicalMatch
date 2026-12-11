@@ -1,6 +1,7 @@
 using System.Collections.Generic;
 using System.IO;
 using System.Linq;
+using PotionPals.Gameplay;
 using PotionPals.UI;
 using PotionPals.VFX;
 using UnityEditor;
@@ -26,6 +27,13 @@ namespace PotionPals.EditorTools
         public const string NoiseTex = TexFolder + "/T_Noise_FBM.png";
         public const string RingTex = TexFolder + "/T_Ring_Soft.png";
         public const string RaysTex = TexFolder + "/T_Rays.png";
+        public const string RuneOuterTex = TexFolder + "/T_Rune_Outer.png";
+        public const string RuneInnerTex = TexFolder + "/T_Rune_Inner.png";
+        public const string SigilTex = TexFolder + "/T_Rune_Sigils.png";
+        public const string ColumnTex = TexFolder + "/T_LightColumn.png";
+        public const string LeafTex = TexFolder + "/T_Particle_Leaf.png";
+        public const string DropletTex = TexFolder + "/T_Particle_Droplet.png";
+        public const string CrystalTex = TexFolder + "/T_Particle_Crystal.png";
 
         public const string MatDissolve = MatUI + "/MAT_UI_TileDissolve.mat";
         public const string MatGlow = MatUI + "/MAT_UI_AdditiveGlow.mat";
@@ -45,6 +53,7 @@ namespace PotionPals.EditorTools
         {
             "VFX_TileSelect", "VFX_TileTrail", "VFX_TileLanding", "VFX_TileUnlock", "VFX_MatchBurst", "VFX_EnergyTransfer",
             "VFX_CauldronBubbles", "VFX_CauldronGlow", "VFX_AmbientMagicDust", "VFX_VictoryBurst", "VFX_DefeatSmoke", "VFX_ScreenTransition", "VFX_ResultConfetti",
+            "VFX_ComboSpell", "VFX_ComboPillar", "VFX_IngredientBurst",
         };
         public static string PrefabPath(string name) => PrefabFolder + "/" + name + ".prefab";
 
@@ -88,6 +97,148 @@ namespace PotionPals.EditorTools
                 float core = Mathf.Exp(-r * r * 14f) * 0.6f;
                 return new Color(1, 1, 1, Mathf.Clamp01(rays * fall + core));
             }, sprite: true);
+            GenerateMagicTextures();
+        }
+
+        // ------------------------------------------------------------------ magic circle / ingredient textures (procedural, thin AA lines)
+        /// <summary>GLSL-style smoothstep(edge0, edge1, x) (Mathf.SmoothStep is an interpolation, not this).</summary>
+        private static float SS(float e0, float e1, float x) { float t = Mathf.Clamp01((x - e0) / (e1 - e0)); return t * t * (3f - 2f * t); }
+        private static bool s_RegenMagic;
+        /// <summary>Rewrites the procedural magic-circle / ingredient textures in place (same files, same GUIDs).</summary>
+        public static List<string> RegenerateMagicTextures()
+        {
+            s_Log.Clear(); s_RegenMagic = true;
+            try { GenerateMagicTextures(); } finally { s_RegenMagic = false; }
+            return new List<string>(s_Log);
+        }
+        private static float Line(float d, float w, float aa) => 1f - SS(w * 0.5f, w * 0.5f + aa, Mathf.Abs(d));
+        private static float SegDist(Vector2 p, Vector2 a, Vector2 b)
+        {
+            var ab = b - a; float t = Mathf.Clamp01(Vector2.Dot(p - a, ab) / Mathf.Max(1e-6f, ab.sqrMagnitude));
+            return Vector2.Distance(p, a + ab * t);
+        }
+        private static Vector2 Rot(Vector2 p, float a) { float c = Mathf.Cos(a), s = Mathf.Sin(a); return new Vector2(c * p.x + s * p.y, -s * p.x + c * p.y); }
+
+        /// <summary>One small rune glyph (outline strokes), local coords ~[-1, 1].</summary>
+        private static float Glyph(int kind, Vector2 q, float w, float aa)
+        {
+            switch (kind & 3)
+            {
+                case 0: return Line(Mathf.Abs(q.x) + Mathf.Abs(q.y) - 0.8f, w, aa);                                    // diamond
+                case 1: return Mathf.Max(Line(q.magnitude - 0.75f, w, aa), 1f - SS(0.16f, 0.16f + aa, q.magnitude)); // ring + dot
+                case 2:
+                {
+                    var a = new Vector2(0f, 0.85f); var b = new Vector2(-0.75f, -0.5f); var c = new Vector2(0.75f, -0.5f);
+                    float d = Mathf.Min(SegDist(q, a, b), Mathf.Min(SegDist(q, b, c), SegDist(q, c, a)));
+                    return Line(d, w, aa);                                                                               // triangle
+                }
+                default:
+                    return Mathf.Max(Line(SegDist(q, new Vector2(0f, -0.85f), new Vector2(0f, 0.85f)), w, aa),          // rune "ᛉ"
+                           Mathf.Max(Line(SegDist(q, new Vector2(0f, 0.1f), new Vector2(-0.6f, 0.75f)), w, aa),
+                                     Line(SegDist(q, new Vector2(0f, 0.1f), new Vector2(0.6f, 0.75f)), w, aa)));
+            }
+        }
+
+        private static void GenerateMagicTextures()
+        {
+            const float aa = 2.2f / 256f; // ~1 px antialias at 512
+            // outer rune ring: two thin rings, fine ticks and 12 glyphs between them (open centre)
+            WriteTexture(RuneOuterTex, 512, (u, v) =>
+            {
+                var p = new Vector2(u * 2f - 1f, v * 2f - 1f); float r = p.magnitude, ang = Mathf.Atan2(p.y, p.x);
+                float a = Line(r - 0.95f, 0.014f, aa) + 0.85f * Line(r - 0.80f, 0.009f, aa);
+                float step = Mathf.PI * 2f / 48f; float k = Mathf.Round(ang / step); bool glyphSlot = ((int)Mathf.Abs(k) % 4) == 2;
+                if (!glyphSlot && r > 0.885f && r < 0.925f) a += 0.8f * Line((ang - k * step) * r, 0.006f, aa);
+                float gStep = Mathf.PI * 2f / 12f; float gk = Mathf.Round((ang - gStep * 0.5f) / gStep); float gAng = gk * gStep + gStep * 0.5f;
+                var c = new Vector2(Mathf.Cos(gAng), Mathf.Sin(gAng)) * 0.875f;
+                var q = Rot(p - c, gAng - Mathf.PI * 0.5f) / 0.05f;
+                if (q.sqrMagnitude < 2.5f) a += Glyph((int)gk + 12, q, 0.012f / 0.05f, aa / 0.05f);
+                a += 0.45f * Line(r - 0.74f, 0.006f, aa) * (Mathf.Repeat(ang * 18f / Mathf.PI, 1f) < 0.55f ? 1f : 0f); // dashed inner trim
+                return new Color(1, 1, 1, Mathf.Clamp01(a));
+            });
+            // inner magic circle: thin ring, hexagram, vertex dots, dashed core ring (centre left open)
+            WriteTexture(RuneInnerTex, 512, (u, v) =>
+            {
+                var p = new Vector2(u * 2f - 1f, v * 2f - 1f); float r = p.magnitude, ang = Mathf.Atan2(p.y, p.x);
+                float a = Line(r - 0.92f, 0.012f, aa);
+                float d = 9f;
+                for (int t = 0; t < 2; t++)
+                    for (int i = 0; i < 3; i++)
+                    {
+                        float a0 = Mathf.PI * 0.5f + t * Mathf.PI / 3f + i * Mathf.PI * 2f / 3f, a1 = a0 + Mathf.PI * 2f / 3f;
+                        d = Mathf.Min(d, SegDist(p, new Vector2(Mathf.Cos(a0), Mathf.Sin(a0)) * 0.88f, new Vector2(Mathf.Cos(a1), Mathf.Sin(a1)) * 0.88f));
+                    }
+                a += 0.8f * Line(d, 0.009f, aa);
+                for (int i = 0; i < 6; i++)
+                {
+                    float va = Mathf.PI * 0.5f + i * Mathf.PI / 3f;
+                    a += 1f - SS(0.022f, 0.022f + aa, Vector2.Distance(p, new Vector2(Mathf.Cos(va), Mathf.Sin(va)) * 0.88f));
+                }
+                a += 0.7f * Line(r - 0.44f, 0.008f, aa) * (Mathf.Repeat(ang * 12f / Mathf.PI, 1f) < 0.6f ? 1f : 0f);
+                return new Color(1, 1, 1, Mathf.Clamp01(a));
+            });
+            // floating symbols: 2×2 sheet of thin rune signs
+            WriteTexture(SigilTex, 512, (u, v) =>
+            {
+                int cx = u < 0.5f ? 0 : 1, cy = v < 0.5f ? 0 : 1;
+                var q = new Vector2((u * 2f - cx) * 2f - 1f, (v * 2f - cy) * 2f - 1f) / 0.8f;
+                int kind = cy * 2 + cx;
+                float w = 0.07f, a2 = 3f / 256f / 0.4f;
+                float a;
+                switch (kind)
+                {
+                    case 0: a = Mathf.Max(Line(q.magnitude - 0.85f, w, a2), Glyph(2, q * 1.6f, w * 1.6f, a2 * 1.6f)); break;           // triangle in a ring
+                    case 1: a = Mathf.Max(Line(Mathf.Abs(q.x) + Mathf.Abs(q.y) - 0.9f, w, a2), Line(q.magnitude - 0.35f, w, a2)); break; // diamond + ring
+                    case 2:
+                        float m1 = q.magnitude - 0.8f, m2 = Vector2.Distance(q, new Vector2(0.35f, 0.15f)) - 0.68f;                   // crescent
+                        a = Line(Mathf.Max(m1, -m2), w, a2); break;
+                    default:
+                        float st = Mathf.Pow(Mathf.Abs(q.x), 0.6f) + Mathf.Pow(Mathf.Abs(q.y), 0.6f) - 1.05f;                       // 4-point star
+                        a = Line(st, w * 1.4f, a2 * 1.5f); break;
+                }
+                return new Color(1, 1, 1, Mathf.Clamp01(a));
+            });
+            // soft light column: gaussian across, long smooth fade at both ends (no hard line)
+            WriteTexture(ColumnTex, 256, (u, v) =>
+            {
+                float x = u * 2f - 1f, y = v * 2f - 1f;
+                float gx = Mathf.Exp(-x * x / 0.09f), gy = SS(0f, 1f, Mathf.Clamp01((1f - Mathf.Abs(y)) / 0.75f));
+                return new Color(1, 1, 1, gx * gy);
+            });
+            // leaf: pointed vesica with a lighter centre vein
+            WriteTexture(LeafTex, 128, (u, v) =>
+            {
+                var p = new Vector2(u * 2f - 1f, v * 2f - 1f);
+                float d = Mathf.Max(Vector2.Distance(p, new Vector2(-0.62f, 0f)) - 1.0f, Vector2.Distance(p, new Vector2(0.62f, 0f)) - 1.0f);
+                float a = 1f - SS(-0.02f, 0.02f, d);
+                a *= 1f - SS(0.86f, 0.92f, Mathf.Abs(p.y));
+                float vein = Line(p.x, 0.05f, 0.03f) * (Mathf.Abs(p.y) < 0.8f ? 1f : 0f);
+                float shade = 0.78f + 0.22f * (0.5f + 0.5f * p.x) + 0.2f * vein;
+                return new Color(shade, shade, shade, a);
+            });
+            // droplet: round bottom, pointed top, small highlight
+            WriteTexture(DropletTex, 128, (u, v) =>
+            {
+                var p = new Vector2(u * 2f - 1f, v * 2f - 1f);
+                float circle = Vector2.Distance(p, new Vector2(0f, -0.3f)) - 0.55f;
+                float t = Mathf.Clamp01((p.y + 0.3f) / 1.15f);
+                float cone = Mathf.Abs(p.x) - 0.55f * (1f - t) * Mathf.Sqrt(1f - t * 0.2f);
+                float d = p.y > -0.3f ? Mathf.Min(circle, Mathf.Max(cone, p.y - 0.85f)) : circle;
+                float a = 1f - SS(-0.03f, 0.03f, d);
+                float hl = 1f - SS(0.06f, 0.16f, Vector2.Distance(p, new Vector2(-0.2f, -0.15f)));
+                float shade = 0.75f + 0.25f * hl;
+                return new Color(shade, shade, shade, a);
+            });
+            // crystal fragment: elongated diamond, two facets
+            WriteTexture(CrystalTex, 128, (u, v) =>
+            {
+                var p = new Vector2(u * 2f - 1f, v * 2f - 1f);
+                float d = Mathf.Abs(p.x) / 0.42f + Mathf.Abs(p.y) / 0.95f - 1f;
+                float a = 1f - SS(-0.04f, 0.04f, d);
+                float shade = p.x < 0f ? 0.72f : 1f;
+                shade += 0.25f * (1f - SS(0f, 0.08f, Mathf.Abs(d + 0.08f)));
+                return new Color(Mathf.Min(1f, shade), Mathf.Min(1f, shade), Mathf.Min(1f, shade), a);
+            });
         }
 
         private static float Hash(int x, int y, int p)
@@ -116,7 +267,8 @@ namespace PotionPals.EditorTools
 
         private static void WriteTexture(string path, int size, System.Func<float, float, Color> f, bool isNoise = false, bool sprite = false)
         {
-            if (!File.Exists(Path.GetFullPath(path)))
+            bool magic = path == RuneOuterTex || path == RuneInnerTex || path == SigilTex || path == ColumnTex || path == LeafTex || path == DropletTex || path == CrystalTex;
+            if (!File.Exists(Path.GetFullPath(path)) || (magic && s_RegenMagic))
             {
                 var tex = new Texture2D(size, size, TextureFormat.RGBA32, false);
                 var px = new Color[size * size];
@@ -212,6 +364,14 @@ namespace PotionPals.EditorTools
             ParticleMat("StarBurst", T(AlmiosReward + "star_burst_gold.png"), false, 1.45f);
             ParticleMat("Fireworks", T(AlmiosReward + "fireworks_gold.png"), false, 1.6f);
             ParticleMat("Smoke", T(PA.Smoke), false, 1.0f);
+            ParticleMat("Rays", T(RaysTex), true, 1.1f);
+            ParticleMat("RuneOuter", T(RuneOuterTex), true, 1.15f);
+            ParticleMat("RuneInner", T(RuneInnerTex), true, 1.1f);
+            ParticleMat("Sigil", T(SigilTex), true, 1.2f);
+            ParticleMat("Column", T(ColumnTex), true, 0.9f);
+            ParticleMat("Leaf", T(LeafTex), false, 1.0f);
+            ParticleMat("Droplet", T(DropletTex), false, 1.05f);
+            ParticleMat("Crystal", T(CrystalTex), false, 1.1f);
         }
 
         private static Material Mat(string path, string shaderName, System.Action<Material> setup)
@@ -399,15 +559,7 @@ namespace PotionPals.EditorTools
                 SizeCurve(rays, 0.1f, 1f, easeOut: true); Fade(rays, 0.6f);
                 var glow = Sys(root, "Glow", "Soft", 39, life: 0.8f, size: 580f, count: 1);
                 SizeCurve(glow, 0.5f, 1.2f); Fade(glow, 0.5f);
-                var confetti = Sys(root, "Confetti", "Confetti", 43, life: 1.5f, lifeRange: 0.4f, size: 40f, sizeRange: 0.55f, speed: 980f, speedRange: 0.5f, count: 44);
-                Circle(confetti, 30f); RandomRotation(confetti); Spin(confetti, 420f); Drag(confetti, 0.08f); Fade(confetti, 1f);
-                var cm = confetti.main;
-                cm.startColor = FestiveColors();
-                var vel = confetti.velocityOverLifetime; vel.enabled = true; vel.space = ParticleSystemSimulationSpace.Local;
-                // all three axes must use the same curve mode (Curve)
-                var zero = AnimationCurve.Constant(0f, 1f, 0f);
-                vel.x = new ParticleSystem.MinMaxCurve(1f, zero); vel.z = new ParticleSystem.MinMaxCurve(1f, zero);
-                vel.y = new ParticleSystem.MinMaxCurve(1f, new AnimationCurve(new Keyframe(0, 0f), new Keyframe(1, -420f)));
+                // no multicoloured confetti here: it drifted over the victory screen as coloured dots (gold burst + fireworks only)
                 Tint(fx, rays, glow);
                 return root;
             });
@@ -450,6 +602,139 @@ namespace PotionPals.EditorTools
                 return root;
             });
 
+            // combo spell: ONE layered prefab, each tier switches on its own layers (ComboProfile.layers) — thin rune circles turning
+            // in opposite directions, floating symbols, orbiting stars, soft glow (low alpha, no white core), shockwaves, orb, star
+            // burst, soft rays, swirl, dust. Sizes at spell scale 1 (MAGICAL ×1.3 ≈ 280 px: fits between the tray and the board); authored for 0.85 s, time-scaled per tier.
+            Save("VFX_ComboSpell", overwrite, () =>
+            {
+                var root = Root("VFX_ComboSpell", 1.4f, out var fx);
+                var L = new List<(ComboLayers, ParticleSystem, ComboSpellVfx.ColorRole, float, float, bool)>();
+                var glow = Sys(root, "Glow", "Soft", 30, life: 0.7f, size: 240f, count: 1, max: 1);
+                SizeCurve(glow, 0.5f, 1.1f); FadeInOut(glow, 0.15f, 0.55f);
+                L.Add((ComboLayers.Glow, glow, ComboSpellVfx.ColorRole.Primary, 0.3f, 0f, false));
+                var rays = Sys(root, "Rays", "Rays", 31, life: 0.6f, size: 250f, count: 1, max: 1);
+                SizeCurve(rays, 0.5f, 1.05f, easeOut: true); FadeInOut(rays, 0.2f, 0.5f); RandomRotation(rays); SpinConst(rays, 25f);
+                L.Add((ComboLayers.Rays, rays, ComboSpellVfx.ColorRole.Secondary, 0.3f, 0f, false));
+                var inner = Sys(root, "InnerRune", "RuneInner", 33, life: 0.8f, size: 150f, count: 1, max: 1);
+                SizeCurve(inner, 0.7f, 1f, easeOut: true); FadeInOut(inner, 0.12f, 0.7f); RandomRotation(inner); SpinConst(inner, -95f);
+                L.Add((ComboLayers.InnerRune, inner, ComboSpellVfx.ColorRole.Primary, 0.9f, 0f, false));
+                var outer = Sys(root, "OuterRune", "RuneOuter", 34, life: 0.85f, size: 215f, count: 1, max: 1);
+                SizeCurve(outer, 0.82f, 1.02f, easeOut: true); FadeInOut(outer, 0.12f, 0.7f); RandomRotation(outer); SpinConst(outer, 55f);
+                L.Add((ComboLayers.OuterRune, outer, ComboSpellVfx.ColorRole.Secondary, 0.9f, 0f, false));
+                var symbols = Sys(root, "Symbols", "Sigil", 35, life: 0.75f, size: 24f, sizeRange: 0.25f, speed: 18f, count: 6, max: 8);
+                Ring(symbols, 90f); FadeInOut(symbols, 0.2f, 0.6f); Sheet2x2(symbols);
+                L.Add((ComboLayers.Symbols, symbols, ComboSpellVfx.ColorRole.Secondary, 0.95f, 0f, false));
+                var orbit = Sys(root, "OrbitStars", "Star", 36, life: 0.8f, size: 18f, sizeRange: 0.4f, count: 8, max: 10);
+                Ring(orbit, 102f); Orbit(orbit, 2.4f, 2.4f); FadeInOut(orbit, 0.15f, 0.65f); RandomRotation(orbit);
+                L.Add((ComboLayers.OrbitStars, orbit, ComboSpellVfx.ColorRole.Highlight, 1f, 0f, true));
+                var wave = Sys(root, "Shockwave", "Ring", 37, life: 0.45f, size: 240f, count: 1, max: 1);
+                SizeCurve(wave, 0.2f, 1f, easeOut: true); Fade(wave, 1f);
+                L.Add((ComboLayers.Shockwave, wave, ComboSpellVfx.ColorRole.Accent, 0.5f, 0f, false));
+                var wave2 = Sys(root, "Shockwave2", "Ring", 37, life: 0.5f, size: 290f, count: 1, max: 1);
+                SizeCurve(wave2, 0.2f, 1f, easeOut: true); Fade(wave2, 1f); var w2 = wave2.main; w2.startDelay = 0.12f;
+                L.Add((ComboLayers.Shockwave2, wave2, ComboSpellVfx.ColorRole.Primary, 0.4f, 0f, false));
+                var orb = Sys(root, "Orb", "Soft", 38, life: 0.6f, size: 70f, count: 1, max: 1);
+                SizeCurve(orb, 0.4f, 0.9f); FadeInOut(orb, 0.15f, 0.5f);
+                L.Add((ComboLayers.Orb, orb, ComboSpellVfx.ColorRole.Highlight, 0.45f, 0f, false));
+                var orbSwirl = Sys(root, "OrbSwirl", "Energy", 38, life: 0.6f, size: 78f, count: 1, max: 1);
+                Sheet(orbSwirl, 1f); FadeInOut(orbSwirl, 0.1f, 0.6f);
+                L.Add((ComboLayers.Orb, orbSwirl, ComboSpellVfx.ColorRole.Fixed, 0.6f, 0f, false));
+                var burst = Sys(root, "StarBurst", "Star", 39, life: 0.6f, lifeRange: 0.3f, size: 20f, sizeRange: 0.5f, speed: 250f, speedRange: 0.5f, count: 12, max: 40);
+                Circle(burst, 20f); Drag(burst, 0.12f); SizeCurve(burst, 1f, 0f); RandomRotation(burst); Spin(burst, 240f);
+                L.Add((ComboLayers.StarBurst, burst, ComboSpellVfx.ColorRole.Accent, 1f, 0.6f, true));
+                var sparkles = Sys(root, "Sparkles", "Star", 39, life: 0.35f, lifeRange: 0.3f, size: 18f, sizeRange: 0.5f, speed: 170f, speedRange: 0.5f, count: 5, max: 20);
+                Circle(sparkles, 16f); Drag(sparkles, 0.1f); SizeCurve(sparkles, 1f, 0f); RandomRotation(sparkles);
+                L.Add((ComboLayers.Sparkles, sparkles, ComboSpellVfx.ColorRole.Accent, 1f, 1f, true));
+                var rising = Sys(root, "RisingSparks", "Soft", 40, life: 0.8f, lifeRange: 0.35f, size: 12f, sizeRange: 0.5f, count: 8, max: 30);
+                Circle(rising, 90f); Velocity(rising, new Vector2(-15f, 15f), new Vector2(60f, 170f)); Noise(rising, 20f, 0.8f); FadeInOut(rising, 0.15f, 0.6f);
+                L.Add((ComboLayers.RisingSparks, rising, ComboSpellVfx.ColorRole.Secondary, 0.9f, 0.5f, false));
+                var swirl = Sys(root, "Swirl", "Swoosh", 32, life: 0.6f, size: 76f, sizeRange: 0.3f, count: 5, max: 6);
+                Ring(swirl, 50f); Orbit(swirl, 5f, 5f); RandomRotation(swirl); FadeInOut(swirl, 0.15f, 0.55f);
+                L.Add((ComboLayers.Swirl, swirl, ComboSpellVfx.ColorRole.Primary, 0.55f, 0f, false));
+                var dust = Sys(root, "Dust", "Dust", 41, life: 0.85f, lifeRange: 0.3f, size: 8f, sizeRange: 0.6f, speed: 20f, speedRange: 0.8f, count: 26, max: 30);
+                Circle(dust, 120f); Noise(dust, 25f, 0.8f); FadeInOut(dust, 0.2f, 0.6f);
+                L.Add((ComboLayers.Dust, dust, ComboSpellVfx.ColorRole.Highlight, 0.8f, 0f, false));
+                SetSpellLayers(root, L, 0.85f);
+                return root;
+            });
+
+            // MAGICAL! only: a soft golden column of light (gaussian across, long fade at both ends — no hard line), golden stars
+            // rising along it and a faint base glow. ~440 px tall around the spell anchor, clipped to the gameplay VFX area.
+            Save("VFX_ComboPillar", overwrite, () =>
+            {
+                var root = Root("VFX_ComboPillar", 1.4f, out var fx);
+                var L = new List<(ComboLayers, ParticleSystem, ComboSpellVfx.ColorRole, float, float, bool)>();
+                ParticleSystem Column(string name, int order, float w, float h)
+                {
+                    var b = Sys(root, name, "Column", order, life: 0.85f, size: 1f, count: 1, max: 1);
+                    var m = b.main; m.startSize3D = true; m.startSizeX = w; m.startSizeY = h; m.startSizeZ = 1f;
+                    var sol = b.sizeOverLifetime; sol.enabled = true; sol.separateAxes = true;
+                    sol.x = new ParticleSystem.MinMaxCurve(1f, new AnimationCurve(new Keyframe(0, 0.35f), new Keyframe(0.2f, 1f), new Keyframe(1f, 0.55f)));
+                    sol.y = new ParticleSystem.MinMaxCurve(1f, new AnimationCurve(new Keyframe(0, 0.6f), new Keyframe(0.25f, 1f), new Keyframe(1f, 1f)));
+                    sol.z = new ParticleSystem.MinMaxCurve(1f, AnimationCurve.Constant(0f, 1f, 1f));
+                    FadeInOut(b, 0.15f, 0.55f);
+                    return b;
+                }
+                L.Add((ComboLayers.Rays, Column("Column", 29, 120f, 440f), ComboSpellVfx.ColorRole.Secondary, 0.42f, 0f, false));
+                L.Add((ComboLayers.Rays, Column("Core", 29, 40f, 380f), ComboSpellVfx.ColorRole.Highlight, 0.28f, 0f, false));
+                var baseGlow = Sys(root, "BaseGlow", "Soft", 28, life: 0.7f, size: 170f, count: 1, max: 1);
+                SizeCurve(baseGlow, 0.6f, 1.1f); FadeInOut(baseGlow, 0.15f, 0.5f);
+                L.Add((ComboLayers.Glow, baseGlow, ComboSpellVfx.ColorRole.Secondary, 0.22f, 0f, false));
+                var stars = Sys(root, "RisingStars", "Star", 30, life: 0.8f, lifeRange: 0.3f, size: 16f, sizeRange: 0.5f, count: 10, max: 14);
+                var ss = stars.shape; ss.enabled = true; ss.shapeType = ParticleSystemShapeType.Box; ss.scale = new Vector3(90f, 10f, 1f); ss.position = new Vector3(0f, -130f, 0f);
+                Velocity(stars, new Vector2(-12f, 12f), new Vector2(200f, 380f)); FadeInOut(stars, 0.15f, 0.6f); SizeCurve(stars, 1f, 0.3f); RandomRotation(stars);
+                var sm = stars.main; sm.startDelay = new ParticleSystem.MinMaxCurve(0f, 0.25f);
+                L.Add((ComboLayers.StarBurst, stars, ComboSpellVfx.ColorRole.Secondary, 1f, 0f, true));
+                SetSpellLayers(root, L, 0.85f);
+                return root;
+            });
+
+            // what a matched ingredient bursts into — separate from the ceramic shards; one prefab, IngredientBurstVfx keeps the
+            // layers of the tile's style (TileDefinition.burstStyle). Small, short (≤ 0.8 s), sized for a tray tile.
+            Save("VFX_IngredientBurst", overwrite, () =>
+            {
+                var root = Root("VFX_IngredientBurst", 1f, out var fx);
+                var L = new List<(IngredientFx, ParticleSystem, bool, float, int)>();
+                const IngredientFx All = (IngredientFx)~0;
+                var glow = Sys(root, "Glow", "Soft", 26, life: 0.3f, size: 160f, count: 1, max: 1);
+                SizeCurve(glow, 0.5f, 1.1f); Fade(glow, 1f);
+                L.Add((All, glow, false, 0.3f, 1));
+                var sparks = Sys(root, "Sparks", "Star", 27, life: 0.45f, lifeRange: 0.3f, size: 18f, sizeRange: 0.5f, speed: 220f, speedRange: 0.5f, count: 6, max: 16);
+                Circle(sparks, 20f); Drag(sparks, 0.1f); SizeCurve(sparks, 1f, 0f); RandomRotation(sparks);
+                L.Add((IngredientFx.Sparks | IngredientFx.Embers | IngredientFx.Leaves | IngredientFx.Crystals | IngredientFx.Droplets | IngredientFx.Dust, sparks, true, 1f, 5));
+                var embers = Sys(root, "Embers", "Soft", 27, life: 0.7f, lifeRange: 0.35f, size: 14f, sizeRange: 0.5f, speed: 60f, speedRange: 0.6f, count: 8, max: 16);
+                Circle(embers, 30f); Velocity(embers, new Vector2(-20f, 20f), new Vector2(120f, 260f)); Noise(embers, 30f, 1f); FadeInOut(embers, 0.1f, 0.6f); SizeCurve(embers, 1f, 0.3f);
+                L.Add((IngredientFx.Embers, embers, false, 1f, 8));
+                var crystals = Sys(root, "Crystals", "Crystal", 27, life: 0.6f, lifeRange: 0.3f, size: 24f, sizeRange: 0.5f, speed: 260f, speedRange: 0.5f, count: 7, max: 14);
+                Circle(crystals, 20f); Fall(crystals, -520f); RandomRotation(crystals); Spin(crystals, 420f); FadeInOut(crystals, 0.05f, 0.65f);
+                L.Add((IngredientFx.Crystals, crystals, false, 1f, 7));
+                var leaves = Sys(root, "Leaves", "Leaf", 27, life: 0.8f, lifeRange: 0.3f, size: 26f, sizeRange: 0.4f, speed: 180f, speedRange: 0.5f, count: 5, max: 10);
+                Circle(leaves, 20f); Fall(leaves, -260f); RandomRotation(leaves); Spin(leaves, 300f); FadeInOut(leaves, 0.05f, 0.6f);
+                L.Add((IngredientFx.Leaves, leaves, false, 1f, 5));
+                var drops = Sys(root, "Droplets", "Droplet", 27, life: 0.55f, lifeRange: 0.3f, size: 18f, sizeRange: 0.5f, speed: 260f, speedRange: 0.5f, count: 8, max: 14);
+                Circle(drops, 20f); Fall(drops, -700f); FadeInOut(drops, 0.05f, 0.6f);
+                L.Add((IngredientFx.Droplets, drops, false, 1f, 8));
+                var stars = Sys(root, "Stars", "Star", 28, life: 0.6f, lifeRange: 0.3f, size: 26f, sizeRange: 0.5f, speed: 240f, speedRange: 0.5f, count: 7, max: 14);
+                Circle(stars, 20f); Drag(stars, 0.1f); Spin(stars, 200f); SizeCurve(stars, 1f, 0.2f); RandomRotation(stars);
+                L.Add((IngredientFx.Stars, stars, false, 1f, 7));
+                var dust = Sys(root, "Dust", "Dust", 26, life: 0.8f, lifeRange: 0.3f, size: 12f, sizeRange: 0.6f, speed: 50f, speedRange: 0.7f, count: 14, max: 24);
+                Circle(dust, 40f); Noise(dust, 30f, 0.9f); FadeInOut(dust, 0.15f, 0.6f);
+                L.Add((IngredientFx.Dust | IngredientFx.Leaves, dust, true, 0.9f, 12));
+                var comp = root.AddComponent<IngredientBurstVfx>();
+                var so = new SerializedObject(comp); var lp = so.FindProperty("layers"); lp.arraySize = L.Count;
+                for (int i = 0; i < L.Count; i++)
+                {
+                    var e = lp.GetArrayElementAtIndex(i);
+                    e.FindPropertyRelative("styles").intValue = (int)L[i].Item1;
+                    e.FindPropertyRelative("system").objectReferenceValue = L[i].Item2;
+                    e.FindPropertyRelative("useColorB").boolValue = L[i].Item3;
+                    e.FindPropertyRelative("alpha").floatValue = L[i].Item4;
+                    e.FindPropertyRelative("count").intValue = L[i].Item5;
+                }
+                so.ApplyModifiedPropertiesWithoutUndo();
+                return root;
+            });
+
             Save("VFX_ScreenTransition", overwrite, () =>
             {
                 var go = new GameObject("VFX_ScreenTransition", typeof(RectTransform)) { layer = 5 };
@@ -463,8 +748,18 @@ namespace PotionPals.EditorTools
         }
 
         // ------------------------------------------------------------------ particle helpers (sizes / speeds in canvas pixels: scalingMode = Hierarchy)
+        private static string s_Only;
+
+        /// <summary>Rebuilds one VFX prefab in place (same path / GUID), leaving every other prefab untouched.</summary>
+        public static List<string> RebuildOne(string name)
+        {
+            s_Only = name;
+            try { return BuildAll(true); } finally { s_Only = null; }
+        }
+
         private static void Save(string name, bool overwrite, System.Func<GameObject> build)
         {
+            if (s_Only != null && s_Only != name) return;
             var path = PrefabPath(name);
             if (!overwrite && AssetDatabase.LoadAssetAtPath<GameObject>(path) != null) return;
             var go = build();
@@ -564,6 +859,69 @@ namespace PotionPals.EditorTools
         private static void Drag(ParticleSystem ps, float dampen)
         {
             var lv = ps.limitVelocityOverLifetime; lv.enabled = true; lv.limit = 0f; lv.dampen = dampen;
+        }
+        private static void SetSpellLayers(GameObject root, List<(ComboLayers flag, ParticleSystem ps, ComboSpellVfx.ColorRole role, float alpha, float share, bool star)> L, float authored)
+        {
+            var comp = root.AddComponent<ComboSpellVfx>();
+            var so = new SerializedObject(comp); var lp = so.FindProperty("layers"); lp.arraySize = L.Count;
+            for (int i = 0; i < L.Count; i++)
+            {
+                var e = lp.GetArrayElementAtIndex(i);
+                e.FindPropertyRelative("flag").intValue = (int)L[i].flag;
+                e.FindPropertyRelative("system").objectReferenceValue = L[i].ps;
+                e.FindPropertyRelative("role").enumValueIndex = (int)L[i].role;
+                e.FindPropertyRelative("alpha").floatValue = L[i].alpha;
+                e.FindPropertyRelative("sparkShare").floatValue = L[i].share;
+                e.FindPropertyRelative("themeStar").boolValue = L[i].star;
+            }
+            so.FindProperty("authoredDuration").floatValue = authored;
+            so.ApplyModifiedPropertiesWithoutUndo();
+        }
+        /// <summary>Emit from the rim of a circle only.</summary>
+        private static void Ring(ParticleSystem ps, float radius)
+        {
+            var s = ps.shape; s.enabled = true; s.shapeType = ParticleSystemShapeType.Circle; s.radius = radius; s.radiusThickness = 0f;
+        }
+        /// <summary>Fade in quickly, hold, fade out (alpha multiplier over the lifetime).</summary>
+        private static void FadeInOut(ParticleSystem ps, float inEnd, float outStart)
+        {
+            var col = ps.colorOverLifetime; col.enabled = true;
+            col.color = Gradient(new[] { (0f, 0f), (inEnd, 1f), (outStart, 0.9f), (1f, 0f) });
+        }
+        /// <summary>Constant rotation (deg/s), always the same direction (counter-rotating circles).</summary>
+        private static void SpinConst(ParticleSystem ps, float degPerSec)
+        {
+            var rol = ps.rotationOverLifetime; rol.enabled = true; rol.z = new ParticleSystem.MinMaxCurve(degPerSec * Mathf.Deg2Rad);
+        }
+        /// <summary>Velocity that goes from 0 to <paramref name="endVy"/> over the lifetime (a light, gravity-like fall).</summary>
+        private static void Fall(ParticleSystem ps, float endVy)
+        {
+            var v = ps.velocityOverLifetime; v.enabled = true; v.space = ParticleSystemSimulationSpace.Local;
+            var zero = AnimationCurve.Constant(0f, 1f, 0f);
+            v.x = new ParticleSystem.MinMaxCurve(1f, zero); v.z = new ParticleSystem.MinMaxCurve(1f, zero);
+            v.y = new ParticleSystem.MinMaxCurve(1f, new AnimationCurve(new Keyframe(0, 0f), new Keyframe(1, endVy)));
+        }
+        /// <summary>2×2 symbol sheet: one random symbol per particle.</summary>
+        private static void Sheet2x2(ParticleSystem ps)
+        {
+            var t = ps.textureSheetAnimation; t.enabled = true;
+            t.mode = ParticleSystemAnimationMode.Grid; t.numTilesX = 2; t.numTilesY = 2;
+            t.animation = ParticleSystemAnimationType.WholeSheet;
+            t.frameOverTime = new ParticleSystem.MinMaxCurve(0f);
+            t.startFrame = new ParticleSystem.MinMaxCurve(0f, 3.999f);
+        }
+        /// <summary>Constant random velocity in local space (x and y ranges, px/s).</summary>
+        private static void Velocity(ParticleSystem ps, Vector2 x, Vector2 y)
+        {
+            var v = ps.velocityOverLifetime; v.enabled = true; v.space = ParticleSystemSimulationSpace.Local;
+            v.x = new ParticleSystem.MinMaxCurve(x.x, x.y); v.y = new ParticleSystem.MinMaxCurve(y.x, y.y); v.z = new ParticleSystem.MinMaxCurve(0f, 0f);
+        }
+        /// <summary>Spiral: particles orbit the emitter (rad/s) while flying out.</summary>
+        private static void Orbit(ParticleSystem ps, float min, float max)
+        {
+            var v = ps.velocityOverLifetime; v.enabled = true; v.space = ParticleSystemSimulationSpace.Local;
+            v.x = new ParticleSystem.MinMaxCurve(0f, 0f); v.y = new ParticleSystem.MinMaxCurve(0f, 0f); v.z = new ParticleSystem.MinMaxCurve(0f, 0f);
+            v.orbitalX = new ParticleSystem.MinMaxCurve(0f, 0f); v.orbitalY = new ParticleSystem.MinMaxCurve(0f, 0f); v.orbitalZ = new ParticleSystem.MinMaxCurve(min, max);
         }
         private static void Noise(ParticleSystem ps, float strength, float frequency)
         {

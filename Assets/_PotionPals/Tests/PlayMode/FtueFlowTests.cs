@@ -211,7 +211,7 @@ namespace PotionPals.Tests
             yield return WaitFor(() => _flow.State == FlowState.Playing && _flow.PendingMoves == 0);
             Assert.IsFalse(_tut.IsRunning, "replay is free play");
             yield return AutoPlay();
-            yield return WaitFor(() => _result.IsVisible, 10f, "regular result popup for a replay win");
+            yield return WaitFor(() => _victory.IsVisible && _victory.Current.ResultMode, 10f, "celebration screen (result mode) for a replay win");
             Assert.AreEqual(1, PlayerProgressService.Load().tutorialLevelsCompleted, "replay did not count twice");
             LogAssert.NoUnexpectedReceived();
         }
@@ -494,9 +494,12 @@ namespace PotionPals.Tests
             Assert.IsNull(_flow.InputGate, "no input restriction leaks into the result");
             Assert.IsFalse(_tut.Overlay.Visible);
             Assert.AreEqual(2, PlayerProgressService.Load().tutorialLevelsCompleted, "a defeat never changes progress");
-            yield return WaitFor(() => _result.IsVisible, 10f, "defeat popup");
-            _result.transform.Find("Panel/Content/ReplayButton").GetComponent<Button>().onClick.Invoke();
-            yield return WaitFor(() => _flow.State == FlowState.Playing && _flow.PendingMoves == 0);
+            // Last Chance: the countdown runs out (no tap) → the same tutorial level restarts by itself
+            var lc = Object.FindFirstObjectByType<PotionPals.LastChance.LastChanceController>(FindObjectsInactive.Include);
+            lc.Settings.countdownSeconds = 1f;
+            yield return WaitFor(() => lc.State == PotionPals.LastChance.LastChanceState.CountingDown, 10f, "last chance panel");
+            Assert.IsFalse(_result.IsVisible, "no old defeat popup on top");
+            yield return WaitFor(() => _flow.State == FlowState.Playing && _flow.PendingMoves == 0 && !lc.IsOpen, 10f, "auto restart");
             Assert.AreEqual(3, _flow.Level.levelNumber, "retry the same tutorial level");
             yield return WaitStep("tray_capacity");
             LogAssert.NoUnexpectedReceived();
@@ -535,12 +538,12 @@ namespace PotionPals.Tests
                 yield return WaitFor(() => _flow.State == FlowState.Playing && _flow.PendingMoves == 0);
             }
             Assert.AreEqual(5, _flow.Combo.Best);
-            // switching ingredient mid-run breaks the streak; the level itself is unaffected
+            // mixing ingredients between matches no longer breaks the streak (forgiving combo window)
             var types = _flow.Session.SelectableTiles().GroupBy(i => _flow.Session.Layout.Types[i]).Where(g => g.Count() >= 1).Take(2).Select(g => g.First()).ToArray();
             Assume.That(types.Length == 2);
             Tap(types[0]); yield return WaitFor(() => _flow.State == FlowState.Playing && _flow.PendingMoves == 0);
             Tap(types[1]); yield return WaitFor(() => _flow.State == FlowState.Playing && _flow.PendingMoves == 0);
-            Assert.AreEqual(0, _flow.Combo.Combo, "run broken → streak reset");
+            Assert.AreEqual(5, _flow.Combo.Combo, "two other picks in between keep the streak");
             LogAssert.NoUnexpectedReceived();
         }
     }

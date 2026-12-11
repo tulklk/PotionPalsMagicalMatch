@@ -45,7 +45,7 @@ namespace PotionPals.UI
                 button.spriteState = st;
             }
             if (button != null) button.interactable = tappable;
-            if (demoTag != null) demoTag.SetActive(!string.IsNullOrEmpty(demo));
+            if (demoTag != null) demoTag.SetActive(false); // prices are shown on their own: no DEMO tag
             if (demoLabel != null) demoLabel.text = demo ?? "";
         }
     }
